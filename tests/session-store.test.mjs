@@ -40,7 +40,7 @@ assert.equal(values.has("mage-knight-companion.session.backup.v1"),false);
 const blocked={
  getItem(){return null;},
  setItem(){throw new Error("storage blocked");},
- removeItem(){}
+ removeItem(){throw new Error("storage blocked");}
 };
 globalThis.localStorage=blocked;
 assert.throws(()=>saveSession({hero:"Goldyx"}),/could not be saved in this browser/);
