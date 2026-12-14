@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0.0",
+  "status": "partial_expansion_reference_records",
+  "authority_note": "Original concise summaries of the user-supplied official Apocalypse Dragon rulebook. Scenario-specific instructions may modify these general expansion rules.",
+  "records": [
+    {
+      "id": "apocalypse-possessed-enemies",
+      "title": "Possessed Enemy Tokens",
+      "category": "expansion_rules",
+      "summary": "A possessed enemy combines a possessed enemy token with a normal circular enemy token. The possessed token modifies the normal enemy and grants a Faction token when defeated.",
+      "procedure": [
+        "Shuffle possessed enemy tokens face down at the start of the game; if the pile runs out, reshuffle its discards.",
+        "When instructed to draw a possessed enemy, draw one possessed token and one normal enemy token of the indicated colour.",
+        "Place the normal circular enemy token on the possessed enemy token.",
+        "Apply the possessed token's modifiers to the normal enemy's Armor, top Attack, and Fame as shown. It may also add an attack, including a Psychic Attack.",
+        "When defeated, gain the Faction token specified by the instruction that caused the possessed enemy to be drawn, in addition to any other rewards.",
+        "If all possessed enemy tokens are already in use, do not place a possessed token with another possessed enemy."
+      ],
+      "keywords": [
+        "possessed enemy",
+        "enemy token",
+        "Armor",
+        "Attack",
+        "Fame",
+        "Faction token",
+        "Apocalypse Cult",
+        "Council of the Void"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        7
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The circular enemy token determines the enemy type; the possessed token supplies the modifiers and additional effects.",
+        "The possessed token can modify the enemy's topmost Attack, or the summoned enemy's topmost Attack if the enemy's top attack is a Summon.",
+        "Possessed enemies always reward a Faction token when defeated."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "faction-tokens"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "psychic-attacks",
+      "title": "Psychic Attack and Block",
+      "category": "expansion_rules",
+      "summary": "Psychic Attacks are neither physical nor elemental. Only Psychic Block is efficient against them; Influence may be spent as Psychic Block.",
+      "procedure": [
+        "Resolve a Psychic Attack as a separate attack from an enemy.",
+        "Use Psychic Block to block it efficiently.",
+        "Other Block types are inefficient and are halved.",
+        "Influence points may be spent as Psychic Block. Influence from the same source may be allocated to block different Psychic Attacks.",
+        "When assigning Psychic Attack damage to a Unit, use the Unit's level as its Armor value. For a Hero, use the Hero's normal Armor."
+      ],
+      "keywords": [
+        "Psychic Attack",
+        "Psychic Block",
+        "Influence",
+        "Unit Armor",
+        "damage",
+        "block"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        8
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "Psychic Attacks cannot gain offensive abilities from the enemy.",
+        "A Psychic Attack is not physical and cannot have an elemental type.",
+        "Psychic Block cannot be used against physical, Ice, Fire or Cold Fire attacks."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-possessed-enemies"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "apocalypse-dragon-heads",
+      "title": "Combat Versus the Apocalypse Dragon",
+      "category": "expansion_rules",
+      "summary": "The Apocalypse Dragon has five separately tracked heads. Attack the four non-Control heads to reduce their levels; the Control head follows the highest remaining level and is never attacked.",
+      "procedure": [
+        "Use the Dragon figure to cover the three map spaces specified by the scenario. Those spaces are not safe spaces.",
+        "Set each head's level using the scenario instructions and a neutral Shield token. Each head is a separate enemy and has Arcane Immunity.",
+        "To reduce a head by one level, make an Attack at least equal to its current Armor. A larger attack may reduce multiple levels if it reaches the required multiple of Armor.",
+        "Mark each level reduced with a player Shield token, beginning at the current level. All attacks targeting a particular head must be played in the same attack during that combat phase.",
+        "Resolve the heads' attacks and blocks using the normal combat phases. The Control head may grant attack bonuses or summon possessed enemies depending on its level.",
+        "After combat ends, lower each head's level marker to the next unmarked level. If level 1 was marked, that head is defeated and its level marker is removed.",
+        "Gain the Fame shown on the Dragon token for each level reduced. Adjust the Control head to the highest level of the other heads; no Fame is gained for reducing Control."
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "War",
+        "Control",
+        "head level",
+        "Arcane Immunity",
+        "Shield token",
+        "dragon combat"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        10,
+        11
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The Control head may never be attacked and never has player Shield tokens on it.",
+        "The Control head's level equals the highest level of any other head.",
+        "At Control levels 4, 8 and 12 it adds a bonus Attack to each other head's attacks; at levels 3, 7 and 11 it summons possessed enemies.",
+        "If a head's level 1 is marked, it does not attack. If all four other heads have level 1 marked, Control does not attack.",
+        "The Dragon is defeated when all four non-Control heads are reduced below level 1; Control is then defeated automatically.",
+        "The Dragon's level markers move only after all combat is over."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-possessed-enemies"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "four-horsemen",
+      "title": "The Four Horsemen",
+      "category": "expansion_rules",
+      "summary": "Each Horseman is represented by an enemy token whose Attack, Armor and Fame values are determined by its level on the matching Horseman card.",
+      "procedure": [
+        "When a scenario uses a Horseman, set its level on the corresponding Horseman card with a neutral Shield token.",
+        "A Hero in the same space may choose to fight the Horseman as their action.",
+        "If the space contains an unconquered fortified site, assault it as usual; the Horseman is not fortified.",
+        "If entering the space provoked rampaging enemies, fight those enemies as usual and optionally include the Horseman in the same combat.",
+        "If the Horseman is defeated, gain Fame equal to its level and an Apocalypse Faction token, remove its enemy token from the map, and replace the neutral level marker with the defeating player's Shield token."
+      ],
+      "keywords": [
+        "Horsemen",
+        "War",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "Horseman level",
+        "Faction token"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "Horseman Attack, Armor and Fame values are read from its matching Horseman card at the selected level.",
+        "A Horseman is not fortified even when located on a fortified site."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-possessed-enemies"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "quest-rules",
+      "title": "Quest Cards",
+      "category": "expansion_rules",
+      "summary": "Quest cards define ordered tasks and rewards. Their type determines who may attempt steps and how progress is marked; scenario instructions determine whether Quest scoring is used.",
+      "procedure": [
+        "If the scenario uses Quests, prepare the Quest offer and Quest deck as instructed. In a solo game, set aside four starting Quest cards.",
+        "Reveal two Quest cards to form the initial offer and resolve any instructions printed before the first step.",
+        "When attempting a step, satisfy its site, terrain and other requirements. Complete steps in ascending numerical order; where a step offers lettered alternatives, complete one option.",
+        "A green tick marks a completed step and normally awards a quest point. More than one step may be completed in a turn; the same combat or interaction may satisfy steps on multiple Quests.",
+        "Mark progress according to Quest type: Personal uses the player's Shield token; Independent allows each player to track their own progress; Collective uses a neutral Shield token; Simple has one step and needs no progress marker.",
+        "When quest points are gained, update the Quest Score marker if the scenario scores quest points.",
+        "Follow the Quest card and scenario instructions for rewards, failures, abandoning a Quest and replenishing the offer."
+      ],
+      "keywords": [
+        "Quest",
+        "Simple",
+        "Personal",
+        "Independent",
+        "Collective",
+        "quest point",
+        "Quest marker",
+        "Greatest Quester",
+        "starting Quest cards"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "In a solo game, set aside four starting Quest cards; the offer eventually contains four cards.",
+        "A Personal Quest may be attempted by only one player; once a player completes its first step, no other player may attempt it. A player may have only one Personal Quest marker at a time.",
+        "Independent Quest progress is tracked separately by each player. Collective Quest progress is shared and any player may attempt the next step.",
+        "Unless the Quest card says otherwise, a monastery shown in a step must not be destroyed; a keep, mage tower or city must be conquered or friendly so interaction is possible.",
+        "A failed Quest step is not completed, costs 1 Reputation, removes progress markers and associated cards, and may require the Quest card to be retained as a reminder.",
+        "The rulebook allows optional Quest use in scenarios that do not require them; any Greatest Quester scoring choice must be made before play."
+      ],
+      "related_rule_ids": [
+        "reputation-influence",
+        "interaction",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "destroyed-sites",
+      "title": "Destroyed Sites",
+      "category": "expansion_rules",
+      "summary": "A destroyed site no longer exists, but its terrain and the Hero's movement are unchanged. Shield tokens on it still count for end-game achievements.",
+      "procedure": [
+        "When a scenario destroys a site, place a Destroyed Site token on that map space.",
+        "Treat the site itself as no longer existing for rules that refer to sites.",
+        "Leave the map-space terrain and normal Hero movement unchanged.",
+        "At end-game scoring, count Shield tokens on the destroyed site for achievements as though the site had not been destroyed."
+      ],
+      "keywords": [
+        "Destroyed Site",
+        "Shield token",
+        "terrain",
+        "movement",
+        "achievements",
+        "site destroyed"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "A Destroyed Site token does not change the terrain of the map space or affect Hero movement."
+      ],
+      "related_rule_ids": [
+        "movement",
+        "apocalypse-dragon-solo-scenarios"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    }
+  ]
+}
