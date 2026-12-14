@@ -4,3 +4,5 @@ export function resolveDummyColour(state,colour){if(state.phase!=="colour-check"
 export function finishDummyTurn(state){if(state.phase!=="complete"&&state.phase!=="round-end")throw new Error("Resolve the Dummy turn before continuing.");return{...state,phase:"ready",initialFlips:0,bonusFlips:0,lastColour:null,prompt:null};}
 export function addDummyRoundCard(state){return{...state,deck:state.deck+1,phase:"ready"};}
 export function addDummyCrystal(state,colour){if(!["red","blue","green"].includes(colour))throw new Error("Unknown crystal colour.");return{...state,crystals:{...state.crystals,[colour]:(state.crystals[colour]||0)+1}};}
+
+export function startNewDummyRound(state){return{...state,deck:state.deck+state.discard+1,discard:0,phase:"ready",roundEndAnnounced:false,initialFlips:0,bonusFlips:0,lastColour:null,prompt:null};}
