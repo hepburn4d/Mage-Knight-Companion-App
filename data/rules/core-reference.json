@@ -789,10 +789,9 @@
         "Influence",
         "Blitz rules"
       ],
-      "source_id": "apocalypse_dragon_rulebook_2026",
+      "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
-        19,
-        20
+        13
       ],
       "applies_to": [
         "base_game",
@@ -802,9 +801,9 @@
         "apocalypse_dragon"
       ],
       "exceptions": [
-        "The Apocalypse Dragon rulebook explicitly identifies this as the Shades of Tezla Starting at a Higher Level procedure and reprints it for players who do not own that expansion.",
-        "The campaign uses a modified version; use the campaign's own starting-level and carry-over instructions instead of applying this procedure unchanged.",
-        "This reference records the publisher's reprinted procedure. The original Shades of Tezla rulebook was not available among the supplied project files for independent page-by-page comparison."
+        "The original Shades of Tezla rulebook contains this procedure on p.13. The Apocalypse Dragon Rulebook reprints it on pp.19–20 as a Shades of Tezla rule and supplies the later integrated table used here.",
+        "The original Shades of Tezla table prints Regular Units = character level + 2; the later Apocalypse Dragon reprint prints character level + 1. This reference follows the later integrated reprint. The supplied community Q&A also identifies the +1 value as the correction adopted in the Ultimate Edition; the community note is secondary corroboration.",
+        "The campaign uses a modified version; use the campaign's own starting-level and carry-over instructions instead of applying this procedure unchanged."
       ],
       "related_rule_ids": [
         "game-setup",
@@ -814,7 +813,10 @@
         "reputation-influence"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "apocalypse_dragon_rulebook_2026"
+      ]
     }
   ]
 }
