@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "title": "Mage Knight Board Game: Shades of Tezla Expansion",
+    "printed_pages": [
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "authority": "official"
+  },
+  "common_solo": {
+    "opponent": "standard_dummy",
+    "remove_competitive_spells": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "skill_handling": "If Lost Legion is owned, use cooperative interactive Skill tokens instead of competitive ones; otherwise remove interactive Skills as directed by scenario.",
+    "tactic_selection": "Human player chooses first; Dummy Player takes one random remaining Tactic.",
+    "tactic_removal": "At end of each Day or Night, remove both used Tactic cards; each Tactic is picked exactly once.",
+    "end_turn": "Where the scenario objective is achieved, the human player gets one last turn; Dummy Player does not."
+  },
+  "scenarios": [
+    {
+      "id": "life_and_death_solo",
+      "name": "Life and Death — Solo",
+      "source_pages": [
+        6,
+        7
+      ],
+      "rounds": 6,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 6,
+        "countryside_tiles_with_magical_glade": 3,
+        "core_city_tiles": [
+          "Green City",
+          "Red City",
+          "one other"
+        ],
+        "core_non_city_tiles": 2,
+        "faction_leaders": [
+          {
+            "faction": "Dark Crusader",
+            "level": 6
+          },
+          {
+            "faction": "Elementalist",
+            "level": 6
+          }
+        ],
+        "dummy_player": "standard"
+      },
+      "friendly_city": {
+        "city": "third city tile",
+        "shields": [
+          "human",
+          "dummy"
+        ],
+        "leader": null
+      },
+      "special_rules": [
+        "Sort green, brown and red enemy tokens by faction.",
+        "Rampaging enemies on northern tiles come from the Dark Crusader pile; southern tiles use the Elementalist pile; intermediate tiles use a random faction.",
+        "A Magical Glade on a southern Countryside tile receives one green and one brown Elementalist enemy face up.",
+        "A Magical Glade on a northern Countryside tile is covered by a Graveyard tile and receives one green and one brown Dark Crusader enemy face up.",
+        "For a Magical Glade in the intermediate region, roll a mana die to determine which faction treatment applies.",
+        "Liberate a Magical Glade or Graveyard by entering as an Action and fighting both enemies. Defeating the last enemy gives an Artifact for Magical Glade or Spell for Graveyard, a Shield marker and +1 Reputation.",
+        "Green City cannot be placed on a northern tile; Red City cannot be placed on a southern tile. If illegal, draw and place the next Core tile and shuffle the city back into remaining Core tiles; if last Core tile, only explore where placement is legal.",
+        "When Green City is placed, cover it with Hidden Valley. When Red City is placed, cover it with Necropolis.",
+        "Hidden Valley contains Elementalist leader; Necropolis contains Dark Crusader leader. Place faction enemies face up according to leader's initial level.",
+        "Must move into Hidden Valley and Necropolis to attack their leader and followers; neither is a safe space.",
+        "Night rules apply in Graveyard and Necropolis; other effects of these locations cannot be used until liberated."
+      ],
+      "end_condition": "Both faction leaders defeated",
+      "victory_condition": "Defeat both avatars",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_avatar_defeated": 10,
+        "both_defeated_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "realm_of_the_dead_solo",
+      "name": "The Realm of the Dead — Solo",
+      "source_pages": [
+        9,
+        10
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 5,
+        "countryside_tiles_with_magical_glade": 2,
+        "core_city_tiles": [
+          "Blue City",
+          "Green City"
+        ],
+        "core_non_city_tiles": 1,
+        "faction_leader": {
+          "faction": "Dark Crusader",
+          "role": "Necromancer",
+          "level": 4
+        },
+        "dummy_player": "standard"
+      },
+      "friendly_city": {
+        "city": "Green City",
+        "shields": [
+          "human",
+          "dummy"
+        ],
+        "leader": null
+      },
+      "starting_modifiers": {
+        "fame": 1,
+        "extra_fame_each_fame_track_line_crossed": 1,
+        "reputation": 2,
+        "source_dice": 1,
+        "unit_offer": 1
+      },
+      "special_rules": [
+        "Sort all Dark Crusader enemy tokens into separate piles.",
+        "Rampaging enemies are drawn from the Dark Crusader pile. If placed because a player explored (not during setup), put that player's Shield on the enemy; from the following turn it gains Pursuit against that player only while remaining rampaging against all players.",
+        "Each revealed Magical Glade on a Countryside tile is covered with a Graveyard tile. Place face-down Dark Crusader enemies by Graveyard order: first two green; second one green and one brown; third one red; fourth one green and one red.",
+        "Night rules apply in a Graveyard, but other effects cannot be used until liberated.",
+        "Liberate a Graveyard by entering as an Action and fighting all enemies. Any survivors remain.",
+        "After liberation, reward by placement order: first Advanced Action; second Spell; third Unit (use Ruins-token Unit reward rules); fourth Artifact.",
+        "After liberation, any player on the Graveyard may seal it by paying one mana (not an Action); mark it with a Shield and gain +1 Reputation. Each Graveyard may be sealed by only one player; cannot seal if another Hero is there.",
+        "When Blue City is placed, cover it with Necropolis and place the Dark Crusader leader and relevant face-up enemies. Must move into Necropolis to attack; it is not a safe space."
+      ],
+      "end_condition": "Both Graveyards sealed and Necromancer defeated",
+      "victory_condition": "Seal both Graveyards and defeat Necromancer",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_graveyard_sealed": 5,
+        "necromancer_defeated": 10,
+        "both_graveyards_and_necromancer_bonus": 10,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "hidden_valley_solo",
+      "name": "The Hidden Valley — Solo",
+      "source_pages": [
+        10,
+        11
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 5,
+        "core_city_tiles": [
+          "White City",
+          "Green City"
+        ],
+        "core_non_city_tiles": 1,
+        "faction_leader": {
+          "faction": "Elementalist",
+          "role": "high priestess",
+          "level": 4
+        },
+        "dummy_player": "standard"
+      },
+      "friendly_city": {
+        "city": "Green City",
+        "shields": [
+          "human",
+          "dummy"
+        ],
+        "leader": null
+      },
+      "starting_modifiers": {
+        "fame": 1,
+        "extra_fame_each_fame_track_line_crossed": 1,
+        "reputation": 2,
+        "source_dice": 1,
+        "unit_offer": 1
+      },
+      "special_rules": [
+        "Sort Elementalist enemy tokens into separate piles.",
+        "Rampaging enemies are drawn from the Elementalist pile. Except those on setup tiles, they gain Ambush.",
+        "Exploring costs triple normal Move. Apply abilities modifying exploration Move cost before tripling. Influence may be used as Move for exploring.",
+        "Whenever a rampaging Elementalist enemy is defeated, the player who defeated it may add a new map tile as if explored; it need not be adjacent to that player's Hero.",
+        "When White City is placed, cover it with Hidden Valley and place the Elementalist leader plus relevant face-up enemies according to initial leader level. Must move into Hidden Valley to attack; it is not a safe space.",
+        "The keep on White City is defended by two green Elementalist enemies instead of the normal grey enemy. If attacked after another player has conquered it, use a random grey enemy as usual.",
+        "Hidden Valley effects cannot be used until it is liberated."
+      ],
+      "end_condition": "High priestess defeated",
+      "victory_condition": "Defeat high priestess",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "high_priestess_defeated": 20,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "lost_relic_solo",
+      "name": "The Lost Relic — Solo",
+      "source_pages": [
+        12,
+        13
+      ],
+      "rounds": 2,
+      "setup": {
+        "map_shape": "open_limited_3_columns",
+        "countryside_tiles": 6,
+        "core_city_tiles": 2,
+        "core_non_city_tiles": 1,
+        "dummy_player": "standard",
+        "starting_level": 3,
+        "starting_fame": 9
+      },
+      "starting_modifiers": {
+        "fame": 9,
+        "extra_fame_each_fame_track_line_crossed": 1,
+        "source_dice": 1,
+        "unit_offer": 1
+      },
+      "remove_elite_units": "Remove all Elite Units that can only be recruited in cities.",
+      "special_rules": [
+        "Each player begins at level 3 using the official Starting at a Higher Level procedure.",
+        "Gain 1 Fame whenever revealing a new map tile; if it contains a ruined city, gain an additional 1 Fame.",
+        "Rampaging Draconum on Core tiles are replaced with rampaging green enemies.",
+        "Cities are destroyed: do not use city figures or City cards. Each destroyed-city space costs 2 Move to enter, allows only one character and contains one relic piece.",
+        "When a destroyed city is revealed, place a Draconum face down on it. Reveal whenever a player is adjacent (Day or Night). It is not rampaging; entering the space starts combat. If successful, take the relic piece and mark the space with a Shield.",
+        "Add one Source die and one Unit to the offer.",
+        "Remove all Elite Units that can only be recruited in cities."
+      ],
+      "end_condition": "All relic pieces collected; player receives one last turn, Dummy does not. If Round ends during this last-turn sequence, game ends immediately.",
+      "victory_condition": "Find all relic pieces",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_relic_piece_found": 5,
+        "all_relic_pieces_bonus": 10,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      },
+      "higher_level_setup_source": "printed pages 13–14",
+      "higher_level_setup_summary": [
+        "Before game setup, for each odd-numbered level after the first draw two Skills, choose one and put the other in Common Skills.",
+        "Start with Command tokens appropriate to starting level.",
+        "Draw Advanced Actions = character level +2; free Advanced Actions = one per odd-numbered level after first; additional Advanced Actions cost 6 Influence each.",
+        "Draw Regular Units = character level +2; pay each Unit's Influence cost.",
+        "Draw Spells = character level; pay 9 Influence or 7 Influence plus matching crystal.",
+        "Draw Artifacts = character level -1; pay 12 Influence each.",
+        "Crystals may be purchased for 3 Influence each.",
+        "Receive 6 Influence per starting level to spend. If any Influence remains, gain 1 Fame.",
+        "Return unselected cards to decks; arrange Units; shuffle purchased cards into starting Deed deck; draw to Hand limit."
+      ]
+    }
+  ]
+}
