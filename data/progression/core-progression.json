@@ -189,5 +189,12 @@
     "The initial Command token is present at setup; each odd-numbered level-up beginning at level 3 adds another.",
     "Hero Armor and Hand limit values are printed on the Hero-specific Level tokens; do not use a generic table.",
     "Exact Fame thresholds beyond level 3 and the full Reputation-space-to-modifier mapping remain pending direct board transcription."
+  ],
+  "source_ids": [
+    "ultimate_edition_rulebook_2018",
+    "ultimate_edition_walkthrough_2018",
+    "lost_legion_rulebook_2013",
+    "apocalypse_dragon_rulebook_2026",
+    "apocalypse_dragon_campaign_book"
   ]
 }
