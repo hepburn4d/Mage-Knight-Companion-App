@@ -19,7 +19,31 @@ if(sec.terminal){state.completed=true;persist();root.innerHTML=`<section class="
 const choices=choiceOptions(sec);const selected=selectedScenario();const selectedChoice=choices.find(c=>c.id===state.selectedChoice);const options=selectedChoice?.scenario_options||[];const directScenario=sec.scenario||sec.scenario_id;const carryover=state.history.length?definitions.rules.higher_level_procedure.map(item=>`<li>${esc(item)}</li>`).join(""):"";
 root.innerHTML=`<section class="page-head"><div class="eyebrow">${esc(def.name)} · ${state.history.length} recorded</div><h1 class="page-title">${esc(sec.title)}</h1></section><section class="panel"><div class="campaign-total"><strong>${total}</strong><small>Campaign stars</small></div>${carryover?`<details class="carryover"><summary>Between-scenario carry-over</summary><ul class="detail-list">${carryover}</ul></details>`:""}${choices.length?`<h2>Choose scenario</h2><div class="campaign-actions">${choices.map(c=>`<button class="choice-card ${state.selectedChoice===c.id?"selected":""}" data-choice="${esc(c.id)}">${esc(c.label||c.scenario||c.id)}</button>`).join("")}</div>`:""}${options.length?`<h2>Scenario</h2><div class="campaign-actions">${options.map(o=>`<button class="choice-card ${state.selectedOption===o.scenario_id?"selected":""}" data-option="${esc(o.scenario_id)}">${esc(o.scenario||o.scenario_id)}</button>`).join("")}</div>`:""}${selected||directScenario?`<div class="campaign-selected"><h2>${esc(selected?.scenario||sec.scenario||selected?.scenario_id||sec.scenario_id)}</h2><p>${esc(selected?.expansion||sec.expansion||"")}${(selected?.starting_level||sec.starting_level||sec.level)?` · Starting level ${selected?.starting_level||sec.starting_level||sec.level}`:""}</p><button class="primary" id="launch-campaign-scenario">Launch in Play</button></div>`:""}${!selected&&!directScenario&&sec.next?`<button class="primary" id="continue-campaign">Continue</button>`:""}<div class="source-line">After each scenario, record the exact Reputation space. Non-victory awards one star.</div></section><section class="panel campaign-history"><h2>History</h2>${history||'<p class="muted">No results recorded.</p>'}<button class="text-action" id="reset-campaign">Reset campaign</button></section>`;
 root.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>selectChoice(b.dataset.choice));root.querySelectorAll("[data-option]").forEach(b=>b.onclick=()=>selectOption(b.dataset.option));
-root.querySelector("#launch-campaign-scenario")?.addEventListener("click",()=>{const scenario=selected||sec;root.dispatchEvent(new CustomEvent("campaign-launch",{bubbles:true,detail:{campaignId:state.campaignId,sectionId:sec.id,choiceId:state.selectedChoice||null,scenarioId:scenario.scenario_id||sec.scenario_id,scenarioName:scenario.scenario||sec.scenario||scenario.scenario_id||sec.scenario_id,expansion:scenario.expansion||sec.expansion||"",startingLevel:scenario.starting_level||sec.starting_level||sec.level||1,scoreBands:scenario.score_bands||sec.score_bands||[],variants:scenario.variants||sec.variants||[],factionTokens:scenario.faction_tokens||sec.faction_tokens||null,rounds:scenario.rounds||sec.rounds||null,requiresDragonResult:!!sec.next_if}}})));root.querySelector("#continue-campaign")?.addEventListener("click",()=>{state.sectionId=sec.next;state.selectedChoice=null;state.selectedOption=null;persist();renderCampaign();});
+root.querySelector("#launch-campaign-scenario")?.addEventListener("click", () => {
+  const scenario = selected || sec;
+  const detail = {
+    campaignId: state.campaignId,
+    sectionId: sec.id,
+    choiceId: state.selectedChoice || null,
+    scenarioId: scenario.scenario_id || sec.scenario_id,
+    scenarioName: scenario.scenario || sec.scenario || scenario.scenario_id || sec.scenario_id,
+    expansion: scenario.expansion || sec.expansion || "",
+    startingLevel: scenario.starting_level || sec.starting_level || sec.level || 1,
+    scoreBands: scenario.score_bands || sec.score_bands || [],
+    variants: scenario.variants || sec.variants || [],
+    factionTokens: scenario.faction_tokens || sec.faction_tokens || null,
+    rounds: scenario.rounds || sec.rounds || null,
+    requiresDragonResult: !!sec.next_if
+  };
+  root.dispatchEvent(new CustomEvent("campaign-launch", { bubbles: true, detail }));
+});
+root.querySelector("#continue-campaign")?.addEventListener("click", () => {
+  state.sectionId = sec.next;
+  state.selectedChoice = null;
+  state.selectedOption = null;
+  persist();
+  renderCampaign();
+});
 root.querySelector("#reset-campaign").onclick=()=>{if(confirm("Reset this campaign and clear its history?")){state=null;localStorage.removeItem(KEY);renderCampaign();}};
 }
 export async function recordCampaignResult(result){await load();if(!state||state.campaignId!==result.campaignId||state.sectionId!==result.sectionId)throw Error("This result no longer matches the active campaign step.");const def=campaign();const sec=section();const scenario=selectedScenario()||sec;if(scenario.scenario_id!==result.scenarioId)throw Error("The completed scenario does not match the selected campaign path.");if(!reputation.includes(result.reputation))throw Error("Choose a valid ending Reputation position.");if(sec.next_if&&typeof result.dragonDefeated!=="boolean")throw Error("Confirm whether the Apocalypse Dragon was defeated.");const stars=calculateStars(result.score,scenario.score_bands||sec.score_bands,result.victory);const entry={sectionId:sec.id,scenarioId:result.scenarioId,scenarioName:result.scenarioName,hero:result.hero,startingLevel:result.startingLevel,score:result.score,victory:result.victory,reputation:result.reputation,stars,choiceId:result.choiceId,dragonDefeated:result.dragonDefeated,recordedAt:new Date().toISOString()};state.history.push(entry);if(sec.next_if){state.sectionId=sec.next_if[entry.dragonDefeated?"dragon_defeated":"dragon_not_defeated"];}else state.sectionId=sec.next||sec.id;state.selectedChoice=null;state.selectedOption=null;state.completed=false;persist();return {stars,nextSectionId:state.sectionId,campaignName:def.name};}
