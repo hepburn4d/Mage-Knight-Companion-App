@@ -131,7 +131,7 @@ let questFightResult=createVolkareState({scenarioId:"volkares_quest",combatLevel
 questFightResult=revealVolkareDeed(questFightResult,{type:"action",colour:"red"});
 questFightResult=confirmVolkareStep(questFightResult,{event:"city_hero_decision",choice:"fight",totalHeroes:1});
 assert.equal(questFightResult.pending.kind,"combat_result");
-assert.match(questFightResult.pending.instruction,/stayed to fight must withdraw, even if Volkare is slowed/);
+assert.match(questFightResult.pending.instruction,/check whether he is still on the conquered city/);
 assert.equal(questFightResult.pending.cityDecisions[0],"fight");
 questFightResult=applyVolkareCombatResult(questFightResult,{tokensLost:1,players:1});
 assert.equal(questFightResult.pending.kind,"city_end_check");
