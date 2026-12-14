@@ -27,7 +27,7 @@ q=revealVolkareDeed(q,{type:"action",colour:"blue"});
 q=confirmVolkareStep(q,{event:"portal_reached"});assert.equal(q.phase,"portal_reached");
 q=revealVolkareDeed(q,{type:"action",colour:"green"});
 q=confirmVolkareStep(q,{event:"move_from_portal"});assert.equal(q.pending,null);
-q=applyVolkareCombatResult(q,{tokensLost:2,players:1});assert.equal(q.skipNextTurn,true);
+q=applyVolkareCombatResult(q,{tokensLost:1,players:1});assert.equal(q.skipNextTurn,false);assert.equal(q.partialTokensLost,1);q=applyVolkareCombatResult(q,{tokensLost:1,players:1});assert.equal(q.skipNextTurn,true);assert.equal(q.partialTokensLost,0);
 q=revealVolkareDeed(q,{type:"action",colour:"blue"});assert.equal(q.pending.kind,"skip");
 q=confirmVolkareStep(q,{event:"skip"});
 assert.equal(q.pending,null);
@@ -58,4 +58,4 @@ repelled=resolveVolkareCityOutcome(repelled,{cityConquered:true,defended:true,to
 assert.equal(repelled.defeated,false);assert.equal(repelled.phase,"race_for_city");
 let finalRound=createVolkareState({scenarioId:"volkares_return_blitz",combatLevel:"Daring",raceLevel:"Fair",wounds:16});
 finalRound.round=4;finalRound=advanceVolkareRound(finalRound);assert.equal(finalRound.defeated,true);
-console.log("Volkare city outcome tests passed.");
+let partial=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});partial=applyVolkareCombatResult(partial,{tokensLost:1,players:1});partial=revealVolkareDeed(partial,{type:"action",colour:"blue"});assert.equal(partial.partialTokensLost,0);\nconsole.log("Volkare city outcome tests passed.");
