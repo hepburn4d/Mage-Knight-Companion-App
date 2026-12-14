@@ -31,7 +31,8 @@
           ],
           "role": "later scenario-book summary"
         }
-      ]
+      ],
+      "source_id": "ultimate_edition_rulebook_2018"
     },
     {
       "id": "solo_conquest",
@@ -44,7 +45,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "ultimate_edition_rulebook_2018"
     },
     {
       "id": "volkares_return_epic",
@@ -62,7 +64,8 @@
       "difficultyAxes": [
         "combat_level",
         "race_level"
-      ]
+      ],
+      "source_id": "lost_legion_rulebook_2013"
     },
     {
       "id": "volkares_return_blitz",
@@ -79,7 +82,8 @@
       "difficultyAxes": [
         "combat_level",
         "race_level"
-      ]
+      ],
+      "source_id": "lost_legion_rulebook_2013"
     },
     {
       "id": "volkares_quest",
@@ -98,7 +102,8 @@
       "difficultyAxes": [
         "combat_level",
         "race_level"
-      ]
+      ],
+      "source_id": "lost_legion_rulebook_2013"
     },
     {
       "id": "life_and_death_solo",
@@ -112,7 +117,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "shades_of_tezla_rulebook_2015"
     },
     {
       "id": "realm_of_the_dead_solo",
@@ -126,7 +132,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "shades_of_tezla_rulebook_2015"
     },
     {
       "id": "hidden_valley_solo",
@@ -140,7 +147,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "shades_of_tezla_rulebook_2015"
     },
     {
       "id": "lost_relic_solo",
@@ -154,7 +162,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "shades_of_tezla_rulebook_2015"
     },
     {
       "id": "solo_blitz",
@@ -167,7 +176,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "for_the_council_solo",
@@ -181,7 +191,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "against_the_apocalypse_solo",
@@ -195,7 +206,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "against_the_horsemen_solo",
@@ -209,7 +221,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "against_the_dragon_solo",
@@ -223,7 +236,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "apocalypse_is_here_solo",
@@ -237,7 +251,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "fractured_lands_solo",
@@ -251,7 +266,8 @@
         ]
       },
       "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario"
+      "support": "dedicated_solo_scenario",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     },
     {
       "id": "solo_conquest_challenge",
@@ -266,7 +282,8 @@
       },
       "opponent": "standard_dummy",
       "support": "dedicated_solo_scenario",
-      "notes": "Hero-specific setup, first-level-up Skill, objectives and scoring."
+      "notes": "Hero-specific setup, first-level-up Skill, objectives and scoring.",
+      "source_id": "apocalypse_dragon_rulebook_2026"
     }
   ],
   "official_conversion_permission": {
