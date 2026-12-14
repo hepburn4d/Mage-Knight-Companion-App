@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "status": "partial_expansion_reference_records",
+  "authority_note": "Original concise summaries of the official Lost Legion expansion rulebook. The Ultimate Edition integrates much of this expansion; consult scenario and Site Description cards for their specific instructions.",
+  "records": [
+    {
+      "id": "walls",
+      "title": "Walls",
+      "category": "expansion_rules",
+      "summary": "Crossing a wall during normal movement costs one additional Move point. Walls also affect fortification, provoking and attacks across them.",
+      "procedure": [
+        "When moving normally between adjacent spaces separated by a wall, pay one additional Move point; terrain discounts cannot reduce this additional cost.",
+        "Ignore the wall cost when an effect moves the figure directly, or while Space Bending is active.",
+        "When challenging a rampaging enemy or attacking a player or Volkare across a wall, treat the target as fortified.",
+        "When assaulting a fortified site across a wall, its defenders are fortified twice; an enemy with Fortified may therefore be fortified three times.",
+        "A move that ends on the other side of a wall does not provoke rampaging enemies separated from that destination by the wall."
+      ],
+      "keywords": [
+        "wall",
+        "movement",
+        "Move point",
+        "fortified",
+        "rampaging enemy",
+        "Volkare",
+        "assault"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "Volkare ignores map features, so walls do not protect a Hero from a Volkare assault.",
+        "Effects that directly move a figure ignore the additional wall Move cost."
+      ],
+      "related_rule_ids": [
+        "movement",
+        "combat",
+        "volkare"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "maze-labyrinth",
+      "title": "Mazes and Labyrinths",
+      "category": "expansion_rules",
+      "summary": "A Maze or Labyrinth is an optional adventure-site action in which the Hero pays a separate Move cost, fights a site-specific enemy and may claim a reward.",
+      "procedure": [
+        "Announce entering the Maze or Labyrinth as the action for the turn.",
+        "Choose up to one Ready Unit to accompany the Hero. No other Unit may be used during the action, including for abilities or damage assignment.",
+        "Pay 2, 4 or 6 Move points. Move points left over from the Movement phase cannot be used; generate new Move effects during the action if needed.",
+        "Reveal and fight the site's enemy: a tan enemy in a Maze or a red Draconum in a Labyrinth.",
+        "If the enemy is defeated, claim the reward corresponding to the Move cost paid and mark that path with a Shield token.",
+        "Each path can be conquered only once. Another player may use a different unmarked path; once all paths are marked, the site cannot be entered again."
+      ],
+      "keywords": [
+        "Maze",
+        "Labyrinth",
+        "adventure site",
+        "Move points",
+        "tan enemy",
+        "red Draconum",
+        "reward",
+        "path"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "Paying less than 2 Move points fails to enter the site; nothing happens.",
+        "If the enemy is not defeated, discard it and receive no reward.",
+        "At final scoring, each Maze or Labyrinth contributes 2 Fame toward Greatest Adventurer for each player with a Shield token on it."
+      ],
+      "related_rule_ids": [
+        "movement",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "refugee-camp",
+      "title": "Refugee Camp",
+      "category": "expansion_rules",
+      "summary": "A Refugee Camp allows interaction to recruit any Unit in the offer, with an increased cost for Units normally restricted to more advanced sites.",
+      "procedure": [
+        "Interact at the Refugee Camp using the normal interaction rules, including Reputation.",
+        "Recruit any Unit from the Unit offer, regardless of its normal site restriction.",
+        "A Unit recruitable in a village costs its normal Influence cost.",
+        "A Unit requiring a keep, mage tower or monastery costs 1 additional Influence.",
+        "A Unit recruitable only in a city costs 3 additional Influence.",
+        "Choose the cheapest applicable recruitment option when a Unit can be recruited at more than one site type."
+      ],
+      "keywords": [
+        "Refugee Camp",
+        "recruit",
+        "Unit offer",
+        "Influence",
+        "Reputation",
+        "site restriction"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "All other normal interaction rules apply; multiple Units may be recruited if the player can pay."
+      ],
+      "related_rule_ids": [
+        "interaction",
+        "reputation-influence",
+        "using-units"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "thugs-heroes-recruitment",
+      "title": "Recruiting Thugs and Heroes",
+      "category": "expansion_rules",
+      "summary": "Recruiting Thugs reverses the Reputation modifier for the whole interaction; recruiting Heroes doubles it. These special modifiers apply only when recruited through interaction.",
+      "procedure": [
+        "If recruiting at least one Thugs Unit during an interaction, reverse the Reputation bonus or penalty for the entire interaction.",
+        "If recruiting at least one Heroes Unit during an interaction, double the Reputation bonus or penalty for the entire interaction.",
+        "The special modifier applies only once even if multiple Units of that type are recruited.",
+        "You cannot recruit both Thugs and Heroes during the same interaction."
+      ],
+      "keywords": [
+        "Thugs",
+        "Heroes",
+        "Reputation",
+        "recruitment",
+        "Influence",
+        "interaction"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "These special Reputation rules do not apply when the Unit is gained by means other than interaction, such as a card effect or combat reward.",
+        "Thugs will not take damage for the player unless persuaded by paying 2 Influence during combat.",
+        "Heroes will not use their abilities in an assault on a fortified site unless persuaded by paying 2 Influence during combat; they may still be assigned damage."
+      ],
+      "related_rule_ids": [
+        "interaction",
+        "reputation-influence",
+        "using-units",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "multiple-enemy-attacks",
+      "title": "Enemies with Multiple Attacks",
+      "category": "expansion_rules",
+      "summary": "An enemy with multiple attack values makes separate attacks. Each attack must be blocked and assigned damage separately.",
+      "procedure": [
+        "During the Block phase, handle each attack separately, in any order, as if each came from a different enemy.",
+        "During Assign Damage, handle each unblocked attack separately.",
+        "Do not combine multiple attacks into one block.",
+        "An effect that prevents an enemy from attacking stops all of its attacks; an effect that modifies an enemy attack modifies only one attack, chosen by the player.",
+        "For effects that check whether an enemy was successfully blocked, the enemy counts as blocked only if every one of its attacks was blocked."
+      ],
+      "keywords": [
+        "multiple attacks",
+        "enemy attack",
+        "Block",
+        "Assign Damage",
+        "Summon Attack",
+        "swift",
+        "block all"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "City garrison bonuses and abilities are applied to each attack separately.",
+        "A double Summon attack creates two summoned enemies, each of which must be blocked separately."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-dragon-heads"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "arcane-immunity",
+      "title": "Arcane Immunity",
+      "category": "expansion_rules",
+      "summary": "An enemy with Arcane Immunity ignores all effects other than Attack and Block that target or otherwise affect the enemy. Effects that target its attack can still work.",
+      "procedure": [
+        "Ignore effects that directly destroy an Arcane Immune enemy, prevent it from attacking or reduce its Armor.",
+        "Attack and Block effects of any element work normally.",
+        "If an effect contains both an Attack/Block component and another component, apply only the Attack/Block component.",
+        "Effects that modify the enemy's attack itself may still be used because they target the attack, not the enemy."
+      ],
+      "keywords": [
+        "Arcane Immunity",
+        "enemy ability",
+        "Attack",
+        "Block",
+        "Armor",
+        "destroy",
+        "enemy attack"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "Arcane Immunity protects the enemy, not its attacks; attack-reduction effects may still affect the attack."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "volkare",
+        "apocalypse-dragon-heads"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "reputation-as-reward",
+      "title": "Reputation as a Reward",
+      "category": "expansion_rules",
+      "summary": "Some enemies grant or remove Reputation when defeated, in addition to their Fame reward and any other Reputation changes from the situation.",
+      "procedure": [
+        "When defeating an enemy with a Reputation change printed beside its Fame value, apply that Reputation change as part of the reward.",
+        "Apply it in addition to Reputation changes caused by the normal rules, such as the Reputation loss for assaulting a fortified site.",
+        "Resolve the separate changes in the order required by the situation; one change may be applied before another."
+      ],
+      "keywords": [
+        "Reputation",
+        "enemy reward",
+        "Fame",
+        "fortified site",
+        "Thugs",
+        "Heroes"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "The rulebook's example shows assault Reputation loss applied before the enemy's Reputation reward; defeating Thugs can therefore offset the assault loss."
+      ],
+      "related_rule_ids": [
+        "reputation-influence",
+        "combat",
+        "thugs-heroes-recruitment"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "cooperative-skills",
+      "title": "Cooperative Skills in Solo Play",
+      "category": "expansion_rules",
+      "summary": "Lost Legion Cooperative Skills replace competitive interactive Skills in cooperative and solo games. In solo play, the Skill's secondary effect is available to the same player on their next turn only.",
+      "procedure": [
+        "For cooperative or solo play, replace the competitive interactive Skill with the matching Cooperative Skill where available.",
+        "The player who owns the Skill initiates its use and applies its primary benefit on their own turn.",
+        "In solo play, the same player may use the secondary effect during their next turn, and only during that next turn.",
+        "If the secondary effect is not used by the end of that next turn, or the Skill is played during the player's final turn of the Round, the secondary effect is lost."
+      ],
+      "keywords": [
+        "Cooperative Skill",
+        "interactive Skill",
+        "solo",
+        "secondary effect",
+        "next turn",
+        "Round"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "applies_to": [
+        "lost_legion"
+      ],
+      "exceptions": [
+        "The rulebook also permits retaining all 11 Skills and replacing an inappropriate interactive Skill when drawn; the normal solo setup can instead remove it and replace it."
+      ],
+      "related_rule_ids": [
+        "using-skills",
+        "dummy-player"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    }
+  ]
+}
