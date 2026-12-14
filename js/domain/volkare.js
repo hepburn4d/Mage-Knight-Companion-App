@@ -4,11 +4,11 @@ export function createVolkareState({scenarioId,combatLevel,raceLevel,wounds,star
  if(!PHASES[scenarioId])throw new Error("Unsupported Volkare scenario.");
  if(!Number.isInteger(wounds)||wounds<0)throw new Error("Choose a valid Race Level.");
  const quest=scenarioId==="volkares_quest";
- return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,cityPlunderCount:0,cityConquered:false,startingLevel,log:[]};
+ return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,partialTokensLost:0,cityPlunderCount:0,cityConquered:false,startingLevel,log:[]};
 }
 export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
- if(state.skipNextTurn)return {...state,skipNextTurn:false,slowed:false,pending:{kind:"skip",instruction:"Volkare's slowed turn is skipped. Turn his Round Order token face up."}};
+ if(state.skipNextTurn)return {...state,skipNextTurn:false,slowed:false,partialTokensLost:0,pending:{kind:"skip",instruction:"Volkare's slowed turn is skipped. Turn his Round Order token face up."}};
  if(state.deckRemaining===0&&state.scenarioId!=="volkares_quest")return {...state,deckExhausted:true,turns:state.turns+1,pending:{kind:"exhausted",moves:2,colour:"blue",reroll:null,instruction:"Deck exhausted: resolve two consecutive Spell-like moves/attacks using blue direction. Do not reroll a Source die.",step:0}};
  if(!["wound","action","spell"].includes(type))throw new Error("Choose Wound, Action or Spell.");
  if(type==="wound"){
@@ -58,8 +58,9 @@ export function confirmVolkareStep(state,{event}){
 export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDestroyed=false}){
  if(!Number.isInteger(tokensLost)||tokensLost<0)throw new Error("Enter a valid number of Volkare tokens lost.");
  if(!Number.isInteger(players)||players<1)throw new Error("Enter a valid player count.");
- const slowed=state.scenarioId==="volkares_quest"&&tokensLost>=players*2;
- return {...state,armyDefeated:allTroopsDestroyed,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,threshold:players*2,allTroopsDestroyed}]};
+ const combinedTokensLost=state.partialTokensLost+tokensLost;
+ const slowed=state.scenarioId==="volkares_quest"&&combinedTokensLost>=players*2;
+ return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
 }
 export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
  if(state.scenarioId==="volkares_quest"||state.phase!=="battle_for_city")throw new Error("City battle resolution is only available during Return scenarios.");
