@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "status": "index_only",
+  "status": "partial_records",
   "rules": [
     {
       "id": "game-flow",
@@ -16,7 +16,8 @@
         "setup",
         "play",
         "outcome"
-      ]
+      ],
+      "record_file": "data/rules/core-reference.json"
     },
     {
       "id": "game-setup",
@@ -51,7 +52,8 @@
         "offers",
         "Tactics",
         "End of Round"
-      ]
+      ],
+      "record_file": "data/rules/core-reference.json"
     },
     {
       "id": "basic-game-concepts",
@@ -70,6 +72,13 @@
         "crystals",
         "discarding",
         "throwing away"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "deed-cards",
+        "using-units",
+        "using-skills",
+        "using-mana"
       ]
     },
     {
@@ -126,7 +135,8 @@
         "action",
         "rest",
         "End of Round"
-      ]
+      ],
+      "record_file": "data/rules/core-reference.json"
     },
     {
       "id": "movement",
@@ -143,7 +153,8 @@
         "map tiles",
         "walls",
         "teleport"
-      ]
+      ],
+      "record_file": "data/rules/core-reference.json"
     },
     {
       "id": "interaction",
@@ -161,7 +172,8 @@
         "keeps",
         "mage towers",
         "cities"
-      ]
+      ],
+      "record_file": "data/rules/core-reference.json"
     },
     {
       "id": "combat",
@@ -376,6 +388,88 @@
         "carry-over",
         "Reputation",
         "branches"
+      ]
+    },
+    {
+      "id": "deed-cards",
+      "title": "Deed Cards",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Deed",
+        "Action",
+        "Spell",
+        "Artifact",
+        "Wound",
+        "sideways"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "deed-cards"
+      ]
+    },
+    {
+      "id": "using-units",
+      "title": "Using Units",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Unit",
+        "Command token",
+        "Ready",
+        "Spent",
+        "Wounded",
+        "recruit"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-units"
+      ]
+    },
+    {
+      "id": "using-skills",
+      "title": "Using Skills",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Skill",
+        "even-numbered Fame level",
+        "once per Round"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-skills"
+      ]
+    },
+    {
+      "id": "using-mana",
+      "title": "Using Mana",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "mana",
+        "crystal",
+        "Source",
+        "gold",
+        "black",
+        "Day",
+        "Night"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-mana"
       ]
     }
   ]
