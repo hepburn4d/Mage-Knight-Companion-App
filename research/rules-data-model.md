@@ -1,6 +1,6 @@
 # Rules Database — Data Model and Editorial Rules
 
-**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 45 concise rule-reference records authored across four source families. Topic coverage remains partial.
+**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 48 concise rule-reference records authored across four source families. Topic coverage remains partial.
 
 ## 1. Rule record structure
 
@@ -81,7 +81,7 @@ Search results should show:
 ## 7. Current data status
 
 - `data/rules/catalog.json` contains topic entries and official source/page references.
-- Full rule records have not yet been authored.
+- Authored rule records are stored in four expansion/core files; current coverage is 48 records across 56 indexed topics and remains partial.
 - Fame/level and Reputation progression are separately structured in `data/progression/core-progression.json`.
 - Solo scenario procedures are separately structured in `data/scenarios/`.
 
@@ -104,9 +104,14 @@ The core-reference set now contains 15 records. The additional official Ultimate
 
 ## 10. Apocalypse Dragon expansion records
 
-`data/rules/apocalypse-dragon-reference.json` adds seven original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
+`data/rules/apocalypse-dragon-reference.json` adds ten original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Coral's Set Aside effect (p.7), Psychic Attack and Block (p.8), Oases/Ziggurats/Pyramids (pp.8–9), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), Quest Cards (pp.12–15), and campaign higher-level setup (p.21). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
 
 
 ## 11. Lost Legion expansion records
 
-`data/rules/lost-legion-reference.json` adds eight original summaries from the official Lost Legion rulebook: Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). These records capture expansion mechanics that can affect solo play. The Ultimate Edition remains the integrated core source where it incorporates later wording; the Lost Legion source is retained for expansion-specific mechanics and provenance.
+`data/rules/lost-legion-reference.json` adds sixteen original summaries from the official Lost Legion rulebook: Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). These records capture expansion mechanics that can affect solo play. The Ultimate Edition remains the integrated core source where it incorporates later wording; the Lost Legion source is retained for expansion-specific mechanics and provenance.
+
+
+## 12. Current expansion coverage update
+
+The current repository has 48 authored records across four source families: 16 core, 16 Lost Legion, 6 Shades of Tezla and 10 Apocalypse Dragon. The Apocalypse Dragon additions now include Coral's Set Aside card effect, Oasis/Ziggurat/Pyramid site procedures, and the campaign-specific higher-level setup and carry-over procedure. The 56-topic index remains broader than the authored reference set. Proxy Player turn logic remains in `data/opponents/proxy-player.json` as an opponent procedure rather than being duplicated as a rule record.
