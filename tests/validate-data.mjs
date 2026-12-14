@@ -147,4 +147,4 @@ console.log([
   `PASS: ${scenarioCatalogue.length} dedicated solo scenarios`,
   `PASS: ${allScoreBands.length} continuous campaign score tables`,
   "PASS: campaign transitions and opponent separation"
-].join("\\n"));
+].join("\n"));
