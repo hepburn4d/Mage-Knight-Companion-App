@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.0.0",
+  "status": "index_only",
+  "rules": [
+    {
+      "id": "game-flow",
+      "title": "Game Flow",
+      "category": "game_structure",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        1
+      ],
+      "keywords": [
+        "scenario",
+        "hero selection",
+        "setup",
+        "play",
+        "outcome"
+      ]
+    },
+    {
+      "id": "game-setup",
+      "title": "Game Setup for the Full Game",
+      "category": "setup",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        3
+      ],
+      "keywords": [
+        "Fame",
+        "Reputation",
+        "offers",
+        "Source",
+        "map",
+        "player area"
+      ]
+    },
+    {
+      "id": "round-sequence",
+      "title": "One Round of the Game (Day or Night)",
+      "category": "round_flow",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Day",
+        "Night",
+        "Source",
+        "Unit offer",
+        "offers",
+        "Tactics",
+        "End of Round"
+      ]
+    },
+    {
+      "id": "basic-game-concepts",
+      "title": "Basic Game Concepts",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4,
+        5
+      ],
+      "keywords": [
+        "Deed cards",
+        "Units",
+        "Skills",
+        "mana",
+        "crystals",
+        "discarding",
+        "throwing away"
+      ]
+    },
+    {
+      "id": "fame-level-progression",
+      "title": "Fame and Level Up",
+      "category": "progression",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5,
+        11
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018"
+      ],
+      "keywords": [
+        "Fame",
+        "level",
+        "Command token",
+        "Skill",
+        "Advanced Action",
+        "Armor",
+        "Hand limit"
+      ]
+    },
+    {
+      "id": "reputation-influence",
+      "title": "Reputation and Influence",
+      "category": "interaction",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8
+      ],
+      "supporting_source_ids": [
+        "apocalypse_dragon_campaign_book"
+      ],
+      "keywords": [
+        "Reputation",
+        "Influence",
+        "X space",
+        "L",
+        "H"
+      ]
+    },
+    {
+      "id": "player-turn",
+      "title": "A Player's Turn",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "movement",
+        "action",
+        "rest",
+        "End of Round"
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Movement",
+      "category": "movement",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        7
+      ],
+      "keywords": [
+        "Move",
+        "terrain",
+        "exploration",
+        "map tiles",
+        "walls",
+        "teleport"
+      ]
+    },
+    {
+      "id": "interaction",
+      "title": "Interacting with Locals",
+      "category": "interaction",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8
+      ],
+      "keywords": [
+        "Influence",
+        "Reputation",
+        "villages",
+        "monasteries",
+        "keeps",
+        "mage towers",
+        "cities"
+      ]
+    },
+    {
+      "id": "combat",
+      "title": "Combat with Enemies",
+      "category": "combat",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8,
+        9,
+        10
+      ],
+      "keywords": [
+        "Ranged Attack",
+        "Siege Attack",
+        "Block",
+        "Assign Damage",
+        "Attack",
+        "resistances",
+        "fortification"
+      ]
+    },
+    {
+      "id": "end-of-turn",
+      "title": "End of the Turn",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "rewards",
+        "Fame",
+        "level up",
+        "healing",
+        "draw"
+      ]
+    },
+    {
+      "id": "wounds-healing",
+      "title": "Wounds and Healing",
+      "category": "health",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Wound",
+        "Healing",
+        "Units",
+        "deck"
+      ]
+    },
+    {
+      "id": "dummy-player",
+      "title": "Dummy Player",
+      "category": "solo_play",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        15
+      ],
+      "keywords": [
+        "solo",
+        "Deed deck",
+        "Tactics",
+        "End of Round",
+        "crystals"
+      ]
+    },
+    {
+      "id": "volkare",
+      "title": "General Volkare",
+      "category": "solo_opponent",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6,
+        7,
+        8
+      ],
+      "keywords": [
+        "Volkare",
+        "army",
+        "combat",
+        "Arcane Immunity"
+      ]
+    },
+    {
+      "id": "volkare-solo-scenarios",
+      "title": "Volkare Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "keywords": [
+        "Volkare's Return",
+        "Volkare's Quest",
+        "Combat Level",
+        "Race Level"
+      ]
+    },
+    {
+      "id": "shades-faction-leaders",
+      "title": "Faction Leaders",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Elementalist",
+        "Dark Crusader",
+        "leader level",
+        "Armor",
+        "Attack",
+        "Avatar"
+      ]
+    },
+    {
+      "id": "shades-solo-scenarios",
+      "title": "Shades of Tezla Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "keywords": [
+        "Life and Death",
+        "Realm of the Dead",
+        "Hidden Valley",
+        "Lost Relic"
+      ]
+    },
+    {
+      "id": "proxy-player",
+      "title": "Proxy Player",
+      "category": "solo_opponent_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "keywords": [
+        "Proxy Player",
+        "objective card",
+        "movement",
+        "interaction",
+        "solo variant"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-solo-scenarios",
+      "title": "Apocalypse Dragon Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        23,
+        24,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        38,
+        40,
+        41,
+        42
+      ],
+      "keywords": [
+        "solo",
+        "Dummy Player",
+        "Horsemen",
+        "Dragon",
+        "campaign"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-campaigns",
+      "title": "Apocalypse Dragon Campaigns",
+      "category": "campaigns",
+      "source_id": "apocalypse_dragon_campaign_book",
+      "printed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "keywords": [
+        "Short Campaign",
+        "Long Campaign",
+        "stars",
+        "carry-over",
+        "Reputation",
+        "branches"
+      ]
+    }
+  ]
+}
