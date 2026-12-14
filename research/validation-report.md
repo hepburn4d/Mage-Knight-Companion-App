@@ -14,6 +14,7 @@ All 17 repository JSON files were fetched from GitHub and parsed successfully:
 - `data/rules/core-reference.json`
 - `data/rules/apocalypse-dragon-reference.json`
 - `data/rules/lost-legion-reference.json`
+- `data/rules/shades-reference.json`
 - `data/scenarios/official-solo-catalog.json`
 - `data/scenarios/base-game-solo.json`
 - `data/scenarios/volkare-solo.json`
@@ -44,11 +45,11 @@ No JSON syntax errors were found.
 
 ## Rules-reference validation
 
-The 30 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
+The 36 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
 The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing, and the Shades of Tezla Starting at a Higher Level procedure (reprinted in the Apocalypse Dragon Rulebook, pp.19–20).
 
-The 8 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
+The 5 Shades of Tezla records cover faction enemy tokens (p.2), Defend/Vampiric/Ambush/Pursuit abilities (pp.2–3), faction tokens (p.3), Hidden Valley/Graveyard/Necropolis location tiles (p.4), and Faction Leaders (p.5). The 8 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
 
 These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions.
 
