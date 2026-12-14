@@ -1,6 +1,6 @@
 # Rules Database — Data Model and Editorial Rules
 
-**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 49 concise rule-reference records authored across four source families. Topic coverage remains partial.
+**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 50 concise rule-reference records authored across four source families. Topic coverage remains partial.
 
 ## 1. Rule record structure
 
@@ -81,7 +81,7 @@ Search results should show:
 ## 7. Current data status
 
 - `data/rules/catalog.json` contains topic entries and official source/page references.
-- Authored rule records are stored in four expansion/core files; current coverage is 49 records across 56 indexed topics and remains partial.
+- Authored rule records are stored in four expansion/core files; current coverage is 50 records across 56 indexed topics and remains partial.
 - Fame/level and Reputation progression are separately structured in `data/progression/core-progression.json`.
 - Solo scenario procedures are separately structured in `data/scenarios/`.
 
@@ -104,7 +104,7 @@ The core-reference set now contains 15 records. The additional official Ultimate
 
 ## 10. Apocalypse Dragon expansion records
 
-`data/rules/apocalypse-dragon-reference.json` adds eleven original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Coral's Set Aside effect (p.7), Psychic Attack and Block (p.8), Oases/Ziggurats/Pyramids (pp.8–9), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), Quest Cards (pp.12–15), campaign higher-level setup (p.21), and the optional Multiple Dummy Players variant (p.45). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
+`data/rules/apocalypse-dragon-reference.json` adds twelve original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Coral's Set Aside effect (p.7), Psychic Attack and Block (p.8), Oases/Ziggurats/Pyramids (pp.8–9), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), Quest Cards (pp.12–15), campaign higher-level setup (p.21), the optional Multiple Dummy Players variant (p.45), and the printed publisher FAQ (pp.46–47). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
 
 
 ## 11. Lost Legion expansion records
