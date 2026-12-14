@@ -35,7 +35,20 @@
       "Return other discarded cards (including disbanded Units, strong-effect Artifacts, and thrown-away Deed cards) to their decks.",
       "Banner Artifacts start in deck, not attached to a Unit.",
       "Move Reputation Shield three spaces towards 0, stopping at 0; then apply any next-scenario starting bonus."
-    ]
+    ],
+    "reputation_capture": {
+      "type": "track_position_and_modifier",
+      "duplicate_modifier_position": "L_or_H",
+      "normalization": "Record the exact track space; L is closer to X, H is closer to +5."
+    },
+    "scenario_result_required": [
+      "victory",
+      "scenario_score",
+      "reputation_track_position",
+      "reputation_modifier",
+      "campaign_stars"
+    ],
+    "non_victory_star_override": true
   },
   "campaigns": [
     {
@@ -51,8 +64,10 @@
               "id": "A",
               "scenario": "For the Council",
               "expansion": "Apocalypse Dragon",
-              "score": [
+              "scenario_id": "for_the_council_solo",
+              "score_bands": [
                 [
+                  null,
                   8,
                   1
                 ],
@@ -77,8 +92,10 @@
               "id": "B",
               "scenario": "Against the Apocalypse",
               "expansion": "Apocalypse Dragon",
-              "score": [
+              "scenario_id": "against_the_apocalypse_solo",
+              "score_bands": [
                 [
+                  null,
                   39,
                   1
                 ],
@@ -132,7 +149,8 @@
               4
             ]
           ],
-          "next": "S3"
+          "next": "S3",
+          "scenario_id": "against_the_horsemen_solo"
         },
         {
           "id": "S3",
@@ -173,7 +191,8 @@
           "next_if": {
             "dragon_defeated": "S4",
             "dragon_not_defeated": "S5"
-          }
+          },
+          "scenario_id": "against_the_dragon_solo"
         },
         {
           "id": "S4",
@@ -202,8 +221,10 @@
               "id": "A",
               "scenario": "Solo Conquest",
               "expansion": "Base Game",
-              "score": [
+              "scenario_id": "solo_conquest",
+              "score_bands": [
                 [
+                  null,
                   149,
                   1
                 ],
@@ -228,8 +249,10 @@
               "id": "B",
               "scenario": "Solo Blitz",
               "expansion": "Apocalypse Dragon",
-              "score": [
+              "scenario_id": "solo_blitz",
+              "score_bands": [
                 [
+                  null,
                   119,
                   1
                 ],
@@ -254,8 +277,10 @@
               "id": "C",
               "scenario": "Life and Death, Solo",
               "expansion": "Shades of Tezla",
-              "score": [
+              "scenario_id": "life_and_death_solo",
+              "score_bands": [
                 [
+                  null,
                   119,
                   1
                 ],
@@ -280,8 +305,10 @@
               "id": "D",
               "scenario": "The Realm of the Dead, Solo",
               "expansion": "Shades of Tezla",
-              "score": [
+              "scenario_id": "realm_of_the_dead_solo",
+              "score_bands": [
                 [
+                  null,
                   99,
                   1
                 ],
@@ -306,8 +333,10 @@
               "id": "E",
               "scenario": "The Hidden Valley, Solo",
               "expansion": "Shades of Tezla",
-              "score": [
+              "scenario_id": "hidden_valley_solo",
+              "score_bands": [
                 [
+                  null,
                   89,
                   1
                 ],
@@ -339,9 +368,10 @@
               "id": "A",
               "scenario": "For the Council",
               "expansion": "Apocalypse Dragon",
-              "level": 2,
-              "score": [
+              "scenario_id": "for_the_council_solo",
+              "score_bands": [
                 [
+                  null,
                   10,
                   1
                 ],
@@ -360,15 +390,17 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 2
             },
             {
               "id": "B",
               "scenario": "Against the Apocalypse",
               "expansion": "Apocalypse Dragon",
-              "level": 2,
-              "score": [
+              "scenario_id": "against_the_apocalypse_solo",
+              "score_bands": [
                 [
+                  null,
                   49,
                   1
                 ],
@@ -387,7 +419,8 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 2
             }
           ],
           "next": "L3"
@@ -400,12 +433,13 @@
               "id": "A",
               "scenario": "Against the Horsemen",
               "expansion": "Apocalypse Dragon",
-              "level": 2,
               "variants": [
                 "The Horsemen's Horses"
               ],
-              "score": [
+              "scenario_id": "against_the_horsemen_solo",
+              "score_bands": [
                 [
+                  null,
                   99,
                   1
                 ],
@@ -424,18 +458,20 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 2
             },
             {
               "id": "B",
               "scenario": "Apocalypse is Here",
               "expansion": "Apocalypse Dragon",
-              "level": 2,
               "variants": [
                 "The Horsemen's Horses"
               ],
-              "score": [
+              "scenario_id": "apocalypse_is_here_solo",
+              "score_bands": [
                 [
+                  null,
                   109,
                   1
                 ],
@@ -454,7 +490,8 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 2
             }
           ],
           "next": "L4"
@@ -498,7 +535,8 @@
           "next_if": {
             "dragon_defeated": "L5",
             "dragon_not_defeated": "L6"
-          }
+          },
+          "scenario_id": "against_the_dragon_solo"
         },
         {
           "id": "L5",
@@ -519,10 +557,12 @@
               "label": "Stay loyal to the Council of the Void",
               "scenario_options": [
                 {
-                  "scenario": "Solo Conquest",
+                  "scenario_id": "solo_conquest",
                   "expansion": "Base Game",
-                  "score": [
+                  "rounds": "one_fewer_than_standard",
+                  "score_bands": [
                     [
+                      null,
                       149,
                       1
                     ],
@@ -544,10 +584,12 @@
                   ]
                 },
                 {
-                  "scenario": "Solo Blitz",
+                  "scenario_id": "solo_blitz",
                   "expansion": "Apocalypse Dragon",
-                  "score": [
+                  "rounds": "one_fewer_than_standard",
+                  "score_bands": [
                     [
+                      null,
                       119,
                       1
                     ],
@@ -569,7 +611,6 @@
                   ]
                 }
               ],
-              "level": 3,
               "faction_tokens": {
                 "faction": "Council of the Void",
                 "max": 2
@@ -577,17 +618,19 @@
               "rounds": "one fewer than scenario standard",
               "variants": [
                 "Mage Knight in a City"
-              ]
+              ],
+              "starting_level": 3
             },
             {
               "id": "B",
               "label": "Escape and conquer your own lands",
               "scenario": "Solo Conquest Challenge",
               "expansion": "Apocalypse Dragon",
-              "level": 3,
               "rounds": 5,
-              "score": [
+              "scenario_id": "solo_conquest_challenge",
+              "score_bands": [
                 [
+                  null,
                   139,
                   1
                 ],
@@ -606,17 +649,19 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 3
             },
             {
               "id": "C",
               "label": "Escape and venture out into the world",
               "scenario": "The Fractured Lands",
               "expansion": "Apocalypse Dragon",
-              "level": 3,
               "rounds": 3,
-              "score": [
+              "scenario_id": "fractured_lands_solo",
+              "score_bands": [
                 [
+                  null,
                   99,
                   1
                 ],
@@ -635,7 +680,8 @@
                   null,
                   4
                 ]
-              ]
+              ],
+              "starting_level": 3
             }
           ],
           "next": "L8"
@@ -649,6 +695,6 @@
       ]
     }
   ],
-  "scoring_format": "Each score range is [upper_bound,stars] for the first range, then [lower_bound,upper_bound,stars]; null means no upper bound. If not victorious, award exactly 1 star instead of applying the score range.",
+  "scoring_format": "score_bands are inclusive [minimum_score, maximum_score, stars]; null means no lower or upper bound. If the scenario is not victorious, award exactly one star instead of applying score bands.",
   "provenance_note": "Official solo campaign material only; competitive/cooperative paths and fan-made content excluded."
 }
