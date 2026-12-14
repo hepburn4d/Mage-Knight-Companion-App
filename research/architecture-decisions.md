@@ -184,3 +184,75 @@ The recommended baseline is intentionally simple and can be extended without cha
 - The UI asks for the result of a physical draw/roll or for confirmation of a map-dependent decision.
 - Domain functions accept explicit player-confirmed events and return the next procedural prompt.
 - Any future digital randomiser or map simulation requires a separate scope decision and must be clearly optional.
+
+
+## ADR-013 — Separate reference data, domain state, confirmed events and presentation state
+
+**Decision:** Treat immutable game definitions, runtime domain state, player-confirmed physical events and transient UI state as four distinct layers.
+
+**Why**
+- A physical-game companion must distinguish what the rules define from what the player reports and what the app calculates.
+- UI navigation or rendering must never advance a game.
+- An event history makes administrative changes explainable without requiring a full event-sourcing architecture.
+
+**Consequences**
+- Domain operations accept explicit definitions, state and confirmed events and return deterministic results.
+- Presentation state is not part of saved game progress.
+- Consequential confirmed events are persisted with the resulting state.
+
+## ADR-014 — Scenario coordination is separate from opponent engines
+
+**Decision:** Scenario definitions provide configuration; a scenario coordinator manages lifecycle and event routing; opponent engines own their distinct procedures and state.
+
+**Why**
+- Scenario setup, round limits, scoring and end conditions are not the same concern as a Dummy, Volkare or Proxy turn.
+- The opponent procedures have materially different rules and must not be flattened into a generic bot abstraction.
+
+**Consequences**
+- The resolved scenario context is snapshotted/versioned at session start.
+- Scenario data selects a compatible opponent engine and its parameters.
+- Standard Dummy, Volkare Return/Quest and Proxy Player remain separate implementations.
+- Proxy Player is opt-in and only offered for recorded-compatible scenarios.
+
+## ADR-015 — Explicit rule resolution and unresolved-source handling
+
+**Decision:** Resolve applicable instructions using campaign override → scenario-specific rule → expansion-specific general rule → integrated core rule. Retain provenance at every layer.
+
+**Why**
+- Campaign and scenario instructions may qualify a general rule.
+- The product must make source authority visible and must not silently reconcile conflicts.
+
+**Consequences**
+- Every override identifies its scope, target topic and source.
+- Official optional variants are opt-in; community interpretations and house rules remain separate.
+- Where applicable official sources do not resolve a question, show it as unresolved rather than inventing behaviour.
+
+## ADR-016 — Campaigns use explicit durable checkpoints
+
+**Decision:** Treat a campaign as a separate persisted aggregate, with explicit branch selection, scenario result confirmation, scoring and carry-over checkpoints.
+
+**Why**
+- Campaign paths and carry-over rules vary by section.
+- Victory is distinct from score, and a non-victory may still earn a campaign star.
+- The player must be able to stop and resume between any consequential steps.
+
+**Consequences**
+- Persist the chosen branch before launching a scenario.
+- Record victory separately from score and derive stars from the campaign table.
+- Never auto-select the next branch or apply carry-over without player confirmation.
+- Preserve campaign history and pending between-scenario tasks.
+
+## ADR-017 — Versioned snapshots and recoverable local persistence
+
+**Decision:** Store versioned session/campaign snapshots and meaningful confirmed-event history in IndexedDB; use localStorage only for small preferences.
+
+**Why**
+- The companion is local-first and must resume reliably.
+- A saved session must remain interpretable if reference content changes in a later app release.
+
+**Consequences**
+- Snapshot the resolved scenario/content version in each session.
+- Save consequential events transactionally with their resulting state.
+- Provide validated JSON export/import and deterministic migrations.
+- Preserve records with unavailable content and warn rather than silently substituting.
+- Surface storage failures; never claim unsaved changes were saved.
