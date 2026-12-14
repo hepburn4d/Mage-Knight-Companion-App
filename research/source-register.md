@@ -29,6 +29,8 @@
 | `Mage-Kinght-Dummy-Player.txt` | Unverified text reference | Discover Dummy Player implementation details | Check against base rulebook and official expansions. |
 | `Mage-Knight-Tracker.txt` | Unverified text reference | Discover existing tracker concepts | Not authoritative. |
 | `SOLO_SCENARIO_BOOK2.pdf` | Community-created solo scenario book | Excluded from product content; may only help identify what must be verified independently | Contains fan-made material. No fan-made scenarios/modes/rules will be imported. |
+| `research/core-solo-systems.md` | Project research transcription of official base-game rules | Dummy Player, Fame/level, Command tokens and Reputation foundations | Base PDF metadata identifies 2011 original edition; reconcile with Lost Legion/Ultimate Edition before implementation. |
+| `research/sources/apocalypse-dragon-solo-scenarios.md` | Project transcription of official Apocalypse Dragon solo scenarios | Solo scenario setup, opponent, turn/tactic procedures, endings and scoring | Research register; physical rulebook remains authoritative. |
 | `research/sources/apocalypse-dragon-campaign-book-solo.md` | Project transcription of official Campaign Book pp.1–8 | Official solo campaign reference | Transcribed from user photographs; source page references retained. |
 | `data/campaigns/apocalypse-dragon-campaigns-solo.json` | Project structured data from official Campaign Book | Future app campaign engine | Derived data; validate against source transcription and official rulebook. |
 
