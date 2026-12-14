@@ -59,9 +59,10 @@ These are concise original summaries, not exhaustive transcriptions. Scenario-sp
 
 ## Rules-data qualifications
 
-- Fame row-start values for levels 1–10 are visually transcribed from a photograph of the physical board and await confirmation against the owner's component.
+- Fame row-start values for levels 1–10 are visually transcribed and remain pending owner-component confirmation. The supplied image set available during the interaction review contains campaign-book pages, campaign sheets and artwork, but no clear Fame/Reputation board photograph; do not treat these values as verified.
 - The Ultimate Edition rulebook confirms the starting Reputation marker is placed on the central 0 space and defines how the interaction modifier is applied. Exact track labels and duplicate L/H positions are not enumerated in the rulebook text; the stored values remain a visual transcription pending owner-board confirmation.
 - The community Q&A compendium records that Hero level is capped at 10 while Fame can exceed the printed track. This remains a secondary clarification, not publisher-authoritative wording. Numeric Fame is retained; no physical marker wraparound convention is assumed.
+- The progression JSON property is named `transcribed_level_thresholds` to avoid implying that the physical track values have been verified. The validation script checks that these transcribed values are ordered and consecutive; it does not certify their source accuracy.
 - The original Shades of Tezla Starting at a Higher Level table lists Regular Units as character level +2; the later Apocalypse Dragon reprint lists character level +1. The structured reference follows the later integrated table and records the discrepancy. The supplied community Q&A identifies +1 as the correction adopted in Ultimate Edition, but remains secondary corroboration.
 - Volkare Race Level score multiplier mapping remains unresolved where the official source wording does not explicitly map the multipliers to named levels.
 - Complex map-dependent scenario procedures remain player-confirmed; the companion will not simulate the physical map.
