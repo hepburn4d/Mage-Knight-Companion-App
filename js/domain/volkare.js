@@ -74,6 +74,6 @@ export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLo
 }
 export function advanceVolkareRound(state){
  if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");
- const lostOnFinalRound=state.round>= (state.scenarioId==="volkares_return_blitz"?4:6) && !state.armyDefeated && state.scenarioId!=="volkares_quest";
+ const lostOnFinalRound=state.round>= (state.scenarioId==="volkares_return_blitz"?4:6) && !state.armyDefeated;
  return {...state,round:state.round+1,defeated:state.defeated||lostOnFinalRound,log:[...state.log,...(lostOnFinalRound?[{event:"round_limit",result:"defeat"}]:[])]};
 }
