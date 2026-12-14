@@ -96,4 +96,5 @@ The workbook is not sufficient evidence of official status or exact rules. The s
 - Any publisher-issued errata/official FAQ for the base game and expansions should be identified and versioned.
 - The official Campaign Book pages 1–8 are covered; photographs are no longer needed once the project transcription and JSON are retained.
 | `data/rules/core-reference.json` | Structured official core-rule reference records | Nine original summaries covering Game Flow, Round Sequence, Deed Cards, Units, Skills, Mana, Player Turn, Movement and Interaction | Derived from the official Ultimate Edition Rulebook, printed pp.1, 4–8; partial coverage only. Each record retains source ID and printed page. |
+| `data/rules/core-reference.json` (expanded) | Structured official core-rule reference records | Twelve original summaries now include Combat, End of the Turn, and Wounds and Healing in addition to the initial nine topics | Official Ultimate Edition Rulebook, printed pp.1, 4–11; still partial coverage. |
 
