@@ -15,7 +15,23 @@
       },
       "opponent": "standard_dummy",
       "support": "dedicated_solo_variant",
-      "notes": "Four-round solo variant; two-player setup with eight countryside tiles; Solo Conquest tactic rules; no titles."
+      "notes": "One scenario record with two official source references; use the later scenario-book procedure where it supplements the earlier variant.",
+      "sources": [
+        {
+          "document": "Mage Knight Ultimate Edition Rulebook",
+          "pages": [
+            18
+          ],
+          "role": "original solo variant"
+        },
+        {
+          "document": "Apocalypse Dragon Rulebook",
+          "pages": [
+            23
+          ],
+          "role": "later scenario-book summary"
+        }
+      ]
     },
     {
       "id": "solo_conquest",
@@ -139,20 +155,6 @@
       },
       "opponent": "standard_dummy",
       "support": "dedicated_solo_scenario"
-    },
-    {
-      "id": "first_reconnaissance_solo_ad",
-      "name": "First Reconnaissance — Solo",
-      "expansion": "Apocalypse Dragon",
-      "source": {
-        "document": "Apocalypse Dragon Rulebook",
-        "pages": [
-          23
-        ]
-      },
-      "opponent": "standard_dummy",
-      "support": "dedicated_solo_scenario",
-      "notes": "Expansion scenario-book summary of the original training scenario."
     },
     {
       "id": "solo_blitz",
