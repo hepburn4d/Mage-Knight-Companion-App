@@ -31,8 +31,8 @@ All 17 repository JSON files were fetched from GitHub and parsed successfully:
 | JSON syntax | 17 of 17 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 49 topics; partial record coverage |
-| Authored rule-reference records | 40 (16 core, 12 Lost Legion, 5 Shades of Tezla, 7 Apocalypse Dragon) |
+| Rules topic index | 53 topics; partial record coverage |
+| Authored rule-reference records | 44 (16 core, 16 Lost Legion, 5 Shades of Tezla, 7 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
 | Campaign definitions | 2 |
@@ -45,11 +45,11 @@ No JSON syntax errors were found.
 
 ## Rules-reference validation
 
-The 40 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
+The 44 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
 The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing, and the Shades of Tezla Starting at a Higher Level procedure (originally p.13; later integrated reprint in the Apocalypse Dragon Rulebook, pp.19–20).
 
-The 5 Shades of Tezla records cover faction enemy tokens (p.2), Defend/Vampiric/Ambush/Pursuit abilities (pp.2–3), faction tokens (p.3), Hidden Valley/Graveyard/Necropolis location tiles (p.4), and Faction Leaders (p.5). The 12 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6), plus Elusive, Assassination, Cumbersome and Unfortified enemy abilities (p.5). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
+The 5 Shades of Tezla records cover faction enemy tokens (p.2), Defend/Vampiric/Ambush/Pursuit abilities (pp.2–3), faction tokens (p.3), Hidden Valley/Graveyard/Necropolis location tiles (p.4), and Faction Leaders (p.5). The 16 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6), plus Elusive, Assassination, Cumbersome and Unfortified enemy abilities (p.5), Deep Mines (p.4), special Unit rules (p.5), Banner clarifications (p.5), and new card-effect timing (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
 
 These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions.
 
