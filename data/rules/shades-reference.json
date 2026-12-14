@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "status": "partial_official_expansion_records",
+  "authority_note": "Original concise summaries of the publisher-issued Shades of Tezla expansion rules. Scenario-specific setup, special rules and scoring remain in the scenario records and source rulebook.",
+  "records": [
+    {
+      "id": "shades-faction-enemy-tokens",
+      "title": "Faction Enemy Tokens",
+      "category": "expansion_rules",
+      "summary": "Shades of Tezla enemy tokens are associated with either the Elementalist or Dark Crusader faction. Scenarios may require separate faction piles and may determine placement by faction.",
+      "procedure": [
+        "When a scenario requires faction sorting, separate the relevant enemy tokens into piles by faction. Use regular enemy tokens unless the scenario says otherwise.",
+        "An enemy with Summon summons tokens from its own faction.",
+        "When a scenario calls for a random faction, roll a mana die: Gold, Green or White selects Elementalist; Black, Red or Blue selects Dark Crusader.",
+        "If all tokens of a faction and colour are already in use, use regular tokens of the same colour. They count as that faction for the scenario but do not award a faction token when defeated.",
+        "Other scenarios may mix faction tokens with regular tokens, use them instead of regular tokens, or leave them out as desired."
+      ],
+      "keywords": [
+        "Elementalist",
+        "Dark Crusader",
+        "faction enemy tokens",
+        "Summon",
+        "random faction",
+        "mana die"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2
+      ],
+      "applies_to": [
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Scenario instructions determine when faction sorting and faction-specific placement are required.",
+        "When substituting a regular enemy token because a faction pile is exhausted, no faction token is awarded."
+      ],
+      "related_rule_ids": [
+        "shades-faction-tokens",
+        "shades-enemy-token-abilities",
+        "shades-faction-leaders"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "shades-enemy-token-abilities",
+      "title": "New Enemy Token Abilities",
+      "category": "expansion_rules",
+      "summary": "Shades of Tezla introduces Defend, Vampiric, Ambush and Pursuit enemy abilities. These modify combat or allow enemies to engage and follow Heroes under defined movement conditions.",
+      "procedure": [
+        "Defend: the first enemy attacked in combat, in either the Ranged or normal Attack phase, gains Armor equal to the Defend value until combat ends. If several enemies have Defend, each ability must be assigned to a different enemy; the fighting player chooses the order. If the source enemy is defeated before its ability is applied, ignore that ability.",
+        "Vampiric: increase the enemy's Armor by 1 for the rest of the combat for each Unit its attacks wound and each Wound its attacks add to a player's hand.",
+        "Ambush: an enemy may be provoked from up to two spaces away when the Hero moves from one space within two spaces of it to another space within two spaces, subject to the adjacency or revealed-space route conditions. A route cannot cross a wall when using Lost Legion. Rampaging Ambush enemies can still only be challenged from an adjacent space.",
+        "Movement that does not provoke rampaging enemies also prevents Ambush.",
+        "Pursuit: mark the pursuing enemy with the pursued Hero's Shield. When that Hero ends movement, move the enemy one space toward the closest revealed space to that Hero that contains neither another Hero nor a fortified site. Pursuers may move onto mountains and lakes; the pursued Hero chooses between equally close spaces.",
+        "If a pursuing enemy is already adjacent and can attack when it would move, it stays and attacks instead. It may join an assault on a fortified site like a provoked rampaging enemy. Multiple pursuing tokens that can attack join together.",
+        "A Hero can only be legally attacked while in a space that is not a fortified location they are not assaulting and not a location where interaction is possible. Burned monasteries and Magical Glades are allowed.",
+        "An undefeated pursuing token remains in place but is flipped; the next time it would move or attack, flip it back instead. Pursuit then continues on later turns."
+      ],
+      "keywords": [
+        "Defend",
+        "Vampiric",
+        "Ambush",
+        "Pursuit",
+        "Armor",
+        "rampaging enemy",
+        "movement",
+        "wall"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2,
+        3
+      ],
+      "applies_to": [
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The rulebook also describes optional Ambush and Pursuit variants for other scenarios; these are variants, not default core rules.",
+        "The scenario determines which Hero a Pursuit enemy follows."
+      ],
+      "related_rule_ids": [
+        "shades-faction-enemy-tokens",
+        "shades-faction-leaders",
+        "movement",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "shades-faction-tokens",
+      "title": "Faction Tokens",
+      "category": "expansion_rules",
+      "summary": "Defeating a faction enemy can award a one-use faction token. Tokens may be used for their printed ability, exchanged during interaction for Fame or Influence, or retained for end-game Fame.",
+      "procedure": [
+        "At game start, shuffle each faction's tokens separately to form two face-down draw piles.",
+        "When you defeat an enemy belonging to a faction, take the top token from that faction's pile and place it face up in your play area.",
+        "Unless a token says otherwise, faction tokens may only be used on your turn. You cannot use more than one token with the same name in a turn. Discard a token after use.",
+        "If a faction draw pile is exhausted, reshuffle that faction's discarded tokens to form a new draw pile.",
+        "Instead of using a token's ability, discard it when interacting to gain either 1 Fame or 3 Influence.",
+        "Faction tokens may be used while knocked out, like Skill tokens.",
+        "Each unused faction token remaining at game end is worth 1 Fame.",
+        "If playing without faction tokens, gain 1 additional Fame when defeating an enemy marked with a faction icon."
+      ],
+      "keywords": [
+        "faction token",
+        "one-use ability",
+        "interaction",
+        "Fame",
+        "Influence",
+        "discard pile",
+        "knocked out"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        3
+      ],
+      "applies_to": [
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The faction-token reference card supplies each token's individual ability.",
+        "The optional Just Fame rule replaces the token reward with 1 Fame."
+      ],
+      "related_rule_ids": [
+        "shades-faction-enemy-tokens",
+        "interaction",
+        "fame-level-progression"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "shades-location-tiles",
+      "title": "Hidden Valley, Graveyard and Necropolis Tiles",
+      "category": "expansion_rules",
+      "summary": "The expansion's location tiles overlay map spaces and apply special movement, Day/Night and liberation rules. Their site effects are unavailable until liberated where the rulebook specifies.",
+      "procedure": [
+        "Hidden Valley acts like a Magical Glade and its space costs 2 Move to enter.",
+        "During the day, Night rules apply in a Graveyard or Necropolis. At night, a Hero who starts their turn there gains a black mana token.",
+        "A Graveyard's movement cost is determined by the terrain it covers, as with a Ruins tile. The Day/Night rule does not change that terrain movement cost.",
+        "A Necropolis space costs 2 Move to enter.",
+        "In scenarios that require liberation, the location's other effects cannot be used until it is liberated; once liberated, it acts as normal."
+      ],
+      "keywords": [
+        "Hidden Valley",
+        "Graveyard",
+        "Necropolis",
+        "location tile",
+        "movement cost",
+        "Night rules",
+        "black mana",
+        "liberation"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        4
+      ],
+      "applies_to": [
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Scenario-specific rules determine how a location is placed, defended, liberated and rewarded.",
+        "The Graveyard movement cost follows the underlying terrain; do not apply a flat cost of 2."
+      ],
+      "related_rule_ids": [
+        "shades-faction-leaders",
+        "movement",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "shades-faction-leaders",
+      "title": "Faction Leaders",
+      "category": "expansion_rules",
+      "summary": "Faction Leaders are boss enemies with level-dependent Armor and Attack values, Arcane Immunity and accompanying faction enemies. Successful attacks mark levels; the leader is defeated when all levels are reduced below level 1.",
+      "procedure": [
+        "Set the leader's initial level as specified by the scenario and mark it with a mana crystal. Its current Armor and Attack values are determined by that level.",
+        "Both Faction Leaders have Arcane Immunity and are accompanied by the number of matching-faction enemy tokens specified by the scenario. Use only faction tokens from the matching faction.",
+        "Faction Leaders count as enemy tokens for effects that count enemies, such as Flame Wave.",
+        "To reduce a leader by one level, make a successful attack with total Attack at least equal to its current Armor. Mark that level with your Shield token; do not move the level marker during combat.",
+        "One attack may reduce multiple levels if its Attack value reaches a multiple of the leader's Armor. Mark each level reduced, beginning with the current level. All Attack abilities targeting the leader must be played in the same attack during that combat phase.",
+        "The leader's attacks are blocked and damage assigned as for other enemies. Its attack values depend on its current level. If level 1 is marked by a player's Shield, the leader does not attack.",
+        "After combat, move the level marker to the next level not marked by a player's Shield. If level 1 is marked, the leader is defeated and its level marker is removed.",
+        "The accompanying enemy count is determined by the leader's initial scenario level; do not add new enemies when the leader is reduced in level.",
+        "Gain the Fame shown for the levels defeated. Defeating a Faction Leader does not award a faction token.",
+        "Cooperative assaults follow the cooperative city-assault procedure unless the rulebook states otherwise. Participants must agree, be adjacent, move into the leader's space in turn order and resolve their allocated combat independently. The leader's level marker moves only after all participants finish."
+      ],
+      "keywords": [
+        "Faction Leader",
+        "Avatar",
+        "Armor",
+        "Attack",
+        "level marker",
+        "Arcane Immunity",
+        "Shield token",
+        "cooperative assault",
+        "Fame"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The scenario specifies the leader's initial level and accompanying enemies.",
+        "The rulebook does not describe a separate solo-only Faction Leader combat procedure; use the general rules plus the solo scenario's instructions."
+      ],
+      "related_rule_ids": [
+        "shades-faction-enemy-tokens",
+        "shades-enemy-token-abilities",
+        "combat",
+        "arcane-immunity"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    }
+  ]
+}
