@@ -95,7 +95,7 @@ The workbook is not sufficient evidence of official status or exact rules. The s
 - The exact edition/revision of the supplied base-game rulebook needs to be established.
 - Any publisher-issued errata/official FAQ for the base game and expansions should be identified and versioned.
 - The official Campaign Book pages 1–8 are covered; photographs are no longer needed once the project transcription and JSON are retained.
-| `data/rules/core-reference.json` | Structured official core-rule reference records | Nine original summaries covering Game Flow, Round Sequence, Deed Cards, Units, Skills, Mana, Player Turn, Movement and Interaction | Derived from the official Ultimate Edition Rulebook, printed pp.1, 4–8; partial coverage only. Each record retains source ID and printed page. |
+| `data/rules/core-reference.json` | Structured official core-rule reference records | Fifteen original summaries covering Game Flow, Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame/Level Up, Reputation/Influence, Player Turn, Movement, Interaction, Combat, End of Turn, and Wounds/Healing | Derived from the official Ultimate Edition Rulebook, printed pp.1, 3–11; partial coverage only. Each record retains source ID and printed page. |
 
 
 | `data/rules/apocalypse-dragon-reference.json` | Structured official Apocalypse Dragon expansion-rule records | Seven original summaries for Faction Tokens, Possessed Enemies, Psychic Attack/Block, Apocalypse Dragon heads, Destroyed Sites, Horsemen and Quest Cards | Derived from user-supplied official Apocalypse Dragon Rulebook, printed pp.6–15; partial expansion coverage. Scenario-specific instructions remain separate. |
