@@ -268,7 +268,8 @@
         "Draw Artifacts = character level -1; pay 12 Influence each.",
         "Crystals may be purchased for 3 Influence each.",
         "Receive 6 Influence per starting level to spend. If any Influence remains, gain 1 Fame.",
-        "Return unselected cards to decks; arrange Units; shuffle purchased cards into starting Deed deck; draw to Hand limit."
+        "Return unselected cards to decks; arrange Units; shuffle purchased cards into starting Deed deck; draw to Hand limit.",
+        "Each player also receives two crystals of the colours shown at the bottom of their Hero card."
       ]
     }
   ]
