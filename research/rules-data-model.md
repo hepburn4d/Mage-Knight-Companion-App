@@ -80,44 +80,32 @@ Search results should show:
 
 ## 7. Current data status
 
-- `data/rules/catalog.json` contains topic entries and official source/page references.
-- Authored rule records are stored in four expansion/core files; current coverage is 50 records across 56 indexed topics and remains partial.
+- `data/rules/catalog.json` contains 58 unique searchable topics.
+- Fifty topics link to authored rule summaries; eight link directly to structured opponent, scenario or campaign data.
+- The authored reference set contains 50 original summaries: 16 core, 16 Lost Legion, 6 Shades of Tezla and 12 Apocalypse Dragon.
+- All 50 records have registered source IDs and valid related-topic links; the validation report records the current repository checks.
 - Fame/level and Reputation progression are separately structured in `data/progression/core-progression.json`.
-- Solo scenario procedures are separately structured in `data/scenarios/`.
+- Solo scenario procedures are separately structured in `data/scenarios/`; opponent procedures remain in `data/opponents/`; campaign paths and scoring remain in `data/campaigns/`.
 
-## 8. First official core-reference records
+## 8. Editorial and implementation constraints
 
-`data/rules/core-reference.json` now contains twelve concise, original summaries derived from the official Ultimate Edition Rulebook (September 2018): Game Flow (p.1), Round Sequence (p.4), Deed Cards (p.5), Using Units (p.5), Using Skills (p.5), Using Mana (p.5), A Player's Turn (p.6), Movement (p.7), and Interacting with Locals (p.8). Each record carries a primary source ID, printed page, applicability, exceptions, keywords and related rule IDs. The records intentionally point readers to scenario descriptions and Site Description cards for rules those sources own; they do not attempt to reproduce those documents.
+- Rule summaries are original paraphrases, not exhaustive transcriptions. The cited printed page remains the authority.
+- Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions.
+- Rule resolution is explicit: campaign override → scenario-specific rule → expansion-specific general rule → integrated core rule. Every override retains its own source and scope.
+- If applicable official sources conflict or do not resolve a question, mark it unresolved and expose the provenance. Do not silently blend or invent a rule.
+- Official optional variants remain opt-in. General solo conversion permission is not a dedicated solo scenario.
+- Community interpretations and house rules remain outside the official catalogue unless separately labelled in a future, explicitly scoped feature.
 
-The topic index now links to the record file and has four additional topics for the Basic Game Concepts subtopics. Its status is `partial_records`: the catalogue remains broader than the set of fully authored records. Combat, End of Turn, Wounds and Healing, Fame/Level, Reputation detail, setup and expansion-specific topics remain to be authored or expanded from their own official source sections.
+## 9. Source authority
 
-Editorial note: quick summaries are original paraphrases. They should be checked against the cited printed pages during review and must not be treated as exhaustive rules text.
+- Ultimate Edition is the integrated core authority for base game, Lost Legion, Krang and Shades of Tezla.
+- The Apocalypse Dragon rulebook is authoritative for its new mechanics and explicit later overrides.
+- Official walkthroughs support explanation and diagrams; rulebook wording takes precedence if they conflict.
+- The original 2011 base rulebook is historical cross-check material where Ultimate Edition has integrated or revised wording.
+- Community Q&A and fan-made aids are secondary cross-check sources only; they cannot silently override official text.
 
-The core reference set has since expanded to 12 records. Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11) are now included. Combat summaries deliberately retain the four-phase structure and flag important resistance, fortification, damage-assignment and outcome exceptions; site-specific results still defer to Site Description and City cards.
+## 10. Progression transcription caveats
 
-
-
-## 9. Setup and progression records
-
-The core-reference set now contains 15 records. The additional official Ultimate Edition records cover full-game setup (printed p.3), Fame and Level Up (pp.3, 5, 11), and Reputation and Influence (pp.3, 8). The records distinguish publisher-text rules from component-derived values: the rulebook confirms the initial central 0 Reputation position and the rule for applying the interaction modifier, but does not enumerate the duplicate L/H track spaces or all Fame line-start values in text. Those values remain explicitly flagged as visual transcriptions pending physical-component confirmation.
-
-
-## 10. Apocalypse Dragon expansion records
-
-`data/rules/apocalypse-dragon-reference.json` adds twelve original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Coral's Set Aside effect (p.7), Psychic Attack and Block (p.8), Oases/Ziggurats/Pyramids (pp.8–9), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), Quest Cards (pp.12–15), campaign higher-level setup (p.21), the optional Multiple Dummy Players variant (p.45), and the printed publisher FAQ (pp.46–47). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
-
-
-## 11. Lost Legion expansion records
-
-`data/rules/lost-legion-reference.json` adds sixteen original summaries from the official Lost Legion rulebook: Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). These records capture expansion mechanics that can affect solo play. The Ultimate Edition remains the integrated core source where it incorporates later wording; the Lost Legion source is retained for expansion-specific mechanics and provenance.
-
-
-## 12. Current expansion coverage update
-
-The current repository has 48 authored records across four source families: 16 core, 16 Lost Legion, 6 Shades of Tezla and 10 Apocalypse Dragon. The Apocalypse Dragon additions now include Coral's Set Aside card effect, Oasis/Ziggurat/Pyramid site procedures, and the campaign-specific higher-level setup and carry-over procedure. The 56-topic index remains broader than the authored reference set. Proxy Player turn logic remains in `data/opponents/proxy-player.json` as an opponent procedure rather than being duplicated as a rule record.
-
-
-
-## 13. Topic destination coverage
-
-All 58 entries in `data/rules/catalog.json` now resolve to a content destination. Fifty topics link to one or more authored rule records. The remaining eight point directly to their structured domain data: Standard Dummy, Volkare, Volkare solo scenarios, Shades Faction Leaders, Shades solo scenarios, Proxy Player, Apocalypse Dragon solo scenarios and Apocalypse Dragon campaigns. This avoids duplicating opponent/scenario/campaign procedures as parallel prose records while ensuring the index has no orphan topics.
+- The official walkthrough confirms Fame level 2 at 3 Fame and level 3 at 8 Fame. Later Fame row-start values are visually transcribed from the physical board and await owner-component confirmation.
+- The Ultimate Edition rulebook confirms the central 0 Reputation starting position and how the interaction modifier is applied. Exact L/H track spaces are visually transcribed and await owner-component confirmation.
+- Until those component checks are complete, progression values marked pending verification must not drive irreversible automated calculations.
