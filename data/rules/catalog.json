@@ -193,6 +193,10 @@
         "Attack",
         "resistances",
         "fortification"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "combat"
       ]
     },
     {
@@ -209,6 +213,10 @@
         "level up",
         "healing",
         "draw"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "end-of-turn"
       ]
     },
     {
@@ -224,6 +232,10 @@
         "Healing",
         "Units",
         "deck"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "wounds-healing"
       ]
     },
     {
