@@ -41,7 +41,12 @@ All 13 repository JSON files listed below were fetched from GitHub and parsed su
 
 No JSON syntax errors were found in this check.
 
-## Additional domain specification\n\n- `research/opponent-state-machines.md` now separates Standard Dummy, Volkare Return/Quest and Proxy Player into distinct state machines. It includes future acceptance test vectors and explicitly records the physical-map automation boundary.\n- This is a design/domain specification, not executable application logic or an executable test suite.\n\n## Rules-data qualifications
+## Additional domain specification
+
+- `research/opponent-state-machines.md` now separates Standard Dummy, Volkare Return/Quest and Proxy Player into distinct state machines. It includes future acceptance test vectors and explicitly records the physical-map automation boundary.
+- This is a design/domain specification, not executable application logic or an executable test suite.
+
+## Rules-data qualifications
 
 - Fame levels 1–10 have row-start values transcribed from a photograph of the physical board. These remain pending confirmation against the owner's own component.
 - The supplied community Q&A compendium records that Hero level is capped at 10 while Fame can exceed the printed track. This is retained as a secondary clarification, not promoted to publisher-authoritative wording. The app data preserves numeric Fame and does not assume how a physical marker should be moved beyond the track.
