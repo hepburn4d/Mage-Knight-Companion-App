@@ -425,6 +425,43 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "multiple-dummy-players",
+      "title": "Multiple Dummy Players",
+      "category": "solo_variant",
+      "summary": "This optional variant uses more than one Dummy Player to increase the challenge in cooperative or solo play. Each Dummy may use the normal Dummy rules or the Proxy Player variant.",
+      "procedure": [
+        "Choose to use multiple Dummy Players for the scenario.",
+        "For each Dummy, decide whether it follows the normal Dummy Player rules or the Proxy Player variant.",
+        "If there are not enough Tactic cards available at the start of a Round, make all Tactic cards available to be chosen again."
+      ],
+      "keywords": [
+        "multiple Dummy Players",
+        "solo",
+        "cooperative",
+        "Dummy Player",
+        "Proxy Player",
+        "Tactic cards",
+        "challenge"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        45
+      ],
+      "applies_to": [
+        "cooperative",
+        "solo"
+      ],
+      "exceptions": [
+        "This is an optional variant, not the default opponent setup. Scenario compatibility and any required modifications still need to be considered; the Proxy Player rules specifically warn that other scenarios may need modifications."
+      ],
+      "related_rule_ids": [
+        "dummy-player",
+        "proxy-player"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
     }
   ]
 }
