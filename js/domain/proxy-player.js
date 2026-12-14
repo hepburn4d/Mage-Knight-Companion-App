@@ -40,11 +40,11 @@ export function confirmProxyHeroPlaced(state){
  if(state.proxyHeroOnMap)return state;
  return {...state,proxyHeroOnMap:true,log:[...state.log,{event:"proxy_hero_placed_at_portal"}]};
 }
-export function completeProxyObjective(state,{siteId,action,shielded=true}){
+export function completeProxyObjective(state,{siteId,action,shielded=true,onPortal=false}){
  if(state.phase!=="objective-ready")throw new Error("Resolve the Proxy objective draw first.");
  if(!siteId||!action)throw new Error("Record the completed objective site and action.");
  const shieldedSites=shielded?[...new Set([...state.proxyShieldedSites,siteId])]:state.proxyShieldedSites;
- return {...state,discard:state.discard+1,objective:null,shieldCount:0,phase:"ready",pending:null,proxyShieldedSites:shieldedSites,log:[...state.log,{event:"objective_completed",siteId,action,shielded}]};
+ return {...state,discard:state.discard+1,objective:null,shieldCount:0,phase:"ready",pending:null,proxyShieldedSites:shieldedSites,proxyHeroOnMap:!onPortal,log:[...state.log,{event:"objective_completed",siteId,action,shielded,onPortal}]};
 }
 export function advanceProxyRound(state,{advancedActionAdded=false,spellColour=null}={}){
  if(state.phase!=="ready"&&state.phase!=="round-end")throw new Error("Resolve the Proxy turn before advancing the Round.");
