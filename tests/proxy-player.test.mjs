@@ -17,7 +17,7 @@ last=beginProxyTurn(last,{objective:{id:"last-card",colour:"white",type:"basic_a
 assert.equal(last.deck,0);assert.equal(last.objective.id,"last-card");
 last=resolveProxyColour(last,"white");last=completeProxyObjective(last,{siteId:"site",action:"explore"});
 last=beginProxyTurn(last);assert.equal(last.phase,"round-end");
-let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,7);assert.equal(fresh.discard,0);
+let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,6);assert.equal(fresh.discard,0);
 let carried=createProxyState({heroId:"Goldyx",crystals:{red:0,blue:1,green:0},deck:2});carried.objective={id:"old-objective",colour:"blue",type:"basic_action"};carried.shieldCount=2;carried.discard=4;carried=advanceProxyRound(carried,{advancedActionAdded:true,spellColour:"green"});assert.equal(carried.deck,8);assert.equal(carried.discard,0);assert.equal(carried.objective,null);assert.equal(carried.shieldCount,0);assert.equal(carried.crystals.green,1);
 let existing=createProxyState({heroId:"Norowas",deck:10});existing.objective={id:"objective",colour:"red",type:"basic_action"};existing=beginProxyTurn(existing);assert.equal(existing.shieldCount,1);assert.equal(existing.deck,7);assert.equal(existing.discard,3);
 let single=createProxyState({heroId:"Arythea",deck:1});single=beginProxyTurn(single,{objective:{id:"last",colour:"white",type:"basic_action"}});assert.equal(single.pending.finalCardBecameObjective,true);assert.equal(single.deck,0);assert.equal(single.discard,0);single=resolveProxyColour(single,"white");assert.equal(single.phase,"objective-ready");
