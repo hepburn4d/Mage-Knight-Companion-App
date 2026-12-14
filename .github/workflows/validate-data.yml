@@ -31,6 +31,6 @@ jobs:
         with:
           node-version: 22
       - name: Check application JavaScript syntax
-        run: node --check js/app.js && node --check js/reference.js
+        run: node --check js/app.js && node --check js/reference.js && node --check js/play.js && node --check js/domain/dummy-player.js && node --check js/domain/session-store.js
       - name: Validate structured game data
         run: node tests/validate-data.mjs
