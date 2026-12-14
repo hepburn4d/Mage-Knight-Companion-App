@@ -95,7 +95,7 @@ questCityAttack=revealVolkareDeed(questCityAttack,{type:"action",colour:"red"});
 assert.equal(questCityAttack.pending.target,"attack");
 questCityAttack=confirmVolkareStep(questCityAttack,{event:"city_hero_decision",choice:"retreat",totalHeroes:1});
 assert.equal(questCityAttack.pending,null);
-assert.equal(questCityAttack.log.at(-1).choice,"retreat");
+assert.equal(questCityAttack.log.at(-1).choice,"retreat_with_wounds");
 let questCityFight=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
 questCityFight=revealVolkareDeed(questCityFight,{type:"action",colour:"red"});
 questCityFight=confirmVolkareStep(questCityFight,{event:"city_hero_decision",choice:"fight",totalHeroes:1});
