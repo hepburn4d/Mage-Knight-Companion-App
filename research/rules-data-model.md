@@ -100,3 +100,8 @@ The core reference set has since expanded to 12 records. Combat (printed pp.8–
 ## 9. Setup and progression records
 
 The core-reference set now contains 15 records. The additional official Ultimate Edition records cover full-game setup (printed p.3), Fame and Level Up (pp.3, 5, 11), and Reputation and Influence (pp.3, 8). The records distinguish publisher-text rules from component-derived values: the rulebook confirms the initial central 0 Reputation position and the rule for applying the interaction modifier, but does not enumerate the duplicate L/H track spaces or all Fame line-start values in text. Those values remain explicitly flagged as visual transcriptions pending physical-component confirmation.
+
+
+## 10. Apocalypse Dragon expansion records
+
+`data/rules/apocalypse-dragon-reference.json` adds seven original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
