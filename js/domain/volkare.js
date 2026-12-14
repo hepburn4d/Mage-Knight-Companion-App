@@ -4,7 +4,7 @@ export function createVolkareState({scenarioId,combatLevel,raceLevel,wounds,star
  if(!PHASES[scenarioId])throw new Error("Unsupported Volkare scenario.");
  if(!Number.isInteger(wounds)||wounds<0)throw new Error("Choose a valid Race Level.");
  const quest=scenarioId==="volkares_quest";
- return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,partialTokensLost:0,cityPlunderCount:0,cityConquered:false,cityPlundered:false,cityRetreatRequired:false,startingLevel,log:[]};
+ return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,partialTokensLost:0,cityPlunderCount:0,cityConquered:false,cityPlundered:false,cityRetreatRequired:false,cityWithdrawalRequired:false,startingLevel,log:[]};
 }
 export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
@@ -65,8 +65,15 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
    const log=[...state.log,{event:"city_hero_decision",hero:decisions.length,choice:choice==="retreat"?"retreat_with_wounds":"stay_and_fight"}];
    if(decisions.length<totalHeroes)return {...state,pending:{...p,totalHeroes,cityDecisions:decisions,kind:"deed",instruction:`Record the decision for Hero ${decisions.length+1} of ${totalHeroes} in the conquered city.`},log};
    const fighters=decisions.filter(x=>x==="fight").length;
-   const resumePending=p.resumePending||null;
-   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. If Volkare ends his turn on the conquered city, the Hero(es) who stayed to fight must withdraw, even if Volkare is slowed.`,totalHeroes,cityDecisions:decisions,resumePending}:resumePending,log};
+   const cityFightOccurred=Boolean(p.cityFightOccurred||fighters>0);
+   const resumePending=p.resumePending?{...p.resumePending,cityFightOccurred}:null;
+   const endCheck={kind:"city_end_check",instruction:"Did Volkare finish this turn physically on the conquered city? Only answer after all movement steps and any resulting combat are complete.",cityFightOccurred};
+   const nextPending=fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. After Volkare has completed his turn, check whether he is still on the conquered city; only then determine whether the Heroes who fought must withdraw.`,totalHeroes,cityDecisions:decisions,resumePending,cityFightOccurred}:resumePending||(cityFightOccurred?endCheck:null);
+   return {...state,pending:nextPending,log};
+  }
+  if(event==="quest_city_end_position"){
+   if(state.scenarioId!=="volkares_quest"||p.kind!=="city_end_check"||typeof choice!=="boolean")throw new Error("Confirm whether Volkare ended his Quest turn on the conquered city.");
+   return {...state,cityWithdrawalRequired:Boolean(choice&&p.cityFightOccurred),pending:null,log:[...state.log,{event:"quest_city_end_position",onCity:choice,withdrawalRequired:Boolean(choice&&p.cityFightOccurred)}]};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
@@ -77,7 +84,7 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
   if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest")return {...state,phase:"battle_for_city",pending:step<p.moves?{...p,phaseAtReveal:"battle_for_city",step}:null,log:[...state.log,{event}]};
   if(event==="portal_reached"&&state.scenarioId==="volkares_quest")return {...state,phase:"portal_reached",portalReached:true,portalClosed:true,pending:step<p.moves?{...p,step}:null,log:[...state.log,{event}]};
   if(event==="move_from_portal"&&state.scenarioId==="volkares_quest"&&state.portalReached)return {...state,defeated:true,pending:null,log:[...state.log,{event,result:"defeat"}]};
-  if(step>=p.moves)return {...state,pending:null,log:[...state.log,{event:"movement_confirmed",steps:step}]};
+  if(step>=p.moves)return {...state,pending:p.cityFightOccurred?{kind:"city_end_check",cityFightOccurred:true,instruction:"Did Volkare finish this turn physically on the conquered city? Only answer after all movement steps and any resulting combat are complete."}:null,log:[...state.log,{event:"movement_confirmed",steps:step}]};
   return {...state,pending:{...p,step},log:[...state.log,{event}]};
  }
  throw new Error("Unknown Volkare action.");
@@ -88,7 +95,10 @@ export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDe
  const combinedTokensLost=state.partialTokensLost+tokensLost;
  const slowed=state.scenarioId==="volkares_quest"&&!allTroopsDestroyed&&combinedTokensLost>=players*2;
  const resumePending=state.pending?.kind==="combat_result"?state.pending.resumePending||null:null;
- return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:allTroopsDestroyed?null:resumePending,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
+ const cityFightOccurred=Boolean(state.pending?.kind==="combat_result"&&state.pending.cityFightOccurred);
+ const endCheck={kind:"city_end_check",cityFightOccurred:true,instruction:"Did Volkare finish this turn physically on the conquered city? Only answer after all movement steps and any resulting combat are complete."};
+ const nextPending=allTroopsDestroyed?null:resumePending||(cityFightOccurred?endCheck:null);
+ return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:nextPending,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
 }
 export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
  if(state.scenarioId==="volkares_quest"||state.phase!=="battle_for_city")throw new Error("City battle resolution is only available during Return scenarios.");
