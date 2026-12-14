@@ -220,6 +220,57 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "shades-publisher-faq",
+      "title": "Shades of Tezla Rulebook FAQ",
+      "category": "official_faq",
+      "summary": "The Shades of Tezla rulebook includes publisher clarifications for selected cards and interactions, including Mystical Map timing, Tome of Relearning, elemental tokens, Faction Leaders and Vampiric Chalice.",
+      "procedure": [
+        "Mystical Map must be used during the Movement part of the turn. You do not need to move or have Move points.",
+        "Tome of Relearning may replace a Skill that you have already flipped. The Skill taken in exchange is unflipped; you may take one of your own Skills from the Common Skills area.",
+        "Vial of Toxin's bonus may be added to any source, including a Unit's attack source.",
+        "Ice Shard and Fire Gem add an element to an Attack or Block. For example, Rage with red mana becomes Attack 4; adding Ice Shard makes it Ice Attack 4. Ice Shield's Ice Block 3 combined with Fire Gem becomes Cold Fire Block 3.",
+        "When starting at a higher level, Magic Familiars require their 6 Influence cost and one crystal; the crystal may be purchased for 3 Influence.",
+        "Avatars count as enemies for effects that count enemies, such as Flame Wave and Forked Lightning. Chivalry counts a defeated Avatar only after it has been reduced below level 1. Krang's Puppet Master may take an Avatar, but only its level-one Attack and Armor are used.",
+        "Defend may increase the Armor of an enemy with Arcane Immunity.",
+        "Vampiric Chalice does not prevent a player from being knocked out."
+      ],
+      "keywords": [
+        "FAQ",
+        "Mystical Map",
+        "Tome of Relearning",
+        "Vial of Toxin",
+        "Ice Shard",
+        "Fire Gem",
+        "Magic Familiars",
+        "Avatars",
+        "Faction Leaders",
+        "Defend",
+        "Arcane Immunity",
+        "Vampiric Chalice"
+      ],
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        15
+      ],
+      "applies_to": [
+        "shades_of_tezla",
+        "lost_legion",
+        "krang",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "These are the specific publisher FAQ entries printed in the Shades of Tezla rulebook. Do not generalise them beyond the named cards and interactions."
+      ],
+      "related_rule_ids": [
+        "shades-faction-leaders",
+        "shades-enemy-token-abilities",
+        "starting-at-higher-level",
+        "new-unit-rules"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
