@@ -100,7 +100,7 @@ let questCityFight=createVolkareState({scenarioId:"volkares_quest",combatLevel:"
 questCityFight=revealVolkareDeed(questCityFight,{type:"action",colour:"red"});
 questCityFight=confirmVolkareStep(questCityFight,{event:"city_hero_decision",choice:"fight",totalHeroes:1});
 assert.equal(questCityFight.pending.kind,"combat_result");
-assert.equal(questCityFight.log.at(-1).choice,"fight");
+assert.equal(questCityFight.log.at(-1).choice,"stay_and_fight");
 assert.throws(()=>confirmVolkareStep({...questCityFight,scenarioId:"volkares_return_epic",pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_decision",choice:"retreat",totalHeroes:1}),/Quest attack/);
 let questMulti=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
 questMulti=revealVolkareDeed(questMulti,{type:"action",colour:"red"});
