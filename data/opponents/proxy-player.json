@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "apocalypse_dragon_rulebook_2026",
+  "source": {
+    "title": "Mage Knight: The Apocalypse Dragon Rulebook",
+    "printed_pages": [
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "id": "proxy_player",
+  "name": "Proxy Player",
+  "classification": "optional_active_dummy_player_variant",
+  "default": false,
+  "replaces": "standard_dummy",
+  "counts_toward_player_count_for_source_dice": true,
+  "counts_toward_player_count_for_unit_offer": true,
+  "setup": {
+    "base": "Set up as a normal Dummy Player.",
+    "additional_components": [
+      "Proxy Hero figure",
+      "Proxy Player reference card"
+    ],
+    "tactics": "Pick Tactic exactly as for a normal Dummy Player; scenario determines who selects first."
+  },
+  "turn": {
+    "start": "If Proxy Hero is not on map, place it on portal space.",
+    "deck_empty": "Announce End of Round; other players get one more turn, then Round ends.",
+    "objective_card_exists": {
+      "action": "Place a Shield token on current objective card, then flip three cards from Deed deck into discard pile (or as many as available)."
+    },
+    "no_objective_card": {
+      "action": "Flip one card and place it beside Hero card as new objective, then flip next two cards into discard pile (or as many as available)."
+    },
+    "colour_trigger": "Check colour of last flipped card. If Proxy has crystals of that colour, flip additional cards equal to number of matching crystals into discard pile. Additional card colours do not trigger more flips.",
+    "final_card_exception": "Last flipped card may be the new objective card if it was the only card remaining."
+  },
+  "objectives": {
+    "green": "Closest unconquered adventure site. Partially conquered adventure site without Proxy Shield also counts as unconquered.",
+    "red": "Closest unconquered fortified site or non-destroyed monastery.",
+    "white": "Closest site where a Unit can currently be recruited or an Advanced Action (from Unit offer) or Spell (for which Proxy has a matching crystal) can currently be learned. Unconquered fortified site or another player's Keep does not count.",
+    "blue": "Closest site satisfying any green/red/white objective that is farther from portal than Proxy Hero.",
+    "fallback": "If no valid site or path exists, move toward closest space that can be explored. If exploring is no longer possible, move toward closest eligible green/red/white site regardless of distance from portal.",
+    "dual_colour_cards": "If Action cards from the dual-colour expansion count as both colours, choose the closest space from either objective colour."
+  },
+  "movement": {
+    "allowance": {
+      "objective_card_bonus": "+2 if objective card is an Advanced Action or Proxy Hero's unique Basic Action; otherwise +1.",
+      "shield_bonus": "+1 per Shield token on objective card.",
+      "mana_bonus": "+1 if Source contains a mana die matching objective colour, or a gold die during Day.",
+      "die_choice": "If matching basic-colour die and gold die are both available, select basic-colour die.",
+      "die_use": "Immediately reroll selected die and return it to Source."
+    },
+    "pathing": {
+      "direction": "Move as directly as possible toward objective.",
+      "terrain_cost": "Ignore movement cost of terrain.",
+      "blocked_spaces": [
+        "another Hero",
+        "lake",
+        "mountain"
+      ],
+      "path": "A destination is valid only if a path avoids blocked spaces.",
+      "rampaging_enemy": "If movement provokes or passes through a rampaging enemy, end movement and fight it instead of continuing. If a route avoids the fight and is still as direct as possible, use that route.",
+      "fortified_site": "If movement passes through an unconquered fortified site or another player's Keep, end movement and attempt to conquer it instead of continuing, unless a direct route avoids it.",
+      "farthest_possible": "If forced to fight or conquer, move as far as possible before doing so.",
+      "tie_break": "If multiple spaces are equally close or there is a choice of next space, player with lowest Fame decides; if tied, tied player later in Round Order. A choice may not force a fight/site conquest if an equally direct route avoids it."
+    }
+  },
+  "actions": {
+    "explore": {
+      "effect": "Reveal one new map tile.",
+      "placement": "If there is a choice of placement, choose before seeing the new tile.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    },
+    "rampaging_enemy": {
+      "effect": "Discard the enemy token.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    },
+    "adventure_site": {
+      "ruins_with_enemies": "Discard lowest Fame enemy. If no enemies remain, discard Ruins token and mark space with Proxy Shield.",
+      "other_sites": "Discard all enemies on site; mark space with Proxy Shield. For Altars requiring mana, discard Ruins token. For repeatable sites such as Ziggurats, place Shield on lowest-numbered unconquered section.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    },
+    "fortified_site": {
+      "city": "Discard lowest Fame enemy and place Proxy Shield on city. If enemies remain, return Proxy Hero to last safe space; if none remain, city is conquered.",
+      "non_city": "Discard all enemies; mark space with Proxy Shield. If another player's Keep, remove their Shield.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    },
+    "monastery": {
+      "effect": "Destroy monastery and mark space with Proxy Shield.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    },
+    "interaction": {
+      "priority": "Acquire lowest Influence-cost eligible Unit, Advanced Action or Spell at site.",
+      "advanced_action_cost": 6,
+      "spell_cost": 7,
+      "ties": "When acquiring a Unit, choose lowest cost Unit of a type matching site; ties are chosen by the controlling player.",
+      "unit_precedence": "Choose Unit over Advanced Action if both cost 6; choose Unit over Spell if both cost 7.",
+      "spell_requirement": "May learn a Spell only if Proxy has a matching crystal for at least one Spell in offer; do not spend crystal.",
+      "removal": "If Unit acquired, discard lowest Influence-cost matching Unit from Unit offer. If Advanced Action acquired, choose and discard an Advanced Action in Unit offer. If Spell acquired, choose and discard a Spell matching a crystal in Inventory.",
+      "completion": "Remove all Shield tokens from objective card and discard the card."
+    }
+  },
+  "decisions": {
+    "who_chooses": "Player with lowest Fame; if tied, tied player later in Round Order.",
+    "applies_to": "Whenever a choice must be made during Proxy Player turn."
+  },
+  "new_round": {
+    "discard_objective": "If objective card remains, remove its Shield tokens and put card in discard pile.",
+    "then": "Prepare as for normal Dummy Player."
+  },
+  "state_requirements": [
+    "proxy_hero_id",
+    "proxy_hero_map_location",
+    "deed_deck_remaining_count",
+    "deed_discard_count",
+    "objective_card_id",
+    "objective_colour",
+    "objective_card_type",
+    "objective_shield_count",
+    "crystal_counts_by_colour",
+    "proxy_shielded_sites",
+    "current_tactic_id",
+    "round_end_announced"
+  ],
+  "automation_boundary": "Without a digital map, the app cannot calculate eligible sites, shortest paths, adjacency, revealed-space distance or terrain routes. The companion should guide the procedure and ask the player to supply/confirm relevant physical map facts. It must not claim to determine the correct path autonomously.",
+  "scenario_compatibility": "Official rulebook says Proxy Player works well in a Cooperative or Solo Conquest scenario from the base game. Other scenarios may need modifications; do not silently enable it in every solo scenario.",
+  "notes": [
+    "This is not the standard Dummy Player. It is an optional active variant.",
+    "The Proxy Player counts as a player for Source dice and Unit offer, unlike standard Dummy Player."
+  ]
+}
