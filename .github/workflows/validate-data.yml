@@ -6,6 +6,9 @@ on:
     paths:
       - 'data/**/*.json'
       - 'tests/**'
+      - 'index.html'
+      - 'js/**'
+      - 'css/**'
       - '.github/workflows/validate-data.yml'
   pull_request:
     paths:
@@ -27,5 +30,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check application JavaScript syntax
+        run: node --check js/app.js && node --check js/reference.js
       - name: Validate structured game data
         run: node tests/validate-data.mjs
