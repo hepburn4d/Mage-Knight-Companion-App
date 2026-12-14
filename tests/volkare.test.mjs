@@ -119,3 +119,19 @@ questArmyDestroyed=confirmVolkareStep(questArmyDestroyed,{event:"city_hero_stays
 questArmyDestroyed=applyVolkareCombatResult(questArmyDestroyed,{tokensLost:5,players:1,allTroopsDestroyed:true});
 assert.equal(questArmyDestroyed.armyDefeated,true);
 assert.equal(questArmyDestroyed.skipNextTurn,false);
+
+let returnRedAction=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+returnRedAction=revealVolkareDeed(returnRedAction,{type:"action",colour:"red"});
+assert.equal(returnRedAction.pending.target,"attack");
+assert.equal(returnRedAction.pending.moves,1);
+returnRedAction=confirmVolkareStep(returnRedAction,{event:"attack_resolved"});
+assert.equal(returnRedAction.pending,null);
+assert.equal(returnRedAction.log.at(-1).event,"return_red_attack_resolved");
+let returnRedSpell=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+returnRedSpell=revealVolkareDeed(returnRedSpell,{type:"spell",colour:"red"});
+assert.equal(returnRedSpell.pending.target,"attack");
+assert.equal(returnRedSpell.pending.moves,1);
+assert.match(returnRedSpell.pending.instruction,/two spaces away/);
+returnRedSpell=confirmVolkareStep(returnRedSpell,{event:"attack_resolved"});
+assert.equal(returnRedSpell.pending,null);
+assert.throws(()=>confirmVolkareStep({...returnRedSpell,scenarioId:"volkares_quest",pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"attack_resolved"}),/Unknown Volkare action/);
