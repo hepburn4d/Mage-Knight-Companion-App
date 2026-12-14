@@ -47,7 +47,7 @@ No JSON syntax errors were found.
 
 The 36 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
-The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing, and the Shades of Tezla Starting at a Higher Level procedure (reprinted in the Apocalypse Dragon Rulebook, pp.19–20).
+The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing, and the Shades of Tezla Starting at a Higher Level procedure (originally p.13; later integrated reprint in the Apocalypse Dragon Rulebook, pp.19–20).
 
 The 5 Shades of Tezla records cover faction enemy tokens (p.2), Defend/Vampiric/Ambush/Pursuit abilities (pp.2–3), faction tokens (p.3), Hidden Valley/Graveyard/Necropolis location tiles (p.4), and Faction Leaders (p.5). The 8 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
 
@@ -58,6 +58,7 @@ These are concise original summaries, not exhaustive transcriptions. Scenario-sp
 - Fame row-start values for levels 1–10 are visually transcribed from a photograph of the physical board and await confirmation against the owner's component.
 - The Ultimate Edition rulebook confirms the starting Reputation marker is placed on the central 0 space and defines how the interaction modifier is applied. Exact track labels and duplicate L/H positions are not enumerated in the rulebook text; the stored values remain a visual transcription pending owner-board confirmation.
 - The community Q&A compendium records that Hero level is capped at 10 while Fame can exceed the printed track. This remains a secondary clarification, not publisher-authoritative wording. Numeric Fame is retained; no physical marker wraparound convention is assumed.
+- The original Shades of Tezla Starting at a Higher Level table lists Regular Units as character level + 2; the later Apocalypse Dragon reprint lists character level + 1. The structured reference follows the later integrated table and records the discrepancy. The supplied community Q&A identifies +1 as the correction adopted in Ultimate Edition, but remains secondary corroboration.
 - Volkare Race Level score multiplier mapping remains unresolved where the official source wording does not explicitly map the multipliers to named levels.
 - Complex map-dependent scenario procedures remain player-confirmed; the companion will not simulate the physical map.
 
