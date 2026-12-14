@@ -6,7 +6,7 @@
 
 ## Automated checks performed
 
-The following repository JSON files were fetched from GitHub and parsed successfully:
+The following repository JSON files were fetched from GitHub and parsed successfully (13 of 13):
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
@@ -18,18 +18,18 @@ The following repository JSON files were fetched from GitHub and parsed successf
 - `data/scenarios/apocalypse-dragon-solo.json`
 - `data/progression/core-progression.json`
 - `data/campaigns/apocalypse-dragon-campaigns-solo.json`
-- `assets/manifest.json`
+- `assets/manifest.json`\n- `data/opponents/standard-dummy.json`\n- `data/opponents/proxy-player.json`
 
 ### Results
 
 | Check | Result |
 |---|---|
-| JSON syntax | 11 of 11 files valid |
+| JSON syntax | 13 of 13 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
 | Rules topic index | 20 topics |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
-| Structured solo scenario records | 17 unique scenarios, plus a later First Reconnaissance source override |
+| Structured solo scenario records | 17 unique scenarios, plus a later First Reconnaissance source override |\n| Solo opponent engines | Standard Dummy Player and optional Proxy Player structured separately; Volkare has its own scenario engine data |
 | Campaign definitions | 2 |
 | Campaign sections | 13 |
 | Campaign scenario references/options | 18 |
