@@ -26,8 +26,8 @@ q=revealVolkareDeed(q,{type:"action",colour:"green"});
 q=confirmVolkareStep(q,{event:"move_from_portal"});assert.equal(q.pending,null);
 q=applyVolkareCombatResult(q,{tokensLost:2,players:1});assert.equal(q.skipNextTurn,true);
 q=revealVolkareDeed(q,{type:"action",colour:"blue"});assert.equal(q.pending.kind,"skip");
-q=confirmVolkareStep(q,{event:"skip"}); // skip is informational, no additional mutation
-assert.equal(q.pending.kind,"skip");
+q=confirmVolkareStep(q,{event:"skip"});
+assert.equal(q.pending,null);
 let exhausted=createVolkareState({scenarioId:"volkares_return_blitz",combatLevel:"Daring",raceLevel:"Fair",wounds:16});
 exhausted={...exhausted,deckRemaining:0};
 exhausted=revealVolkareDeed(exhausted,{type:"action",colour:"blue"});
