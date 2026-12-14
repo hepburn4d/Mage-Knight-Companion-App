@@ -46,6 +46,9 @@ export function confirmVolkareStep(state,{event}){
  if(p.kind==="skip")return {...state,pending:null,log:[...state.log,{event:"turn_skipped"}]};
  if(p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
  if(p.kind==="exhausted"||p.kind==="deed"){
+  if(event==="attack_resolved"&&state.scenarioId!=="volkares_quest"&&p.target==="attack"){
+   return {...state,pending:null,log:[...state.log,{event:"return_red_attack_resolved",type:p.type,colour:p.colour,instruction:"Resolve the attack using the PvP combat sequence. Volkare returns to his original space; he is not fortified for this attack."}]};
+  }
   if(event==="city_hero_retreat"||event==="city_hero_stays_fight"){
    if(state.scenarioId!=="volkares_quest"||p.target!=="attack")throw new Error("City-occupant choices apply only to a Quest attack against a Hero in a conquered city.");
    const choice=event==="city_hero_retreat"?"retreat_with_wounds":"stay_and_fight";
