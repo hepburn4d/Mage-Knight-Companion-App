@@ -928,30 +928,6 @@
       ]
     },
     {
-      "id": "shades-faction-leaders",
-      "title": "Faction Leaders",
-      "category": "expansion_rules",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Faction Leader",
-        "Avatar",
-        "Armor",
-        "Attack",
-        "level marker",
-        "Arcane Immunity",
-        "Shield token",
-        "cooperative assault",
-        "Fame"
-      ],
-      "record_file": "data/rules/shades-reference.json",
-      "record_ids": [
-        "shades-faction-leaders"
-      ]
-    },
-    {
       "id": "elusive-enemies",
       "title": "Elusive Enemies",
       "category": "enemy_abilities",
