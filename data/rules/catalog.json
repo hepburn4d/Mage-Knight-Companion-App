@@ -653,6 +653,161 @@
       "record_ids": [
         "faction-tokens"
       ]
+    },
+    {
+      "id": "walls",
+      "title": "Walls",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "wall",
+        "movement",
+        "Move point",
+        "fortified",
+        "rampaging enemy"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "walls"
+      ]
+    },
+    {
+      "id": "maze-labyrinth",
+      "title": "Mazes and Labyrinths",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Maze",
+        "Labyrinth",
+        "adventure site",
+        "Move points",
+        "reward"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "maze-labyrinth"
+      ]
+    },
+    {
+      "id": "refugee-camp",
+      "title": "Refugee Camp",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Refugee Camp",
+        "recruit",
+        "Unit offer",
+        "Influence"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "refugee-camp"
+      ]
+    },
+    {
+      "id": "thugs-heroes-recruitment",
+      "title": "Recruiting Thugs and Heroes",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Thugs",
+        "Heroes",
+        "Reputation",
+        "recruitment",
+        "interaction"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "thugs-heroes-recruitment"
+      ]
+    },
+    {
+      "id": "multiple-enemy-attacks",
+      "title": "Enemies with Multiple Attacks",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "multiple attacks",
+        "enemy attack",
+        "Block",
+        "Assign Damage"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "multiple-enemy-attacks"
+      ]
+    },
+    {
+      "id": "arcane-immunity",
+      "title": "Arcane Immunity",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Arcane Immunity",
+        "enemy ability",
+        "Attack",
+        "Block"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "arcane-immunity"
+      ]
+    },
+    {
+      "id": "reputation-as-reward",
+      "title": "Reputation as a Reward",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Reputation",
+        "enemy reward",
+        "Fame",
+        "fortified site"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "reputation-as-reward"
+      ]
+    },
+    {
+      "id": "cooperative-skills",
+      "title": "Cooperative Skills in Solo Play",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Cooperative Skill",
+        "interactive Skill",
+        "solo",
+        "secondary effect"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "cooperative-skills"
+      ]
     }
   ]
 }
