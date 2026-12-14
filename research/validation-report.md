@@ -81,3 +81,7 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 ## Latest rules-data validation
 
 The three rules files were fetched again from the repository and parsed as JSON. All 9 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
+## Expanded official core-reference coverage
+
+The core-reference file now contains 12 records. Three additional records cover Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11). The rules catalogue links these records under the existing topic IDs; no new topic IDs were needed. Source/page provenance and explicit exceptions are retained. Remaining rule topics include full game setup, detailed Fame/level progression, Reputation track detail, and expansion-specific additions/overrides.
+
