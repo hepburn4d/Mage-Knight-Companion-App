@@ -631,6 +631,28 @@
       "record_ids": [
         "destroyed-sites"
       ]
+    },
+    {
+      "id": "faction-tokens",
+      "title": "Faction Tokens",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Faction token",
+        "Apocalypse Cult",
+        "Council of the Void",
+        "one-use",
+        "interaction",
+        "Fame",
+        "Influence"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "faction-tokens"
+      ]
     }
   ]
 }
