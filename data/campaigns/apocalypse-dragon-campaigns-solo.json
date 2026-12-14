@@ -129,8 +129,12 @@
           "variants": [
             "The Horsemen's Horses"
           ],
-          "score": [
+          "next": "S3",
+          "scenario_id": "against_the_horsemen_solo",
+          "starting_level": 2,
+          "score_bands": [
             [
+              null,
               99,
               1
             ],
@@ -149,9 +153,7 @@
               null,
               4
             ]
-          ],
-          "next": "S3",
-          "scenario_id": "against_the_horsemen_solo"
+          ]
         },
         {
           "id": "S3",
@@ -163,13 +165,26 @@
             "faction": "Council of the Void",
             "max": 1
           },
-          "dragon_head_level_modifier": 1,
+          "dragon_head_level_modifier": {
+            "amount": 1,
+            "applies_to": [
+              "lair_battle",
+              "attacks_each_round"
+            ]
+          },
           "dragon_head_modifier_applies_to": [
             "final battle in lair",
             "Dragon attacks each Round"
           ],
-          "score": [
+          "next_if": {
+            "dragon_defeated": "S4",
+            "dragon_not_defeated": "S5"
+          },
+          "scenario_id": "against_the_dragon_solo",
+          "starting_level": 3,
+          "score_bands": [
             [
+              null,
               99,
               1
             ],
@@ -188,12 +203,7 @@
               null,
               4
             ]
-          ],
-          "next_if": {
-            "dragon_defeated": "S4",
-            "dragon_not_defeated": "S5"
-          },
-          "scenario_id": "against_the_dragon_solo"
+          ]
         },
         {
           "id": "S4",
@@ -507,13 +517,26 @@
             "faction": "Council of the Void",
             "max": 1
           },
-          "dragon_head_level_modifier": 1,
+          "dragon_head_level_modifier": {
+            "amount": 1,
+            "applies_to": [
+              "lair_battle",
+              "attacks_each_round"
+            ]
+          },
           "dragon_head_modifier_applies_to": [
             "final battle in lair",
             "Dragon attacks each Round"
           ],
-          "score": [
+          "next_if": {
+            "dragon_defeated": "L5",
+            "dragon_not_defeated": "L6"
+          },
+          "scenario_id": "against_the_dragon_solo",
+          "starting_level": 3,
+          "score_bands": [
             [
+              null,
               99,
               1
             ],
@@ -532,12 +555,7 @@
               null,
               4
             ]
-          ],
-          "next_if": {
-            "dragon_defeated": "L5",
-            "dragon_not_defeated": "L6"
-          },
-          "scenario_id": "against_the_dragon_solo"
+          ]
         },
         {
           "id": "L5",
