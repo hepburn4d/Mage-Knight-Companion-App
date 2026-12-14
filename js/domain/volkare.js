@@ -49,11 +49,18 @@ export function confirmVolkareStep(state,{event}){
   if(event==="attack_resolved"&&state.scenarioId!=="volkares_quest"&&p.target==="attack"){
    return {...state,pending:null,log:[...state.log,{event:"return_red_attack_resolved",type:p.type,colour:p.colour,instruction:"Resolve the attack using the PvP combat sequence. Volkare returns to his original space; he is not fortified for this attack."}]};
   }
-  if(event==="city_hero_retreat"||event==="city_hero_stays_fight"){
+  if(event==="city_hero_decision"){
    if(state.scenarioId!=="volkares_quest"||p.target!=="attack")throw new Error("City-occupant choices apply only to a Quest attack against a Hero in a conquered city.");
-   const choice=event==="city_hero_retreat"?"retreat_with_wounds":"stay_and_fight";
-   const log=[...state.log,{event:"city_hero_decision",choice,instruction:choice==="retreat_with_wounds"?"The Hero retreats and takes Wounds.":"The Hero stays and fights; resolve combat using the Lost Legion combat rules. If Volkare ends his turn on the city, the Heroes must withdraw."}];
-   return choice==="retreat_with_wounds"?{...state,pending:null,log}:{...state,pending:{kind:"combat_result",instruction:"Resolve the Hero's combat against Volkare. Record the number of army tokens defeated and whether his entire army was destroyed.",players:1},log};
+   const totalHeroes=Number(arguments[1]?.totalHeroes??p.totalHeroes??1);
+   if(!Number.isInteger(totalHeroes)||totalHeroes<1)throw new Error("Enter a valid number of Heroes in the city.");
+   const choice=arguments[1]?.choice;
+   if(!["retreat","fight"].includes(choice))throw new Error("Choose retreat or fight.");
+   const decisions=[...(p.cityDecisions||[]),choice];
+   if(decisions.length>totalHeroes)throw new Error("All city Hero decisions have already been recorded.");
+   const log=[...state.log,{event:"city_hero_decision",hero:decisions.length,choice:choice==="retreat"?"retreat_with_wounds":"stay_and_fight"}];
+   if(decisions.length<totalHeroes)return {...state,pending:{...p,totalHeroes,cityDecisions:decisions,kind:"deed",instruction:`Record the decision for Hero ${decisions.length+1} of ${totalHeroes} in the conquered city.`},log};
+   const fighters=decisions.filter(x=>x==="fight").length;
+   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. Record Volkare tokens defeated and whether his entire army was destroyed. If Volkare ends his turn on the city, all Heroes there must withdraw.`,players:totalHeroes,totalHeroes,cityDecisions:decisions}:null,log};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
