@@ -84,3 +84,12 @@ Search results should show:
 - Full rule records have not yet been authored.
 - Fame/level and Reputation progression are separately structured in `data/progression/core-progression.json`.
 - Solo scenario procedures are separately structured in `data/scenarios/`.
+
+## 8. First official core-reference records
+
+`data/rules/core-reference.json` now contains nine concise, original summaries derived from the official Ultimate Edition Rulebook (September 2018): Game Flow (p.1), Round Sequence (p.4), Deed Cards (p.5), Using Units (p.5), Using Skills (p.5), Using Mana (p.5), A Player's Turn (p.6), Movement (p.7), and Interacting with Locals (p.8). Each record carries a primary source ID, printed page, applicability, exceptions, keywords and related rule IDs. The records intentionally point readers to scenario descriptions and Site Description cards for rules those sources own; they do not attempt to reproduce those documents.
+
+The topic index now links to the record file and has four additional topics for the Basic Game Concepts subtopics. Its status is `partial_records`: the catalogue remains broader than the set of fully authored records. Combat, End of Turn, Wounds and Healing, Fame/Level, Reputation detail, setup and expansion-specific topics remain to be authored or expanded from their own official source sections.
+
+Editorial note: quick summaries are original paraphrases. They should be checked against the cited printed pages during review and must not be treated as exhaustive rules text.
+
