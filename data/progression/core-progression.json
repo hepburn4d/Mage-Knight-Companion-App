@@ -1,0 +1,193 @@
+{
+  "schema_version": "1.0.0",
+  "authority": "Mage Knight Ultimate Edition Rulebook and Walkthrough (2018); Apocalypse Dragon scenario-specific overrides",
+  "fame": {
+    "description": "Fame is both score and experience progression. The player moves their Fame marker by the number of Fame gained.",
+    "initial_value": 0,
+    "initial_level": 1,
+    "verified_level_thresholds": [
+      {
+        "level": 1,
+        "total_fame": 0
+      },
+      {
+        "level": 2,
+        "total_fame": 3
+      },
+      {
+        "level": 3,
+        "total_fame": 8
+      }
+    ],
+    "level_cap": 10,
+    "after_level_cap": "Continue tracking Fame around the Fame track as specified by the physical board; no further Level Up bonuses are awarded.",
+    "threshold_status": "partial",
+    "missing_thresholds": "Exact total Fame thresholds for levels 4–10 must be transcribed from the official Fame board. Do not interpolate.",
+    "level_up_processing": "At the end of the turn, after rewards from combat and before drawing new cards; process multiple level-ups one at a time.",
+    "rewards": {
+      "even_levels": {
+        "levels": [
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "rewards": [
+          "one Skill token",
+          "one Advanced Action card"
+        ]
+      },
+      "odd_levels": {
+        "levels": [
+          3,
+          5,
+          7,
+          9
+        ],
+        "rewards": [
+          "one additional Command token",
+          "updated Hero statistics from the next Level token"
+        ]
+      }
+    },
+    "level_token_bands": [
+      {
+        "levels": [
+          1,
+          2
+        ],
+        "stats_source": "Hero-specific Level token"
+      },
+      {
+        "levels": [
+          3,
+          4
+        ],
+        "stats_source": "Hero-specific Level token"
+      },
+      {
+        "levels": [
+          5,
+          6
+        ],
+        "stats_source": "Hero-specific Level token"
+      },
+      {
+        "levels": [
+          7,
+          8
+        ],
+        "stats_source": "Hero-specific Level token"
+      },
+      {
+        "levels": [
+          9,
+          10
+        ],
+        "stats_source": "Hero-specific Level token"
+      }
+    ],
+    "initial_command_tokens": 1,
+    "command_token_gain_levels": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "max_command_tokens": 5,
+    "source_pages": {
+      "rulebook": [
+        5,
+        11
+      ],
+      "walkthrough": [
+        5,
+        6,
+        17
+      ]
+    }
+  },
+  "reputation": {
+    "description": "Reputation is an independent track that may increase or decrease. Its current space supplies an Influence modifier when interacting.",
+    "initial_track_position": "central_zero",
+    "interaction_rule": "At the start of interaction, add the modifier shown at the current Reputation space. If on X, interaction is prohibited. The modifier is applied once per interaction turn; later Reputation changes that turn do not alter the initial modifier.",
+    "exact_positions_required": true,
+    "duplicate_modifier_notation": {
+      "L": "lower space, closer to X",
+      "H": "higher space, closer to +5"
+    },
+    "track_values_status": "not yet transcribed",
+    "source_pages": {
+      "rulebook": [
+        8
+      ],
+      "campaign_book": [
+        2
+      ]
+    }
+  },
+  "round": {
+    "initial_phase": "Day",
+    "phase_sequence": [
+      "Day",
+      "Night"
+    ],
+    "transition": "Flip Day/Night at the start of each new Round.",
+    "scenario_round_limit": "Read from selected scenario; do not use one global limit.",
+    "source_pages": {
+      "walkthrough": [
+        6
+      ],
+      "scenario_book": "scenario-specific"
+    }
+  },
+  "solo_opponent": {
+    "standard_dummy": {
+      "counts_toward_source_dice": false,
+      "counts_toward_unit_offer": false,
+      "starting_deck_size": 16,
+      "starting_crystals": "three crystals matching the three colours shown on its selected Hero card",
+      "turn_deed_cards_flipped": 3,
+      "crystal_colour_follow_up": "After the initial three flips, inspect the last flipped card. Flip one additional card per Dummy crystal of that colour; additional flips do not chain.",
+      "empty_deck": "Announce End of Round; other players get one final turn. In solo, the human player is the only other player.",
+      "new_round_advanced_action": "Add the lowest Advanced Action removed from the offer to Dummy deck, then shuffle.",
+      "new_round_spell": "Return the lowest Spell to bottom of Spell deck and add a crystal matching its colour to Dummy inventory.",
+      "source_pages": {
+        "ultimate_rulebook": [
+          15
+        ]
+      }
+    },
+    "volkare": {
+      "counts_toward_source_dice": true,
+      "counts_toward_unit_offer": true,
+      "note": "Scenario-specific opponent system; not a Dummy Player variant.",
+      "source_pages": {
+        "lost_legion": [
+          14,
+          19
+        ]
+      }
+    },
+    "proxy_player": {
+      "optional_variant": true,
+      "counts_toward_source_dice": true,
+      "counts_toward_unit_offer": true,
+      "note": "Active map-moving opponent system in Apocalypse Dragon; separate from standard Dummy Player.",
+      "source_pages": {
+        "apocalypse_dragon": [
+          16,
+          19
+        ]
+      }
+    }
+  },
+  "source_notes": [
+    "The official walkthrough states that level 2 requires at least 3 Fame and level 3 requires a total of 8 Fame.",
+    "The level-up reward sequence alternates: Skill plus Advanced Action at even levels; Command token and Hero-stat change at odd levels.",
+    "The initial Command token is present at setup; each odd-numbered level-up beginning at level 3 adds another.",
+    "Hero Armor and Hand limit values are printed on the Hero-specific Level tokens; do not use a generic table.",
+    "Exact Fame thresholds beyond level 3 and the full Reputation-space-to-modifier mapping remain pending direct board transcription."
+  ]
+}
