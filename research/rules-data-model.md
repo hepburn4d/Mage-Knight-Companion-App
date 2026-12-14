@@ -1,6 +1,6 @@
 # Rules Database — Data Model and Editorial Rules
 
-**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 50 concise rule-reference records authored across four source families. Topic coverage remains partial.
+**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 50 concise rule-reference records authored across four source families. The authored prose-record subset is partial; every indexed topic now links either to a rule record or to its dedicated structured data file.
 
 ## 1. Rule record structure
 
@@ -116,3 +116,8 @@ The core-reference set now contains 15 records. The additional official Ultimate
 
 The current repository has 48 authored records across four source families: 16 core, 16 Lost Legion, 6 Shades of Tezla and 10 Apocalypse Dragon. The Apocalypse Dragon additions now include Coral's Set Aside card effect, Oasis/Ziggurat/Pyramid site procedures, and the campaign-specific higher-level setup and carry-over procedure. The 56-topic index remains broader than the authored reference set. Proxy Player turn logic remains in `data/opponents/proxy-player.json` as an opponent procedure rather than being duplicated as a rule record.
 
+
+
+## 13. Topic destination coverage
+
+All 58 entries in `data/rules/catalog.json` now resolve to a content destination. Fifty topics link to one or more authored rule records. The remaining eight point directly to their structured domain data: Standard Dummy, Volkare, Volkare solo scenarios, Shades Faction Leaders, Shades solo scenarios, Proxy Player, Apocalypse Dragon solo scenarios and Apocalypse Dragon campaigns. This avoids duplicating opponent/scenario/campaign procedures as parallel prose records while ensuring the index has no orphan topics.
