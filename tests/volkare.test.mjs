@@ -73,3 +73,19 @@ let plunderSpell=createVolkareState({scenarioId:"volkares_return_epic",combatLev
 plunderSpell.phase="battle_for_city";plunderSpell.pending={kind:"exhausted",moves:2,step:0,phaseAtReveal:"battle_for_city"};
 plunderSpell=resolveVolkareCityOutcome(plunderSpell,{cityConquered:true,defended:false});
 assert.equal(plunderSpell.cityPlunderCount,1);assert.equal(plunderSpell.pending.step,1);assert.equal(plunderSpell.pending.phaseAtReveal,"battle_for_city");
+
+let exhaustedLast=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+exhaustedLast.deckRemaining=1;
+exhaustedLast=revealVolkareDeed(exhaustedLast,{type:"spell",colour:"green"});
+assert.equal(exhaustedLast.deckRemaining,0);assert.equal(exhaustedLast.pending.kind,"deed");
+exhaustedLast=confirmVolkareStep(exhaustedLast,{event:"movement_confirmed"});
+exhaustedLast=confirmVolkareStep(exhaustedLast,{event:"movement_confirmed"});
+exhaustedLast=revealVolkareDeed(exhaustedLast,{type:"action",colour:"red"});
+assert.equal(exhaustedLast.pending.kind,"exhausted");assert.equal(exhaustedLast.pending.moves,2);assert.equal(exhaustedLast.pending.colour,"blue");assert.equal(exhaustedLast.pending.reroll,null);
+let epicRound=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+epicRound=advanceVolkareRound(epicRound);assert.equal(epicRound.round,2);assert.equal(epicRound.defeated,false);
+epicRound.round=6;epicRound=advanceVolkareRound(epicRound);assert.equal(epicRound.round,6);assert.equal(epicRound.defeated,true);
+let blitzRound=createVolkareState({scenarioId:"volkares_return_blitz",combatLevel:"Daring",raceLevel:"Fair",wounds:16});
+blitzRound.round=4;blitzRound=advanceVolkareRound(blitzRound);assert.equal(blitzRound.round,4);assert.equal(blitzRound.defeated,true);
+let wonRound=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+wonRound.round=6;wonRound.armyDefeated=true;wonRound=advanceVolkareRound(wonRound);assert.equal(wonRound.defeated,false);assert.equal(wonRound.round,6);
