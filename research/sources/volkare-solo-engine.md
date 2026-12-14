@@ -1,0 +1,209 @@
+# Volkare Solo Engine — Official Lost Legion Rules
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, official rulebook, printed pp.6–8 (General Volkare), 14–19 (solo scenarios).
+**Scope:** Solo rules for Volkare's Return — Epic, Volkare's Return — Blitz and Volkare's Quest. Multiplayer-only cooperative procedures are not app functionality.
+
+## 1. Volkare is a separate opponent engine
+
+The expansion explicitly introduces Volkare as the active opponent in its solo/cooperative scenarios instead of an impersonal Dummy Player. In all three solo scenarios:
+- Volkare replaces the Dummy Player.
+- Volkare counts towards the number of players for Source dice and Unit offer: one extra die and one extra Unit for a solo player (player count +3).
+- Volkare uses a scenario-specific reference card, large token, Round Order token, miniature, mana die, army tokens and Deed deck.
+- Do not run the standard Dummy Player deck-flip procedure alongside Volkare.
+
+## 2. Common Volkare combat rules (General Volkare, pp.6–8)
+
+- Volkare cannot be targeted by attacks in the Ranged/Siege or Attack phases. Attacks target his troops.
+- To defeat Volkare, all of his troops must be defeated. If all troops are eliminated in the Ranged/Siege phase, Volkare is defeated immediately and combat ends.
+- If troops remain, Volkare himself also attacks during the Block and Assign Damage phases.
+- Volkare has Arcane Immunity; he is immune to special effects that would destroy him, prevent him attacking or otherwise affect him.
+- Combat sequence: roll a die to determine Volkare's attack; Ranged/Siege attacks target troops; remaining troops and Volkare attack; assign damage from unblocked attacks; then player Attack effects target troops.
+- In scenarios where Volkare attacks a player, he ignores terrain and site fortifications. The attacked player may choose to take their full turn in advance and then skip their next normal turn, following the general rules for being attacked.
+- If a player attacks Volkare as their action, they move to his space; this is an assault but does not cost Reputation. If he is not defeated, the player returns to the space they attacked from; if defeated, the player moves to Volkare's space.
+- Scenario rules determine the consequences of defeat or partial damage to Volkare's army.
+
+## 3. Shared solo setup pattern
+
+- Remove the four competitive Spells (cards 17–20) from the Spell deck.
+- Use cooperative interactive Skill tokens instead of competitive ones.
+- In a solo game, randomly select one other Hero and add one of that Hero's Skills to the Common Skill offer after each human Hero level-up.
+- Volkare's deck contains 16 Basic Action cards belonging to a Hero not in play, the four interactive Spells removed from the Spell deck, and the scenario/difficulty-specific number of Wound cards. Shuffle thoroughly so Wounds and Spells are not grouped.
+- Put one mana die on Volkare's token.
+- The scenario specifies his starting level; deal the corresponding number of enemy tokens face down beside his token. If the army is too large for available map tokens, the rulebook permits holding back tokens until before the first encounter.
+- Mark the specified Unit-offer slots with different basic-colour crystals. At each Round's offer setup, deal the first Units into marked slots. Units added during a Round through effects or White City interaction do not enter marked slots.
+- Volkare's Camp tile does not count as a Core tile for determining when Elite Units enter the offer.
+
+## 4. Volkare's Return — Epic (printed pp.14–15)
+
+### Scenario and setup
+- Six rounds (three days and three nights).
+- Map: Open limited to four columns; Volkare's Camp is the leftmost starting tile.
+- Countryside tiles: 7 for solo.
+- Core non-city tiles: 1 for solo.
+- Core city tiles: 1, always at the bottom of the tile stack.
+- Combat Level independently determines City level and Volkare level.
+- Race Level independently determines the number of Wounds in Volkare's deck and the number of indecisive Unit slots.
+- City is the goal; players must conquer it before Volkare arrives, then defend it and defeat Volkare's army.
+
+### Solo difficulty tables
+
+| Combat Level | City level | Volkare level |
+|---|---:|---:|
+| Daring | 4 | 5 |
+| Heroic | 6 | 8 |
+| Legendary | 10 | 12 |
+
+| Race Level | Wounds in Volkare deck | Indecisive Unit slots |
+|---|---:|---:|
+| Fair | 18 | 1 |
+| Tight | 15 | 2 |
+| Thrilling | 12 | 3 |
+
+### Tactics
+- Human player chooses first; Volkare takes a random remaining Tactic.
+- At the end of each Day or Night, remove the human player's used Tactic. Do not remove Volkare's.
+
+### Volkare's deck-driven turn
+1. Reveal the top card of Volkare's deck.
+2. If it is a Wound:
+   - Volkare rests/makes camp.
+   - Roll his mana die.
+   - If a marked Unit-offer slot has a crystal matching the die and contains a Unit, remove that Unit from the game until the next Round's offer refresh.
+   - Add one gray enemy token to Volkare's army for the removed Unit.
+3. If it is a non-Wound Action or Spell:
+   - Reroll one Source die matching the card colour; during Day, if no matching die exists, reroll a gold die.
+   - Then resolve movement/action according to the current phase.
+
+### Phase 1 — exploring for the city
+- This phase lasts until the city is revealed.
+- Green, blue or white Action: move Volkare one space in the direction shown on the scenario card.
+- Volkare ignores terrain and other map contents. If moving into an unexplored area, reveal the top tile first, then move onto it.
+- He always moves; if the direction would leave the map shape, choose the closest direction that remains on the map.
+- If he enters a Hero's space, he attacks that Hero; unless completely defeated, Volkare remains there and the Hero withdraws.
+- Green, blue or white Spell: resolve two consecutive moves of that colour; reroll only one Source die. If the first move reveals the city, resolve the second using Phase 2 rules. If the first move causes combat and Volkare then moves again, the attacked Hero does not withdraw.
+- Red Action: do not move; attack an adjacent Hero if any. If several Heroes are adjacent, attack the one with the most Fame; tie goes to the earlier Round Order.
+- Red Spell: as red Action, but if no Hero is adjacent, look two spaces away. Volkare returns to his original space after this ranged attack.
+
+### Phase 2 — race for the city
+Begins as soon as the city (the last tile) is revealed, whether by Volkare or the player.
+- Volkare moves only closer to the city; he never stays the same distance or moves away.
+- Measure distance directly, including through unrevealed tiles.
+- He no longer reveals tiles; move through unrevealed spaces as if they were revealed.
+- If multiple directions bring him closer, choose the direction closest to the card colour's direction.
+- Volkare no longer seeks out Heroes on red cards; red Action/Spell moves like blue Action/Spell, but reroll a red die.
+- Wound cards still cause rest/recruitment.
+
+### Phase 3 — battle for the city
+When Volkare is next to the city and a non-Wound card causes movement:
+- Unconquered city: Volkare enters and wins.
+- City conquered, but no player present/willing to defend: he plunders the city; flip the City card face down. Interaction is prohibited and the hand-limit bonus from the city is lost for participants. If this happens a second time, Volkare takes over and wins.
+- If one or more players defend, combat occurs. If Volkare loses fewer tokens than the number of real players, he takes the city and wins. If he loses at least one token per real player, he is pushed one space away, to distance 2 from the city.
+- A Spell may cause two steps, so both steps are evaluated independently.
+
+### Deck exhaustion, Round end and attacked player
+- If Volkare's deck runs out, do not reshuffle. On every subsequent turn, act as if a Spell was revealed (move/attack twice); treat the card as blue for direction and reroll no die.
+- Volkare never announces End of Round. When the player announces it, the player gets their normal final turn; Volkare takes no further turn that Round.
+- Retreat after a Volkare attack outside a city: take 2 Wounds during first Day/Night, 3 during second, 4 during third. No combat and no advance turn.
+- Fight: fight the entire army and Volkare, following General Volkare combat rules.
+- If Volkare ends on the attacked Hero's space, that Hero must withdraw to a safe adjacent space other than the one Volkare came from. If Volkare ends elsewhere, the Hero does not withdraw.
+
+### End and scoring
+- Lose if Volkare enters the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends before his entire army is defeated.
+- Win if the entire army is destroyed.
+- Optional scoring: use the lowest Fame as base; use the best player's achievement result in each category, no titles; +20 if the city was conquered. If Volkare is defeated, add a bonus of 30/40/50 according to Combat Level, add 2 for each card left in his deck, then multiply by 1 / 1.5 / 2 according to Race Level.
+
+## 5. Volkare's Return — Blitz (printed p.16)
+
+Same rules as Return — Epic, except:
+- Four rounds (two days and two nights).
+- Same map shape, fewer tiles: 5 Countryside tiles, 1 Core non-city tile, 1 Core city tile at bottom of stack.
+- Blitz rules apply: one additional Source die and Unit, start with 1 Fame and 2 Reputation, and gain +1 Fame whenever gaining a level.
+- Solo difficulty:
+
+| Combat Level | City level | Volkare level |
+|---|---:|---:|
+| Daring | 3 | 4 |
+| Heroic | 4 | 6 |
+| Legendary | 5 | 8 |
+
+| Race Level | Wounds in Volkare deck | Indecisive Unit slots |
+|---|---:|---:|
+| Fair | 16 | 1 |
+| Tight | 13 | 2 |
+| Thrilling | 10 | 3 |
+
+All Return — Epic turn, city race, combat, deck exhaustion, retreat and scoring procedures apply unless modified above.
+
+## 6. Volkare's Quest (printed pp.17–19)
+
+### Scenario and setup
+- Six rounds (three days and three nights).
+- Purpose: avoid Volkare initially, then pursue and stop him before he enters the portal.
+- Predefined map with Volkare's Camp opposite the portal; all tiles face down except Volkare's Camp, portal tile and three adjacent tiles.
+- Solo map: 8 Countryside tiles; 2 Core city tiles; 4 Core non-city tiles; city levels from Combat Level table.
+- Standard solo Skill and Spell changes as in shared setup.
+- Volkare replaces Dummy Player, counts for Source dice and Unit offer.
+- Volkare's Camp is the starting space. It is not treated as a normal site.
+- Unit offer slots are fearful rather than indecisive; Wound-card removal of a Unit does **not** add an enemy token to Volkare's army.
+
+### Solo difficulty tables
+
+| Combat Level | City level | Volkare level |
+|---|---:|---:|
+| Daring | 3 | 8 |
+| Heroic | 4 | 10 |
+| Legendary | 4 | 14 |
+
+| Race Level | Wounds in Volkare deck | Fearful Unit slots |
+|---|---:|---:|
+| Fair | 20 | 1 |
+| Tight | 16 | 2 |
+| Thrilling | 12 | 3 |
+
+### Tactics and portal
+- Human player chooses first; Volkare takes a random remaining Tactic.
+- At the end of each Day or Night, remove the human player's used Tactic; do not remove Volkare's.
+- When Volkare moves to within three spaces of the portal, the Council closes it. Any Hero on the portal is eliminated. Thereafter the portal is an ordinary space, only one player may occupy it, and Volkare may be attacked there.
+
+### Volkare's deck-driven turn
+- Reveal the top card of his deck.
+- Wound: rest, roll his mana die and remove a Unit from a marked fearful offer slot if the colour matches. Unlike Return, no enemy token is added to his army.
+- Non-Wound: reroll a matching Source die, or a gold die during Day if no matching die exists.
+- Green, white or blue Action: move one space in the direction on the scenario card. Ignore terrain and other things; walk over unrevealed spaces without revealing them. If direction leaves the map, move one space closer to the portal. If next to the portal, always move onto it; if already on it and another move is triggered, Volkare wins. Entering a Hero's space causes an attack.
+- Green, white or blue Spell: resolve two consecutive moves of that colour, with only one die reroll. Two moves may cause two combats or may move onto and then beyond the portal.
+- Red Action: do not move; attack an adjacent Hero. If more than one is adjacent, attack the Hero with most Fame, tie by earlier Round Order.
+- Red Spell: as red Action, but if no adjacent Hero, attack a Hero two spaces away; return to original space afterward.
+
+### Round end and attacked Hero
+- Volkare never announces End of Round. When the player announces it, Volkare does not take a further turn.
+- Volkare's deck is never reshuffled; continue revealing one card each Volkare turn across Rounds.
+- Retreat: take 2 Wounds during first Day/Night, 3 during second, 4 during third; no combat.
+- Fight: fight his entire army and Volkare.
+- If Volkare ends his turn on the attacked Hero's space, the Hero withdraws to a safe adjacent space other than the one Volkare came from; otherwise no withdrawal.
+
+### Combat outcome and end
+- If all Volkare's troops are eliminated, players win.
+- If Volkare loses at least twice as many army tokens as there are players in the game, he is slowed: turn his Round Order token face down; on his next turn, flip it face up and skip that turn.
+- Partial kills may be set aside until another player attacks before Volkare's next turn; then combine them for the slow-down threshold. Unused partial kills are discarded when Volkare's turn arrives. The threshold must be met again for a later slow-down.
+- Lose if Volkare enters the portal and then performs another move. Win if the entire army is destroyed.
+
+### Optional scoring
+- Use lowest Fame as base, best player in each Achievement category, no titles.
+- +5 per conquered city (city conquest is not the objective).
+- If Volkare is defeated, add a bonus of 30/40/50 according to Combat Level, add 2 for each card left in Volkare's deck, then multiply by 1 / 1.5 / 2 according to Race Level.
+
+## 7. App modelling requirements
+
+The opponent engine needs separate state for:
+- Scenario and phase (Return: explore / race for city / battle for city; Quest: approach portal / portal reached).
+- Combat Level and Race Level.
+- Volkare's level and remaining army tokens.
+- Deed deck remaining count and current revealed card type/colour.
+- Volkare's mana die and Unit offer marked-slot state.
+- Current figure location as a player-supplied physical state; the app must not invent or infer the physical map.
+- Current Tactic and solo tactic-removal state.
+- Round Order token state / slowed state (Quest).
+- City or portal state, plus Hero attack/retreat decisions.
+- Victory/defeat conditions and optional score inputs.
+
+**Critical boundary:** The app can guide the card-driven algorithm and record the player's physical execution. It cannot autonomously calculate shortest paths, map reveals, adjacency or distance without a digital map. The player must provide/confirm the relevant physical map state, or the app should display the scenario card procedure as a guided manual step.
