@@ -48,7 +48,7 @@
       }
     ],
     "level_cap": 10,
-    "after_level_cap": "Continue tracking Fame around the Fame track as specified by the physical board; no further Level Up bonuses are awarded.",
+    "after_level_cap": "Hero level cannot exceed 10. Fame may continue to accumulate beyond the printed Fame track; retain the full Fame total numerically. Do not infer a physical marker wraparound convention.",
     "threshold_status": "transcribed_from_physical_track_photo_pending_owner_board_cross_check",
     "missing_thresholds": "None for levels 1–10; confirm row-start values against the user's physical Fame and Reputation board before implementation.",
     "level_up_processing": "At the end of the turn, after rewards from combat and before drawing new cards; process multiple level-ups one at a time.",
@@ -133,10 +133,14 @@
         5,
         6,
         17
+      ],
+      "community_qa": [
+        33
       ]
     },
     "track_printed_maximum": 119,
-    "beyond_printed_track": "Do not infer wraparound behaviour. If Fame exceeds the last printed space, retain the total Fame as a numeric value and flag overflow handling for rules verification."
+    "beyond_printed_track": "Fame may exceed the printed track while Hero level remains capped at 10. The exact physical marker convention is not encoded; retain total Fame numerically and flag marker display as a UI decision.",
+    "overflow_rule_status": "secondary_clarification_recorded_in_community_qa_pending_primary_source_confirmation"
   },
   "reputation": {
     "description": "Reputation is an independent track that may increase or decrease. Its current space supplies an Influence modifier when interacting.",
@@ -306,7 +310,8 @@
     "The initial Command token is present at setup; each odd-numbered level-up beginning at level 3 adds another.",
     "Hero Armor and Hand limit values are printed on the Hero-specific Level tokens; do not use a generic table.",
     "Fame row starts for levels 1–10 have been visually transcribed from a photograph of the physical board; verify these values against the user's own board before implementing the derived level calculation.",
-    "Reputation modifier positions including duplicate L/H spaces have been visually transcribed from a photograph of the physical board; verify against the user's own board before implementation."
+    "Reputation modifier positions including duplicate L/H spaces have been visually transcribed from a photograph of the physical board; verify against the user's own board before implementation.",
+    "The community Q&A compendium (9 December 2026), General Questions / Miscellaneous, records that Heroes cannot exceed level 10 although Fame may exceed the end of the track. This is secondary clarification, not publisher authority; retain numeric Fame without assuming a physical marker wraparound convention."
   ],
   "source_ids": [
     "ultimate_edition_rulebook_2018",
@@ -314,6 +319,7 @@
     "lost_legion_rulebook_2013",
     "apocalypse_dragon_rulebook_2026",
     "apocalypse_dragon_campaign_book",
-    "fame_reputation_board_photo"
+    "fame_reputation_board_photo",
+    "community_qa_2026_12_09"
   ]
 }
