@@ -6,11 +6,11 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.2.0 · Core solo flows  
+**Version:** v0.3.0 · Campaign-linked solo play  
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
-The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and local Apocalypse Dragon campaign tracking.
+The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play.
 
 ## Product scope
 
