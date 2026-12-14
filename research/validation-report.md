@@ -31,7 +31,7 @@ All 17 repository JSON files were fetched from GitHub and parsed successfully:
 | JSON syntax | 17 of 17 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 58 unique topics; partial record coverage |
+| Rules topic index | 58 unique topics; all have a linked rule record or structured data destination |
 | Authored rule-reference records | 50 (16 core, 16 Lost Legion, 6 Shades of Tezla, 12 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
@@ -55,7 +55,7 @@ The 6 Shades of Tezla records cover faction enemy tokens, Defend/Vampiric/Ambush
 
 The 12 Apocalypse Dragon records cover Faction Tokens, Possessed Enemy Tokens, Psychic Attack and Block, Combat Versus the Apocalypse Dragon, Destroyed Sites, the Four Horsemen, Quest Cards, Coral's Set Aside effect, Oases/Ziggurats/Pyramids, campaign higher-level setup, the optional Multiple Dummy Players variant and the printed publisher FAQ.
 
-These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions. The rules topic index is intentionally broader than the authored records; record coverage is partial.
+These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions. The 58-topic index has no orphan entries: 50 topics link to authored rule records and 8 link directly to structured opponent, scenario or campaign data. Those eight are deliberately not duplicated as prose rule records.
 
 ## Rules-data qualifications
 
@@ -68,7 +68,7 @@ These are concise original summaries, not exhaustive transcriptions. Scenario-sp
 
 ## Executable validation
 
-A dependency-free validation script is now available at `tests/validate-data.mjs`. Run it from the repository root with `node tests/validate-data.mjs`. It checks JSON parsing, unique IDs, source provenance, rule-topic links, scenario data-file links, Fame threshold ordering, the recorded Reputation start space, campaign score-band continuity, campaign transitions and the separation of Standard Dummy and Proxy Player definitions. The script has been added to the repository but has not yet been executed in a Node.js runtime in this work session; the focused checks above were independently repeated against the current GitHub data.
+A dependency-free validation script is now available at `tests/validate-data.mjs`. Run it from the repository root with `node tests/validate-data.mjs`. It checks JSON parsing, unique IDs, source provenance, rule-topic links, scenario data-file links, Fame threshold ordering, the recorded Reputation start space, campaign score-band continuity, campaign transitions and the separation of Standard Dummy and Proxy Player definitions. The script has been added to the repository but has not yet been executed in a Node.js runtime in this work session. Its current checks were independently mirrored against the current GitHub data: 17 JSON files parsed, 58 topics all had destinations, 50 records and their source/relation links resolved, and all 18 campaign score tables were found.
 
 ## Domain specification
 
