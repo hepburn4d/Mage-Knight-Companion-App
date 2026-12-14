@@ -6,13 +6,14 @@
 
 ## Automated checks
 
-All 15 repository JSON files were fetched from GitHub and parsed successfully:
+All 16 repository JSON files were fetched from GitHub and parsed successfully:
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
 - `data/rules/catalog.json`
 - `data/rules/core-reference.json`
 - `data/rules/apocalypse-dragon-reference.json`
+- `data/rules/lost-legion-reference.json`
 - `data/scenarios/official-solo-catalog.json`
 - `data/scenarios/base-game-solo.json`
 - `data/scenarios/volkare-solo.json`
@@ -26,11 +27,11 @@ All 15 repository JSON files were fetched from GitHub and parsed successfully:
 
 | Check | Result |
 |---|---|
-| JSON syntax | 15 of 15 files valid |
+| JSON syntax | 16 of 16 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 31 topics; partial record coverage |
-| Authored rule-reference records | 22 (15 core, 7 Apocalypse Dragon) |
+| Rules topic index | 39 topics; partial record coverage |
+| Authored rule-reference records | 30 (15 core, 8 Lost Legion, 7 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
 | Campaign definitions | 2 |
@@ -43,11 +44,11 @@ No JSON syntax errors were found.
 
 ## Rules-reference validation
 
-The 22 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
+The 30 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
 The 15 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing.
 
-The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
+The 8 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
 
 These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions.
 
@@ -74,3 +75,8 @@ This validates JSON syntax and selected data relationships only. It is not an ap
 3. Add further domain acceptance tests and validate all structured data relationships.
 4. Finalise the architecture and design-system review package.
 5. Only then begin the application shell and first feature slice.
+
+
+## Lost Legion expansion-reference validation
+
+The Lost Legion rule-reference file was fetched and parsed. Its 8 records use registered source IDs; all related-rule IDs resolve to catalogue topics; and every catalogue link resolves to an existing record. Combined with the core and Apocalypse Dragon files, the repository now contains 30 authored rule-reference records across 39 indexed topics.
