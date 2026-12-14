@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.0 · Guided Proxy Player  
+**Version:** v0.5.1 · Proxy Player refinement  
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
@@ -78,9 +78,8 @@ GitHub Actions also runs this validation when relevant data or test files change
 
 ## Next milestones
 
-1. Complete table-side usability testing of the Proxy Player and Volkare flows.
-2. Cross-check Fame and Reputation track transcriptions against the physical components.
-3. Review the state, scenario, opponent and campaign contracts as one coherent architecture.
-4. Produce a mobile-first wireframe/prototype and complete the accessibility token review.
-5. Begin the application shell only after the design and architecture review gates are satisfied.
-6. Implement the first feature slice, then test persistence, responsive behaviour and offline use.
+1. Complete table-side usability testing of the Proxy Player and Volkare flows, including action-specific outcomes and edge cases.
+2. Improve correction, recovery and persistence behaviour across Play and campaign checkpoints.
+3. Cross-check Fame and Reputation track transcriptions against the physical components.
+4. Review responsive layout, accessibility contrast and offline behaviour on real mobile devices.
+5. Continue rules-reference coverage and source validation for less common expansion procedures.
