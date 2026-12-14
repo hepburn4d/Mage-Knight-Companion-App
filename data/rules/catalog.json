@@ -1115,6 +1115,33 @@
       "record_ids": [
         "new-card-effects"
       ]
+    },
+    {
+      "id": "shades-publisher-faq",
+      "title": "Shades of Tezla Rulebook FAQ",
+      "category": "official_faq",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        15
+      ],
+      "keywords": [
+        "FAQ",
+        "Mystical Map",
+        "Tome of Relearning",
+        "Vial of Toxin",
+        "Ice Shard",
+        "Fire Gem",
+        "Magic Familiars",
+        "Avatars",
+        "Faction Leaders",
+        "Defend",
+        "Arcane Immunity",
+        "Vampiric Chalice"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-publisher-faq"
+      ]
     }
   ]
 }
