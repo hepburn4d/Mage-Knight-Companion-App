@@ -1030,6 +1030,91 @@
       "record_ids": [
         "unfortified-enemies"
       ]
+    },
+    {
+      "id": "deep-mines",
+      "title": "Deep Mines",
+      "category": "map_sites",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Deep Mine",
+        "mine",
+        "crystal",
+        "End of Turn",
+        "mana"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "deep-mines"
+      ]
+    },
+    {
+      "id": "new-unit-rules",
+      "title": "New Unit Rules",
+      "category": "units",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Thugs",
+        "Heroes",
+        "Delphana Masters",
+        "Magic Familiars",
+        "Influence",
+        "Recruitment",
+        "Reputation"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "new-unit-rules"
+      ]
+    },
+    {
+      "id": "new-banners",
+      "title": "New Banners",
+      "category": "artifacts",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Banner of Command",
+        "Banner of Fortitude",
+        "Unit",
+        "wound",
+        "Command token"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "new-banners"
+      ]
+    },
+    {
+      "id": "new-card-effects",
+      "title": "New Card Effect Timing",
+      "category": "card_effects",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Action effect",
+        "turn action",
+        "Resting",
+        "Hand limit",
+        "End of Turn",
+        "next Round",
+        "Meditation",
+        "Trance"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "new-card-effects"
+      ]
     }
   ]
 }
