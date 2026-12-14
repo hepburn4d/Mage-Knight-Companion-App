@@ -57,7 +57,7 @@ assert.equal(defended.defeated,true);
 let repelled=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
 repelled.phase="battle_for_city";
 repelled=resolveVolkareCityOutcome(repelled,{cityConquered:true,defended:true,tokensLost:2,players:1});
-assert.equal(repelled.defeated,false);assert.equal(repelled.phase,"race_for_city");
+assert.equal(repelled.defeated,false);assert.equal(repelled.phase,"race_for_city");assert.equal(repelled.cityRetreatRequired,true);
 let finalRound=createVolkareState({scenarioId:"volkares_return_blitz",combatLevel:"Daring",raceLevel:"Fair",wounds:16});
 finalRound.round=4;finalRound=advanceVolkareRound(finalRound);assert.equal(finalRound.defeated,true);
 let partial=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});partial=applyVolkareCombatResult(partial,{tokensLost:1,players:1});partial=revealVolkareDeed(partial,{type:"action",colour:"blue"});assert.equal(partial.partialTokensLost,0);
