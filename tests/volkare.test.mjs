@@ -134,4 +134,4 @@ assert.equal(returnRedSpell.pending.moves,1);
 assert.match(returnRedSpell.pending.instruction,/two spaces away/);
 returnRedSpell=confirmVolkareStep(returnRedSpell,{event:"attack_resolved"});
 assert.equal(returnRedSpell.pending,null);
-assert.throws(()=>confirmVolkareStep({...returnRedSpell,scenarioId:"volkares_quest",pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"attack_resolved"}),/Unknown Volkare action/);
+assert.throws(()=>confirmVolkareStep({...returnRedSpell,pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_retreat"}),/City-occupant choices apply only to a Quest attack/);
