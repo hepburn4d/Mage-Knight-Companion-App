@@ -6,11 +6,11 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.1.0 · Design foundations  
-**Current stage:** Design foundations and first implementation slice  
-**Application implementation:** Started — shell and searchable Reference
+**Version:** v0.2.0 · Core solo flows  
+**Current stage:** Core solo flows and reference implementation  
+**Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
-The source register, official scenario data, campaign model and proposed architecture are established. Production implementation is now beginning in small, testable slices.
+The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and local Apocalypse Dragon campaign tracking.
 
 ## Product scope
 
@@ -50,7 +50,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 - `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
 - `prototype/` — isolated clickable design exploration; not production application code.
-- `index.html`, `css/` and `js/` — production application shell and modular views.
+- `index.html`, `css/` and `js/` — production application shell, Reference, Play, scenario guides, campaign tracking and domain logic.
 - `research/sources/` — source-grounded rule and scenario transcriptions.
 - `data/references/` — source provenance.
 - `data/heroes/` — official Hero catalogue.
