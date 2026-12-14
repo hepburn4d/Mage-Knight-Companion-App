@@ -48,7 +48,8 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 ## Repository structure
 
-- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md) and the [interaction review](research/interaction-review.md).
+- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
+- `prototype/` — isolated clickable design exploration; not production application code. Open `prototype/index.html` locally or `/prototype/` on a root-published GitHub Pages site.
 - `research/sources/` — source-grounded rule and scenario transcriptions.
 - `data/references/` — source provenance.
 - `data/heroes/` — official Hero catalogue.
