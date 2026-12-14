@@ -6,7 +6,7 @@
 
 Open `prototype/index.html` in a browser, or use the repository's GitHub Pages URL with `/prototype/` if Pages is configured to publish the repository root. No deployment or browser test is implied by this commit.
 
-## What it demonstrates
+## UX direction reinforced by first review\n\n- Remove decorative prototype chrome and navigation icons; use words for navigation.\n- Keep dashboard entry points direct: one primary “Set up a solo game” action, then concise text-only links to Reference and Guides.\n- Remove explanatory copy where the control or heading already communicates the purpose. Apply this minimal-copy principle consistently across screens.\n\n## What it demonstrates
 
 - The four-destination navigation: Play, Reference, Guides and Campaigns.
 - A compact solo scenario and Hero setup.
