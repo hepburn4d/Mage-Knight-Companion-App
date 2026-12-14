@@ -154,3 +154,33 @@ Before implementation, review the following package as one coherent foundation:
 - `research/campaign-engine-spec.md`
 
 The recommended baseline is intentionally simple and can be extended without changing the core separation between game data, domain logic, application state and UI.
+
+
+## ADR-011 — Distinct solo opponent engines
+
+**Decision:** Implement Standard Dummy Player, Volkare and Proxy Player as separate domain modules behind a small common session interface. Scenario data selects the applicable engine; it does not merge their rules.
+
+**Why**
+- Standard Dummy is a pacing mechanism; Volkare is a scenario-specific active opponent; Proxy Player is an optional map-active variant.
+- Their player-count effects, deck exhaustion, Wound handling, tactics and end conditions differ.
+- Shared abstractions that erase these differences would make rules errors more likely.
+
+**Consequences**
+- Each engine owns its own state schema and transition functions.
+- Shared helpers may cover genuinely identical operations, such as bounded deck-flip counting, but scenario-specific effects remain explicit.
+- The session stores exactly one active opponent engine unless an official scenario explicitly defines otherwise.
+- Acceptance vectors in `research/opponent-state-machines.md` become required domain tests.
+
+## ADR-012 — Physical randomness and map decisions remain player-owned
+
+**Decision:** The first release records outcomes from physical cards, dice, tokens and map decisions. It does not generate substitute random results or simulate the physical map.
+
+**Why**
+- The physical game remains the source of truth.
+- Random draws, dice results, objective choices and map placement are already handled naturally by the physical components.
+- Proxy and Volkare procedures rely on map facts that the companion does not maintain.
+
+**Consequences**
+- The UI asks for the result of a physical draw/roll or for confirmation of a map-dependent decision.
+- Domain functions accept explicit player-confirmed events and return the next procedural prompt.
+- Any future digital randomiser or map simulation requires a separate scope decision and must be clearly optional.
