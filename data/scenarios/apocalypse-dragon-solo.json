@@ -378,6 +378,35 @@
         "titles": false,
         "hero_specific_achievement_modifiers": true,
         "hero_specific_scoring": true
+      },
+      "hero_scoring_modifiers": {
+        "Arythea": {
+          "greatest_leader": "Score full level of each Wounded Unit instead of half.",
+          "greatest_beating": "Do not lose 2 Fame for each Wound card in deck."
+        },
+        "Goldyx": {
+          "greatest_knowledge": "Score 3 Fame per Spell instead of 2.",
+          "greatest_loot": "Score 1 Fame per crystal instead of 1 Fame per pair."
+        },
+        "Norowas": {
+          "greatest_leader": "Score 2 Fame per level of each unwounded Unit instead of 1."
+        },
+        "Tovak": {
+          "greatest_conqueror": "Score 4 Fame per Shield token instead of 2."
+        },
+        "Wolfhawk": {
+          "greatest_adventurer": "Score 4 Fame per Shield token instead of 2."
+        },
+        "Krang": {
+          "puppet_master": "Score Fame equal to the highest Fame value among remaining Puppet Master enemy tokens, plus 2 Fame for each different Fame value among those tokens (including the highest)."
+        },
+        "Braevalar": {
+          "greatest_knowledge": "Score 2 Fame per Advanced Action instead of 1.",
+          "additional": "Score Fame equal to the normal Night Move cost of the final space (Mountains 5, Lakes 2)."
+        },
+        "Coral": {
+          "greatest_loot": "Score 4 Fame per Artifact instead of 2, and 1 Fame per crystal instead of 1 Fame per pair."
+        }
       }
     }
   ]
