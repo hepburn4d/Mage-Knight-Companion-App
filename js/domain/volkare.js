@@ -4,7 +4,7 @@ export function createVolkareState({scenarioId,combatLevel,raceLevel,wounds,star
  if(!PHASES[scenarioId])throw new Error("Unsupported Volkare scenario.");
  if(!Number.isInteger(wounds)||wounds<0)throw new Error("Choose a valid Race Level.");
  const quest=scenarioId==="volkares_quest";
- return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:quest?0:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,startingLevel,log:[]};
+ return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:quest?0:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,startingLevel,log:[]};
 }
 export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
@@ -49,10 +49,10 @@ export function confirmVolkareStep(state,{event}){
  if(p.kind==="exhausted"||p.kind==="deed"){
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
-  if(event==="city_revealed"&&state.scenarioId!=="volkares_quest")return {...state,phase:"race_for_city",pending:null,log:[...state.log,{event}]};
-  if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest")return {...state,phase:"battle_for_city",pending:null,log:[...state.log,{event}]};
-  if(event==="portal_reached"&&state.scenarioId==="volkares_quest")return {...state,phase:"portal_reached",portalReached:true,pending:null,log:[...state.log,{event}]};
-  if(event==="move_from_portal"&&state.scenarioId==="volkares_quest"&&state.portalReached)return {...state,pending:null,log:[...state.log,{event,result:"defeat"}]};
+  if(event==="city_revealed"&&state.scenarioId!=="volkares_quest"){const phase="race_for_city";return {...state,phase,pending:step<p.moves?{...p,phaseAtReveal:phase,step}:null,log:[...state.log,{event}]};}
+  if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest"){const phase="battle_for_city";return {...state,phase,pending:step<p.moves?{...p,phaseAtReveal:phase,step}:null,log:[...state.log,{event}]};}
+  if(event==="portal_reached"&&state.scenarioId==="volkares_quest"){const phase="portal_reached";return {...state,phase,portalReached:true,pending:step<p.moves?{...p,step}:null,log:[...state.log,{event}]};}
+  if(event==="move_from_portal"&&state.scenarioId==="volkares_quest"&&state.portalReached)return {...state,defeated:true,pending:null,log:[...state.log,{event,result:"defeat"}]};
   if(step>=p.moves)return {...state,pending:null,log:[...state.log,{event:"movement_confirmed",steps:step}]};
   return {...state,pending:{...p,step},log:[...state.log,{event}]};
  }
