@@ -93,3 +93,5 @@ The topic index now links to the record file and has four additional topics for 
 
 Editorial note: quick summaries are original paraphrases. They should be checked against the cited printed pages during review and must not be treated as exhaustive rules text.
 
+The core reference set has since expanded to 12 records. Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11) are now included. Combat summaries deliberately retain the four-phase structure and flag important resistance, fortification, damage-assignment and outcome exceptions; site-specific results still defer to Site Description and City cards.
+
