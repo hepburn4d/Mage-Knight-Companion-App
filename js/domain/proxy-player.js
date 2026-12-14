@@ -49,6 +49,6 @@ export function completeProxyObjective(state,{siteId,action,shielded=true}){
 export function advanceProxyRound(state,{advancedActionAdded=false,spellColour=null}={}){
  if(state.phase!=="ready"&&state.phase!=="round-end")throw new Error("Resolve the Proxy turn before advancing the Round.");
  if(spellColour!==null&&!BASIC.includes(spellColour))throw new Error("Choose a valid Spell colour.");
- const discard=state.discard+(state.objective?0:0);
+ const discard=state.discard+(state.objective?1:0);
  return {...state,deck:state.deck+discard+(advancedActionAdded?1:0),discard:0,crystals:{...state.crystals,...(spellColour?{[spellColour]:state.crystals[spellColour]+1}:{})},objective:null,shieldCount:0,phase:"ready",roundEndAnnounced:false,pending:null,log:[...state.log,{event:"new_round",advancedActionAdded,spellColour}]};
 }
