@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0.0",
+  "authority_classes": {
+    "official_rulebook": "Publisher-issued rulebook or scenario/campaign book; primary authority for the rules it covers.",
+    "official_walkthrough": "Publisher-issued walkthrough; authoritative for its explanatory content, but rulebook takes precedence if wording differs.",
+    "community_reference": "Community-created clarification or FAQ; secondary cross-check only.",
+    "player_aid": "Unofficial player aid, summary, checklist or flowchart; discovery/UX inspiration only.",
+    "project_transcription": "Project transcription of an official source; derivative working data, verify against cited source."
+  },
+  "sources": [
+    {
+      "id": "ultimate_edition_rulebook_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Rulebook",
+      "authority": "official_rulebook",
+      "edition": "September 2018",
+      "scope": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla",
+        "core_rules",
+        "dummy_player",
+        "solo_conquest"
+      ],
+      "url": "https://www.mageknight.net/wp-content/uploads/Mage-Knight-Board-Game-Ultimate-Edition-Rule-Book-September-2018.pdf",
+      "status": "canonical_core"
+    },
+    {
+      "id": "ultimate_edition_walkthrough_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Walkthrough",
+      "authority": "official_walkthrough",
+      "edition": "September 2018",
+      "scope": [
+        "game_setup",
+        "fame_track",
+        "reputation_track",
+        "progression_explanation"
+      ],
+      "url": "https://www.mageknight.net/wp-content/uploads/Mage-Knight-Board-Game-Ultimate-Edition-Walkthrough-September-2018.pdf",
+      "status": "official_supporting"
+    },
+    {
+      "id": "original_base_rulebook_2011",
+      "title": "Mage Knight Board Game English Rulebook",
+      "authority": "official_rulebook",
+      "edition": "2011 original",
+      "file": "MK_rulebook_EN.pdf",
+      "scope": [
+        "historical_base_game_wording",
+        "historical_solo_rules"
+      ],
+      "status": "historical_cross_check",
+      "notes": "Use Ultimate Edition where later integrated rules supersede it."
+    },
+    {
+      "id": "lost_legion_rulebook_2013",
+      "title": "Mage Knight Board Game: The Lost Legion Expansion Rulebook",
+      "authority": "official_rulebook",
+      "edition": "2013",
+      "scope": [
+        "volkare",
+        "volkare_solo_scenarios",
+        "wolfhawk",
+        "expansion_rules"
+      ],
+      "url": "https://www.mageknight.net/wp-content/uploads/Mage-Knight-Board-Game-Expansion-The-Lost-Legion-Rules-2013.pdf",
+      "status": "canonical_for_expansion_additions"
+    },
+    {
+      "id": "shades_of_tezla_rulebook_2015",
+      "title": "Mage Knight Board Game: Shades of Tezla Expansion Rulebook",
+      "authority": "official_rulebook",
+      "edition": "2015",
+      "scope": [
+        "braevalar",
+        "faction_leaders",
+        "life_and_death",
+        "realm_of_the_dead",
+        "hidden_valley",
+        "lost_relic"
+      ],
+      "url": "https://www.mageknight.net/wp-content/uploads/Mage-Knight-Board-Game-Expansion-Shades-of-Tezla-Rules.pdf",
+      "status": "canonical_for_expansion_additions"
+    },
+    {
+      "id": "apocalypse_dragon_rulebook_2026",
+      "title": "Mage Knight: The Apocalypse Dragon Rulebook",
+      "authority": "official_rulebook",
+      "edition": "2026",
+      "file": "Mage-Knight-The-Apocalypse-Dragon---Rulebook-WEB.pdf",
+      "scope": [
+        "coral",
+        "apocalypse_dragon",
+        "proxy_player",
+        "campaign_scenarios",
+        "solo_scenarios"
+      ],
+      "status": "canonical_for_expansion_additions"
+    },
+    {
+      "id": "apocalypse_dragon_campaign_book",
+      "title": "Mage Knight: The Apocalypse Dragon Campaign Book",
+      "authority": "official_rulebook",
+      "edition": "2026",
+      "capture": "Owner-supplied photographs, printed pages 1–8",
+      "scope": [
+        "short_apocalypse_solo_campaign",
+        "long_council_of_the_void_solo_campaign",
+        "campaign_star_scoring",
+        "campaign_carry_over"
+      ],
+      "status": "canonical_campaign_source"
+    },
+    {
+      "id": "community_qa_2026_12_09",
+      "title": "Mage Knight Compendium of Q&A — 9 December 2026",
+      "authority": "community_reference",
+      "edition": "9 December 2026",
+      "file": "Mage_Knight--Compendium_of_QA--9_December_2026.pdf",
+      "scope": [
+        "community_rules_clarifications",
+        "secondary_cross_check"
+      ],
+      "status": "secondary_only",
+      "notes": "Presupposes Lost Legion updates and explicitly does not cover Apocalypse Dragon."
+    },
+    {
+      "id": "solo_progress_workbook",
+      "title": "Mage Knight Solo Progress Checklist & Score Tracker",
+      "authority": "player_aid",
+      "file": "Mage_Knight_-_Solo_Progress_Checklist___Score_Tracker.xlsx",
+      "scope": [
+        "scenario_discovery",
+        "hero_checklist"
+      ],
+      "status": "discovery_only",
+      "notes": "BASE GAME sheet used as a candidate checklist; FAN MADE sheet excluded."
+    },
+    {
+      "id": "solo_flowchart_aid",
+      "title": "Mage Knight Solo Flowchart Rules",
+      "authority": "player_aid",
+      "file": "Mage_Knight-Solo_Flowchart_Rules.drawio.pdf",
+      "scope": [
+        "ux_inspiration"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "mage_knight_player_aid_v28",
+      "title": "Mage Knight Player Aid v2.8",
+      "authority": "player_aid",
+      "file": "mage_knight_player_aid_v2.8.pdf",
+      "scope": [
+        "ux_inspiration",
+        "terminology_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "mage_knight_player_aid",
+      "title": "Mage Knight Player Aid",
+      "authority": "player_aid",
+      "file": "MK_PlayerAid.pdf",
+      "scope": [
+        "ux_inspiration",
+        "terminology_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "mage_knight_reference_v3",
+      "title": "Mage Knight Reference v3",
+      "authority": "player_aid",
+      "file": "MK_Reference_v3.pdf",
+      "scope": [
+        "ux_inspiration",
+        "terminology_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "mage_knight_individual_reference",
+      "title": "Mage Knight Individual Reference",
+      "authority": "player_aid",
+      "file": "MK_individual_reference.pdf",
+      "scope": [
+        "ux_inspiration",
+        "terminology_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "city_reference_cards",
+      "title": "City Reference Cards",
+      "authority": "player_aid",
+      "file": "City_Reference_Cards.pdf",
+      "scope": [
+        "city_reference_discovery"
+      ],
+      "status": "provenance_and_rights_unverified"
+    },
+    {
+      "id": "rules_summary_2016",
+      "title": "Mage Knight Rules Summary (5.3.16)",
+      "authority": "player_aid",
+      "file": "Mage_Knight_Rules_Summary_(5.3.16).pdf",
+      "scope": [
+        "historical_discovery"
+      ],
+      "status": "outdated_unverified"
+    },
+    {
+      "id": "dummy_player_text",
+      "title": "Mage Knight Dummy Player notes",
+      "authority": "player_aid",
+      "file": "Mage-Kinght-Dummy-Player.txt",
+      "scope": [
+        "dummy_player_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "mage_knight_tracker_text",
+      "title": "Mage Knight Tracker notes",
+      "authority": "player_aid",
+      "file": "Mage-Knight-Tracker.txt",
+      "scope": [
+        "tracker_ux_discovery"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "community_solo_scenario_book",
+      "title": "Solo Scenario Book 2",
+      "authority": "player_aid",
+      "file": "SOLO_SCENARIO_BOOK2.pdf",
+      "scope": [
+        "excluded_fan_made_scenarios"
+      ],
+      "status": "excluded_from_product_rules",
+      "notes": "Community-created; not used for official scenario content."
+    }
+  ]
+}
