@@ -60,7 +60,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 The proposed implementation is a lightweight static HTML/CSS/JavaScript application using ES modules and versioned JSON data, suitable for GitHub Pages and offline use. No backend or account is required for the initial release.
 
-See [the architecture proposal](research/architecture-proposal.md).
+See the [design foundations](research/design-foundations.md), [architecture proposal](research/architecture-proposal.md) and [architecture decision records](research/architecture-decisions.md).
 
 ## Next milestones
 
