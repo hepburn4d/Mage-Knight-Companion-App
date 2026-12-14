@@ -64,23 +64,23 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 ## Next work
 
 1. Cross-check Fame and Reputation board positions against the physical component when convenient.
-2. Complete official scenario exception and rule-topic coverage.
-3. Complete the standard Dummy Player, Volkare and Proxy Player state-transition specifications.
+2. Complete official core-rule coverage, including setup and progression, then verify expansion-specific additions and scenario overrides.
+3. Add further domain acceptance tests and validate all structured data relationships.
 4. Finalise the architecture and design-system review package.
 5. Only then begin the application shell and first feature slice.
 ## Official core-reference records (new)
 
-- `data/rules/core-reference.json` contains 9 records derived from the official Ultimate Edition Rulebook, printed pp.1 and 4–8.
+- `data/rules/core-reference.json` contains 12 records derived from the official Ultimate Edition Rulebook, printed pp.1 and 4–11.
 - `data/rules/catalog.json` now contains 24 searchable topic entries and links the authored core records; its status is `partial_records`.
-- The authored records cover Game Flow, Round Sequence, Deed Cards, Using Units, Using Skills, Using Mana, A Player's Turn, Movement and Interacting with Locals.
+- The authored records cover Game Flow, Round Sequence, Deed Cards, Using Units, Using Skills, Using Mana, A Player's Turn, Movement, Interacting with Locals, Combat, End of the Turn, and Wounds and Healing.
 - The records are concise original summaries with source IDs, printed pages, applicability, exceptions and related-rule references. They do not replace scenario rules or Site Description cards.
-- Combat, End of Turn, Wounds and Healing, setup and remaining expansion-specific topics are not yet fully authored.
+- Full game setup, detailed Fame/level progression, Reputation track detail, and remaining expansion-specific topics are not yet fully authored.
 - This is a content-authoring milestone, not an application runtime or browser test.
 
 
 ## Latest rules-data validation
 
-The three rules files were fetched again from the repository and parsed as JSON. All 9 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
+The three rules files were fetched again from the repository and parsed as JSON. All 12 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
 ## Expanded official core-reference coverage
 
 The core-reference file now contains 12 records. Three additional records cover Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11). The rules catalogue links these records under the existing topic IDs; no new topic IDs were needed. Source/page provenance and explicit exceptions are retained. Remaining rule topics include full game setup, detailed Fame/level progression, Reputation track detail, and expansion-specific additions/overrides.
