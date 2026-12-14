@@ -66,7 +66,11 @@ These are concise original summaries, not exhaustive transcriptions. Scenario-sp
 - Volkare Race Level score multiplier mapping remains unresolved where the official source wording does not explicitly map the multipliers to named levels.
 - Complex map-dependent scenario procedures remain player-confirmed; the companion will not simulate the physical map.
 
-## Executable validation\n\nA dependency-free validation script is now available at `tests/validate-data.mjs`. Run it from the repository root with `node tests/validate-data.mjs`. It checks JSON parsing, unique IDs, source provenance, rule-topic links, scenario data-file links, Fame threshold ordering, the recorded Reputation start space, campaign score-band continuity, campaign transitions and the separation of Standard Dummy and Proxy Player definitions. The script has been added to the repository but has not yet been executed in a Node.js runtime in this work session; the focused checks above were independently repeated against the current GitHub data.\n\n## Domain specification
+## Executable validation
+
+A dependency-free validation script is now available at `tests/validate-data.mjs`. Run it from the repository root with `node tests/validate-data.mjs`. It checks JSON parsing, unique IDs, source provenance, rule-topic links, scenario data-file links, Fame threshold ordering, the recorded Reputation start space, campaign score-band continuity, campaign transitions and the separation of Standard Dummy and Proxy Player definitions. The script has been added to the repository but has not yet been executed in a Node.js runtime in this work session; the focused checks above were independently repeated against the current GitHub data.
+
+## Domain specification
 
 `research/opponent-state-machines.md` separates Standard Dummy, Volkare Return/Quest and Proxy Player into distinct state machines. It includes future acceptance test vectors and explicitly records the physical-map automation boundary. This is a design/domain specification, not executable application logic or an executable test suite.
 
