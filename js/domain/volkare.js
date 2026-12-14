@@ -60,7 +60,7 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
    const log=[...state.log,{event:"city_hero_decision",hero:decisions.length,choice:choice==="retreat"?"retreat_with_wounds":"stay_and_fight"}];
    if(decisions.length<totalHeroes)return {...state,pending:{...p,totalHeroes,cityDecisions:decisions,kind:"deed",instruction:`Record the decision for Hero ${decisions.length+1} of ${totalHeroes} in the conquered city.`},log};
    const fighters=decisions.filter(x=>x==="fight").length;
-   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. Record Volkare tokens defeated and whether his entire army was destroyed. If Volkare ends his turn on the city, all Heroes there must withdraw.`,players:1,totalHeroes,cityDecisions:decisions}:null,log};
+   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. If Volkare ends his turn on the conquered city, the Hero(es) who stayed to fight must withdraw, even if Volkare is slowed.`,players:1,totalHeroes,cityDecisions:decisions}:null,log};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
