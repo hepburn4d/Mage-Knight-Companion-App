@@ -755,6 +755,66 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "starting-at-higher-level",
+      "title": "Starting at a Higher Level",
+      "category": "setup_variant",
+      "summary": "The optional Starting at a Higher Level procedure creates a Hero at an agreed level before normal game setup. It grants level-based Skills, Command tokens, crystals, cards and free Advanced Actions, then provides Influence to buy additional starting items.",
+      "procedure": [
+        "Before setting up the game, including laying out the map and dealing cards into offers, collectively agree the starting level.",
+        "Place a Shield token on the leftmost Fame space of the chosen level. If the scenario grants +1 Fame each time you gain a level (Blitz rules), move the Shield token one space to the right.",
+        "For each even-numbered level reached, draw 2 Skills, choose 1 and place the other in the Common Skill pool. For example, starting at level 4 means completing this twice.",
+        "Take the Command tokens appropriate to the starting level.",
+        "Take 2 crystals: one of each colour shown at the bottom of the Hero card.",
+        "Draw starting cards and, when using Faction tokens, Faction tokens according to the starting-level table: Advanced Actions = level + 2; Regular Units = level + 1; Spells = level; Artifacts = level - 1; Faction tokens = level - 2.",
+        "Take 1 Advanced Action for free for each even-numbered level. The table's Advanced Action draw count includes the cards from which these free choices are made.",
+        "Gain Influence equal to 6 times the starting level. Spend it on additional cards, Units, Faction tokens and crystals at the listed costs: Advanced Action 6; Unit its printed Influence cost; Spell 9 or 7 plus a crystal of its colour; Artifact 12; Faction token 3; crystal 3.",
+        "If any Influence remains after purchases, gain exactly 1 Fame, regardless of the amount remaining.",
+        "Place purchased Units under Command tokens, shuffle other purchased cards into the starting Deed deck, place crystals in the Inventory and Faction tokens in the play area.",
+        "After all players finish, shuffle unselected cards back into their respective decks and continue with normal game setup."
+      ],
+      "keywords": [
+        "starting level",
+        "higher level",
+        "starting Fame",
+        "Skills",
+        "Command tokens",
+        "crystals",
+        "Advanced Actions",
+        "Units",
+        "Spells",
+        "Artifacts",
+        "Faction tokens",
+        "Influence",
+        "Blitz rules"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The Apocalypse Dragon rulebook explicitly identifies this as the Shades of Tezla Starting at a Higher Level procedure and reprints it for players who do not own that expansion.",
+        "The campaign uses a modified version; use the campaign's own starting-level and carry-over instructions instead of applying this procedure unchanged.",
+        "This reference records the publisher's reprinted procedure. The original Shades of Tezla rulebook was not available among the supplied project files for independent page-by-page comparison."
+      ],
+      "related_rule_ids": [
+        "game-setup",
+        "fame-level-progression",
+        "using-skills",
+        "using-units",
+        "reputation-influence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
