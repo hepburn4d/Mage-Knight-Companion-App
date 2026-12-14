@@ -836,6 +836,120 @@
       "record_ids": [
         "starting-at-higher-level"
       ]
+    },
+    {
+      "id": "shades-faction-enemy-tokens",
+      "title": "Faction Enemy Tokens",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2
+      ],
+      "keywords": [
+        "Elementalist",
+        "Dark Crusader",
+        "faction enemy tokens",
+        "Summon",
+        "random faction",
+        "mana die"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-enemy-tokens"
+      ]
+    },
+    {
+      "id": "shades-enemy-token-abilities",
+      "title": "New Enemy Token Abilities",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2,
+        3
+      ],
+      "keywords": [
+        "Defend",
+        "Vampiric",
+        "Ambush",
+        "Pursuit",
+        "Armor",
+        "rampaging enemy",
+        "movement",
+        "wall"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-enemy-token-abilities"
+      ]
+    },
+    {
+      "id": "shades-faction-tokens",
+      "title": "Faction Tokens",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        3
+      ],
+      "keywords": [
+        "faction token",
+        "one-use ability",
+        "interaction",
+        "Fame",
+        "Influence",
+        "discard pile",
+        "knocked out"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-tokens"
+      ]
+    },
+    {
+      "id": "shades-location-tiles",
+      "title": "Hidden Valley, Graveyard and Necropolis Tiles",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Hidden Valley",
+        "Graveyard",
+        "Necropolis",
+        "location tile",
+        "movement cost",
+        "Night rules",
+        "black mana",
+        "liberation"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-location-tiles"
+      ]
+    },
+    {
+      "id": "shades-faction-leaders",
+      "title": "Faction Leaders",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Faction Leader",
+        "Avatar",
+        "Armor",
+        "Attack",
+        "level marker",
+        "Arcane Immunity",
+        "Shield token",
+        "cooperative assault",
+        "Fame"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-leaders"
+      ]
     }
   ]
 }
