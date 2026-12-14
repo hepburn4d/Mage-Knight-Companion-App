@@ -50,7 +50,7 @@ plunder=resolveVolkareCityOutcome(plunder,{cityConquered:true,defended:false});
 assert.equal(plunder.defeated,true);
 let defended=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
 defended.phase="battle_for_city";
-defended=resolveVolkareCityOutcome(defended,{cityConquered:true,defended:true,tokensLost:1,players:1});
+defended=resolveVolkareCityOutcome(defended,{cityConquered:true,defended:true,tokensLost:0,players:1});
 assert.equal(defended.defeated,true);
 let repelled=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
 repelled.phase="battle_for_city";
