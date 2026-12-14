@@ -332,5 +332,6 @@
         "race_multiplier": "Apply the multiplier specified for the chosen Race Level; source gives 1 / 1.5 / 2 but this structured record does not assign labels without an explicit table mapping."
       }
     }
-  ]
+  ],
+  "source_id": "lost_legion_rulebook_2013"
 }
