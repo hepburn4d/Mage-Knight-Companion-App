@@ -950,6 +950,86 @@
       "record_ids": [
         "shades-faction-leaders"
       ]
+    },
+    {
+      "id": "elusive-enemies",
+      "title": "Elusive Enemies",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Elusive",
+        "Armor",
+        "Ranged Attack",
+        "Siege Attack",
+        "Block phase",
+        "multiple attacks"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "elusive-enemies"
+      ]
+    },
+    {
+      "id": "assassination-enemies",
+      "title": "Assassination",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Assassination",
+        "assign damage",
+        "Hero",
+        "Units",
+        "Block"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "assassination-enemies"
+      ]
+    },
+    {
+      "id": "cumbersome-enemies",
+      "title": "Cumbersome",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Cumbersome",
+        "Move points",
+        "Block phase",
+        "Assign Damage",
+        "attack reduction"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "cumbersome-enemies"
+      ]
+    },
+    {
+      "id": "unfortified-enemies",
+      "title": "Unfortified",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Unfortified",
+        "fortification",
+        "wall",
+        "fortified site"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "unfortified-enemies"
+      ]
     }
   ]
 }
