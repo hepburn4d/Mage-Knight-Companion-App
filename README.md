@@ -48,7 +48,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 ## Repository structure
 
-- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md).
+- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md) and the [mobile wireframe](research/mobile-wireframe.md).
 - `research/sources/` — source-grounded rule and scenario transcriptions.
 - `data/references/` — source provenance.
 - `data/heroes/` — official Hero catalogue.
@@ -71,6 +71,8 @@ See the [design foundations](research/design-foundations.md), [architecture prop
 Run the dependency-free repository checks with Node.js from the repository root:
 
 `node tests/validate-data.mjs`
+
+GitHub Actions also runs this validation when relevant data or test files change, on pull requests, and on manual dispatch.
 
 ## Next milestones
 
