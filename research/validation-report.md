@@ -67,3 +67,12 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 3. Complete the standard Dummy Player, Volkare and Proxy Player state-transition specifications.
 4. Finalise the architecture and design-system review package.
 5. Only then begin the application shell and first feature slice.
+## Official core-reference records (new)
+
+- `data/rules/core-reference.json` contains 9 records derived from the official Ultimate Edition Rulebook, printed pp.1 and 4–8.
+- `data/rules/catalog.json` now contains 24 searchable topic entries and links the authored core records; its status is `partial_records`.
+- The authored records cover Game Flow, Round Sequence, Deed Cards, Using Units, Using Skills, Using Mana, A Player's Turn, Movement and Interacting with Locals.
+- The records are concise original summaries with source IDs, printed pages, applicability, exceptions and related-rule references. They do not replace scenario rules or Site Description cards.
+- Combat, End of Turn, Wounds and Healing, setup and remaining expansion-specific topics are not yet fully authored.
+- This is a content-authoring milestone, not an application runtime or browser test.
+
