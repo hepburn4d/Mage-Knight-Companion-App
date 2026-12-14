@@ -44,7 +44,7 @@ export function completeProxyObjective(state,{siteId,action,shielded=true}){
  if(state.phase!=="objective-ready")throw new Error("Resolve the Proxy objective draw first.");
  if(!siteId||!action)throw new Error("Record the completed objective site and action.");
  const shieldedSites=shielded?[...new Set([...state.proxyShieldedSites,siteId])]:state.proxyShieldedSites;
- return {...state,objective:null,shieldCount:0,phase:"ready",pending:null,proxyShieldedSites:shieldedSites,log:[...state.log,{event:"objective_completed",siteId,action,shielded}]};
+ return {...state,discard:state.discard+1,objective:null,shieldCount:0,phase:"ready",pending:null,proxyShieldedSites:shieldedSites,log:[...state.log,{event:"objective_completed",siteId,action,shielded}]};
 }
 export function advanceProxyRound(state,{advancedActionAdded=false,spellColour=null}={}){
  if(state.phase!=="ready"&&state.phase!=="round-end")throw new Error("Resolve the Proxy turn before advancing the Round.");
