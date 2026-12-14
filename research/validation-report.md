@@ -31,7 +31,7 @@ All 16 repository JSON files were fetched from GitHub and parsed successfully:
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
 | Rules topic index | 39 topics; partial record coverage |
-| Authored rule-reference records | 30 (15 core, 8 Lost Legion, 7 Apocalypse Dragon) |
+| Authored rule-reference records | 31 (16 core, 8 Lost Legion, 7 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
 | Campaign definitions | 2 |
@@ -46,7 +46,7 @@ No JSON syntax errors were found.
 
 The 30 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
-The 15 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing.
+The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of the Turn, and Wounds and Healing, and the Shades of Tezla Starting at a Higher Level procedure (reprinted in the Apocalypse Dragon Rulebook, pp.19–20).
 
 The 8 Lost Legion records cover Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). The 7 Apocalypse Dragon records cover Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15).
 
@@ -79,4 +79,4 @@ This validates JSON syntax and selected data relationships only. It is not an ap
 
 ## Lost Legion expansion-reference validation
 
-The Lost Legion rule-reference file was fetched and parsed. Its 8 records use registered source IDs; all related-rule IDs resolve to catalogue topics; and every catalogue link resolves to an existing record. Combined with the core and Apocalypse Dragon files, the repository now contains 30 authored rule-reference records across 39 indexed topics.
+The Lost Legion rule-reference file was fetched and parsed. Its 8 records use registered source IDs; all related-rule IDs resolve to catalogue topics; and every catalogue link resolves to an existing record. Combined with the core and Apocalypse Dragon files, the repository now contains 31 authored rule-reference records across 40 indexed topics.
