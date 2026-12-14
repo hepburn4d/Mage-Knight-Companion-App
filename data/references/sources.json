@@ -5,7 +5,8 @@
     "official_walkthrough": "Publisher-issued walkthrough; authoritative for its explanatory content, but rulebook takes precedence if wording differs.",
     "community_reference": "Community-created clarification or FAQ; secondary cross-check only.",
     "player_aid": "Unofficial player aid, summary, checklist or flowchart; discovery/UX inspiration only.",
-    "project_transcription": "Project transcription of an official source; derivative working data, verify against cited source."
+    "project_transcription": "Project transcription of an official source; derivative working data, verify against cited source.",
+    "board_component_photo": "Photograph of a physical game component; may help read printed track values but is not an independent rules authority."
   },
   "sources": [
     {
@@ -240,6 +241,18 @@
       ],
       "status": "excluded_from_product_rules",
       "notes": "Community-created; not used for official scenario content."
+    },
+    {
+      "id": "fame_reputation_board_photo",
+      "title": "Mage Knight Fame and Reputation board photograph",
+      "authority": "board_component_photo",
+      "url": "https://discussion.tekeli.li/uploads/default/original/2X/5/5f2522fee05652943fb712355ff70967bba0351d.png",
+      "scope": [
+        "visual_cross_check_fame_track_row_starts",
+        "visual_cross_check_reputation_track_spaces"
+      ],
+      "status": "visual_cross_check_only",
+      "notes": "Community-posted photograph of the physical Fame and Reputation board. Use to transcribe printed component values; verify against an owned board before implementation."
     }
   ]
 }
