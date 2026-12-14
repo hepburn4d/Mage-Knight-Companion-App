@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "ultimate_edition_rulebook_2018",
+  "source": {
+    "title": "Mage Knight Board Game: Ultimate Edition Rulebook",
+    "printed_pages": [
+      18,
+      19
+    ]
+  },
+  "shared": {
+    "opponent": "standard_dummy",
+    "solo_tactic_selection": "Human player chooses first; Dummy Player takes one random remaining Tactic.",
+    "solo_tactic_removal": "At the end of each Day or Night, remove both used Tactic cards. Each Tactic is picked exactly once.",
+    "remove_competitive_spells": [
+      109,
+      110,
+      111,
+      112
+    ],
+    "remove_competitive_interactive_skill": true,
+    "end_sequence": "When scenario end condition is triggered, human player takes one last turn; Dummy Player does not."
+  },
+  "scenarios": [
+    {
+      "id": "first_reconnaissance_solo",
+      "name": "First Reconnaissance — Solo",
+      "source_pages": [
+        18
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge_no_limitations",
+        "countryside_tiles": 8,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "cities": "Cities may not be conquered or entered.",
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Use the two-player setup with 8 Countryside tiles.",
+        "Adjust the game length to four rounds (two days and two nights).",
+        "Use the special Tactic selection rules from Solo Conquest.",
+        "The player may ignore the Dummy Player for a pressure-free first learning game; this is an optional introductory alternative, not the standard solo mode."
+      ],
+      "scenario_end": "When the city is revealed, player has one last turn; Dummy Player does not.",
+      "victory_condition": "Reveal the city.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "scenario_bonus": 10,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      },
+      "notes": "The Apocalypse Dragon scenario book provides a later solo summary on p.23; use it as an additional official source for scenario-specific setup and scoring details where applicable."
+    },
+    {
+      "id": "solo_conquest",
+      "name": "Solo Conquest",
+      "source_pages": [
+        19
+      ],
+      "rounds": 6,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 7,
+        "core_city_tiles": 2,
+        "core_non_city_tiles": 2,
+        "city_levels_in_reveal_order": [
+          5,
+          8
+        ],
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Remove the four competitive Spells (Ultimate Edition card numbers 109–112) from the Spell deck.",
+        "Remove the one interactive Skill marked in the rulebook from the player's Skill deck.",
+        "Player chooses Tactic first; Dummy Player takes one random remaining Tactic.",
+        "At the end of each Day or Night, remove both used Tactic cards. Each Tactic is picked exactly once."
+      ],
+      "scenario_end": "When all cities are conquered, player has one last turn; Dummy Player does not.",
+      "victory_condition": "Defeat all cities.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_city_conquered": 10,
+        "all_cities_conquered_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      },
+      "official_conversion_permission": "The rulebook says any other mission may be played solo using similar setup modifications and special rules as this mission. This is a general conversion permission, not a dedicated solo scenario write-up."
+    }
+  ]
+}
