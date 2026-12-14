@@ -89,3 +89,16 @@ let blitzRound=createVolkareState({scenarioId:"volkares_return_blitz",combatLeve
 blitzRound.round=4;blitzRound=advanceVolkareRound(blitzRound);assert.equal(blitzRound.round,4);assert.equal(blitzRound.defeated,true);
 let wonRound=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
 wonRound.round=6;wonRound.armyDefeated=true;wonRound=advanceVolkareRound(wonRound);assert.equal(wonRound.defeated,false);assert.equal(wonRound.round,6);
+
+let questCityAttack=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
+questCityAttack=revealVolkareDeed(questCityAttack,{type:"action",colour:"red"});
+assert.equal(questCityAttack.pending.target,"attack");
+questCityAttack=confirmVolkareStep(questCityAttack,{event:"city_hero_retreat"});
+assert.equal(questCityAttack.pending,null);
+assert.equal(questCityAttack.log.at(-1).choice,"retreat_with_wounds");
+let questCityFight=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
+questCityFight=revealVolkareDeed(questCityFight,{type:"action",colour:"red"});
+questCityFight=confirmVolkareStep(questCityFight,{event:"city_hero_stays_fight"});
+assert.equal(questCityFight.pending,null);
+assert.equal(questCityFight.log.at(-1).choice,"stay_and_fight");
+assert.throws(()=>confirmVolkareStep({...questCityFight,scenarioId:"volkares_return_epic",pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_retreat"}),/Quest attack/);
