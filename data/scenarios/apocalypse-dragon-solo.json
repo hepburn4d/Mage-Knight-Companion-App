@@ -1,0 +1,384 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "apocalypse_dragon_rulebook_2026",
+  "source": {
+    "title": "Mage Knight: The Apocalypse Dragon Rulebook",
+    "printed_pages": [
+      23,
+      24,
+      25,
+      26,
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      38,
+      40,
+      41,
+      42
+    ]
+  },
+  "common_solo": {
+    "opponent": "standard_dummy",
+    "remove_competitive_spells": true,
+    "remove_competitive_interactive_skill": true,
+    "use_cooperative_interactive_skills_if_available": true,
+    "tactic_selection": "Human player chooses first; Dummy Player takes one random remaining Tactic.",
+    "tactic_removal": "Scenario-specific. Many Apocalypse Dragon solo scenarios remove both used Tactics at the end of each Day or Night; For the Council removes both only at the end of the first Day.",
+    "last_turn": "Where the scenario says the objective has been achieved, the human player gets one last turn; Dummy Player does not."
+  },
+  "source_overrides": [
+    {
+      "scenario_id": "first_reconnaissance_solo",
+      "printed_page": 23,
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge_no_limitations",
+        "countryside_tiles": 8,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "cities": "Cannot be conquered or entered.",
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Gain 1 Fame whenever revealing any new tile.",
+        "Gold Units are not used.",
+        "Do not reveal Spells or Advanced Actions until first needed.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_condition": "When city is revealed; human player has one last turn, Dummy does not.",
+      "victory_condition": "Reveal the city.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "reveal_city": 10,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "solo_blitz",
+      "name": "Solo Blitz",
+      "printed_page": 24,
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 6,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 1,
+        "city_levels": [
+          6
+        ],
+        "dummy_player": "standard"
+      },
+      "starting_modifiers": {
+        "fame": 1,
+        "reputation": 2,
+        "extra_fame_each_level_up": 1,
+        "source_dice": 1,
+        "unit_offer": 1
+      },
+      "special_rules": [
+        "Use Blitz rules.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at the end of each Day or Night."
+      ],
+      "end_condition": "All cities conquered; human player has one last turn, Dummy does not.",
+      "victory_condition": "Conquer the city.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_city_conquered": 10,
+        "all_cities_conquered_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "for_the_council_solo",
+      "name": "For the Council — Solo",
+      "printed_pages": [
+        24,
+        25
+      ],
+      "rounds": 3,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 6,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "city": "Friendly; human and Dummy each place one Shield; neither is leader.",
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Use Quest rules for this scenario.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic.",
+        "At the end of the first Day, remove both used Tactics from the game."
+      ],
+      "end_condition": "At the end of the second Day.",
+      "victory_condition": "Reputation +2 or higher.",
+      "scoring": {
+        "base": "Quest points",
+        "add_reputation_modifier": true,
+        "reputation_x_space_penalty": -10
+      }
+    },
+    {
+      "id": "against_the_apocalypse_solo",
+      "name": "Against the Apocalypse — Solo",
+      "printed_pages": [
+        26,
+        28
+      ],
+      "rounds": 3,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 4,
+        "required_countryside_features": {
+          "ziggurat_tiles": 1
+        },
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 1,
+        "required_core_features": {
+          "pyramid_tile": 1
+        },
+        "city": "Friendly; human and Dummy each place one Shield; neither is leader.",
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Place the Against the Apocalypse scenario card nearby. Roll a mana die and place a neutral Shield on the corresponding mana colour of the card.",
+        "Each time a new map tile is revealed, check the scenario card's neutral Shield position. If it indicates a site type present on the new tile, destroy that site. If it indicates rampaging enemies and one is present, place an Apocalypse-possessed enemy token under the leftmost rampaging enemy. Move the neutral Shield down one row or back to the top after each check; continue checking until the indicated type is present. Do not apply this procedure to tiles revealed after the tile deck is exhausted.",
+        "Destroyed Sites can be restored using the scenario card's requirements. Unless stated otherwise, be on the destroyed site. Return its Destroyed Site token to Inventory and take the reward shown on the scenario card; restoring a Mage Tower does not grant a Spell.",
+        "For each Apocalypse-possessed green rampaging enemy defeated, take one Destroyed Site token into Inventory. For each Apocalypse-possessed red rampaging enemy defeated, take two.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_conditions": [
+        "At least 2 Destroyed Site tokens in player's Inventory.",
+        "At least one floor of the Ziggurat and one floor of the Pyramid have been conquered."
+      ],
+      "end_condition_timing": "When both conditions are met; human player has one last turn, Dummy does not.",
+      "victory_condition": "Both end conditions met.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_destroyed_site_token": 3,
+        "per_ziggurat_or_pyramid_with_floor_conquered": 5,
+        "victory_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "against_the_horsemen_solo",
+      "name": "Against the Horsemen — Solo",
+      "printed_pages": [
+        28,
+        30,
+        31
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "predefined_special",
+        "countryside_tiles": 11,
+        "core_city_tiles": 4,
+        "core_non_city_tiles": 4,
+        "city_level": 1,
+        "horsemen_count": 4,
+        "horseman_level_each": 2,
+        "central_magical_glade": true,
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Use the predefined map: central Countryside tile 1 contains the magical glade; place six Countryside tiles face down around it, then four more Countryside, four Core non-city and four City tiles face down in the specified layout.",
+        "Treat each space at the edge of the map as a coastline space for Coral's Commandeer Vessel Skill.",
+        "Shuffle the four Horsemen enemy tokens and place one face down on each Core non-city tile, each six spaces from the central magical glade.",
+        "At the end of each Round except the last, each Horseman moves two spaces closer to the central magical glade. They may move onto unrevealed spaces, mountains, lakes, fortified sites or Hero spaces; they do not attack Heroes during this movement. If there is a choice, the player with the lowest-numbered Tactic chooses.",
+        "At the end of the third Round, surviving Horsemen move into the central magical glade and begin the ritual. The space ceases to be a portal and safe space; any Hero there is out of the game. Entering it afterward requires fighting all undefeated Horsemen as an Action. Forced Withdrawal applies if Horsemen remain.",
+        "Reveal a Horseman as soon as its face-down token is on a revealed map space; it remains face up.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night.",
+        "Optional official variant: The Horsemen's Horses. Add one face-down brown enemy token as each Horseman's horse; flip it when the Horseman is revealed. The horse moves with the Horseman. Defeat of horse awards its normal Fame; if Horseman is defeated but horse is not, discard horse without Fame."
+      ],
+      "end_condition": "When all Horsemen are defeated; human player has one last turn, Dummy does not.",
+      "victory_condition": "Defeat all four Horsemen before the ritual is completed.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_horseman_defeated": 4,
+        "all_four_defeated_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      },
+      "campaign_variant_reference": "The Horsemen's Horses is required in the Apocalypse Dragon Campaign Book paths that specify it."
+    },
+    {
+      "id": "against_the_dragon_solo",
+      "name": "Against the Dragon — Solo",
+      "printed_pages": [
+        31,
+        32,
+        34
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 5,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "required_core_non_city_tile": "*3*",
+        "city": "Friendly; human and Dummy each place one Shield; neither is leader.",
+        "dragon_head_level": 4,
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "At the start of each Round, place the Apocalypse Dragon Round Order token below all other Round Order tokens; Dragon acts last. From Round 2 onward, discard the black mana token next to each player's Round Order token.",
+        "Solo Dragon turn table: first Dragon turn destroys a site; second turn none; third turn attacks a player; fourth turn none; fifth and subsequent turns destroy a site. Dragon takes no further turns after End of Round is announced, or after it is attacked in its lair for the first time.",
+        "Destroy-site target is an undefeated rampaging enemy or undestroyed inhabited site / crystal mine; cities cannot be destroyed. Before lair reveal, choose the eligible site furthest from portal measured in revealed spaces; after lair reveal, choose eligible site closest to a lair space. Lowest-numbered Tactic chooses ties. Remove enemy tokens and place a Destroyed Site token unless target was a rampaging enemy.",
+        "When attacking a player, choose a player not yet attacked this Round. Before lair reveal target the Hero furthest from portal; after lair reveal target the Hero closest to a lair space. Lowest-numbered Tactic breaks ties. If only eligible Hero is off-map at portal, do not attack; mark them with a black mana token and destroy a site instead.",
+        "When attacked, player may take their full turn in advance and then skip next turn, or not. No movement, tile reveal or other action during this Dragon attack response. Without full turn, cannot use normal one mana die or once-per-turn Skills and does not perform End of Turn sequence.",
+        "Heads other than Control attack at level equal to current Round number, not their printed level. Fortified site or crystal mine prevents two chosen heads from attacking; another inhabited site prevents one; at a magical glade, spend the matching basic mana to prevent the corresponding head. If any such protection is used, the site is destroyed at combat end, except cities are never destroyed this way. The attacked player gains Fame equal to current Round number and is marked as already attacked.",
+        "Core non-city tile *3* is always used. When revealed, Dragon figure covers the central wasteland space and two spaces above it; these three spaces are the lair. Ignore the ruins in the top-right covered space; terrain remains unchanged.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_condition": "When the Apocalypse Dragon is defeated; human player has one last turn, Dummy does not.",
+      "victory_condition": "Defeat the Apocalypse Dragon.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_head_defeated_except_control": 5,
+        "all_heads_defeated_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "apocalypse_is_here_solo",
+      "name": "Apocalypse is Here — Solo",
+      "printed_pages": [
+        34,
+        38
+      ],
+      "rounds": 6,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 7,
+        "core_city_tiles": 2,
+        "core_non_city_tiles": 2,
+        "first_city": "Friendly; human and Dummy each place one Shield; neither is leader.",
+        "second_city": "Destroyed by Dragon; treat as Plains with no site.",
+        "horsemen_count": 4,
+        "horseman_level_each": 4,
+        "dragon_head_level_each": 5,
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Use the standard Dummy Player. Remove four competitive Spells and competitive interactive Skill; use cooperative interactive Skill if available.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_condition": "When the Apocalypse Dragon is defeated; human player has one last turn, Dummy does not.",
+      "victory_condition": "Defeat the Apocalypse Dragon.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "per_horseman_defeated": 3,
+        "per_head_defeated_except_control": 5,
+        "all_heads_defeated_bonus": 15,
+        "per_round_finished_early": 30,
+        "dummy_unflipped_cards": 1,
+        "last_round_end_not_announced": 5
+      }
+    },
+    {
+      "id": "fractured_lands_solo",
+      "name": "The Fractured Lands — Solo",
+      "printed_pages": [
+        40,
+        41
+      ],
+      "rounds": 4,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 7,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "city_level": 2,
+        "dummy_player": "standard"
+      },
+      "special_rules": [
+        "Use Quests rules and the Greatest Quester variant.",
+        "During movement, teleport to a safe space with no site and the same terrain by spending 1 Move per revealed space teleported; teleporting does not provoke rampaging enemies.",
+        "Portal, defeated rampaging-enemy spaces and burned monasteries count as spaces with no site if safe.",
+        "Movement may alternate between normal movement, teleporting and revealing new map tiles.",
+        "Revealing a new map tile grants 1 Fame; orient the tile in any direction before placing it.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_condition": "At the end of the second Day.",
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard plus Greatest Quester",
+        "titles": false,
+        "city_scoring": false
+      }
+    },
+    {
+      "id": "solo_conquest_challenge",
+      "name": "Solo Conquest Challenge",
+      "printed_pages": [
+        41,
+        42
+      ],
+      "rounds": 6,
+      "setup": {
+        "map_shape": "wedge",
+        "countryside_tiles": 7,
+        "core_city_tiles": 1,
+        "core_non_city_tiles": 2,
+        "city_level": 2,
+        "dummy_player": "standard",
+        "hero_specific_tile_setup": true,
+        "hero_specific_skill_set_aside": true
+      },
+      "special_rules": [
+        "Uses all Solo Conquest rules except where this scenario indicates otherwise.",
+        "Hero-specific countryside tile requirements: Goldyx uses base-game tiles 4, 9, 11 (Mage Towers); Tovak uses 3, 4, 10, 11 (exactly one Keep or Mage Tower); Wolfhawk uses a base-game Dungeon tile and Monster Den tile plus Lost Legion Maze tiles (7 or 9, 6 or 10, 12, 14); Braevalar uses base-game Monastery tiles 5 and 7; Coral uses base-game Dungeon tiles and Apocalypse Dragon Ziggurat tiles 7, 9, 16, 17. Remaining Countryside tiles are random.",
+        "Set aside Hero-specific Skill: Arythea Power of Pain; Goldyx Glittering Fortune; Norowas Bonds of Loyalty; Tovak Shield Mastery; Wolfhawk Know Your Prey; Krang Puppet Master; Braevalar Shapeshift; Coral Treasure Hunter.",
+        "First Level Up at level 2: take the set-aside Skill instead of flipping two Skills; still take one Advanced Action from the offer.",
+        "At subsequent even-numbered level-ups (4, 6, 8, 10), choose one of the two Skills flipped; cannot take from Common Skills.",
+        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+      ],
+      "end_condition": "Uses Solo Conquest end condition: conquer both cities; human player gets one last turn, Dummy does not.",
+      "victory_condition": "Conquer both cities and complete the additional objective for the chosen Hero.",
+      "hero_objectives": {
+        "Arythea": "At least 10 Wound cards total in deck and on Units.",
+        "Goldyx": "At least 4 Spells in deck and one crystal of each colour in Inventory.",
+        "Norowas": "At least 10 total levels of Units.",
+        "Tovak": "At least 4 Shield tokens counting toward Greatest Conqueror.",
+        "Wolfhawk": "At least 4 Shield tokens counting toward Greatest Adventurer.",
+        "Krang": "At least 4 Puppet Master enemy tokens with different Fame values.",
+        "Braevalar": "All Basic Action cards remain in deck and at least one Advanced Action of each colour; a dual-colour card counts as one colour only.",
+        "Coral": "At least 3 Artifacts in deck and 4 crystals in Inventory."
+      },
+      "scoring": {
+        "base": "Fame",
+        "achievements": "standard",
+        "titles": false,
+        "hero_specific_achievement_modifiers": true,
+        "hero_specific_scoring": true
+      }
+    }
+  ]
+}
