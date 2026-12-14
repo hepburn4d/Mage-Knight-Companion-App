@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "official_playable_heroes",
+  "heroes": [
+    {
+      "id": "arythea",
+      "name": "Arythea",
+      "introduced_in": "base_game",
+      "source_id": "ultimate_edition_rulebook_2018"
+    },
+    {
+      "id": "tovak",
+      "name": "Tovak",
+      "introduced_in": "base_game",
+      "source_id": "ultimate_edition_rulebook_2018"
+    },
+    {
+      "id": "goldyx",
+      "name": "Goldyx",
+      "introduced_in": "base_game",
+      "source_id": "ultimate_edition_rulebook_2018"
+    },
+    {
+      "id": "norowas",
+      "name": "Norowas",
+      "introduced_in": "base_game",
+      "source_id": "ultimate_edition_rulebook_2018"
+    },
+    {
+      "id": "wolfhawk",
+      "name": "Wolfhawk",
+      "introduced_in": "the_lost_legion",
+      "source_id": "lost_legion_rulebook_2013"
+    },
+    {
+      "id": "krang",
+      "name": "Krang",
+      "introduced_in": "krang_character_expansion",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "notes": "Krang is included in the Ultimate Edition package; exact standalone expansion source not currently in the supplied files."
+    },
+    {
+      "id": "braevalar",
+      "name": "Braevalar",
+      "introduced_in": "shades_of_tezla",
+      "source_id": "shades_of_tezla_rulebook_2015"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "introduced_in": "apocalypse_dragon",
+      "source_id": "apocalypse_dragon_rulebook_2026"
+    }
+  ],
+  "packages": [
+    {
+      "id": "base_game",
+      "name": "Mage Knight Board Game",
+      "kind": "base_game"
+    },
+    {
+      "id": "the_lost_legion",
+      "name": "The Lost Legion",
+      "kind": "expansion"
+    },
+    {
+      "id": "krang_character_expansion",
+      "name": "Krang Character Expansion",
+      "kind": "character_expansion"
+    },
+    {
+      "id": "shades_of_tezla",
+      "name": "Shades of Tezla",
+      "kind": "expansion"
+    },
+    {
+      "id": "ultimate_edition",
+      "name": "Ultimate Edition",
+      "kind": "consolidated_edition",
+      "includes": [
+        "base_game",
+        "the_lost_legion",
+        "krang_character_expansion",
+        "shades_of_tezla"
+      ],
+      "excludes": [
+        "apocalypse_dragon"
+      ],
+      "notes": "Ultimate Edition is a consolidated edition/package, not a separate expansion."
+    },
+    {
+      "id": "apocalypse_dragon",
+      "name": "The Apocalypse Dragon",
+      "kind": "expansion",
+      "source_id": "apocalypse_dragon_rulebook_2026"
+    }
+  ],
+  "notes": [
+    "Hero catalogue is limited to official playable Mage Knights.",
+    "Expansion ownership is a content-availability setting; Ultimate Edition should not be counted as an extra expansion on top of the content it contains.",
+    "Apocalypse Dragon is a separate later expansion and is not included in Ultimate Edition."
+  ]
+}
