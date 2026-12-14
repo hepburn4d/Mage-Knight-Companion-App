@@ -1205,6 +1205,33 @@
       "record_ids": [
         "multiple-dummy-players"
       ]
+    },
+    {
+      "id": "apocalypse-dragon-publisher-faq",
+      "title": "Apocalypse Dragon Rulebook FAQ",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        46,
+        47
+      ],
+      "keywords": [
+        "FAQ",
+        "Tempered Steel",
+        "Coordinated Attack",
+        "Combat Healer",
+        "Commandeer Vessel",
+        "Elusive",
+        "Psychic Attack",
+        "Scroll of Seeking",
+        "Quests",
+        "The Fractured Lands",
+        "teleport"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-publisher-faq"
+      ]
     }
   ]
 }
