@@ -56,7 +56,7 @@ Keep game content separate from UI and application state.
 
 ### Runtime state
 - Active game: selected Hero, scenario, mode, current Round, Day/Night, turn position and status.
-- Fame and derived level; Reputation track position and modifier.
+- Fame, Fame level and level-up events; Reputation track position and modifier. Derive level only from the fully verified Fame-track threshold table; until that is complete, store the player's confirmed level separately from Fame.
 - Standard Dummy Player: Hero identity, Deed deck/discard counts, crystal inventory, tactic selection, round-end state and Solo Skill offer state where required.
 - Proxy Player: selected Hero, map position supplied by player, objective card, crystals, Shield markers, deck state and completed objective (only when variant selected).
 - Campaign: selected branch, current section, scenario results, score/stars, victory, Reputation end position, choices and carry-over confirmations.
@@ -190,7 +190,7 @@ This is a proposed logical layout; actual folders can be adjusted as the data re
 10. Add optional Proxy Player only after the standard experience is stable.
 11. Test on mobile, desktop and offline; validate persistence and import/export.
 
-## 8. Decisions deliberately deferred
+## 8. Source-backed data constraints\n\n- The official walkthrough confirms the level 2 threshold at 3 Fame and level 3 at 8 Fame. Exact thresholds for levels 4–10 still require direct transcription from the physical Fame board; do not interpolate.\n- Fame level-up rewards alternate: even levels grant a Skill and Advanced Action; odd levels beginning at level 3 grant a Command token and update Hero statistics. Hero statistics are Hero-specific and read from the physical Level tokens.\n- The Reputation modifier is determined by the exact track space; the full space-to-modifier map has not yet been transcribed. Store track position and L/H notation, not only the numeric modifier.\n\n## 9. Decisions deliberately deferred
 
 - Whether Proxy Player automation should calculate movement or merely guide the physical procedure.
 - Whether scenario scoring should be fully calculated or use guided manual inputs for Achievement categories.
