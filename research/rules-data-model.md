@@ -105,3 +105,8 @@ The core-reference set now contains 15 records. The additional official Ultimate
 ## 10. Apocalypse Dragon expansion records
 
 `data/rules/apocalypse-dragon-reference.json` adds seven original summaries from the supplied official Apocalypse Dragon rulebook: Faction Tokens (p.6), Possessed Enemy Tokens (p.7), Psychic Attack and Block (p.8), Combat Versus the Apocalypse Dragon (pp.10–11), Destroyed Sites (p.11), The Four Horsemen (p.11), and Quest Cards (pp.12–15). These records are expansion-scoped and retain their own source ID and printed pages. They do not replace the individual scenario's setup, special rules or scoring; scenario instructions remain the authority for those details.
+
+
+## 11. Lost Legion expansion records
+
+`data/rules/lost-legion-reference.json` adds eight original summaries from the official Lost Legion rulebook: Walls (p.4), Mazes and Labyrinths (p.4), Refugee Camp (p.5), Recruiting Thugs and Heroes (p.5), Enemies with Multiple Attacks (p.5), Arcane Immunity (p.6), Reputation as a Reward (p.6), and Cooperative Skills in Solo Play (p.6). These records capture expansion mechanics that can affect solo play. The Ultimate Edition remains the integrated core source where it incorporates later wording; the Lost Legion source is retained for expansion-specific mechanics and provenance.
