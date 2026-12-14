@@ -6,7 +6,7 @@
 
 ## Automated checks performed
 
-The following repository JSON files were fetched from GitHub and parsed successfully (13 of 13):
+All 13 repository JSON files listed below were fetched from GitHub and parsed successfully:
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
@@ -18,7 +18,9 @@ The following repository JSON files were fetched from GitHub and parsed successf
 - `data/scenarios/apocalypse-dragon-solo.json`
 - `data/progression/core-progression.json`
 - `data/campaigns/apocalypse-dragon-campaigns-solo.json`
-- `assets/manifest.json`\n- `data/opponents/standard-dummy.json`\n- `data/opponents/proxy-player.json`
+- `assets/manifest.json`
+- `data/opponents/standard-dummy.json`
+- `data/opponents/proxy-player.json`
 
 ### Results
 
@@ -29,29 +31,34 @@ The following repository JSON files were fetched from GitHub and parsed successf
 | Hero catalogue | 8 official playable Heroes |
 | Rules topic index | 20 topics |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
-| Structured solo scenario records | 17 unique scenarios, plus a later First Reconnaissance source override |\n| Solo opponent engines | Standard Dummy Player and optional Proxy Player structured separately; Volkare has its own scenario engine data |
+| Solo opponent engines | Standard Dummy Player and optional Proxy Player structured separately; Volkare has its own scenario engine data |
 | Campaign definitions | 2 |
 | Campaign sections | 13 |
 | Campaign scenario references/options | 18 |
 | Campaign score bands | 72 rows; inclusive, contiguous and complete for integer scores |
 | Campaign transition targets | All section targets resolve |
-| Structured data source IDs | All checked IDs resolve |
+| Structured data source IDs | All checked IDs resolve, including the community Q&A secondary clarification reference in progression data |
 
-No validation errors were found in these checks.
+No JSON syntax errors were found in this check.
+
+## Rules-data qualifications
+
+- Fame levels 1–10 have row-start values transcribed from a photograph of the physical board. These remain pending confirmation against the owner's own component.
+- The supplied community Q&A compendium records that Hero level is capped at 10 while Fame can exceed the printed track. This is retained as a secondary clarification, not promoted to publisher-authoritative wording. The app data preserves numeric Fame and does not assume how a physical marker should be moved beyond the track.
+- Reputation track spaces and the starting position remain visual transcriptions pending owner-board cross-check.
+- Volkare Race Level score multiplier mapping remains unresolved where the official source wording does not explicitly map the three multipliers to named levels.
+- Complex map-dependent scenario procedures remain player-confirmed; the companion will not simulate the physical map.
 
 ## Scope and testing limitations
 
-- This validates repository JSON syntax and selected data relationships only. It is not an application test; no app runtime exists yet.
-- The 17 scenario records are structured research data, not a completed rules engine. Some complex procedures still require guided manual confirmation because the app will not maintain a digital map.
-- Fame track row starts and Reputation track positions have been visually transcribed from a photograph of the physical board. They remain pending confirmation against the owner's own board before the app relies on them for calculations.
-- Volkare Race Level score multiplier wording remains intentionally unresolved where the official text does not explicitly map the three multipliers to named levels.
-- Campaign scoring/branch data is source-grounded in the eight supplied Campaign Book pages and official Apocalypse Dragon rulebook p.21.
-- No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment and browser/mobile testing have not begun.
+This validates repository JSON syntax and selected data relationships only. It is not an application test; no app runtime exists yet.
+
+No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment and browser/mobile testing have not begun.
 
 ## Next work
 
-1. Cross-check Fame and Reputation board positions against the physical component.
-2. Complete official scenario exceptions and data-level checks.
-3. Complete the standard Dummy Player and Proxy Player state-transition specifications.
-4. Finalise architecture and design-system decisions.
+1. Cross-check Fame and Reputation board positions against the physical component when convenient.
+2. Complete official scenario exception and rule-topic coverage.
+3. Complete the standard Dummy Player, Volkare and Proxy Player state-transition specifications.
+4. Finalise the architecture and design-system review package.
 5. Only then begin the application shell and first feature slice.
