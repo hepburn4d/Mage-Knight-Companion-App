@@ -31,8 +31,8 @@ All 17 repository JSON files were fetched from GitHub and parsed successfully:
 | JSON syntax | 17 of 17 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 53 unique topics; partial record coverage |
-| Authored rule-reference records | 45 (16 core, 16 Lost Legion, 6 Shades of Tezla, 7 Apocalypse Dragon) |
+| Rules topic index | 56 unique topics; partial record coverage |
+| Authored rule-reference records | 48 (16 core, 16 Lost Legion, 6 Shades of Tezla, 10 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
 | Campaign definitions | 2 |
@@ -45,7 +45,7 @@ No JSON syntax errors were found.
 
 ## Rules-reference validation
 
-All 45 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
+All 48 authored records reference registered source IDs. All related-rule IDs resolve to catalogue topics, and every catalogue record-file link resolves to an existing record. No missing source IDs, related topics or record links were found.
 
 The 16 core records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame and Level Up, Reputation and Influence, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds and Healing, and Starting at a Higher Level.
 
@@ -53,7 +53,7 @@ The 16 Lost Legion records cover Walls, Mazes and Labyrinths, Deep Mines, Refuge
 
 The 6 Shades of Tezla records cover faction enemy tokens, Defend/Vampiric/Ambush/Pursuit abilities, faction tokens, Hidden Valley/Graveyard/Necropolis location tiles, Faction Leaders and the publisher FAQ.
 
-The 7 Apocalypse Dragon records cover Faction Tokens, Possessed Enemy Tokens, Psychic Attack and Block, Combat Versus the Apocalypse Dragon, Destroyed Sites, the Four Horsemen and Quest Cards.
+The 10 Apocalypse Dragon records cover Faction Tokens, Possessed Enemy Tokens, Psychic Attack and Block, Combat Versus the Apocalypse Dragon, Destroyed Sites, the Four Horsemen, Quest Cards, Coral's Set Aside effect, Oases/Ziggurats/Pyramids and campaign higher-level setup.
 
 These are concise original summaries, not exhaustive transcriptions. Scenario-specific instructions and Site Description cards remain authoritative for their own procedures and exceptions. The rules topic index is intentionally broader than the authored records; record coverage is partial.
 
