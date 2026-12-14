@@ -6,7 +6,7 @@
 
 ## Automated checks
 
-All 16 repository JSON files were fetched from GitHub and parsed successfully:
+All 17 repository JSON files were fetched from GitHub and parsed successfully:
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
@@ -27,11 +27,11 @@ All 16 repository JSON files were fetched from GitHub and parsed successfully:
 
 | Check | Result |
 |---|---|
-| JSON syntax | 16 of 16 files valid |
+| JSON syntax | 17 of 17 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 39 topics; partial record coverage |
-| Authored rule-reference records | 31 (16 core, 8 Lost Legion, 7 Apocalypse Dragon) |
+| Rules topic index | 45 topics; partial record coverage |
+| Authored rule-reference records | 36 (16 core, 8 Lost Legion, 7 Shades of Tezla, 7 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
 | Campaign definitions | 2 |
@@ -79,4 +79,4 @@ This validates JSON syntax and selected data relationships only. It is not an ap
 
 ## Lost Legion expansion-reference validation
 
-The Lost Legion rule-reference file was fetched and parsed. Its 8 records use registered source IDs; all related-rule IDs resolve to catalogue topics; and every catalogue link resolves to an existing record. Combined with the core and Apocalypse Dragon files, the repository now contains 31 authored rule-reference records across 40 indexed topics.
+The Lost Legion rule-reference file was fetched and parsed. Its 8 records use registered source IDs; all related-rule IDs resolve to catalogue topics; and every catalogue link resolves to an existing record. The Shades of Tezla file adds 5 general expansion-rule records covering faction enemy tokens, new enemy abilities, faction tokens, location tiles and Faction Leaders. Combined with the other files, the repository now contains 36 authored rule-reference records across 45 indexed topics.
