@@ -264,7 +264,8 @@
         "Tactics",
         "End of Round",
         "crystals"
-      ]
+      ],
+      "data_file": "data/opponents/standard-dummy.json"
     },
     {
       "id": "volkare",
@@ -281,7 +282,8 @@
         "army",
         "combat",
         "Arcane Immunity"
-      ]
+      ],
+      "data_file": "data/scenarios/volkare-solo.json"
     },
     {
       "id": "volkare-solo-scenarios",
@@ -301,7 +303,8 @@
         "Volkare's Quest",
         "Combat Level",
         "Race Level"
-      ]
+      ],
+      "data_file": "data/scenarios/volkare-solo.json"
     },
     {
       "id": "shades-faction-leaders",
@@ -318,6 +321,10 @@
         "Armor",
         "Attack",
         "Avatar"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-leaders"
       ]
     },
     {
@@ -358,7 +365,8 @@
         "movement",
         "interaction",
         "solo variant"
-      ]
+      ],
+      "data_file": "data/opponents/proxy-player.json"
     },
     {
       "id": "apocalypse-dragon-solo-scenarios",
@@ -388,7 +396,8 @@
         "Horsemen",
         "Dragon",
         "campaign"
-      ]
+      ],
+      "data_file": "data/scenarios/apocalypse-dragon-solo.json"
     },
     {
       "id": "apocalypse-dragon-campaigns",
@@ -412,7 +421,8 @@
         "carry-over",
         "Reputation",
         "branches"
-      ]
+      ],
+      "data_file": "data/campaigns/apocalypse-dragon-campaigns-solo.json"
     },
     {
       "id": "deed-cards",
