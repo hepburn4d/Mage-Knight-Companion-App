@@ -592,6 +592,169 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "game-setup",
+      "title": "Game Setup for the Full Game",
+      "category": "setup",
+      "summary": "Set up shared decks, offers, the Source, map and player areas using the chosen scenario's instructions. Scenario setup overrides take precedence over the generic full-game setup.",
+      "procedure": [
+        "Place the Fame and Reputation board; each player puts a Shield token on Fame 0 and on the central Reputation 0 space.",
+        "Prepare enemy and Ruin token piles by reverse side, the Artifact deck, Wound pile, Spell deck and Advanced Action deck. Reveal the initial Spell and Advanced Action offers.",
+        "Prepare the Common Skill area and separate Regular and Elite Unit decks. Reveal the Regular Unit offer equal to the number of actual players plus two.",
+        "Set the Day/Night board to Day. Roll Source dice equal to actual players plus two; at least half must show basic colours, otherwise reroll all black and gold dice together until the condition is met.",
+        "Display Day Tactics and set aside Night Tactics. Build the map tile deck according to the scenario; place the starting tile and reveal the required starting tiles.",
+        "Keep Site Description and Scoring cards available; prepare City cards and figures for later use.",
+        "For each Hero, prepare the Level token stack with 1–2 on top, set the initial Armor to 2 and Hand limit to 5, and use the sixth blank Level token as the initial Command token.",
+        "Prepare the Hero's 16 Basic Action cards as the Deed deck; draw five cards. Set out the Hero's Unit area, Skill tokens, Shield tokens and other player components.",
+        "Apply the scenario's solo setup, card removals, opponent, map and special rules before starting play."
+      ],
+      "keywords": [
+        "setup",
+        "Fame",
+        "Reputation",
+        "offers",
+        "Source",
+        "map",
+        "player area",
+        "Hero",
+        "Level token",
+        "Command token",
+        "Day",
+        "Tactics"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        3
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The scenario description specifies map shape, tile counts, starting tile, cities and any special setup; it overrides generic values.",
+        "Only actual players count when determining the normal Source dice and initial Unit offer; a standard Dummy Player is not counted.",
+        "Cooperative and solo play require the appropriate interactive Skill to be removed; solo scenarios may specify additional competitive Spell removals.",
+        "The initial Reputation position is the central 0 space; the exact physical track layout and duplicate spaces are not enumerated in the rulebook text."
+      ],
+      "related_rule_ids": [
+        "game-flow",
+        "round-sequence",
+        "fame-level-progression",
+        "reputation-influence",
+        "dummy-player"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "fame-level-progression",
+      "title": "Fame and Level Up",
+      "category": "progression",
+      "summary": "Fame is both the score measure and the progression track. At the end of a turn, gain one level for each Fame-track line crossed; alternating level rewards increase Command capacity or grant a Skill and an Advanced Action.",
+      "procedure": [
+        "Move the Fame marker by the amount of Fame gained. Fame is not a separate experience-point pool.",
+        "Do not process a level-up immediately when a line is crossed during combat; wait until the End of the Turn sequence.",
+        "After combat rewards, process each Fame-track line crossed this turn, one level at a time.",
+        "At a Command-token level, remove the top Level token to reveal the next Hero Armor and Hand limit values, then flip the removed token to its shield side and add it to the Unit area as a Command token.",
+        "At a Skill level, reveal the top two Skill tokens. Choose one and place the other in the Common Skills area, or take an available Common Skill and place both revealed Hero Skills in that area. Then take the appropriate Advanced Action card and put it on top of the Deed deck.",
+        "The five Hero Level tokens show Hero-specific Armor and Hand limit values for level bands 1–2, 3–4, 5–6, 7–8 and 9–10."
+      ],
+      "keywords": [
+        "Fame",
+        "level",
+        "level up",
+        "experience",
+        "Command token",
+        "Skill",
+        "Advanced Action",
+        "Armor",
+        "Hand limit",
+        "Fame track"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        3,
+        5,
+        11
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018"
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Level-up rewards are processed at the end of the turn, after combat rewards and before drawing new cards.",
+        "Crossing multiple lines in one turn requires processing multiple level-ups in sequence.",
+        "The official rulebook identifies level-up triggers as crossing track lines; it does not provide a textual numeric table of all line-start Fame values in the extracted rules text.",
+        "The Fame line-start values in the companion's progression data are a visual transcription from a component photograph and remain pending confirmation against the owner's physical board.",
+        "The supplied community Q&A says Hero level cannot exceed 10 while Fame can continue beyond the printed track. This is secondary clarification, not a publisher rulebook statement; do not encode marker wraparound as an official rule."
+      ],
+      "related_rule_ids": [
+        "game-setup",
+        "end-of-turn",
+        "using-skills",
+        "using-units"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "reputation-influence",
+      "title": "Reputation and Influence",
+      "category": "interaction",
+      "summary": "Reputation changes the Influence modifier applied when interacting. Check the current Reputation space when interaction begins; the modifier is applied once, and the X space prohibits interaction.",
+      "procedure": [
+        "Track Reputation separately from Fame using the Reputation marker.",
+        "At the start of an interaction, read the modifier shown by the current Reputation space and add that positive or negative amount to Influence immediately.",
+        "If the marker is on X, interaction is not allowed.",
+        "Any Reputation changes later during the same turn do not change the modifier already applied.",
+        "Add Influence from cards, Skills and Units. In a conquered city, add one Influence for each of your Shield tokens on that City card.",
+        "Spend the resulting Influence on the options printed on the relevant Site Description or City card. The Reputation and city Shield modifiers apply once, regardless of how many purchases are made."
+      ],
+      "keywords": [
+        "Reputation",
+        "Influence",
+        "interaction modifier",
+        "X space",
+        "central zero",
+        "L",
+        "H",
+        "village",
+        "monastery",
+        "keep",
+        "mage tower",
+        "city"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        3,
+        8
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The rulebook says the starting marker goes on the central 0 space; it does not enumerate every printed track space or distinguish the duplicate L/H positions in text.",
+        "Exact track labels currently stored in progression data are transcribed visually from a board photograph and await owner-board confirmation.",
+        "Reputation is not Fame and does not itself trigger Hero level-ups."
+      ],
+      "related_rule_ids": [
+        "game-setup",
+        "interaction",
+        "fame-level-progression"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
