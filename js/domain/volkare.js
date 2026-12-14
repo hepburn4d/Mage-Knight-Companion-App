@@ -46,6 +46,10 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
  const p=state.pending;if(!p)throw new Error("No Volkare action is awaiting confirmation.");
  if(p.kind==="skip")return {...state,pending:null,log:[...state.log,{event:"turn_skipped"}]};
  if(p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
+  if(event==="quest_city_end_position"){
+   if(state.scenarioId!=="volkares_quest"||p.kind!=="city_end_check"||typeof choice!=="boolean")throw new Error("Confirm whether Volkare ended his Quest turn on the conquered city.");
+   return {...state,cityWithdrawalRequired:Boolean(choice&&p.cityFightOccurred),pending:null,log:[...state.log,{event:"quest_city_end_position",onCity:choice,withdrawalRequired:Boolean(choice&&p.cityFightOccurred)}]};
+  }
  if(p.kind==="exhausted"||p.kind==="deed"){
   if(event==="attack_resolved"&&state.scenarioId!=="volkares_quest"&&p.target==="attack"){
    return {...state,pending:null,log:[...state.log,{event:"return_red_attack_resolved",type:p.type,colour:p.colour,instruction:"Resolve the attack using the PvP combat sequence. Volkare returns to his original space; he is not fortified for this attack."}]};
@@ -71,10 +75,6 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
    const endCheck={kind:"city_end_check",instruction:"Did Volkare finish this turn physically on the conquered city? Only answer after all movement steps and any resulting combat are complete.",cityFightOccurred};
    const nextPending=fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. After Volkare has completed his turn, check whether he is still on the conquered city; only then determine whether the Heroes who fought must withdraw.`,totalHeroes,cityDecisions:decisions,resumePending,cityFightOccurred}:resumePending||(cityFightOccurred?endCheck:null);
    return {...state,pending:nextPending,log};
-  }
-  if(event==="quest_city_end_position"){
-   if(state.scenarioId!=="volkares_quest"||p.kind!=="city_end_check"||typeof choice!=="boolean")throw new Error("Confirm whether Volkare ended his Quest turn on the conquered city.");
-   return {...state,cityWithdrawalRequired:Boolean(choice&&p.cityFightOccurred),pending:null,log:[...state.log,{event:"quest_city_end_position",onCity:choice,withdrawalRequired:Boolean(choice&&p.cityFightOccurred)}]};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
