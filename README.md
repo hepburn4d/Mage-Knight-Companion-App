@@ -6,11 +6,11 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.3.0 · Campaign-linked solo play  
+**Version:** v0.4.0 · Volkare solo engine  
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
-The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play.
+The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns.
 
 ## Product scope
 
