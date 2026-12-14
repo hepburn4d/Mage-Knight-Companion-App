@@ -31,7 +31,7 @@ All 17 repository JSON files were fetched from GitHub and parsed successfully:
 | JSON syntax | 17 of 17 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 54 topics; partial record coverage |
+| Rules topic index | 53 unique topics; partial record coverage |
 | Authored rule-reference records | 45 (16 core, 16 Lost Legion, 6 Shades of Tezla, 7 Apocalypse Dragon) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy and optional Proxy Player are separate; Volkare has scenario-specific data |
