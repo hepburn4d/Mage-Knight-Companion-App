@@ -495,6 +495,142 @@
       "record_ids": [
         "using-mana"
       ]
+    },
+    {
+      "id": "apocalypse-possessed-enemies",
+      "title": "Possessed Enemy Tokens",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        7
+      ],
+      "keywords": [
+        "possessed enemy",
+        "enemy token",
+        "Armor",
+        "Attack",
+        "Fame",
+        "Faction token",
+        "Apocalypse Cult",
+        "Council of the Void"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-possessed-enemies"
+      ]
+    },
+    {
+      "id": "psychic-attacks",
+      "title": "Psychic Attack and Block",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        8
+      ],
+      "keywords": [
+        "Psychic Attack",
+        "Psychic Block",
+        "Influence",
+        "Unit Armor",
+        "damage"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "psychic-attacks"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-heads",
+      "title": "Combat Versus the Apocalypse Dragon",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        10,
+        11
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "War",
+        "Control",
+        "head level",
+        "Arcane Immunity",
+        "Shield token"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-heads"
+      ]
+    },
+    {
+      "id": "four-horsemen",
+      "title": "The Four Horsemen",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Horsemen",
+        "War",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "Horseman level",
+        "Faction token"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "four-horsemen"
+      ]
+    },
+    {
+      "id": "quest-rules",
+      "title": "Quest Cards",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "keywords": [
+        "Quest",
+        "Simple",
+        "Personal",
+        "Independent",
+        "Collective",
+        "quest point",
+        "Quest marker",
+        "Greatest Quester"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "quest-rules"
+      ]
+    },
+    {
+      "id": "destroyed-sites",
+      "title": "Destroyed Sites",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Destroyed Site",
+        "Shield token",
+        "terrain",
+        "movement",
+        "achievements"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "destroyed-sites"
+      ]
     }
   ]
 }
