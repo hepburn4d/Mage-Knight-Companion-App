@@ -7,10 +7,10 @@ The companion is designed to support the administrative side of solo play while 
 ## Project status
 
 **Version:** v0.1.0 · Design foundations  
-**Current stage:** Research and design foundations  
-**Application implementation:** Not started
+**Current stage:** Design foundations and first implementation slice  
+**Application implementation:** Started — shell and searchable Reference
 
-The project is deliberately establishing its source register, official scenario data, campaign model, design system and application architecture before building gameplay features.
+The source register, official scenario data, campaign model and proposed architecture are established. Production implementation is now beginning in small, testable slices.
 
 ## Product scope
 
@@ -49,7 +49,8 @@ See [the source register](research/source-register.md) and [the structured sourc
 ## Repository structure
 
 - `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
-- `prototype/` — isolated clickable design exploration; not production application code. Open `prototype/index.html` locally or `/prototype/` on a root-published GitHub Pages site.
+- `prototype/` — isolated clickable design exploration; not production application code.
+- `index.html`, `css/` and `js/` — production application shell and modular views.
 - `research/sources/` — source-grounded rule and scenario transcriptions.
 - `data/references/` — source provenance.
 - `data/heroes/` — official Hero catalogue.
