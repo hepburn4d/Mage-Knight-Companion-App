@@ -1,0 +1,71 @@
+# Research Source Register
+
+**Project scope:** Mage Knight official solo content only. No fan-made scenarios, modes, variants, or rules are candidates for inclusion.
+**Purpose:** Track provenance, authority, coverage, and gaps before application data is authored.
+
+## Authority model
+
+1. Official rulebooks and scenario/campaign books are authoritative for their own content.
+2. Official publisher clarifications/errata, where available, are authoritative supplements.
+3. The community Q&A compendium is a secondary cross-check only. It explicitly states that it presupposes Lost Legion updates and does not cover Apocalypse Dragon; it is not an authority and may include interpretation.
+4. Player aids, reference summaries, flowcharts, spreadsheets and community-created scenario books are discovery aids only. They must not supply rules unless verified against an official source.
+5. The uploaded Excel workbook has separate BASE GAME and FAN MADE sheets. Only the BASE GAME sheet may be used as a discovery checklist; the FAN MADE sheet is excluded.
+
+## Sources currently supplied
+
+| Source | Classification | Intended use | Limitations / notes |
+|---|---|---|---|
+| `MK_rulebook_EN.pdf` | Official base-game rulebook (edition/version to verify) | Core rules, solo Dummy Player, turn structure, Fame/level, Reputation, progression, scenarios | Primary source. Need confirm exact edition/revision and page references. |
+| `Mage-Knight-The-Apocalypse-Dragon---Rulebook-WEB.pdf` | Official Apocalypse Dragon rulebook | Expansion rules, Proxy Player, campaign higher-level setup, official solo scenarios and variants | Primary source. 48-page PDF; contents identify solo scenario sections through p.41 and Proxy Player p.16–19. |
+| `Mage_Knight--Compendium_of_QA--9_December_2026.pdf` | Unofficial community Q&A compendium | Secondary cross-check for rules questions and known clarifications | Explicitly presupposes Lost Legion changes and says it does not cover Apocalypse Dragon. Do not treat as official. |
+| `Mage_Knight_-_Solo_Progress_Checklist___Score_Tracker.xlsx` | Community checklist / score tracker | Discover candidate scenario names and hero coverage | BASE GAME sheet only for discovery. FAN MADE sheet explicitly excluded. Not an authority. |
+| `Mage_Knight-Solo_Flowchart_Rules.drawio.pdf` | Unverified player aid / flowchart | UX inspiration and navigation comparison | Verify every rule against official rulebooks before use. |
+| `Mage_Knight_Rules_Summary_(5.3.16).pdf` | Unverified rules summary | Search aid and cross-check | Date suggests an older summary; not authoritative. |
+| `mage_knight_player_aid_v2.8.pdf` | Unverified player aid | UX and quick-reference inspiration | Verify all rules. |
+| `MK_PlayerAid.pdf` | Unverified player aid | UX and quick-reference inspiration | Verify all rules. |
+| `MK_Reference_v3.pdf` | Unverified reference aid | Discovery and terminology cross-check | Not authoritative. |
+| `MK_individual_reference.pdf` | Unverified reference aid | Discovery and terminology cross-check | Not authoritative. |
+| `City_Reference_Cards.pdf` | Component/reference cards; provenance to verify | City/site reference data and visual identification | Check provenance and rights before reuse. |
+| `Mage-Kinght-Dummy-Player.txt` | Unverified text reference | Discover Dummy Player implementation details | Check against base rulebook and official expansions. |
+| `Mage-Knight-Tracker.txt` | Unverified text reference | Discover existing tracker concepts | Not authoritative. |
+| `SOLO_SCENARIO_BOOK2.pdf` | Community-created solo scenario book | Excluded from product content; may only help identify what must be verified independently | Contains fan-made material. No fan-made scenarios/modes/rules will be imported. |
+| `research/sources/apocalypse-dragon-campaign-book-solo.md` | Project transcription of official Campaign Book pp.1–8 | Official solo campaign reference | Transcribed from user photographs; source page references retained. |
+| `data/campaigns/apocalypse-dragon-campaigns-solo.json` | Project structured data from official Campaign Book | Future app campaign engine | Derived data; validate against source transcription and official rulebook. |
+
+## Known official-content coverage
+
+### Confirmed in supplied official Apocalypse Dragon rulebook
+- Proxy Player variant: pp.16–19.
+- Starting at a Higher Level During a Campaign: p.21.
+- First Reconnaissance, Solo: p.23.
+- Solo Blitz: p.24.
+- For the Council, Solo: p.25.
+- Against the Apocalypse, Solo: p.28.
+- Against the Horsemen, Solo: p.30.
+- Against the Dragon, Solo: p.34.
+- Apocalypse is Here, Solo: p.38.
+- The Fractured Lands, Solo: p.41.
+- Solo Conquest Challenge: pp.41–42.
+- Additional variant rules include Multiple Dummy Players (Cooperative or Solo), p.45. Assess relevance only if used by an official solo scenario.
+
+### Confirmed in the Campaign Book photographs (pp.1–8)
+- Short Campaign: Apocalypse.
+- Long Campaign: The Council of the Void.
+- Solo paths, branching decisions, scenario score thresholds, star ratings and Reputation recording.
+- Campaign instructions refer to the official higher-level procedure on Apocalypse Dragon rulebook p.21.
+
+### Official scenario candidates identified by the workbook, requiring primary-source verification
+- Base game: First Reconnaissance; Solo Conquest; Solo Blitz Conquest; Solo Mines Liberation; Solo Druid Nights; Solo Dungeon Lords; Solo To Return.
+- Lost Legion: Volkare's Return (Epic and Blitz); Volkare's Quest.
+- Shades of Tezla: Life and Death, Solo; The Realm of the Dead, Solo; The Hidden Valley, Solo; The Lost Relic, Solo.
+- Apocalypse Dragon: the solo scenarios listed above.
+
+The workbook is not sufficient evidence of official status or exact rules. The scenario candidates above remain provisional until their official source is available and checked.
+
+## Material gaps
+
+- A copy of the official Lost Legion rulebook/scenario book is not currently listed among the supplied files.
+- A copy of the official Shades of Tezla rulebook/scenario book is not currently listed among the supplied files.
+- The exact edition/revision of the supplied base-game rulebook needs to be established.
+- Any publisher-issued errata/official FAQ for the base game and expansions should be identified and versioned.
+- The official Campaign Book pages 1–8 are covered; photographs are no longer needed once the project transcription and JSON are retained.
