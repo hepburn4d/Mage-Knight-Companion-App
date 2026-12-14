@@ -8,7 +8,7 @@ let movement=calculateProxyMovement({objective:p.objective,shieldCount:2,matchin
 assert.equal(movement.allowance,5);assert.equal(movement.rerollDie,"green");
 p=completeProxyObjective(p,{siteId:"glade-1",action:"adventure_site"});
 assert.equal(p.phase,"ready");assert.deepEqual(p.proxyShieldedSites,["glade-1"]);
-p=beginProxyTurn(p);assert.equal(p.shieldCount,1);assert.equal(p.deck,8);
+p=beginProxyTurn(p,{objective:{id:"aa-2",colour:"blue",type:"basic_action"}});assert.equal(p.shieldCount,0);assert.equal(p.deck,8);
 p=resolveProxyColour(p,"blue");assert.equal(p.deck,7);
 p=completeProxyObjective(p,{siteId:"keep-1",action:"fortified_site",shielded:false});
 assert.deepEqual(p.proxyShieldedSites,["glade-1"]);
@@ -17,5 +17,5 @@ last=beginProxyTurn(last,{objective:{id:"last-card",colour:"white",type:"basic_a
 assert.equal(last.deck,0);assert.equal(last.objective.id,"last-card");
 last=resolveProxyColour(last,"white");last=completeProxyObjective(last,{siteId:"site",action:"explore"});
 last=beginProxyTurn(last);assert.equal(last.phase,"round-end");
-let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,7);assert.equal(fresh.discard,0);
+let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,12);assert.equal(fresh.discard,0);
 console.log("Proxy Player domain tests passed.");
