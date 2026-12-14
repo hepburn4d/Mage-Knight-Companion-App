@@ -88,6 +88,7 @@ Use a short sequence with a persistent progress indicator, not a long multi-page
 ```
 
 - Scenario selection controls available opponent choices and any scenario-specific setup steps.
+- When the user starts from Campaigns, scenario and campaign section are preselected from the saved branch; do not send the user through an unrelated new-game flow.
 - Hero selection should display only the relevant official Hero set for the selected product/edition context.
 - Proxy Player is hidden unless the scenario is recorded as compatible; never selected by default.
 - Tactic choice, Dummy Hero, physical card/deck setup and random selections are player-owned tasks presented in the setup checklist.
@@ -110,7 +111,7 @@ Use a short sequence with a persistent progress indicator, not a long multi-page
 │ ┌──────────────┐ ┌─────────────┐ │
 │ │ FAME         │ │ REPUTATION  │ │
 │ │     12       │ │    0L       │ │
-│ │ Level 3*     │ │ Modifier 0  │ │
+│ │ Level: ?     │ │ Modifier 0  │ │
 │ │ [−] [+]      │ │ [Adjust]    │ │
 │ └──────────────┘ └─────────────┘ │
 │                                  │
@@ -127,7 +128,7 @@ Use a short sequence with a persistent progress indicator, not a long multi-page
 └──────────────────────────────────┘
 ```
 
-*The displayed level is illustrative only. Until the physical Fame track has been verified, the prototype must show a player-confirmed level or a clear pending-verification state; it must not infer a level from provisional thresholds.*
+The level is deliberately shown as unconfirmed. Until the physical Fame track has been verified, the prototype must not infer a level from provisional thresholds; show a player-confirmed value or a pending-verification state.*
 
 - The top section answers: which scenario, what day/round, what should I do next?
 - Show only the selected opponent panel. Never show blank Dummy/Volkare/Proxy panels.
