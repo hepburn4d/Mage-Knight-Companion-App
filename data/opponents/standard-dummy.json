@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "source_id": "ultimate_edition_rulebook_2018",
+  "source": {
+    "title": "Mage Knight Ultimate Edition Rulebook",
+    "printed_pages": [
+      14,
+      15
+    ]
+  },
+  "id": "standard_dummy",
+  "name": "Standard Dummy Player",
+  "role": "automated_pacing_opponent",
+  "counts_toward_player_count_for_source_dice": false,
+  "counts_toward_player_count_for_unit_offer": false,
+  "setup": {
+    "hero": "Randomly choose a Hero not in the game.",
+    "components": [
+      "Hero card",
+      "Round Order token",
+      "starting deck of 16 Basic Action cards"
+    ],
+    "starting_crystals": "Give three crystals matching the three coloured dots at the bottom of the Dummy Hero card, one per dot.",
+    "deck": "Shuffle the Dummy Hero's Deed deck."
+  },
+  "tactics": {
+    "selection": "Scenario-specific; follow the scenario description.",
+    "benefit": "Dummy does not benefit from Tactic; it only determines Round Order."
+  },
+  "turn": {
+    "if_deck_empty": "Announce End of Round. Other players get one more turn, then the Round ends.",
+    "normal": {
+      "initial_flip_count": 3,
+      "destination": "Move flipped cards to Dummy discard pile.",
+      "colour_check": "Check the colour of the last flipped card (topmost discard card).",
+      "if_no_matching_crystal": "Turn ends.",
+      "if_matching_crystal": "Flip additional cards equal to number of Dummy crystals of that colour; additional card colours do not trigger further flips.",
+      "insufficient_cards": "Flip as many cards as possible; on next turn, announce End of Round."
+    }
+  },
+  "new_round": {
+    "advanced_action": "When removing the lowest card from Advanced Action offer, add it to Dummy deck instead, then shuffle Dummy deck.",
+    "spell": "Return lowest Spell to bottom of Spell deck as usual, and add one crystal matching that Spell's colour to Dummy Inventory.",
+    "crystal_limit": "Dummy may have more than three crystals of one colour."
+  },
+  "solo_skills": {
+    "use_skill_tokens_from_dummy_hero": true,
+    "remove_competitive_interactive_skill": "Remove before game, or if drawn during game, discard and replace with another token from the stack.",
+    "setup": "Randomize remaining Skill tokens and place them face down.",
+    "on_human_skill_gain": "Reveal one Dummy Hero Skill and put it into Common Skill offer; available the next time human Hero may gain a Skill token.",
+    "if_common_skill_taken": "Take lowest Advanced Action card as usual."
+  },
+  "state_requirements": [
+    "dummy_hero_id",
+    "deed_deck_remaining_count",
+    "deed_discard_count",
+    "crystal_counts_by_colour",
+    "current_tactic_id",
+    "round_end_announced",
+    "skill_stack_remaining",
+    "common_skill_offer"
+  ],
+  "automation_boundary": "The app may calculate the number of cards to flip and update the Dummy deck/discard/crystal counters. It must not simulate a Hero turn, movement, combat or map action for the standard Dummy Player.",
+  "notes": [
+    "Do not add a Source die or Unit to the offer for the standard Dummy Player.",
+    "Scenario-specific tactic selection and tactic removal timing override generic assumptions.",
+    "If a scenario uses Volkare or another opponent in place of the Dummy Player, do not run this engine."
+  ]
+}
