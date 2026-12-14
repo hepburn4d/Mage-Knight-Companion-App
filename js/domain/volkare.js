@@ -49,6 +49,11 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
   if(event==="attack_resolved"&&state.scenarioId!=="volkares_quest"&&p.target==="attack"){
    return {...state,pending:null,log:[...state.log,{event:"return_red_attack_resolved",type:p.type,colour:p.colour,instruction:"Resolve the attack using the PvP combat sequence. Volkare returns to his original space; he is not fortified for this attack."}]};
   }
+  if(event==="quest_city_attack"){
+   if(state.scenarioId!=="volkares_quest"||p.target!=="movement")throw new Error("Movement-triggered city attacks apply only during Quest movement.");
+   const nextStep=p.step+1;
+   return {...state,pending:{...p,target:"attack",attackTrigger:"movement",step:nextStep,resumePending:nextStep<p.moves?{...p,target:"movement",step:nextStep}:null,instruction:"Volkare has moved into or through the conquered city and attacks the Heroes there. Each Hero in the city must choose to retreat (taking Wounds) or stay and fight."},log:[...state.log,{event:"quest_city_attack",step:nextStep}]};
+  }
   if(event==="city_hero_decision"){
    if(state.scenarioId!=="volkares_quest"||p.target!=="attack")throw new Error("City-occupant choices apply only to a Quest attack against a Hero in a conquered city.");
    totalHeroes=Number(p.totalHeroes??totalHeroes);
@@ -60,7 +65,8 @@ export function confirmVolkareStep(state,{event,choice,totalHeroes=1}){
    const log=[...state.log,{event:"city_hero_decision",hero:decisions.length,choice:choice==="retreat"?"retreat_with_wounds":"stay_and_fight"}];
    if(decisions.length<totalHeroes)return {...state,pending:{...p,totalHeroes,cityDecisions:decisions,kind:"deed",instruction:`Record the decision for Hero ${decisions.length+1} of ${totalHeroes} in the conquered city.`},log};
    const fighters=decisions.filter(x=>x==="fight").length;
-   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. If Volkare ends his turn on the conquered city, the Hero(es) who stayed to fight must withdraw, even if Volkare is slowed.`,players:1,totalHeroes,cityDecisions:decisions}:null,log};
+   const resumePending=p.resumePending||null;
+   return {...state,pending:fighters?{kind:"combat_result",instruction:`Resolve the Quest city defence for ${fighters} Hero(es) who stayed to fight. If Volkare ends his turn on the conquered city, the Hero(es) who stayed to fight must withdraw, even if Volkare is slowed.`,totalHeroes,cityDecisions:decisions,resumePending}:resumePending,log};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
@@ -81,7 +87,8 @@ export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDe
  if(!Number.isInteger(players)||players<1)throw new Error("Enter a valid player count.");
  const combinedTokensLost=state.partialTokensLost+tokensLost;
  const slowed=state.scenarioId==="volkares_quest"&&!allTroopsDestroyed&&combinedTokensLost>=players*2;
- return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
+ const resumePending=state.pending?.kind==="combat_result"?state.pending.resumePending||null:null;
+ return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:allTroopsDestroyed?null:resumePending,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
 }
 export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
  if(state.scenarioId==="volkares_quest"||state.phase!=="battle_for_city")throw new Error("City battle resolution is only available during Return scenarios.");
