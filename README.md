@@ -54,6 +54,9 @@ See [the source register](research/source-register.md) and [the structured sourc
 - `data/heroes/` — official Hero catalogue.
 - `data/scenarios/` — official solo scenario catalogue and detailed data.
 - `data/progression/` — Fame, Reputation, round and solo opponent rule model.
+- `data/rules/` — searchable topic index and source-linked rule summaries.
+- `data/opponents/` — distinct Dummy Player and Proxy Player definitions.
+- `assets/` — asset manifest, provenance and licensing inventory.
 - `data/campaigns/` — Apocalypse Dragon campaign definitions and progression data.
 
 ## Technical direction
