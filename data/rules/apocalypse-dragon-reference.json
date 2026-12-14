@@ -299,6 +299,132 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "coral-set-aside",
+      "title": "Coral's Set Aside Effect",
+      "category": "card_effects",
+      "summary": "Coral's Quick-Witted card may be set aside before the Deed deck is shuffled each Round, then substituted for a card the player would draw.",
+      "procedure": [
+        "Before shuffling the Deed deck at the start of each Round, set this card aside instead of shuffling it into the deck.",
+        "Whenever a card would be drawn from the Deed deck, including each card in the opening hand, the player may put this card into their hand instead.",
+        "If the Deed deck is empty and a card would be drawn, the player must put this card into their hand."
+      ],
+      "keywords": [
+        "Coral",
+        "Quick-Witted",
+        "Set Aside",
+        "Deed deck",
+        "draw",
+        "opening hand",
+        "Long Night"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        7
+      ],
+      "applies_to": [
+        "coral"
+      ],
+      "exceptions": [
+        "Another effect may still shuffle the card into the Deed deck; the rulebook gives the Long Night Tactic as an example."
+      ],
+      "related_rule_ids": [
+        "deed-cards",
+        "round-sequence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "apocalypse-new-map-sites",
+      "title": "Oases, Ziggurats and Pyramids",
+      "category": "map_sites",
+      "summary": "Apocalypse Dragon adds Oases for interaction and movement, plus Ziggurats and Pyramids that are multi-floor adventure sites resolved through traps and possessed enemies.",
+      "procedure": [
+        "At an Oasis, interaction may be used to recruit Units available at villages, buy healing, and buy or sell mana crystals. A Hero who starts their turn on an Oasis gets Move 2.",
+        "A Ziggurat or Pyramid may be ignored like any other adventure site. To enter, announce it as the action for the turn; no Units may be used for any purpose during that entire action.",
+        "Start on floor 1. On each floor roll 3 mana dice on floor 1, 2 on floor 2 and 1 on floor 3. Choose one rolled colour; on floor 3 there is no choice. Resolve the matching trap on the Site Description card as an attack that must be blocked or assigned as damage.",
+        "After the trap, choose to fight an Apocalypse possessed enemy and leave, or ascend to the next floor. The enemy colour depends on the site and floor: Ziggurat floors 1/2/3 use Green/Purple/Brown; Pyramid floors 1/2/3 use Gray/White/Red.",
+        "If the enemy is not defeated, discard both enemy tokens and end the action without reward. If defeated, take the floor reward and an Apocalypse Faction token, then mark that floor with a Shield token.",
+        "After claiming a floor, the player must leave and may not enter that site again during the game."
+      ],
+      "keywords": [
+        "Oasis",
+        "Ziggurat",
+        "Pyramid",
+        "trap",
+        "floor",
+        "mana dice",
+        "possessed enemy",
+        "Apocalypse Faction token",
+        "Shield token",
+        "site description"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        8,
+        9
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "Healing may be used before combat begins; only Wounds added to the player's hand during combat count towards being knocked out.",
+        "Other players may enter a partially claimed site, but may not leave on a marked floor or ascend if that floor and all floors after it are already marked. A site with all three floors marked cannot be entered.",
+        "At final scoring, each Ziggurat or Pyramid gives 2 Fame towards the Greatest Adventurer title to anyone with a Shield token on it."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-possessed-enemies",
+        "faction-tokens",
+        "movement"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "campaign-higher-level-setup",
+      "title": "Starting at a Higher Level During a Campaign",
+      "category": "campaign_setup",
+      "summary": "Campaign setup uses the campaign's specified starting level and retained cards rather than drawing a fresh set of cards; it also carries forward selected player state under specific reset rules.",
+      "procedure": [
+        "Use the starting level specified by the campaign and choose from cards retained from the previous scenario instead of drawing the normal higher-level card selection.",
+        "Handle Skills as in the normal Starting at a Higher Level procedure. Follow the campaign for the number and types of Faction tokens that may be selected; crystals may always be bought.",
+        "Remove Wounds from the Deed deck between scenarios.",
+        "Return Basic Action cards that were thrown away or stolen during the scenario to the player's deck.",
+        "Return other cards that were thrown away, including disbanded Units, Artifacts used for their strong effect and thrown-away Deed cards, to their respective decks.",
+        "Place Banner Artifacts in the Deed deck at the start of the next scenario; they may not begin attached to a Unit.",
+        "Move the Reputation marker 3 spaces towards the central 0 space from its previous position, stopping at 0. Then apply any starting Reputation bonus specified by the next scenario.",
+        "If the player lacks enough Advanced Actions for the basic requirement at their starting level, reshuffle the specified available Advanced Actions and draw a random card for each missing one; each drawn card must be kept."
+      ],
+      "keywords": [
+        "campaign",
+        "starting level",
+        "retained cards",
+        "Wounds",
+        "Basic Actions",
+        "Banner Artifacts",
+        "Reputation",
+        "Advanced Actions",
+        "carry-over"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        21
+      ],
+      "applies_to": [
+        "apocalypse_dragon_campaigns"
+      ],
+      "exceptions": [
+        "The campaign determines the starting level and any Faction token selection; do not replace those campaign instructions with a universal carry-over rule."
+      ],
+      "related_rule_ids": [
+        "starting-at-higher-level",
+        "reputation-influence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
