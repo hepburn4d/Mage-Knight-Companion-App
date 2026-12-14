@@ -808,6 +808,34 @@
       "record_ids": [
         "cooperative-skills"
       ]
+    },
+    {
+      "id": "starting-at-higher-level",
+      "title": "Starting at a Higher Level",
+      "category": "setup_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "keywords": [
+        "starting level",
+        "higher level",
+        "Skills",
+        "Command tokens",
+        "crystals",
+        "Advanced Actions",
+        "Units",
+        "Spells",
+        "Artifacts",
+        "Faction tokens",
+        "Influence",
+        "Blitz rules"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "starting-at-higher-level"
+      ]
     }
   ]
 }
