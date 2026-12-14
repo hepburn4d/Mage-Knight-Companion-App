@@ -69,14 +69,21 @@ export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDe
 }
 export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
  if(state.scenarioId==="volkares_quest"||state.phase!=="battle_for_city")throw new Error("City battle resolution is only available during Return scenarios.");
- if(!cityConquered)return {...state,defeated:true,pending:null,log:[...state.log,{event:"city_taken",result:"defeat"}]};
+ const continueSpell=(result)=>{
+  const pending=state.pending;
+  if(!result.defeated&&(pending?.kind==="deed"||pending?.kind==="exhausted")&&pending.moves>pending.step+1){
+   result.pending={...pending,phaseAtReveal:result.phase,step:pending.step+1};
+  }
+  return result;
+ };
+ if(!cityConquered)return continueSpell({...state,defeated:true,pending:null,log:[...state.log,{event:"city_taken",result:"defeat"}]});
  if(!defended){
   const count=state.cityPlunderCount+1;
-  return {...state,cityConquered:true,cityPlundered:true,cityPlunderCount:count,defeated:count>=2,pending:null,log:[...state.log,{event:"city_plundered",count,result:count>=2?"defeat":"plundered"}]};
+  return continueSpell({...state,cityConquered:true,cityPlundered:true,cityPlunderCount:count,defeated:count>=2,pending:null,log:[...state.log,{event:"city_plundered",count,result:count>=2?"defeat":"plundered"}]});
  }
  if(!Number.isInteger(tokensLost)||tokensLost<0||!Number.isInteger(players)||players<1)throw new Error("Enter valid combat results.");
  const takesCity=tokensLost<players;
- return {...state,phase:takesCity?"battle_for_city":"race_for_city",cityConquered:true,cityRetreatRequired:!takesCity,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
+ return continueSpell({...state,phase:takesCity?"battle_for_city":"race_for_city",cityConquered:true,cityRetreatRequired:!takesCity,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]});
 }
 export function advanceVolkareRound(state){
  if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");
