@@ -8,6 +8,6 @@ function setView(next){view=next;nav.forEach(b=>b.classList.toggle("active",b.da
 nav.forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
 root.addEventListener("click",event=>{const target=event.target.closest("[data-view]");if(target)setView(target.dataset.view);});
 root.addEventListener("play-home",()=>setView("play"));
-root.addEventListener("campaign-launch",event=>{setView("play");renderPlay(root,event.detail);});
+root.addEventListener("campaign-launch",event=>{view="play";nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));renderPlay(root,event.detail);});
 root.addEventListener("campaign-result",async event=>{try{const result=await (await import("./campaigns.js")).recordCampaignResult(event.detail);const {clearSession}=await import("./domain/session-store.js");clearSession();alert(`Campaign result recorded: ${result.stars} star${result.stars===1?"":"s"}.`);setView("campaigns");}catch(error){alert(error.message);console.error(error);}});
 setView(view);
