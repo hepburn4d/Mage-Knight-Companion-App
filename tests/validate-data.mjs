@@ -59,6 +59,7 @@ for (const hero of heroes) {
 }
 for (const topic of topics) {
   assert(sourceIds.has(topic.source_id), `Unregistered source for topic: ${topic.id}`);
+  assert(topic.record_file || topic.data_file, `Topic has no linked content: ${topic.id}`);
   if (topic.record_file) {
     const target = data[topic.record_file];
     assert(target, `Missing rule record file: ${topic.record_file}`);
@@ -66,6 +67,9 @@ for (const topic of topics) {
     for (const recordId of topic.record_ids ?? []) {
       assert(recordIds.has(recordId), `Broken topic-to-record link: ${topic.id} -> ${recordId}`);
     }
+  }
+  if (topic.data_file) {
+    assert(data[topic.data_file], `Missing structured topic data file: ${topic.id} -> ${topic.data_file}`);
   }
 }
 for (const record of records) {
