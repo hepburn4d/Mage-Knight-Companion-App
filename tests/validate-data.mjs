@@ -87,11 +87,11 @@ for (const scenario of scenarioCatalogue) {
 }
 
 const progression = data["data/progression/core-progression.json"];
-const thresholds = progression.fame.verified_level_thresholds;
-assert.equal(thresholds[0].level, 1, "Fame thresholds must begin at level 1");
+const thresholds = progression.fame.transcribed_level_thresholds;
+assert.equal(thresholds[0].level, 1, "Transcribed Fame thresholds must begin at level 1");
 for (let i = 1; i < thresholds.length; i += 1) {
-  assert.equal(thresholds[i].level, thresholds[i - 1].level + 1, "Fame levels must be consecutive");
-  assert(thresholds[i].total_fame > thresholds[i - 1].total_fame, "Fame thresholds must increase");
+  assert.equal(thresholds[i].level, thresholds[i - 1].level + 1, "Transcribed Fame levels must be consecutive");
+  assert(thresholds[i].total_fame > thresholds[i - 1].total_fame, "Transcribed Fame thresholds must increase");
 }
 const reputation = progression.reputation.track_positions;
 assert.equal(reputation.filter((space) => space.initial_position).length, 1, "Exactly one starting Reputation space is required");
