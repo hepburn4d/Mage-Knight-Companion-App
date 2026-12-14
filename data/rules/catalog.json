@@ -34,6 +34,10 @@
         "Source",
         "map",
         "player area"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "game-setup"
       ]
     },
     {
@@ -101,6 +105,10 @@
         "Advanced Action",
         "Armor",
         "Hand limit"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "fame-level-progression"
       ]
     },
     {
@@ -120,6 +128,10 @@
         "X space",
         "L",
         "H"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "reputation-influence"
       ]
     },
     {
