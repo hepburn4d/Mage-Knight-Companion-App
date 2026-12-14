@@ -14,7 +14,8 @@
     ],
     "capture": "Owner-supplied photographs",
     "scope": "official_solo_only",
-    "reference": "research/sources/apocalypse-dragon-campaign-book-solo.md"
+    "reference": "research/sources/apocalypse-dragon-campaign-book-solo.md",
+    "id": "apocalypse_dragon_campaign_book"
   },
   "rules": {
     "continue_after_non_victory": true,
