@@ -4,37 +4,33 @@ export function createVolkareState({scenarioId,combatLevel,raceLevel,wounds,star
  if(!PHASES[scenarioId])throw new Error("Unsupported Volkare scenario.");
  if(!Number.isInteger(wounds)||wounds<0)throw new Error("Choose a valid Race Level.");
  const quest=scenarioId==="volkares_quest";
- return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:quest?0:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,startingLevel,log:[]};
+ return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,cityPlunderCount:0,cityConquered:false,startingLevel,log:[]};
 }
 export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
  if(state.skipNextTurn)return {...state,skipNextTurn:false,slowed:false,pending:{kind:"skip",instruction:"Volkare's slowed turn is skipped. Turn his Round Order token face up."}};
- if(state.deckRemaining===0&&state.scenarioId!=="volkares_quest"){
-  return {...state,deckExhausted:true,turns:state.turns+1,pending:{kind:"exhausted",moves:2,colour:"blue",reroll:null,instruction:"Deck exhausted: resolve two consecutive Spell-like moves/attacks using blue direction. Do not reroll a Source die."}};
- }
+ if(state.deckRemaining===0&&state.scenarioId!=="volkares_quest")return {...state,deckExhausted:true,turns:state.turns+1,pending:{kind:"exhausted",moves:2,colour:"blue",reroll:null,instruction:"Deck exhausted: resolve two consecutive Spell-like moves/attacks using blue direction. Do not reroll a Source die.",step:0}};
  if(!["wound","action","spell"].includes(type))throw new Error("Choose Wound, Action or Spell.");
  if(type==="wound"){
   if(state.deckRemaining===0)throw new Error("No Deed cards remain.");
   return {...state,deckRemaining:state.deckRemaining-1,turns:state.turns+1,pending:{kind:"wound",instruction:state.scenarioId==="volkares_quest"?"Rest. Roll Volkare's mana die; remove a Unit from the matching marked fearful slot if present. Do not add an enemy.":"Rest. Roll Volkare's mana die; remove a Unit from the matching marked indecisive slot if present, then add one gray enemy to Volkare's army."}};
  }
  if(!COLOURS.includes(colour))throw new Error("Choose the Deed card colour.");
- const deckRemaining=Math.max(0,state.deckRemaining-1);
- const phase=state.phase;
+ const deckRemaining=Math.max(0,state.deckRemaining-1),phase=state.phase;
  let instruction="",moves=1,target="movement";
  if(state.scenarioId==="volkares_quest"){
   if(colour==="red"){target="attack";instruction=type==="spell"?"Attack the highest-Fame adjacent Hero (earlier Round Order breaks ties); if none is adjacent, attack a Hero two spaces away, then return to the original space.":"Attack the highest-Fame adjacent Hero; earlier Round Order breaks ties. Do not move.";}
-  else {moves=type==="spell"?2:1;instruction="Move in the scenario-card direction. Ignore terrain and contents; cross unexplored spaces without revealing. If the direction leaves the map, move one space closer to the portal. If next to the portal, enter it; a subsequent move from the portal causes defeat. Entering a Hero space triggers an attack.";}
- } else if(phase==="explore_for_city"){
+  else{moves=type==="spell"?2:1;instruction="Move in the scenario-card direction. Ignore terrain and contents; cross unexplored spaces without revealing. If the direction leaves the map, move one space closer to the portal. If next to the portal, enter it; a subsequent move from the portal causes defeat. Entering a Hero space triggers an attack.";}
+ }else if(phase==="explore_for_city"){
   if(colour==="red"){target="attack";instruction=type==="spell"?"Attack an adjacent Hero; if none is adjacent, attack a Hero two spaces away, then return to the original space.":"Do not move; attack the highest-Fame adjacent Hero, with earlier Round Order breaking ties.";}
-  else {moves=type==="spell"?2:1;instruction="Move one space in the scenario-card direction, revealing a tile first if entering unexplored area. Ignore terrain and contents. If direction leaves the map, choose the closest direction still on the map. Entering a Hero space triggers an attack.";}
- } else if(phase==="race_for_city"){
-  if(colour==="red"){moves=type==="spell"?2:1;instruction="Move closer to the revealed city; do not reveal tiles. Break direction ties by choosing the direction closer to the card-colour direction. Red cards move like blue; do not seek Heroes.";}
-  else {moves=type==="spell"?2:1;instruction="Move only closer to the revealed city; do not reveal tiles. Break direction ties by choosing the direction closer to the card-colour direction.";}
- } else {
-  moves=type==="spell"?2:1;instruction="Resolve each movement step separately toward the city. If Volkare approaches an unconquered city, he takes it. For a conquered city, apply the undefended/defended city rules; a defence may cause him to retreat one space.";
+  else{moves=type==="spell"?2:1;instruction="Move one space in the direction shown on the scenario card, revealing a tile first if entering unexplored area. Ignore terrain and contents. If direction leaves the map shape, choose the closest direction that remains on the map. Entering a Hero space triggers an attack.";}
+ }else if(phase==="race_for_city"){
+  moves=type==="spell"?2:1;instruction="Move only closer to the revealed city; do not reveal tiles. Break direction ties by choosing the direction closer to the card-colour direction. Red cards move like blue; do not seek Heroes.";
+ }else{
+  moves=type==="spell"?2:1;instruction="Resolve each movement step separately toward the city. If it is unconquered, Volkare takes it. If conquered, resolve whether it is defended and apply the city battle result.";
  }
  const reroll=colour==="red"?"red":colour;
- const fallback=day&&!["red","gold"].includes(reroll)?"gold":null;
+ const fallback=day&&![ "red","gold"].includes(reroll)?"gold":null;
  return {...state,deckRemaining,turns:state.turns+1,pending:{kind:"deed",type,colour,moves,target,reroll:reroll||fallback,instruction,phaseAtReveal:phase,step:0}};
 }
 export function resolveVolkareWound(state,{manaColour,matchingUnitRemoved=false}){
@@ -45,13 +41,14 @@ export function resolveVolkareWound(state,{manaColour,matchingUnitRemoved=false}
 }
 export function confirmVolkareStep(state,{event}){
  const p=state.pending;if(!p)throw new Error("No Volkare action is awaiting confirmation.");
- if(p.kind==="skip")return {...state,pending:null,log:[...state.log,{event:"turn_skipped"}]};if(p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
+ if(p.kind==="skip")return {...state,pending:null,log:[...state.log,{event:"turn_skipped"}]};
+ if(p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
  if(p.kind==="exhausted"||p.kind==="deed"){
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
-  if(event==="city_revealed"&&state.scenarioId!=="volkares_quest"){const phase="race_for_city";return {...state,phase,pending:step<p.moves?{...p,phaseAtReveal:phase,step}:null,log:[...state.log,{event}]};}
-  if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest"){const phase="battle_for_city";return {...state,phase,pending:step<p.moves?{...p,phaseAtReveal:phase,step}:null,log:[...state.log,{event}]};}
-  if(event==="portal_reached"&&state.scenarioId==="volkares_quest"){const phase="portal_reached";return {...state,phase,portalReached:true,pending:step<p.moves?{...p,step}:null,log:[...state.log,{event}]};}
+  if(event==="city_revealed"&&state.scenarioId!=="volkares_quest"){return {...state,phase:"race_for_city",cityRevealed:true,pending:step<p.moves?{...p,phaseAtReveal:"race_for_city",step}:null,log:[...state.log,{event}]};}
+  if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest")return {...state,phase:"battle_for_city",pending:step<p.moves?{...p,phaseAtReveal:"battle_for_city",step}:null,log:[...state.log,{event}]};
+  if(event==="portal_reached"&&state.scenarioId==="volkares_quest")return {...state,phase:"portal_reached",portalReached:true,portalClosed:true,pending:step<p.moves?{...p,step}:null,log:[...state.log,{event}]};
   if(event==="move_from_portal"&&state.scenarioId==="volkares_quest"&&state.portalReached)return {...state,defeated:true,pending:null,log:[...state.log,{event,result:"defeat"}]};
   if(step>=p.moves)return {...state,pending:null,log:[...state.log,{event:"movement_confirmed",steps:step}]};
   return {...state,pending:{...p,step},log:[...state.log,{event}]};
@@ -60,8 +57,23 @@ export function confirmVolkareStep(state,{event}){
 }
 export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDestroyed=false}){
  if(!Number.isInteger(tokensLost)||tokensLost<0)throw new Error("Enter a valid number of Volkare tokens lost.");
- if(state.scenarioId!=="volkares_quest")return {...state,armyDefeated:allTroopsDestroyed,pending:null,log:[...state.log,{event:"combat",tokensLost,allTroopsDestroyed}]};
- const threshold=players*2;const slowed=tokensLost>=threshold;
- return {...state,armyDefeated:allTroopsDestroyed,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,threshold,allTroopsDestroyed}]};
+ if(!Number.isInteger(players)||players<1)throw new Error("Enter a valid player count.");
+ const slowed=state.scenarioId==="volkares_quest"&&tokensLost>=players*2;
+ return {...state,armyDefeated:allTroopsDestroyed,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,threshold:players*2,allTroopsDestroyed}]};
 }
-export function advanceVolkareRound(state){if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");return {...state,round:state.round+1};}
+export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
+ if(state.scenarioId==="volkares_quest"||state.phase!=="battle_for_city")throw new Error("City battle resolution is only available during Return scenarios.");
+ if(!cityConquered)return {...state,defeated:true,pending:null,log:[...state.log,{event:"city_taken",result:"defeat"}]};
+ if(!defended){
+  const count=state.cityPlunderCount+1;
+  return {...state,cityConquered:true,cityPlunderCount:count,defeated:count>=2,pending:null,log:[...state.log,{event:"city_plundered",count,result:count>=2?"defeat":"plundered"}]};
+ }
+ if(!Number.isInteger(tokensLost)||tokensLost<0||!Number.isInteger(players)||players<1)throw new Error("Enter valid combat results.");
+ const takesCity=tokensLost<players;
+ return {...state,cityConquered:true,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
+}
+export function advanceVolkareRound(state){
+ if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");
+ const lostOnFinalRound=state.round>= (state.scenarioId==="volkares_return_blitz"?4:6) && !state.armyDefeated && state.scenarioId!=="volkares_quest";
+ return {...state,round:state.round+1,defeated:state.defeated||lostOnFinalRound,log:[...state.log,...(lostOnFinalRound?[{event:"round_limit",result:"defeat"}]:[])]};
+}
