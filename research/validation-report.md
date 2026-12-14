@@ -64,7 +64,7 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 ## Next work
 
 1. Cross-check Fame and Reputation board positions against the physical component when convenient.
-2. Complete official core-rule coverage, including setup and progression, then verify expansion-specific additions and scenario overrides.
+2. Complete official core-rule coverage and verify expansion-specific additions and scenario overrides.
 3. Add further domain acceptance tests and validate all structured data relationships.
 4. Finalise the architecture and design-system review package.
 5. Only then begin the application shell and first feature slice.
@@ -72,16 +72,21 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 
 - `data/rules/core-reference.json` contains 12 records derived from the official Ultimate Edition Rulebook, printed pp.1 and 4–11.
 - `data/rules/catalog.json` now contains 24 searchable topic entries and links the authored core records; its status is `partial_records`.
-- The authored records cover Game Flow, Round Sequence, Deed Cards, Using Units, Using Skills, Using Mana, A Player's Turn, Movement, Interacting with Locals, Combat, End of the Turn, and Wounds and Healing.
+- The authored records cover Game Flow, Game Setup, Round Sequence, Deed Cards, Using Units, Using Skills, Using Mana, Fame and Level Up, Reputation and Influence, A Player's Turn, Movement, Interacting with Locals, Combat, End of the Turn, and Wounds and Healing.
 - The records are concise original summaries with source IDs, printed pages, applicability, exceptions and related-rule references. They do not replace scenario rules or Site Description cards.
-- Full game setup, detailed Fame/level progression, Reputation track detail, and remaining expansion-specific topics are not yet fully authored.
+- The core setup and progression topics now have records. The numeric Fame row starts and exact Reputation track labels remain component-photo transcriptions pending owner-board confirmation. Expansion-specific additions and overrides are not yet fully authored.
 - This is a content-authoring milestone, not an application runtime or browser test.
 
 
 ## Latest rules-data validation
 
-The three rules files were fetched again from the repository and parsed as JSON. All 12 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
+The three rules files were fetched again from the repository and parsed as JSON. All 15 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
 ## Expanded official core-reference coverage
 
-The core-reference file now contains 12 records. Three additional records cover Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11). The rules catalogue links these records under the existing topic IDs; no new topic IDs were needed. Source/page provenance and explicit exceptions are retained. Remaining rule topics include full game setup, detailed Fame/level progression, Reputation track detail, and expansion-specific additions/overrides.
+The core-reference file now contains 15 records. Three additional records cover Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11). The rules catalogue links these records under the existing topic IDs; no new topic IDs were needed. Source/page provenance and explicit exceptions are retained. Remaining rule topics include full game setup, detailed Fame/level progression, Reputation track detail, and expansion-specific additions/overrides.
 
+
+
+## Latest core-reference validation
+
+The core-reference file now contains 15 records. The rules catalogue contains 24 topics. All records were checked against the registered source ID set; all related-rule IDs resolve to catalogue topics; and all catalogue links to records in `data/rules/core-reference.json` resolve. No missing references were found. The official Ultimate Edition rulebook confirms the central starting Reputation space and the general level-up/interaction procedures. Numeric Fame row starts and duplicate Reputation track positions remain explicitly marked as visual transcriptions pending owner-board confirmation.
