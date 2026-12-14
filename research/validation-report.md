@@ -6,7 +6,7 @@
 
 ## Automated checks performed
 
-All 14 repository JSON files were fetched from GitHub and parsed successfully. The original 13 files listed below remain valid; the new `data/rules/core-reference.json` was also parsed successfully:
+All 16 repository JSON files were fetched from GitHub and parsed successfully. The original 13 files plus `data/rules/core-reference.json`, `data/rules/apocalypse-dragon-reference.json` and the current rules index are included below:
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
@@ -22,15 +22,16 @@ All 14 repository JSON files were fetched from GitHub and parsed successfully. T
 - `data/opponents/standard-dummy.json`
 - `data/opponents/proxy-player.json`
 - `data/rules/core-reference.json`
+- `data/rules/apocalypse-dragon-reference.json`
 
 ### Results
 
 | Check | Result |
 |---|---|
-| JSON syntax | 14 of 14 files valid |
+| JSON syntax | 16 of 16 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 24 topics (partial record coverage) |
+| Rules topic index | 31 topics (partial record coverage) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy Player and optional Proxy Player structured separately; Volkare has its own scenario engine data |
 | Campaign definitions | 2 |
@@ -80,7 +81,7 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 
 ## Latest rules-data validation
 
-The three rules files were fetched again from the repository and parsed as JSON. All 15 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
+The three rules files were fetched again from the repository and parsed as JSON. All 22 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
 ## Expanded official core-reference coverage
 
 The core-reference file now contains 15 records. Three additional records cover Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11). The rules catalogue links these records under the existing topic IDs; no new topic IDs were needed. Source/page provenance and explicit exceptions are retained. Remaining rule topics include full game setup, detailed Fame/level progression, Reputation track detail, and expansion-specific additions/overrides.
@@ -89,4 +90,9 @@ The core-reference file now contains 15 records. Three additional records cover 
 
 ## Latest core-reference validation
 
-The core-reference file now contains 15 records. The rules catalogue contains 24 topics. All records were checked against the registered source ID set; all related-rule IDs resolve to catalogue topics; and all catalogue links to records in `data/rules/core-reference.json` resolve. No missing references were found. The official Ultimate Edition rulebook confirms the central starting Reputation space and the general level-up/interaction procedures. Numeric Fame row starts and duplicate Reputation track positions remain explicitly marked as visual transcriptions pending owner-board confirmation.
+The core-reference file contains 15 records and the Apocalypse Dragon expansion-reference file contains 7 records, for 22 authored records in total. The rules catalogue contains 31 topics. All records were checked against the registered source ID set; all related-rule IDs resolve to catalogue topics; and all catalogue links to records in `data/rules/core-reference.json` resolve. No missing references were found. The official Ultimate Edition rulebook confirms the central starting Reputation space and the general level-up/interaction procedures. Numeric Fame row starts and duplicate Reputation track positions remain explicitly marked as visual transcriptions pending owner-board confirmation.
+
+
+## Apocalypse Dragon expansion-reference validation
+
+Both rule-reference JSON files and the 31-topic catalogue were fetched and parsed. All 22 authored records reference registered source IDs. Every related-rule ID resolves to a catalogue topic, and every catalogue record-file link resolves to a record ID. No missing source IDs, related topics or record links were found. The Apocalypse Dragon records are summaries of the supplied official rulebook, not a complete transcription of every expansion rule.
