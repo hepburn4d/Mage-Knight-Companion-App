@@ -45,7 +45,7 @@ The rulebook describes one automated Dummy Player in cooperative or solo mission
 - When Fame crosses one or more lines on the Fame track, the Hero gains one level for each line crossed. Level Ups are processed at the end of the turn, not immediately when Fame is gained.
 - Fame is therefore the tracked progression value used to determine level-ups. The supplied base rulebook does not define a separate generic XP counter.
 
-**App implication:** Track current Fame and derive the current level from the official Fame-track thresholds. Track Command-token capacity as a consequence of level, but do not model the physical Unit cards as owned by the app. The exact track thresholds and level-token effects should be represented as data after a clear transcription pass of the board/reference material.
+**App implication:** Track current Fame and derive the current level from the official Fame-track thresholds. Track Command-token capacity as a consequence of level, but do not model the physical Unit cards as owned by the app. The full row-start sequence has since been visually transcribed from a photograph of the physical board and stored in `data/progression/core-progression.json`; it remains pending cross-check against the owner's physical board before implementation.
 
 ## 3. Reputation and interaction — base rules (p.6)
 
