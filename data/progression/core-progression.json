@@ -17,12 +17,40 @@
       {
         "level": 3,
         "total_fame": 8
+      },
+      {
+        "level": 4,
+        "total_fame": 15
+      },
+      {
+        "level": 5,
+        "total_fame": 24
+      },
+      {
+        "level": 6,
+        "total_fame": 35
+      },
+      {
+        "level": 7,
+        "total_fame": 48
+      },
+      {
+        "level": 8,
+        "total_fame": 63
+      },
+      {
+        "level": 9,
+        "total_fame": 80
+      },
+      {
+        "level": 10,
+        "total_fame": 99
       }
     ],
     "level_cap": 10,
     "after_level_cap": "Continue tracking Fame around the Fame track as specified by the physical board; no further Level Up bonuses are awarded.",
-    "threshold_status": "partial",
-    "missing_thresholds": "Exact total Fame thresholds for levels 4–10 must be transcribed from the official Fame board. Do not interpolate.",
+    "threshold_status": "transcribed_from_physical_track_photo_pending_owner_board_cross_check",
+    "missing_thresholds": "None for levels 1–10; confirm row-start values against the user's physical Fame and Reputation board before implementation.",
     "level_up_processing": "At the end of the turn, after rewards from combat and before drawing new cards; process multiple level-ups one at a time.",
     "rewards": {
       "even_levels": {
@@ -106,7 +134,9 @@
         6,
         17
       ]
-    }
+    },
+    "track_printed_maximum": 119,
+    "beyond_printed_track": "Do not infer wraparound behaviour. If Fame exceeds the last printed space, retain the total Fame as a numeric value and flag overflow handling for rules verification."
   },
   "reputation": {
     "description": "Reputation is an independent track that may increase or decrease. Its current space supplies an Influence modifier when interacting.",
@@ -117,7 +147,7 @@
       "L": "lower space, closer to X",
       "H": "higher space, closer to +5"
     },
-    "track_values_status": "not yet transcribed",
+    "track_values_status": "visual_transcription_from_physical_board_photo_pending_owner_board_cross_check",
     "source_pages": {
       "rulebook": [
         8
@@ -125,7 +155,94 @@
       "campaign_book": [
         2
       ]
-    }
+    },
+    "track_positions": [
+      {
+        "index": 0,
+        "label": "X",
+        "modifier": null,
+        "interaction_allowed": false
+      },
+      {
+        "index": 1,
+        "label": "-5",
+        "modifier": -5,
+        "interaction_allowed": true
+      },
+      {
+        "index": 2,
+        "label": "-3",
+        "modifier": -3,
+        "interaction_allowed": true
+      },
+      {
+        "index": 3,
+        "label": "-2",
+        "modifier": -2,
+        "interaction_allowed": true
+      },
+      {
+        "index": 4,
+        "label": "-1L",
+        "modifier": -1,
+        "duplicate_group": "minus_one",
+        "relative_position": "closer_to_X"
+      },
+      {
+        "index": 5,
+        "label": "-1H",
+        "modifier": -1,
+        "duplicate_group": "minus_one",
+        "relative_position": "closer_to_plus_five"
+      },
+      {
+        "index": 6,
+        "label": "0L",
+        "modifier": 0,
+        "duplicate_group": "zero",
+        "relative_position": "closer_to_X",
+        "initial_position": true
+      },
+      {
+        "index": 7,
+        "label": "0H",
+        "modifier": 0,
+        "duplicate_group": "zero",
+        "relative_position": "closer_to_plus_five"
+      },
+      {
+        "index": 8,
+        "label": "+1L",
+        "modifier": 1,
+        "duplicate_group": "plus_one",
+        "relative_position": "closer_to_X"
+      },
+      {
+        "index": 9,
+        "label": "+1H",
+        "modifier": 1,
+        "duplicate_group": "plus_one",
+        "relative_position": "closer_to_plus_five"
+      },
+      {
+        "index": 10,
+        "label": "+2",
+        "modifier": 2,
+        "interaction_allowed": true
+      },
+      {
+        "index": 11,
+        "label": "+3",
+        "modifier": 3,
+        "interaction_allowed": true
+      },
+      {
+        "index": 12,
+        "label": "+5",
+        "modifier": 5,
+        "interaction_allowed": true
+      }
+    ]
   },
   "round": {
     "initial_phase": "Day",
@@ -195,6 +312,7 @@
     "ultimate_edition_walkthrough_2018",
     "lost_legion_rulebook_2013",
     "apocalypse_dragon_rulebook_2026",
-    "apocalypse_dragon_campaign_book"
+    "apocalypse_dragon_campaign_book",
+    "fame_reputation_board_photo"
   ]
 }
