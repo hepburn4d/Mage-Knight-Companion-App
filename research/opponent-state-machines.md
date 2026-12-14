@@ -1,6 +1,6 @@
 # Solo Opponent State Machines — Implementation Specification
 
-**Status:** Domain specification for later implementation; no application code is authorised by this document.
+**Status:** Implemented domain engines for Standard Dummy Player and initial Volkare/Proxy Player guided flows; continue validating against physical play.
 **Scope:** Standard Dummy Player, Volkare's solo scenarios, and the optional Apocalypse Dragon Proxy Player.
 **Authority:** Ultimate Edition rulebook (Dummy Player, printed pp.14–15); The Lost Legion rulebook (Volkare, pp.6–8 and solo scenarios pp.14–19); The Apocalypse Dragon rulebook (Proxy Player, pp.16–19). See `data/references/sources.json` for source records and `data/opponents/` for structured rule data.
 
