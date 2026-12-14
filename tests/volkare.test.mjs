@@ -102,3 +102,20 @@ questCityFight=confirmVolkareStep(questCityFight,{event:"city_hero_stays_fight"}
 assert.equal(questCityFight.pending,null);
 assert.equal(questCityFight.log.at(-1).choice,"stay_and_fight");
 assert.throws(()=>confirmVolkareStep({...questCityFight,scenarioId:"volkares_return_epic",pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_retreat"}),/Quest attack/);
+
+let questFightResult=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
+questFightResult=revealVolkareDeed(questFightResult,{type:"action",colour:"red"});
+questFightResult=confirmVolkareStep(questFightResult,{event:"city_hero_stays_fight"});
+assert.equal(questFightResult.pending.kind,"combat_result");
+questFightResult=applyVolkareCombatResult(questFightResult,{tokensLost:1,players:1});
+assert.equal(questFightResult.pending,null);
+assert.equal(questFightResult.partialTokensLost,1);
+assert.equal(questFightResult.skipNextTurn,false);
+questFightResult=applyVolkareCombatResult(questFightResult,{tokensLost:1,players:1});
+assert.equal(questFightResult.skipNextTurn,true);
+let questArmyDestroyed=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
+questArmyDestroyed=revealVolkareDeed(questArmyDestroyed,{type:"action",colour:"red"});
+questArmyDestroyed=confirmVolkareStep(questArmyDestroyed,{event:"city_hero_stays_fight"});
+questArmyDestroyed=applyVolkareCombatResult(questArmyDestroyed,{tokensLost:5,players:1,allTroopsDestroyed:true});
+assert.equal(questArmyDestroyed.armyDefeated,true);
+assert.equal(questArmyDestroyed.skipNextTurn,false);
