@@ -95,3 +95,5 @@ The workbook is not sufficient evidence of official status or exact rules. The s
 - The exact edition/revision of the supplied base-game rulebook needs to be established.
 - Any publisher-issued errata/official FAQ for the base game and expansions should be identified and versioned.
 - The official Campaign Book pages 1–8 are covered; photographs are no longer needed once the project transcription and JSON are retained.
+| `data/rules/core-reference.json` | Structured official core-rule reference records | Nine original summaries covering Game Flow, Round Sequence, Deed Cards, Units, Skills, Mana, Player Turn, Movement and Interaction | Derived from the official Ultimate Edition Rulebook, printed pp.1, 4–8; partial coverage only. Each record retains source ID and printed page. |
+
