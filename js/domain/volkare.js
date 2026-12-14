@@ -10,7 +10,7 @@ export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
  if(state.partialTokensLost>0&&!state.skipNextTurn)state={...state,partialTokensLost:0};
  if(state.skipNextTurn)return {...state,skipNextTurn:false,slowed:false,partialTokensLost:0,pending:{kind:"skip",instruction:"Volkare's slowed turn is skipped. Turn his Round Order token face up."}};
- if(state.deckRemaining===0&&state.scenarioId!=="volkares_quest")return {...state,deckExhausted:true,turns:state.turns+1,pending:{kind:"exhausted",moves:2,colour:"blue",reroll:null,instruction:"Deck exhausted: resolve two consecutive Spell-like moves/attacks using blue direction. Do not reroll a Source die.",step:0}};
+ if(state.deckRemaining===0&&state.scenarioId!=="volkares_quest")return {...state,deckExhausted:true,turns:state.turns+1,pending:{kind:"exhausted",moves:2,colour:"blue",reroll:null,instruction:"Deck exhausted: resolve two consecutive Spell-like moves/attacks using blue direction. Do not reroll a Source die.",step:0,phaseAtReveal:state.phase}};
  if(!["wound","action","spell"].includes(type))throw new Error("Choose Wound, Action or Spell.");
  if(type==="wound"){
   if(state.deckRemaining===0)throw new Error("No Deed cards remain.");
