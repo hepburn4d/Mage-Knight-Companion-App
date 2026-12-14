@@ -6,11 +6,11 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.4.0 · Volkare solo engine  
+**Version:** v0.4.1 · Volkare resolution and Proxy Player groundwork  
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
-The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns.
+The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns, Return city-battle outcomes and a separately tested Proxy Player domain engine (the Proxy Player screen is not yet integrated).
 
 ## Product scope
 
@@ -78,7 +78,7 @@ GitHub Actions also runs this validation when relevant data or test files change
 
 ## Next milestones
 
-1. Cross-check the Fame and Reputation track transcriptions against the physical components.
+1. Integrate the Proxy Player domain engine into the Solo Conquest setup and guided Play flow.
 2. Execute the repository validation script in a Node.js runtime and add domain acceptance tests.
 3. Review the state, scenario, opponent and campaign contracts as one coherent architecture.
 4. Produce a mobile-first wireframe/prototype and complete the accessibility token review.
