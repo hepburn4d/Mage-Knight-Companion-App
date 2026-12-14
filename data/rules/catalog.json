@@ -346,7 +346,8 @@
         "Realm of the Dead",
         "Hidden Valley",
         "Lost Relic"
-      ]
+      ],
+      "data_file": "data/scenarios/shades-of-tezla-solo.json"
     },
     {
       "id": "proxy-player",
