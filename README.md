@@ -48,7 +48,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 ## Repository structure
 
-- `research/` — source analysis, design foundations, architecture and domain specifications.
+- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md).
 - `research/sources/` — source-grounded rule and scenario transcriptions.
 - `data/references/` — source provenance.
 - `data/heroes/` — official Hero catalogue.
@@ -74,9 +74,9 @@ Run the dependency-free repository checks with Node.js from the repository root:
 
 ## Next milestones
 
-1. Finish source verification and scenario data coverage.
-2. Complete Fame-track and Reputation-track source transcription.
-3. Finalise campaign branch and scoring validation.
-4. Finalise the shared data schemas and application architecture.
-5. Build the design-system shell only after the foundations are agreed.
-6. Add Play, Reference, Guides and Campaigns incrementally.
+1. Cross-check the Fame and Reputation track transcriptions against the physical components.
+2. Execute the repository validation script in a Node.js runtime and add domain acceptance tests.
+3. Review the state, scenario, opponent and campaign contracts as one coherent architecture.
+4. Produce a mobile-first wireframe/prototype and complete the accessibility token review.
+5. Begin the application shell only after the design and architecture review gates are satisfied.
+6. Implement the first feature slice, then test persistence, responsive behaviour and offline use.
