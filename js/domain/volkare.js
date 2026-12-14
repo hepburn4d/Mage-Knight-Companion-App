@@ -45,7 +45,7 @@ export function resolveVolkareWound(state,{manaColour,matchingUnitRemoved=false}
 }
 export function confirmVolkareStep(state,{event}){
  const p=state.pending;if(!p)throw new Error("No Volkare action is awaiting confirmation.");
- if(p.kind==="skip"||p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
+ if(p.kind==="skip")return {...state,pending:null,log:[...state.log,{event:"turn_skipped"}]};if(p.kind==="wound")throw new Error("Resolve the pending Volkare effect first.");
  if(p.kind==="exhausted"||p.kind==="deed"){
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
