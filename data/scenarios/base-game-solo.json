@@ -49,10 +49,7 @@
         "base": "Fame",
         "achievements": "standard",
         "titles": false,
-        "scenario_bonus": 10,
-        "per_round_finished_early": 30,
-        "dummy_unflipped_cards": 1,
-        "last_round_end_not_announced": 5
+        "scenario_specific_bonus": "Not specified in Ultimate Edition p.18; use the later Apocalypse Dragon solo scenario-book scoring where that version is in use."
       },
       "notes": "The Apocalypse Dragon scenario book provides a later solo summary on p.23; use it as an additional official source for scenario-specific setup and scoring details where applicable."
     },
