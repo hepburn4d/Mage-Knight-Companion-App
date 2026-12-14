@@ -305,7 +305,8 @@
     "The level-up reward sequence alternates: Skill plus Advanced Action at even levels; Command token and Hero-stat change at odd levels.",
     "The initial Command token is present at setup; each odd-numbered level-up beginning at level 3 adds another.",
     "Hero Armor and Hand limit values are printed on the Hero-specific Level tokens; do not use a generic table.",
-    "Exact Fame thresholds beyond level 3 and the full Reputation-space-to-modifier mapping remain pending direct board transcription."
+    "Fame row starts for levels 1–10 have been visually transcribed from a photograph of the physical board; verify these values against the user's own board before implementing the derived level calculation.",
+    "Reputation modifier positions including duplicate L/H spaces have been visually transcribed from a photograph of the physical board; verify against the user's own board before implementation."
   ],
   "source_ids": [
     "ultimate_edition_rulebook_2018",
