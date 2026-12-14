@@ -1,0 +1,654 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "title": "Mage Knight: The Apocalypse Dragon — Campaign Book",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "capture": "Owner-supplied photographs",
+    "scope": "official_solo_only",
+    "reference": "research/sources/apocalypse-dragon-campaign-book-solo.md"
+  },
+  "rules": {
+    "continue_after_non_victory": true,
+    "stars_if_not_victorious": 1,
+    "reputation_recorded_after_each_scenario": true,
+    "reputation_duplicate_notation": {
+      "L": "lower space, closer to X",
+      "H": "higher space, closer to +5"
+    },
+    "higher_level_applies_to": "all campaign scenarios except the first",
+    "higher_level_source": "Apocalypse Dragon rulebook p.21",
+    "higher_level_procedure": [
+      "Choose from cards still available from previous scenario.",
+      "Handle Skills as in normal Starting at a Higher Level rules.",
+      "Campaign specifies level and permitted Faction tokens; crystals may always be bought.",
+      "Remove Wounds from deck.",
+      "Return basic Action cards thrown away or stolen to deck.",
+      "Return other discarded cards (including disbanded Units, strong-effect Artifacts, and thrown-away Deed cards) to their decks.",
+      "Banner Artifacts start in deck, not attached to a Unit.",
+      "Move Reputation Shield three spaces towards 0, stopping at 0; then apply any next-scenario starting bonus."
+    ]
+  },
+  "campaigns": [
+    {
+      "id": "short_apocalypse",
+      "name": "Short Campaign: Apocalypse",
+      "start": "S1",
+      "sections": [
+        {
+          "id": "S1",
+          "title": "For or Against",
+          "choices": [
+            {
+              "id": "A",
+              "scenario": "For the Council",
+              "expansion": "Apocalypse Dragon",
+              "score": [
+                [
+                  8,
+                  1
+                ],
+                [
+                  9,
+                  11,
+                  2
+                ],
+                [
+                  12,
+                  14,
+                  3
+                ],
+                [
+                  15,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "B",
+              "scenario": "Against the Apocalypse",
+              "expansion": "Apocalypse Dragon",
+              "score": [
+                [
+                  39,
+                  1
+                ],
+                [
+                  40,
+                  69,
+                  2
+                ],
+                [
+                  70,
+                  89,
+                  3
+                ],
+                [
+                  90,
+                  null,
+                  4
+                ]
+              ]
+            }
+          ],
+          "next": "S2"
+        },
+        {
+          "id": "S2",
+          "title": "The Four Horsemen",
+          "scenario": "Against the Horsemen",
+          "expansion": "Apocalypse Dragon",
+          "level": 2,
+          "variants": [
+            "The Horsemen's Horses"
+          ],
+          "score": [
+            [
+              99,
+              1
+            ],
+            [
+              100,
+              129,
+              2
+            ],
+            [
+              130,
+              159,
+              3
+            ],
+            [
+              160,
+              null,
+              4
+            ]
+          ],
+          "next": "S3"
+        },
+        {
+          "id": "S3",
+          "title": "The Apocalypse Dragon",
+          "scenario": "Against the Dragon",
+          "expansion": "Apocalypse Dragon",
+          "level": 3,
+          "faction_tokens": {
+            "faction": "Council of the Void",
+            "max": 1
+          },
+          "dragon_head_level_modifier": 1,
+          "dragon_head_modifier_applies_to": [
+            "final battle in lair",
+            "Dragon attacks each Round"
+          ],
+          "score": [
+            [
+              99,
+              1
+            ],
+            [
+              100,
+              139,
+              2
+            ],
+            [
+              140,
+              169,
+              3
+            ],
+            [
+              170,
+              null,
+              4
+            ]
+          ],
+          "next_if": {
+            "dragon_defeated": "S4",
+            "dragon_not_defeated": "S5"
+          }
+        },
+        {
+          "id": "S4",
+          "title": "Defeat of the Apocalypse Dragon",
+          "terminal": true,
+          "action": "score_campaign"
+        },
+        {
+          "id": "S5",
+          "title": "Defeat by the Apocalypse Dragon",
+          "terminal": true,
+          "action": "score_campaign_and_retry"
+        }
+      ]
+    },
+    {
+      "id": "long_council_of_the_void",
+      "name": "Long Campaign: The Council of the Void",
+      "start": "L1",
+      "sections": [
+        {
+          "id": "L1",
+          "title": "Let's Get Out There",
+          "choices": [
+            {
+              "id": "A",
+              "scenario": "Solo Conquest",
+              "expansion": "Base Game",
+              "score": [
+                [
+                  149,
+                  1
+                ],
+                [
+                  150,
+                  199,
+                  2
+                ],
+                [
+                  200,
+                  249,
+                  3
+                ],
+                [
+                  250,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "B",
+              "scenario": "Solo Blitz",
+              "expansion": "Apocalypse Dragon",
+              "score": [
+                [
+                  119,
+                  1
+                ],
+                [
+                  120,
+                  139,
+                  2
+                ],
+                [
+                  140,
+                  159,
+                  3
+                ],
+                [
+                  160,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "C",
+              "scenario": "Life and Death, Solo",
+              "expansion": "Shades of Tezla",
+              "score": [
+                [
+                  119,
+                  1
+                ],
+                [
+                  120,
+                  159,
+                  2
+                ],
+                [
+                  160,
+                  199,
+                  3
+                ],
+                [
+                  200,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "D",
+              "scenario": "The Realm of the Dead, Solo",
+              "expansion": "Shades of Tezla",
+              "score": [
+                [
+                  99,
+                  1
+                ],
+                [
+                  100,
+                  119,
+                  2
+                ],
+                [
+                  120,
+                  139,
+                  3
+                ],
+                [
+                  140,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "E",
+              "scenario": "The Hidden Valley, Solo",
+              "expansion": "Shades of Tezla",
+              "score": [
+                [
+                  89,
+                  1
+                ],
+                [
+                  90,
+                  109,
+                  2
+                ],
+                [
+                  110,
+                  129,
+                  3
+                ],
+                [
+                  130,
+                  null,
+                  4
+                ]
+              ]
+            }
+          ],
+          "next": "L2"
+        },
+        {
+          "id": "L2",
+          "title": "For or Against",
+          "choices": [
+            {
+              "id": "A",
+              "scenario": "For the Council",
+              "expansion": "Apocalypse Dragon",
+              "level": 2,
+              "score": [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  13,
+                  2
+                ],
+                [
+                  14,
+                  16,
+                  3
+                ],
+                [
+                  17,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "B",
+              "scenario": "Against the Apocalypse",
+              "expansion": "Apocalypse Dragon",
+              "level": 2,
+              "score": [
+                [
+                  49,
+                  1
+                ],
+                [
+                  50,
+                  69,
+                  2
+                ],
+                [
+                  70,
+                  99,
+                  3
+                ],
+                [
+                  100,
+                  null,
+                  4
+                ]
+              ]
+            }
+          ],
+          "next": "L3"
+        },
+        {
+          "id": "L3",
+          "title": "The Apocalypse",
+          "choices": [
+            {
+              "id": "A",
+              "scenario": "Against the Horsemen",
+              "expansion": "Apocalypse Dragon",
+              "level": 2,
+              "variants": [
+                "The Horsemen's Horses"
+              ],
+              "score": [
+                [
+                  99,
+                  1
+                ],
+                [
+                  100,
+                  129,
+                  2
+                ],
+                [
+                  130,
+                  159,
+                  3
+                ],
+                [
+                  160,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "B",
+              "scenario": "Apocalypse is Here",
+              "expansion": "Apocalypse Dragon",
+              "level": 2,
+              "variants": [
+                "The Horsemen's Horses"
+              ],
+              "score": [
+                [
+                  109,
+                  1
+                ],
+                [
+                  110,
+                  149,
+                  2
+                ],
+                [
+                  150,
+                  179,
+                  3
+                ],
+                [
+                  180,
+                  null,
+                  4
+                ]
+              ]
+            }
+          ],
+          "next": "L4"
+        },
+        {
+          "id": "L4",
+          "title": "The Apocalypse Dragon",
+          "scenario": "Against the Dragon",
+          "expansion": "Apocalypse Dragon",
+          "level": 3,
+          "faction_tokens": {
+            "faction": "Council of the Void",
+            "max": 1
+          },
+          "dragon_head_level_modifier": 1,
+          "dragon_head_modifier_applies_to": [
+            "final battle in lair",
+            "Dragon attacks each Round"
+          ],
+          "score": [
+            [
+              99,
+              1
+            ],
+            [
+              100,
+              139,
+              2
+            ],
+            [
+              140,
+              169,
+              3
+            ],
+            [
+              170,
+              null,
+              4
+            ]
+          ],
+          "next_if": {
+            "dragon_defeated": "L5",
+            "dragon_not_defeated": "L6"
+          }
+        },
+        {
+          "id": "L5",
+          "title": "Defeat of the Apocalypse Dragon",
+          "next": "L7"
+        },
+        {
+          "id": "L6",
+          "title": "Defeat by the Apocalypse Dragon",
+          "next": "L7"
+        },
+        {
+          "id": "L7",
+          "title": "For or Against the Council",
+          "choices": [
+            {
+              "id": "A",
+              "label": "Stay loyal to the Council of the Void",
+              "scenario_options": [
+                {
+                  "scenario": "Solo Conquest",
+                  "expansion": "Base Game",
+                  "score": [
+                    [
+                      149,
+                      1
+                    ],
+                    [
+                      150,
+                      199,
+                      2
+                    ],
+                    [
+                      200,
+                      249,
+                      3
+                    ],
+                    [
+                      250,
+                      null,
+                      4
+                    ]
+                  ]
+                },
+                {
+                  "scenario": "Solo Blitz",
+                  "expansion": "Apocalypse Dragon",
+                  "score": [
+                    [
+                      119,
+                      1
+                    ],
+                    [
+                      120,
+                      139,
+                      2
+                    ],
+                    [
+                      140,
+                      159,
+                      3
+                    ],
+                    [
+                      160,
+                      null,
+                      4
+                    ]
+                  ]
+                }
+              ],
+              "level": 3,
+              "faction_tokens": {
+                "faction": "Council of the Void",
+                "max": 2
+              },
+              "rounds": "one fewer than scenario standard",
+              "variants": [
+                "Mage Knight in a City"
+              ]
+            },
+            {
+              "id": "B",
+              "label": "Escape and conquer your own lands",
+              "scenario": "Solo Conquest Challenge",
+              "expansion": "Apocalypse Dragon",
+              "level": 3,
+              "rounds": 5,
+              "score": [
+                [
+                  139,
+                  1
+                ],
+                [
+                  140,
+                  179,
+                  2
+                ],
+                [
+                  180,
+                  229,
+                  3
+                ],
+                [
+                  230,
+                  null,
+                  4
+                ]
+              ]
+            },
+            {
+              "id": "C",
+              "label": "Escape and venture out into the world",
+              "scenario": "The Fractured Lands",
+              "expansion": "Apocalypse Dragon",
+              "level": 3,
+              "rounds": 3,
+              "score": [
+                [
+                  99,
+                  1
+                ],
+                [
+                  100,
+                  119,
+                  2
+                ],
+                [
+                  120,
+                  149,
+                  3
+                ],
+                [
+                  150,
+                  null,
+                  4
+                ]
+              ]
+            }
+          ],
+          "next": "L8"
+        },
+        {
+          "id": "L8",
+          "title": "End of Campaign",
+          "terminal": true,
+          "action": "score_campaign"
+        }
+      ]
+    }
+  ],
+  "scoring_format": "Each score range is [upper_bound,stars] for the first range, then [lower_bound,upper_bound,stars]; null means no upper bound. If not victorious, award exactly 1 star instead of applying the score range.",
+  "provenance_note": "Official solo campaign material only; competitive/cooperative paths and fan-made content excluded."
+}
