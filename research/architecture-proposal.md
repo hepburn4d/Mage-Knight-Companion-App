@@ -56,6 +56,8 @@ Keep game content separate from UI and application state.
 
 ### Runtime state
 - Active game: selected Hero, scenario, mode, current Round, Day/Night, turn position and status.
+- Separate immutable reference definitions, domain state, player-confirmed physical events and transient presentation state.
+- A versioned resolved scenario context, created at session start, so a saved session retains the rule/configuration version under which it began.
 - Fame, Fame level and level-up events; Reputation track position and modifier. Derive level only from the fully verified Fame-track threshold table; until that is complete, store the player's confirmed level separately from Fame.
 - Standard Dummy Player: Hero identity, Deed deck/discard counts, crystal inventory, tactic selection, round-end state and Solo Skill offer state where required.
 - Proxy Player: selected Hero, map position supplied by player, objective card, crystals, Shield markers, deck state and completed objective (only when variant selected).
@@ -140,10 +142,11 @@ Suggested structure:
 This is a proposed logical layout; actual folders can be adjusted as the data register matures.
 
 ### Responsibilities
-- **Data:** versioned JSON, no UI logic.
-- **Domain:** pure rules calculations and state transitions, testable without DOM.
-- **State:** active session and campaign state, persistence adapters.
-- **UI:** reusable components and views, no embedded rules calculations.
+- **Data:** versioned JSON definitions, no UI or runtime logic.
+- **Domain:** pure scenario coordination, rules calculations and state transitions, testable without DOM.
+- **Opponent engines:** distinct Standard Dummy, Volkare and optional Proxy procedures; no generic opponent logic that erases their differences.
+- **State:** active session, campaign aggregate and confirmed-event history; persistence adapters.
+- **UI:** reusable components and views, no embedded rules calculations; navigation/rendering never advances game state.
 - **Search:** client-side index built from rule/scenario/reference JSON.
 - **Persistence:** IndexedDB for structured game/campaign records; localStorage only for lightweight preferences. Export/import JSON backup to protect user records.
 
