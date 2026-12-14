@@ -1184,6 +1184,27 @@
       "record_ids": [
         "campaign-higher-level-setup"
       ]
+    },
+    {
+      "id": "multiple-dummy-players",
+      "title": "Multiple Dummy Players",
+      "category": "solo_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        45
+      ],
+      "keywords": [
+        "multiple Dummy Players",
+        "solo",
+        "cooperative",
+        "Dummy Player",
+        "Proxy Player",
+        "Tactic cards"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "multiple-dummy-players"
+      ]
     }
   ]
 }
