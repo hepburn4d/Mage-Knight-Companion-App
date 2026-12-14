@@ -49,7 +49,8 @@ export function confirmVolkareStep(state,{event}){
   if(event==="city_hero_retreat"||event==="city_hero_stays_fight"){
    if(state.scenarioId!=="volkares_quest"||p.target!=="attack")throw new Error("City-occupant choices apply only to a Quest attack against a Hero in a conquered city.");
    const choice=event==="city_hero_retreat"?"retreat_with_wounds":"stay_and_fight";
-   return {...state,pending:null,log:[...state.log,{event:"city_hero_decision",choice,instruction:choice==="retreat_with_wounds"?"The Hero retreats and takes Wounds.":"The Hero stays and fights; resolve combat using the Lost Legion combat rules. If Volkare ends his turn on the city, the Heroes must withdraw."}]};
+   const log=[...state.log,{event:"city_hero_decision",choice,instruction:choice==="retreat_with_wounds"?"The Hero retreats and takes Wounds.":"The Hero stays and fights; resolve combat using the Lost Legion combat rules. If Volkare ends his turn on the city, the Heroes must withdraw."}];
+   return choice==="retreat_with_wounds"?{...state,pending:null,log}:{...state,pending:{kind:"combat_result",instruction:"Resolve the Hero's combat against Volkare. Record the number of army tokens defeated and whether his entire army was destroyed.",players:1},log};
   }
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
