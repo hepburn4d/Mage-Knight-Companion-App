@@ -81,7 +81,8 @@
         "lost_relic"
       ],
       "url": "https://www.mageknight.net/wp-content/uploads/Mage-Knight-Board-Game-Expansion-Shades-of-Tezla-Rules.pdf",
-      "status": "canonical_for_expansion_additions"
+      "status": "official_publisher_pdf_verified",
+      "notes": "Official publisher-hosted PDF located during research. The project currently has scenario-specific solo transcriptions, but the expansion's general rules still need systematic extraction and validation."
     },
     {
       "id": "apocalypse_dragon_rulebook_2026",
