@@ -62,3 +62,14 @@ let finalRound=createVolkareState({scenarioId:"volkares_return_blitz",combatLeve
 finalRound.round=4;finalRound=advanceVolkareRound(finalRound);assert.equal(finalRound.defeated,true);
 let partial=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});partial=applyVolkareCombatResult(partial,{tokensLost:1,players:1});partial=revealVolkareDeed(partial,{type:"action",colour:"blue"});assert.equal(partial.partialTokensLost,0);
 console.log("Volkare city outcome tests passed.");
+
+let citySpell=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+citySpell.phase="battle_for_city";
+citySpell.pending={kind:"deed",type:"spell",colour:"blue",moves:2,step:0,phaseAtReveal:"battle_for_city"};
+citySpell=resolveVolkareCityOutcome(citySpell,{cityConquered:true,defended:true,tokensLost:1,players:1});
+assert.equal(citySpell.phase,"race_for_city");assert.equal(citySpell.pending.step,1);assert.equal(citySpell.pending.phaseAtReveal,"race_for_city");
+citySpell=confirmVolkareStep(citySpell,{event:"movement_confirmed"});assert.equal(citySpell.pending,null);
+let plunderSpell=createVolkareState({scenarioId:"volkares_return_epic",combatLevel:"Daring",raceLevel:"Fair",wounds:18});
+plunderSpell.phase="battle_for_city";plunderSpell.pending={kind:"exhausted",moves:2,step:0,phaseAtReveal:"battle_for_city"};
+plunderSpell=resolveVolkareCityOutcome(plunderSpell,{cityConquered:true,defended:false});
+assert.equal(plunderSpell.cityPlunderCount,1);assert.equal(plunderSpell.pending.step,1);assert.equal(plunderSpell.pending.phaseAtReveal,"battle_for_city");
