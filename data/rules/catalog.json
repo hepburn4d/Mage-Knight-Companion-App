@@ -1118,6 +1118,72 @@
       "record_ids": [
         "shades-publisher-faq"
       ]
+    },
+    {
+      "id": "coral-set-aside",
+      "title": "Coral's Set Aside Effect",
+      "category": "card_effects",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        7
+      ],
+      "keywords": [
+        "Coral",
+        "Quick-Witted",
+        "Set Aside",
+        "Deed deck",
+        "draw",
+        "opening hand"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "coral-set-aside"
+      ]
+    },
+    {
+      "id": "apocalypse-new-map-sites",
+      "title": "Oases, Ziggurats and Pyramids",
+      "category": "map_sites",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        8,
+        9
+      ],
+      "keywords": [
+        "Oasis",
+        "Ziggurat",
+        "Pyramid",
+        "trap",
+        "floor",
+        "mana dice",
+        "possessed enemy"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-new-map-sites"
+      ]
+    },
+    {
+      "id": "campaign-higher-level-setup",
+      "title": "Starting at a Higher Level During a Campaign",
+      "category": "campaign_setup",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        21
+      ],
+      "keywords": [
+        "campaign",
+        "starting level",
+        "retained cards",
+        "Wounds",
+        "Banner Artifacts",
+        "Reputation",
+        "carry-over"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "campaign-higher-level-setup"
+      ]
     }
   ]
 }
