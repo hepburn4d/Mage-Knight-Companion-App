@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "official_solo_only",
+  "authority": "Ultimate Edition (2018) for core base/Lost Legion/Krang/Shades rules; Apocalypse Dragon (2026) for its own additions and scenarios",
+  "dedicated_solo_scenarios": [
+    {
+      "id": "first_reconnaissance_solo",
+      "name": "First Reconnaissance — Solo",
+      "expansion": "Base Game / Ultimate Edition",
+      "source": {
+        "document": "Mage Knight Ultimate Edition Rulebook",
+        "pages": [
+          18
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_variant",
+      "notes": "Four-round solo variant; two-player setup with eight countryside tiles; Solo Conquest tactic rules; no titles."
+    },
+    {
+      "id": "solo_conquest",
+      "name": "Solo Conquest",
+      "expansion": "Base Game / Ultimate Edition",
+      "source": {
+        "document": "Mage Knight Ultimate Edition Rulebook",
+        "pages": [
+          19
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "volkares_return_epic",
+      "name": "Volkare's Return — Epic",
+      "expansion": "The Lost Legion",
+      "source": {
+        "document": "The Lost Legion Expansion Rulebook",
+        "pages": [
+          14,
+          15
+        ]
+      },
+      "opponent": "volkare",
+      "support": "dedicated_solo_scenario",
+      "difficultyAxes": [
+        "combat_level",
+        "race_level"
+      ]
+    },
+    {
+      "id": "volkares_return_blitz",
+      "name": "Volkare's Return — Blitz",
+      "expansion": "The Lost Legion",
+      "source": {
+        "document": "The Lost Legion Expansion Rulebook",
+        "pages": [
+          16
+        ]
+      },
+      "opponent": "volkare",
+      "support": "dedicated_solo_scenario",
+      "difficultyAxes": [
+        "combat_level",
+        "race_level"
+      ]
+    },
+    {
+      "id": "volkares_quest",
+      "name": "Volkare's Quest",
+      "expansion": "The Lost Legion",
+      "source": {
+        "document": "The Lost Legion Expansion Rulebook",
+        "pages": [
+          17,
+          18,
+          19
+        ]
+      },
+      "opponent": "volkare",
+      "support": "dedicated_solo_scenario",
+      "difficultyAxes": [
+        "combat_level",
+        "race_level"
+      ]
+    },
+    {
+      "id": "life_and_death_solo",
+      "name": "Life and Death — Solo",
+      "expansion": "Shades of Tezla",
+      "source": {
+        "document": "Shades of Tezla Expansion Rulebook",
+        "pages": [
+          6,
+          7
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "realm_of_the_dead_solo",
+      "name": "The Realm of the Dead — Solo",
+      "expansion": "Shades of Tezla",
+      "source": {
+        "document": "Shades of Tezla Expansion Rulebook",
+        "pages": [
+          9,
+          10
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "hidden_valley_solo",
+      "name": "The Hidden Valley — Solo",
+      "expansion": "Shades of Tezla",
+      "source": {
+        "document": "Shades of Tezla Expansion Rulebook",
+        "pages": [
+          10,
+          11
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "lost_relic_solo",
+      "name": "The Lost Relic — Solo",
+      "expansion": "Shades of Tezla",
+      "source": {
+        "document": "Shades of Tezla Expansion Rulebook",
+        "pages": [
+          12,
+          13
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "first_reconnaissance_solo_ad",
+      "name": "First Reconnaissance — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          23
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario",
+      "notes": "Expansion scenario-book summary of the original training scenario."
+    },
+    {
+      "id": "solo_blitz",
+      "name": "Solo Blitz",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          24
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "for_the_council_solo",
+      "name": "For the Council — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          24,
+          25
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "against_the_apocalypse_solo",
+      "name": "Against the Apocalypse — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          26,
+          28
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "against_the_horsemen_solo",
+      "name": "Against the Horsemen — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          28,
+          30
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "against_the_dragon_solo",
+      "name": "Against the Dragon — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          31,
+          34
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "apocalypse_is_here_solo",
+      "name": "Apocalypse is Here — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          34,
+          38
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "fractured_lands_solo",
+      "name": "The Fractured Lands — Solo",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          40,
+          41
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario"
+    },
+    {
+      "id": "solo_conquest_challenge",
+      "name": "Solo Conquest Challenge",
+      "expansion": "Apocalypse Dragon",
+      "source": {
+        "document": "Apocalypse Dragon Rulebook",
+        "pages": [
+          41,
+          42
+        ]
+      },
+      "opponent": "standard_dummy",
+      "support": "dedicated_solo_scenario",
+      "notes": "Hero-specific setup, first-level-up Skill, objectives and scoring."
+    }
+  ],
+  "official_conversion_permission": {
+    "status": "official_general_rule",
+    "source": {
+      "document": "Mage Knight Ultimate Edition Rulebook",
+      "page": 19
+    },
+    "description": "The official Solo Conquest entry permits playing any other mission as solo by using similar setup modifications and special rules as Solo Conquest.",
+    "implementation": "Offer this as an explicitly labelled official solo conversion option. Do not imply that every converted mission has a dedicated official solo setup, balance pass, or scoring rules."
+  },
+  "excluded": {
+    "fan_made_modes": true,
+    "fan_made_scenarios": true,
+    "community_only_solo_adaptations": true,
+    "examples": [
+      "Solo Blitz Conquest: Spellbound",
+      "Hunting for the Rogue Knight",
+      "Return to the Void",
+      "Revenge of the Dragon Lords"
+    ]
+  }
+}
