@@ -1,0 +1,150 @@
+#!/usr/bin/env node
+/**
+ * Dependency-free repository data checks.
+ * Run from the repository root: node tests/validate-data.mjs
+ */
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+
+const jsonFiles = [
+  "data/references/sources.json",
+  "data/heroes/catalog.json",
+  "data/rules/catalog.json",
+  "data/rules/core-reference.json",
+  "data/rules/lost-legion-reference.json",
+  "data/rules/shades-reference.json",
+  "data/rules/apocalypse-dragon-reference.json",
+  "data/scenarios/official-solo-catalog.json",
+  "data/scenarios/base-game-solo.json",
+  "data/scenarios/volkare-solo.json",
+  "data/scenarios/shades-of-tezla-solo.json",
+  "data/scenarios/apocalypse-dragon-solo.json",
+  "data/progression/core-progression.json",
+  "data/campaigns/apocalypse-dragon-campaigns-solo.json",
+  "data/opponents/standard-dummy.json",
+  "data/opponents/proxy-player.json",
+  "assets/manifest.json"
+];
+
+const data = Object.fromEntries(await Promise.all(jsonFiles.map(async (path) => {
+  const raw = await readFile(new URL(`../${path}`, import.meta.url), "utf8");
+  return [path, JSON.parse(raw)];
+})));
+
+const unique = (items, label) => {
+  const ids = items.map((item) => item.id);
+  assert.equal(new Set(ids).size, ids.length, `Duplicate IDs in ${label}`);
+};
+
+const sources = data["data/references/sources.json"].sources;
+const sourceIds = new Set(sources.map((source) => source.id));
+const heroes = data["data/heroes/catalog.json"].heroes;
+const topics = data["data/rules/catalog.json"].rules;
+const ruleFiles = [
+  "data/rules/core-reference.json",
+  "data/rules/lost-legion-reference.json",
+  "data/rules/shades-reference.json",
+  "data/rules/apocalypse-dragon-reference.json"
+];
+const records = ruleFiles.flatMap((path) => data[path].records);
+const topicIds = new Set(topics.map((topic) => topic.id));
+
+unique(sources, "source registry");
+unique(heroes, "Hero catalogue");
+unique(topics, "rule topic catalogue");
+unique(records, "rule records");
+
+for (const hero of heroes) {
+  assert(sourceIds.has(hero.source_id), `Unregistered source for Hero: ${hero.id}`);
+}
+for (const topic of topics) {
+  assert(sourceIds.has(topic.source_id), `Unregistered source for topic: ${topic.id}`);
+  if (topic.record_file) {
+    const target = data[topic.record_file];
+    assert(target, `Missing rule record file: ${topic.record_file}`);
+    const recordIds = new Set(target.records.map((record) => record.id));
+    for (const recordId of topic.record_ids ?? []) {
+      assert(recordIds.has(recordId), `Broken topic-to-record link: ${topic.id} -> ${recordId}`);
+    }
+  }
+}
+for (const record of records) {
+  assert(sourceIds.has(record.source_id), `Unregistered source for rule record: ${record.id}`);
+  for (const relatedId of record.related_rule_ids ?? []) {
+    assert(topicIds.has(relatedId), `Unresolved related topic: ${record.id} -> ${relatedId}`);
+  }
+}
+
+const scenarioCatalogue = data["data/scenarios/official-solo-catalog.json"].dedicated_solo_scenarios;
+unique(scenarioCatalogue, "official solo scenario catalogue");
+for (const scenario of scenarioCatalogue) {
+  assert(sourceIds.has(scenario.source_id), `Unregistered scenario source: ${scenario.id}`);
+  assert(data[scenario.data_file], `Missing scenario data file: ${scenario.data_file}`);
+}
+
+const progression = data["data/progression/core-progression.json"];
+const thresholds = progression.fame.verified_level_thresholds;
+assert.equal(thresholds[0].level, 1, "Fame thresholds must begin at level 1");
+for (let i = 1; i < thresholds.length; i += 1) {
+  assert.equal(thresholds[i].level, thresholds[i - 1].level + 1, "Fame levels must be consecutive");
+  assert(thresholds[i].total_fame > thresholds[i - 1].total_fame, "Fame thresholds must increase");
+}
+const reputation = progression.reputation.track_positions;
+assert.equal(reputation.filter((space) => space.initial_position).length, 1, "Exactly one starting Reputation space is required");
+assert.equal(reputation.find((space) => space.initial_position)?.label, "0L", "Starting Reputation position must match the recorded component transcription");
+
+const campaignData = data["data/campaigns/apocalypse-dragon-campaigns-solo.json"];
+const allScoreBands = [];
+const campaignIds = campaignData.campaigns.map((campaign) => campaign.id);
+unique(campaignData.campaigns, "campaign catalogue");
+
+for (const campaign of campaignData.campaigns) {
+  const sectionIds = new Set(campaign.sections.map((section) => section.id));
+  assert(sectionIds.has(campaign.start), `Campaign start section missing: ${campaign.id}`);
+  const inspect = (value) => {
+    if (!value || typeof value !== "object") return;
+    if (Array.isArray(value.score_bands)) allScoreBands.push({ campaign: campaign.id, bands: value.score_bands });
+    if (typeof value.next === "string") assert(sectionIds.has(value.next), `Unresolved campaign transition: ${campaign.id} -> ${value.next}`);
+    if (value.next_if && typeof value.next_if === "object") {
+      for (const target of Object.values(value.next_if)) {
+        if (typeof target === "string") assert(sectionIds.has(target), `Unresolved conditional transition: ${campaign.id} -> ${target}`);
+      }
+    }
+    for (const child of Object.values(value)) inspect(child);
+  };
+  inspect(campaign.sections);
+}
+
+assert.equal(allScoreBands.length, 18, "Expected all campaign scoring tables to be discovered");
+for (const { campaign, bands } of allScoreBands) {
+  assert(bands.length > 0, `Empty score bands in ${campaign}`);
+  assert.equal(bands[0][0], null, `First score band must be unbounded below in ${campaign}`);
+  assert.equal(bands.at(-1)[1], null, `Last score band must be unbounded above in ${campaign}`);
+  for (let i = 0; i < bands.length; i += 1) {
+    const [min, max, stars] = bands[i];
+    assert(Number.isInteger(stars) && stars >= 1, `Invalid star value in ${campaign}`);
+    if (min !== null) assert(Number.isInteger(min), `Invalid lower score bound in ${campaign}`);
+    if (max !== null) assert(Number.isInteger(max), `Invalid upper score bound in ${campaign}`);
+    if (min !== null && max !== null) assert(min <= max, `Inverted score band in ${campaign}`);
+    if (i > 0) {
+      const previousMax = bands[i - 1][1];
+      assert.notEqual(previousMax, null, `Premature unbounded score band in ${campaign}`);
+      assert.equal(min, previousMax + 1, `Gap or overlap in score bands for ${campaign}`);
+    }
+  }
+}
+
+assert.equal(data["data/opponents/standard-dummy.json"].id, "standard_dummy");
+assert.equal(data["data/opponents/proxy-player.json"].replaces, "standard_dummy");
+assert.equal(data["data/opponents/proxy-player.json"].default, false);
+
+console.log([
+  `PASS: ${jsonFiles.length} JSON files parsed`,
+  `PASS: ${sources.length} registered sources`,
+  `PASS: ${heroes.length} Heroes`,
+  `PASS: ${topics.length} unique rule topics`,
+  `PASS: ${records.length} source-linked rule records`,
+  `PASS: ${scenarioCatalogue.length} dedicated solo scenarios`,
+  `PASS: ${allScoreBands.length} continuous campaign score tables`,
+  "PASS: campaign transitions and opponent separation"
+].join("\\n"));
