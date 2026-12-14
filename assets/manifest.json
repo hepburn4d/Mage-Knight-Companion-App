@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0.0",
+  "status": "inventory_foundation_only",
+  "policy": {
+    "no_asset_reuse_without_provenance": true,
+    "uploaded_pdf_or_image_does_not_grant_redistribution_rights": true,
+    "official_artwork_requires_permission_or_licensed_source": true,
+    "original_interface_icons_preferred": true,
+    "svg_preferred_for_interface_icons": true,
+    "transparent_background_when_required": true
+  },
+  "categories": [
+    "navigation",
+    "actions",
+    "mana",
+    "heroes",
+    "enemies",
+    "locations",
+    "sites",
+    "units",
+    "campaigns",
+    "status",
+    "decorative"
+  ],
+  "metadata_required": [
+    "id",
+    "name",
+    "category",
+    "tags",
+    "file",
+    "format",
+    "transparent_background",
+    "source_id",
+    "creator",
+    "licence",
+    "permission_status",
+    "intended_use"
+  ],
+  "licence_status_values": [
+    "original_project_asset",
+    "public_domain_verified",
+    "open_licence_verified",
+    "permission_granted",
+    "permission_required",
+    "unknown_do_not_use"
+  ],
+  "assets": [],
+  "planned_original_assets": [
+    "navigation/play.svg",
+    "navigation/reference.svg",
+    "navigation/guides.svg",
+    "navigation/campaigns.svg",
+    "actions/search.svg",
+    "actions/back.svg",
+    "actions/confirm.svg",
+    "actions/close.svg",
+    "status/success.svg",
+    "status/warning.svg",
+    "status/danger.svg",
+    "status/information.svg",
+    "game/day.svg",
+    "game/night.svg",
+    "game/round.svg",
+    "game/fame.svg",
+    "game/reputation.svg"
+  ],
+  "notes": [
+    "No game artwork has been copied or extracted into the repository.",
+    "The original icon set should use a consistent stroke weight and remain legible at small mobile sizes.",
+    "Mana symbols must preserve their official colour semantics; use only permitted assets or original neutral containers around them.",
+    "Decorative assets are lower priority than functional iconography and rules readability."
+  ]
+}
