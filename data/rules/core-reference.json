@@ -423,6 +423,175 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "combat",
+      "title": "Combat with Enemies",
+      "category": "combat",
+      "summary": "Enemy combat has four phases: Ranged and Siege Attack, Block, Assign Damage and Attack. Resolve attacks and damage using enemy resistances, abilities and the relevant site rules.",
+      "procedure": [
+        "Initiate combat through an assault, an adventure-site action, burning a monastery, challenging adjacent rampaging enemies, or provoking an enemy during movement.",
+        "Reveal all enemies that must be fought. Only one enemy combat may be initiated per turn, although a single combat may include multiple enemies in the situations allowed by the rules.",
+        "Ranged and Siege Attack: make one or more attacks against selected enemies. Fortified enemies restrict which attack types can target them; apply resistance reductions to the attack total.",
+        "Block: resolve enemy Summon effects, then attempt to block each chosen enemy individually. A block must meet or exceed that enemy's attack value; inefficient elemental blocks are halved.",
+        "Assign Damage: each unblocked enemy deals damage. Assign damage to eligible Units or the Hero, applying Armor and relevant resistance or enemy-ability rules.",
+        "Attack: use remaining attacks to defeat enemies. In this phase, Ranged, Siege and regular Attacks may be combined; fortifications no longer restrict targets.",
+        "Resolve combat outcomes, including defeated enemies, site control, Reputation, Shield tokens, retreats and rewards, as applicable."
+      ],
+      "keywords": [
+        "combat",
+        "enemy",
+        "assault",
+        "Ranged Attack",
+        "Siege Attack",
+        "Block",
+        "Assign Damage",
+        "Attack",
+        "Armor",
+        "resistance",
+        "fortified",
+        "Summon",
+        "Brutal",
+        "Poison",
+        "Paralyze",
+        "Swift"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8,
+        9,
+        10
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "An assault on a fortified site costs 1 Reputation regardless of combat outcome.",
+        "An enemy fortified both by its site and its own Fortified ability cannot be targeted during the Ranged and Siege Attack phase.",
+        "A failed Block does not reduce the enemy's attack; a successful Block prevents that enemy's damage in the Assign Damage phase.",
+        "Damage assigned to a non-resistant Unit normally wounds it even if the damage is lower than its Armor; Armor reduces remaining damage after the Wound is applied.",
+        "A Hero receives Wound cards until all damage is assigned. Reaching the unmodified Hand limit in Wounds added during combat causes a Knock Out.",
+        "The final Attack phase ignores fortifications and permits regular, Ranged and Siege Attacks to be combined.",
+        "Site-specific outcomes and rewards must be checked against the relevant Site Description or City card."
+      ],
+      "related_rule_ids": [
+        "player-turn",
+        "movement",
+        "wounds-healing",
+        "end-of-turn",
+        "fame-level-progression",
+        "reputation-influence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "end-of-turn",
+      "title": "End of the Turn",
+      "category": "turn_sequence",
+      "summary": "After announcing the turn's end, return Source dice, resolve Forced Withdrawal if needed, clear the Play area, take space and combat benefits, resolve level-ups, then draw to the applicable Hand limit.",
+      "procedure": [
+        "Reroll and return Source dice used during the turn.",
+        "Check whether the Hero is on a safe space. If not, backtrack to a safe space and take one Wound for each space moved while withdrawing.",
+        "Return mana tokens from the Play area to the bank and move played cards to the discard pile, except cards that were thrown away.",
+        "Resolve the end-space benefit, if any, such as a Magical Glade or Crystal Mine.",
+        "Take rewards earned in combat, following the relevant reward procedure.",
+        "Resolve each Fame-track line crossed this turn: update the Level token, gain a Command token or Skill and Advanced Action as indicated by that level.",
+        "Optionally discard non-Wound cards from hand, then draw up to the current Hand limit, including eligible keep/city and Tactic bonuses."
+      ],
+      "keywords": [
+        "End of Turn",
+        "Forced Withdrawal",
+        "safe space",
+        "rewards",
+        "level up",
+        "Fame",
+        "Command token",
+        "Hand limit",
+        "draw cards",
+        "Magical Glade",
+        "Crystal Mine"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Forced Withdrawal adds one Wound per space backtracked.",
+        "A Magical Glade may remove one Wound from hand or discard pile, but cannot heal Units.",
+        "A Crystal Mine grants a crystal only if the Inventory has fewer than three crystals of that colour.",
+        "A Unit reward may be postponed until after a level-up that grants a Command token; otherwise an occupied Command limit requires disbanding a Unit or forfeiting the reward.",
+        "If the player already has more cards than the Hand limit, they do not discard down; they simply draw no cards.",
+        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic permits it."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "movement",
+        "fame-level-progression",
+        "using-units",
+        "wounds-healing",
+        "round-sequence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "wounds-healing",
+      "title": "Wounds and Healing",
+      "category": "health",
+      "summary": "Hero Wounds enter the hand; Unit Wounds are placed on the Unit. Healing points remove Wounds, while Rest normally moves Hero Wounds to the discard pile rather than removing them from the game.",
+      "procedure": [
+        "When the Hero is wounded, take the required Wound cards into the hand.",
+        "Wound cards cannot normally be played, discarded or used sideways. At the end of a Round, Wounds still in hand are shuffled into the Deed deck.",
+        "A Wounded Unit cannot be activated or assigned damage. It retains its Ready/Spent state and is readied normally at the start of a new Round, but remains unavailable until healed.",
+        "Generate Healing points during the turn or buy them at eligible sites. Healing may be used while Resting but not during combat.",
+        "Spend 1 Healing point to throw away one Wound card from the Hero's hand. Healing a Unit costs Healing points equal to that Unit's level for each Wound removed.",
+        "Resolve all healing before entering combat; unspent Healing points disappear when combat begins."
+      ],
+      "keywords": [
+        "Wound",
+        "Wounded Unit",
+        "Healing",
+        "Heal",
+        "Rest",
+        "Slow Recovery",
+        "Poison",
+        "Magical Glade",
+        "discard pile"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Standard Rest and Slow Recovery discard Wound cards to the discard pile; they do not remove them from the game.",
+        "A Unit with two Wounds, such as from a Poison attack, requires two separate healing applications.",
+        "Effects that heal a Unit remove one Wound from that Unit unless stated otherwise.",
+        "The Magical Glade effect is separate from Healing points and cannot heal Units or be combined with other healing effects."
+      ],
+      "related_rule_ids": [
+        "player-turn",
+        "combat",
+        "end-of-turn",
+        "using-units"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
