@@ -6,7 +6,7 @@
 
 ## Automated checks performed
 
-All 13 repository JSON files listed below were fetched from GitHub and parsed successfully:
+All 14 repository JSON files were fetched from GitHub and parsed successfully. The original 13 files listed below remain valid; the new `data/rules/core-reference.json` was also parsed successfully:
 
 - `data/references/sources.json`
 - `data/heroes/catalog.json`
@@ -21,15 +21,16 @@ All 13 repository JSON files listed below were fetched from GitHub and parsed su
 - `assets/manifest.json`
 - `data/opponents/standard-dummy.json`
 - `data/opponents/proxy-player.json`
+- `data/rules/core-reference.json`
 
 ### Results
 
 | Check | Result |
 |---|---|
-| JSON syntax | 13 of 13 files valid |
+| JSON syntax | 14 of 14 files valid |
 | Source registry | 20 source records |
 | Hero catalogue | 8 official playable Heroes |
-| Rules topic index | 20 topics |
+| Rules topic index | 24 topics (partial record coverage) |
 | Dedicated solo scenario catalogue | 17 unique scenarios |
 | Solo opponent engines | Standard Dummy Player and optional Proxy Player structured separately; Volkare has its own scenario engine data |
 | Campaign definitions | 2 |
@@ -76,3 +77,7 @@ No HTML/CSS/JavaScript feature code has been created. GitHub Pages deployment an
 - Combat, End of Turn, Wounds and Healing, setup and remaining expansion-specific topics are not yet fully authored.
 - This is a content-authoring milestone, not an application runtime or browser test.
 
+
+## Latest rules-data validation
+
+The three rules files were fetched again from the repository and parsed as JSON. All 9 authored records reference a registered source ID. All related-rule IDs resolve to catalogue topics, and every catalogue link to a record in `core-reference.json` resolves. Result: no missing source IDs, related topics or record references.
