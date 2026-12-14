@@ -116,7 +116,7 @@ assert.equal(questMultiRetreat.pending,null);
 
 let questFightResult=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
 questFightResult=revealVolkareDeed(questFightResult,{type:"action",colour:"red"});
-questFightResult=confirmVolkareStep(questFightResult,{event:"city_hero_stays_fight"});
+questFightResult=confirmVolkareStep(questFightResult,{event:"city_hero_decision",choice:"fight",totalHeroes:1});
 assert.equal(questFightResult.pending.kind,"combat_result");
 questFightResult=applyVolkareCombatResult(questFightResult,{tokensLost:1,players:1});
 assert.equal(questFightResult.pending,null);
@@ -126,7 +126,7 @@ questFightResult=applyVolkareCombatResult(questFightResult,{tokensLost:1,players
 assert.equal(questFightResult.skipNextTurn,true);
 let questArmyDestroyed=createVolkareState({scenarioId:"volkares_quest",combatLevel:"Daring",raceLevel:"Fair",wounds:20});
 questArmyDestroyed=revealVolkareDeed(questArmyDestroyed,{type:"action",colour:"red"});
-questArmyDestroyed=confirmVolkareStep(questArmyDestroyed,{event:"city_hero_stays_fight"});
+questArmyDestroyed=confirmVolkareStep(questArmyDestroyed,{event:"city_hero_decision",choice:"fight",totalHeroes:1});
 questArmyDestroyed=applyVolkareCombatResult(questArmyDestroyed,{tokensLost:5,players:1,allTroopsDestroyed:true});
 assert.equal(questArmyDestroyed.armyDefeated,true);
 assert.equal(questArmyDestroyed.skipNextTurn,false);
@@ -145,4 +145,4 @@ assert.equal(returnRedSpell.pending.moves,1);
 assert.match(returnRedSpell.pending.instruction,/two spaces away/);
 returnRedSpell=confirmVolkareStep(returnRedSpell,{event:"attack_resolved"});
 assert.equal(returnRedSpell.pending,null);
-assert.throws(()=>confirmVolkareStep({...returnRedSpell,pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_retreat"}),/City-occupant choices apply only to a Quest attack/);
+assert.throws(()=>confirmVolkareStep({...returnRedSpell,pending:{kind:"deed",target:"attack",moves:1,step:0}},{event:"city_hero_decision",choice:"retreat",totalHeroes:1}),/City-occupant choices apply only to a Quest attack/);
