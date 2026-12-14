@@ -1,6 +1,6 @@
 # Rules Database — Data Model and Editorial Rules
 
-**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, not the finished rules database.
+**Status:** Data model proposal; the current `data/rules/catalog.json` is a topic index, with 45 concise rule-reference records authored across four source families. Topic coverage remains partial.
 
 ## 1. Rule record structure
 
