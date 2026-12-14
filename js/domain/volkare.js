@@ -70,7 +70,7 @@ export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLo
  }
  if(!Number.isInteger(tokensLost)||tokensLost<0||!Number.isInteger(players)||players<1)throw new Error("Enter valid combat results.");
  const takesCity=tokensLost<players;
- return {...state,cityConquered:true,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
+ return {...state,phase:takesCity?"battle_for_city":"race_for_city",cityConquered:true,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
 }
 export function advanceVolkareRound(state){
  if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");
