@@ -955,7 +955,7 @@
       "id": "elusive-enemies",
       "title": "Elusive Enemies",
       "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -976,7 +976,7 @@
       "id": "assassination-enemies",
       "title": "Assassination",
       "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -996,7 +996,7 @@
       "id": "cumbersome-enemies",
       "title": "Cumbersome",
       "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -1016,7 +1016,7 @@
       "id": "unfortified-enemies",
       "title": "Unfortified",
       "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -1035,7 +1035,7 @@
       "id": "deep-mines",
       "title": "Deep Mines",
       "category": "map_sites",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         4
       ],
@@ -1055,7 +1055,7 @@
       "id": "new-unit-rules",
       "title": "New Unit Rules",
       "category": "units",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -1077,7 +1077,7 @@
       "id": "new-banners",
       "title": "New Banners",
       "category": "artifacts",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         5
       ],
@@ -1097,7 +1097,7 @@
       "id": "new-card-effects",
       "title": "New Card Effect Timing",
       "category": "card_effects",
-      "source_id": "lost_legion_rulebook_2012",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         6
       ],
