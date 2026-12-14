@@ -165,7 +165,11 @@ SVG is preferred for original interface icons. Use raster artwork for illustrati
 - Desktop: wider reading column and optional supporting panel; do not simply stretch mobile cards.
 - Test portrait and landscape, text zoom, keyboard focus, reduced motion and high-contrast settings.
 
-## 11. Deliberate exclusions
+## 11. Design review gate
+
+Before implementation, a mobile-first wireframe should demonstrate the Play hierarchy, four-destination navigation, setup flow, active session, rules lookup and campaign checkpoint. The prototype must be checked at narrow mobile widths, with text zoom and keyboard focus, and should validate the hierarchy rather than introduce new feature scope. All text/status token pairings must pass WCAG AA contrast checks before they are locked in CSS.
+
+## 12. Deliberate exclusions
 
 - No multiplayer dashboard or session coordination.
 - No digital map or duplicate tracking of physical pieces.
