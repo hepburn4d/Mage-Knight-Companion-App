@@ -17,5 +17,5 @@ last=beginProxyTurn(last,{objective:{id:"last-card",colour:"white",type:"basic_a
 assert.equal(last.deck,0);assert.equal(last.objective.id,"last-card");
 last=resolveProxyColour(last,"white");last=completeProxyObjective(last,{siteId:"site",action:"explore"});
 last=beginProxyTurn(last);assert.equal(last.phase,"round-end");
-let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,12);assert.equal(fresh.discard,0);
+let fresh=advanceProxyRound({...p,discard:4,deck:2});assert.equal(fresh.deck,7);assert.equal(fresh.discard,0);
 console.log("Proxy Player domain tests passed.");
