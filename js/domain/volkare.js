@@ -47,6 +47,9 @@ export function confirmVolkareStep(state,{event}){
  if(p.kind==="exhausted"||p.kind==="deed"){
   const step=p.step+1;
   if(event==="army_defeated")return {...state,armyDefeated:true,pending:null,log:[...state.log,{event}]};
+  if(event==="portal_closed"&&state.scenarioId==="volkares_quest"){
+   return {...state,portalClosed:true,pending:step>=p.moves?null:{...p,step},log:[...state.log,{event,instruction:"The Council closes the portal when Volkare comes within three spaces. Any Hero on the portal is eliminated; the portal becomes an ordinary space."}]};
+  }
   if(event==="city_revealed"&&state.scenarioId!=="volkares_quest"){return {...state,phase:"race_for_city",cityRevealed:true,pending:step<p.moves?{...p,phaseAtReveal:"race_for_city",step}:null,log:[...state.log,{event}]};}
   if(event==="adjacent_to_city"&&state.scenarioId!=="volkares_quest")return {...state,phase:"battle_for_city",pending:step<p.moves?{...p,phaseAtReveal:"battle_for_city",step}:null,log:[...state.log,{event}]};
   if(event==="portal_reached"&&state.scenarioId==="volkares_quest")return {...state,phase:"portal_reached",portalReached:true,portalClosed:true,pending:step<p.moves?{...p,step}:null,log:[...state.log,{event}]};
