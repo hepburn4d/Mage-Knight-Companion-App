@@ -1,0 +1,33 @@
+# Base Game — Official Solo Scenario Research
+
+**Primary source:** *Mage Knight Board Game* English rulebook, supplied as `MK_rulebook_EN.pdf`. PDF metadata identifies the original 2011 rulebook.
+**Relevant printed pages:** Scenario List pp.15–17; Dummy Player pp.12–13.
+
+## First Reconnaissance — Solo variant (printed p.15)
+The official First Reconnaissance scenario is slightly competitive and its Solo Variant explicitly says to use the two-player setup, with a Dummy Player and the extra rules described in Solo Conquest.
+
+**Implication:** First Reconnaissance is an official solo-compatible scenario, but its solo procedure is inherited from Solo Conquest. The later Apocalypse Dragon rulebook provides a more detailed First Reconnaissance, Solo setup and summary (p.23), which should be used when that expansion's rules are in effect.
+
+## Solo Conquest (printed p.17)
+- Players: 1; Type: Solo; Length: six rounds (three days and three nights).
+- Setup: Wedge; 7 Countryside tiles; 2 Core city tiles; 2 Core non-city tiles; first revealed city level 5, second revealed city level 8.
+- One standard Dummy Player (base-game Dummy Player rules).
+- Remove four competitive Spells (17–20) from the Spell deck and one interactive Skill (darker background on Skill Description card) from the player's Skill deck.
+- Solo tactics: player always chooses first; Dummy Player takes one random remaining Tactic.
+- At the end of each Day or Night, remove both used Tactic cards from the game; each Tactic card is picked exactly once.
+- End: when all cities are conquered, player has one last turn; Dummy Player does not.
+- Victory: defeat all cities.
+- Score: Fame base plus standard Achievements, no titles; +10 for each city conquered; +15 if all cities conquered; +30 for each Round finished before the limit; +1 for each card in the Dummy Player's Deed deck not yet flipped this Round; +5 if End of Round was not announced in the final Round.
+
+## Other Solo Missions — official general permission (printed p.17)
+The base rulebook states: “This is a standard solo mission. If you wish though, you may play any other mission as solo, just use similar setup modifications and Special rules as this mission.”
+
+This is an official permission to adapt other missions for solo play, not a dedicated solo scenario write-up for every mission. The companion should therefore distinguish:
+- **Dedicated official solo scenario:** has its own explicit Solo setup/rules/score in an official scenario description.
+- **Official solo conversion:** a multiplayer mission played solo using the rulebook's general Solo Conquest modifications, with any scenario-specific special rules still applied.
+- **Community/fan-made solo mode:** excluded entirely.
+
+This distinction is important for the checklist spreadsheet. Scenario names on its BASE GAME tab are not all necessarily dedicated solo scenarios. A scenario may be solo-compatible only by the official general conversion rule.
+
+## Source hierarchy and edition caveat
+The supplied base-game rulebook is the original 2011 English rulebook. The Lost Legion expansion and Ultimate Edition update or replace some base-game components/rules. The companion must prefer the later official integrated rules where applicable and preserve scenario-specific solo procedures. Do not treat the original base PDF as the final wording where later official rules supersede it.
