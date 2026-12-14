@@ -4,7 +4,7 @@ export function createVolkareState({scenarioId,combatLevel,raceLevel,wounds,star
  if(!PHASES[scenarioId])throw new Error("Unsupported Volkare scenario.");
  if(!Number.isInteger(wounds)||wounds<0)throw new Error("Choose a valid Race Level.");
  const quest=scenarioId==="volkares_quest";
- return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,partialTokensLost:0,cityPlunderCount:0,cityConquered:false,startingLevel,log:[]};
+ return {scenarioId,combatLevel,raceLevel,volkareLevel:null,phase:quest?"approach_portal":"explore_for_city",deckRemaining:20+wounds,deckExhausted:false,turns:0,round:1,pending:null,markedSlots:0,grayEnemiesAdded:0,slowed:false,skipNextTurn:false,portalReached:false,portalClosed:false,armyDefeated:false,defeated:false,partialTokensLost:0,cityPlunderCount:0,cityConquered:false,cityRetreatRequired:false,startingLevel,log:[]};
 }
 export function revealVolkareDeed(state,{type,colour=null,day=true}){
  if(state.pending)throw new Error("Resolve the current Volkare turn first.");
@@ -75,7 +75,7 @@ export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLo
  }
  if(!Number.isInteger(tokensLost)||tokensLost<0||!Number.isInteger(players)||players<1)throw new Error("Enter valid combat results.");
  const takesCity=tokensLost<players;
- return {...state,phase:takesCity?"battle_for_city":"race_for_city",cityConquered:true,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
+ return {...state,phase:takesCity?"battle_for_city":"race_for_city",cityConquered:true,cityRetreatRequired:!takesCity,defeated:takesCity,armyDefeated:false,pending:null,log:[...state.log,{event:"city_defended",tokensLost,players,result:takesCity?"defeat":"repelled"}]};
 }
 export function advanceVolkareRound(state){
  if(state.pending)throw new Error("Resolve Volkare's pending turn before advancing.");
