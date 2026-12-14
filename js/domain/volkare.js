@@ -70,7 +70,7 @@ export function applyVolkareCombatResult(state,{tokensLost,players=1,allTroopsDe
  if(!Number.isInteger(tokensLost)||tokensLost<0)throw new Error("Enter a valid number of Volkare tokens lost.");
  if(!Number.isInteger(players)||players<1)throw new Error("Enter a valid player count.");
  const combinedTokensLost=state.partialTokensLost+tokensLost;
- const slowed=state.scenarioId==="volkares_quest"&&combinedTokensLost>=players*2;
+ const slowed=state.scenarioId==="volkares_quest"&&!allTroopsDestroyed&&combinedTokensLost>=players*2;
  return {...state,armyDefeated:allTroopsDestroyed,partialTokensLost:slowed||allTroopsDestroyed?0:combinedTokensLost,slowed,skipNextTurn:slowed,pending:null,log:[...state.log,{event:"combat",tokensLost,combinedTokensLost,threshold:players*2,allTroopsDestroyed}]};
 }
 export function resolveVolkareCityOutcome(state,{cityConquered,defended,tokensLost=0,players=1}){
