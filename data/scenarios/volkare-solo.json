@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "title": "Mage Knight: The Lost Legion Expansion",
+    "printed_pages": [
+      6,
+      7,
+      8,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "authority": "official"
+  },
+  "engine_id": "volkare",
+  "common": {
+    "replaces": "standard_dummy",
+    "counts_as_player_for_source_and_unit_offer": true,
+    "solo_source_dice_modifier": 1,
+    "solo_unit_offer_modifier": 1,
+    "shared_solo_setup": {
+      "remove_competitive_spells": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "skill_tokens": "use_cooperative_interactive_skills",
+      "solo_level_up_skill": "after each human level-up, add one Skill belonging to a randomly selected unused Hero to the Common Skill offer",
+      "volkare_deck": [
+        "16 Basic Action cards from a Hero not in play",
+        "4 interactive Spells removed from Spell deck",
+        "scenario and Race Level-specific Wound cards"
+      ],
+      "shuffle_deck": "Shuffle thoroughly so Wounds and Spells do not group together.",
+      "mana_die_on_token": true,
+      "army": "Deal enemy tokens according to Volkare's scenario level; if too many for map supply, hold some back until before first encounter.",
+      "tactic_selection": "Human chooses first; Volkare takes a random remaining Tactic.",
+      "tactic_removal": "At end of each Day or Night, remove the human player's Tactic; do not remove Volkare's.",
+      "deck_exhaustion": "Never reshuffle Volkare's deck; scenario-specific exhausted-deck behaviour applies."
+    },
+    "combat": {
+      "target": "Volkare's troops, not Volkare himself",
+      "defeat_condition": "Eliminate all of Volkare's troops.",
+      "phases": [
+        "Roll die for Volkare's attack",
+        "Ranged and Siege attacks target troops",
+        "Remaining troops and Volkare attack; block",
+        "Assign damage from unblocked attacks",
+        "Attack effects target troops"
+      ],
+      "arcane_immunity": true,
+      "terrain_and_fortification_ignored_when_volkare_attacks": true
+    }
+  },
+  "scenarios": [
+    {
+      "id": "volkares_return_epic",
+      "name": "Volkare's Return — Epic",
+      "rounds": 6,
+      "map": {
+        "shape": "open_limited_4_columns",
+        "volkare_camp": "leftmost_starting_tile",
+        "countryside_tiles": 7,
+        "core_non_city_tiles": 1,
+        "core_city_tiles": 1,
+        "city_stack_position": "bottom"
+      },
+      "difficulty": {
+        "combat_level": {
+          "Daring": {
+            "city_level": 4,
+            "volkare_level": 5
+          },
+          "Heroic": {
+            "city_level": 6,
+            "volkare_level": 8
+          },
+          "Legendary": {
+            "city_level": 10,
+            "volkare_level": 12
+          }
+        },
+        "race_level": {
+          "Fair": {
+            "wounds": 18,
+            "indecisive_unit_slots": 1
+          },
+          "Tight": {
+            "wounds": 15,
+            "indecisive_unit_slots": 2
+          },
+          "Thrilling": {
+            "wounds": 12,
+            "indecisive_unit_slots": 3
+          }
+        },
+        "axes_independent": true,
+        "custom_interpolation_allowed": true
+      },
+      "unit_offer": {
+        "marked_slots": "first N slots, each marked with a different basic-colour crystal; Units added mid-Round do not enter marked slots",
+        "wound_removal_adds_gray_enemy": true
+      },
+      "phases": [
+        "explore_for_city",
+        "race_for_city",
+        "battle_for_city"
+      ],
+      "turn_algorithm": {
+        "wound": "Rest; roll Volkare mana die; remove a Unit from matching marked slot if present; add one gray enemy token to Volkare's army.",
+        "non_wound": "Reroll one Source die matching card colour; during Day, if none, reroll gold; then resolve colour/action movement for current phase.",
+        "phase_1": {
+          "green_blue_white_action": "Move one space in scenario-card direction; reveal tile first if entering unexplored area; ignore terrain/contents; if direction leaves map, choose closest direction still on map; entering Hero space triggers attack.",
+          "green_blue_white_spell": "Resolve two consecutive moves of that colour; only one die reroll. If first move reveals city, second uses phase 2 rules.",
+          "red_action": "Do not move; attack adjacent Hero with highest Fame; tie by earlier Round Order.",
+          "red_spell": "As red Action, but if no adjacent Hero, look two spaces away; return to original space after attack."
+        },
+        "phase_2": {
+          "trigger": "City is revealed by Volkare or player.",
+          "movement": "Move only closer to city; distance is measured directly through unrevealed tiles; do not reveal tiles.",
+          "direction_tie": "Choose direction closer to card-colour direction.",
+          "red_cards": "Move like blue Action/Spell, reroll red die; do not seek Heroes.",
+          "wound": "Rest and recruit as above."
+        },
+        "phase_3": {
+          "trigger": "Volkare is adjacent to city and a non-Wound card causes movement.",
+          "unconquered_city": "Volkare enters and wins.",
+          "conquered_city_no_defender": "Plunder city; flip City card face down, interaction prohibited, city hand-limit bonus lost; second undefended attack means Volkare takes city and wins.",
+          "defended_city": "Fight. If Volkare loses fewer tokens than number of real players, he takes city and wins. If he loses at least one token per real player, move him one space away to distance 2.",
+          "spell": "Evaluate each of two movement steps independently."
+        },
+        "deck_exhaustion": "Do not reshuffle; every subsequent turn behaves as a Spell (move/attack twice), considered blue for direction; reroll no die.",
+        "round_end": "Volkare never announces End of Round. When human player announces it, Volkare takes no further turn that Round.",
+        "attacked_player": {
+          "retreat_wounds_by_round": [
+            2,
+            3,
+            4
+          ],
+          "retreat": "No combat and no advance turn.",
+          "fight": "Fight entire army and Volkare.",
+          "forced_withdrawal": "If Volkare ends on Hero's space, Hero withdraws to safe adjacent space other than where Volkare came from."
+        }
+      },
+      "end_conditions": [
+        {
+          "condition": "Volkare enters unconquered city",
+          "result": "defeat"
+        },
+        {
+          "condition": "Volkare attacks conquered city twice without defence",
+          "result": "defeat"
+        },
+        {
+          "condition": "Round 6 ends before entire army is defeated",
+          "result": "defeat"
+        },
+        {
+          "condition": "Entire Volkare army destroyed",
+          "result": "victory"
+        }
+      ],
+      "scoring": {
+        "base": "lowest Fame; best player in each Achievement category; no titles",
+        "city_conquered": 20,
+        "volkare_defeated_bonus_by_combat_level": {
+          "Daring": 30,
+          "Heroic": 40,
+          "Legendary": 50
+        },
+        "remaining_volkare_deck_card_bonus": 2,
+        "race_multiplier": "Apply the multiplier specified for the chosen Race Level; source gives 1 / 1.5 / 2 but this structured record does not assign labels without an explicit table mapping."
+      }
+    },
+    {
+      "id": "volkares_return_blitz",
+      "name": "Volkare's Return — Blitz",
+      "rounds": 4,
+      "inherits": "volkares_return_epic",
+      "map": {
+        "shape": "same_as_epic",
+        "volkare_camp": "leftmost_starting_tile",
+        "countryside_tiles": 5,
+        "core_non_city_tiles": 1,
+        "core_city_tiles": 1,
+        "city_stack_position": "bottom"
+      },
+      "blitz_rules": {
+        "starting_fame": 1,
+        "starting_reputation": 2,
+        "extra_fame_each_level_up": 1,
+        "additional_source_dice": 1,
+        "additional_unit_offer": 1
+      },
+      "difficulty": {
+        "combat_level": {
+          "Daring": {
+            "city_level": 3,
+            "volkare_level": 4
+          },
+          "Heroic": {
+            "city_level": 4,
+            "volkare_level": 6
+          },
+          "Legendary": {
+            "city_level": 5,
+            "volkare_level": 8
+          }
+        },
+        "race_level": {
+          "Fair": {
+            "wounds": 16,
+            "indecisive_unit_slots": 1
+          },
+          "Tight": {
+            "wounds": 13,
+            "indecisive_unit_slots": 2
+          },
+          "Thrilling": {
+            "wounds": 10,
+            "indecisive_unit_slots": 3
+          }
+        }
+      },
+      "notes": "All other rules inherit from Volkare's Return — Epic."
+    },
+    {
+      "id": "volkares_quest",
+      "name": "Volkare's Quest",
+      "rounds": 6,
+      "map": {
+        "shape": "predefined",
+        "volkare_camp": "opposite_side_from_portal",
+        "initially_face_up": [
+          "Volkare's Camp",
+          "portal tile",
+          "three adjacent tiles"
+        ],
+        "countryside_tiles": 8,
+        "core_city_tiles": 2,
+        "core_non_city_tiles": 4,
+        "other_tiles_face_down": true
+      },
+      "difficulty": {
+        "combat_level": {
+          "Daring": {
+            "city_level": 3,
+            "volkare_level": 8
+          },
+          "Heroic": {
+            "city_level": 4,
+            "volkare_level": 10
+          },
+          "Legendary": {
+            "city_level": 4,
+            "volkare_level": 14
+          }
+        },
+        "race_level": {
+          "Fair": {
+            "wounds": 20,
+            "fearful_unit_slots": 1
+          },
+          "Tight": {
+            "wounds": 16,
+            "fearful_unit_slots": 2
+          },
+          "Thrilling": {
+            "wounds": 12,
+            "fearful_unit_slots": 3
+          }
+        },
+        "axes_independent": true,
+        "custom_interpolation_allowed": true
+      },
+      "unit_offer": {
+        "marked_slots": "first N slots, each marked with a different basic-colour crystal; Units added mid-Round do not enter marked slots",
+        "wound_removal_adds_gray_enemy": false
+      },
+      "turn_algorithm": {
+        "wound": "Rest; roll Volkare mana die; remove a Unit from matching marked fearful slot if present; do not add enemy token.",
+        "non_wound": "Reroll matching Source die; during Day, if none, reroll gold.",
+        "green_white_blue_action": "Move one space in direction on scenario card; ignore terrain and other things; walk over unexplored spaces without revealing; if direction leaves map, move one space closer to portal; if next to portal, move onto portal; if already on portal, next such move causes defeat. Entering Hero space triggers attack.",
+        "green_white_blue_spell": "Resolve two consecutive moves of that colour; only one die reroll; can cause two combats or enter portal and then win.",
+        "red_action": "Do not move; attack adjacent Hero with most Fame, tie by earlier Round Order.",
+        "red_spell": "As red Action, but if no adjacent Hero, attack a Hero two spaces away; return to original space."
+      },
+      "portal": {
+        "closes_when_volkare_within_3_spaces": true,
+        "hero_on_portal_when_closed": "Eliminated",
+        "after_closure": "Portal becomes an ordinary space; only one player may occupy it and Volkare may be attacked there."
+      },
+      "round_end": "Volkare never announces End of Round. When human player announces it, Volkare takes no further turn that Round. Deck is never reshuffled; continue across Rounds.",
+      "attacked_player": {
+        "retreat_wounds_by_round": [
+          2,
+          3,
+          4
+        ],
+        "retreat": "No combat and no advance turn.",
+        "fight": "Fight entire army and Volkare.",
+        "forced_withdrawal": "If Volkare ends on Hero's space, Hero withdraws to safe adjacent space other than where Volkare came from."
+      },
+      "combat_outcome": {
+        "all_troops_eliminated": "victory",
+        "slow_down_threshold": "If Volkare loses at least twice as many army tokens as number of players, flip his Round Order token face down; on next turn flip it face up and skip the turn.",
+        "partial_kills": "May be set aside and combined if another player attacks before Volkare's next turn; discard when his turn arrives. Must meet threshold again for later slow-down."
+      },
+      "end_conditions": [
+        {
+          "condition": "Volkare enters portal and then performs another move",
+          "result": "defeat"
+        },
+        {
+          "condition": "Entire Volkare army destroyed",
+          "result": "victory"
+        }
+      ],
+      "scoring": {
+        "base": "lowest Fame; best player in each Achievement category; no titles",
+        "conquered_city_bonus": 5,
+        "volkare_defeated_bonus_by_combat_level": {
+          "Daring": 30,
+          "Heroic": 40,
+          "Legendary": 50
+        },
+        "remaining_volkare_deck_card_bonus": 2,
+        "race_multiplier": "Apply the multiplier specified for the chosen Race Level; source gives 1 / 1.5 / 2 but this structured record does not assign labels without an explicit table mapping."
+      }
+    }
+  ]
+}
