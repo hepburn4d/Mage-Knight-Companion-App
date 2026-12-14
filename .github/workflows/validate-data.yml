@@ -34,5 +34,7 @@ jobs:
         run: node --check js/app.js && node --check js/reference.js && node --check js/play.js && node --check js/scenario-guide.js && node --check js/campaigns.js && node --check js/domain/dummy-player.js && node --check js/domain/session-store.js
       - name: Test Dummy Player transitions
         run: node --experimental-default-type=module tests/dummy-player.test.mjs
+      - name: Test campaign scoring
+        run: node --experimental-default-type=module tests/campaigns.test.mjs
       - name: Validate structured game data
         run: node tests/validate-data.mjs
