@@ -56,7 +56,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 - `data/progression/` — Fame, Reputation, round and solo opponent rule model.
 - `data/rules/` — searchable topic index and source-linked rule summaries.
 - `data/opponents/` — distinct Dummy Player and Proxy Player definitions.
-- `assets/` — asset manifest, provenance and licensing inventory.
+- `assets/` — asset manifest, provenance and licensing inventory.\n- `tests/` — dependency-free repository data validation.
 - `data/campaigns/` — Apocalypse Dragon campaign definitions and progression data.
 
 ## Technical direction
@@ -65,7 +65,7 @@ The proposed implementation is a lightweight static HTML/CSS/JavaScript applicat
 
 See the [design foundations](research/design-foundations.md), [architecture proposal](research/architecture-proposal.md) and [architecture decision records](research/architecture-decisions.md).
 
-## Next milestones
+## Data validation\n\nRun the dependency-free repository checks with Node.js from the repository root:\n\n`node tests/validate-data.mjs`\n\n## Next milestones
 
 1. Finish source verification and scenario data coverage.
 2. Complete Fame-track and Reputation-track source transcription.
