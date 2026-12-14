@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211e1c">
+  <title>Mage Knight Companion — Design Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="prototype-banner">DESIGN PROTOTYPE <span>Not a playable game · Sample state only</span></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Mage Knight Companion home"><span class="sigil">✦</span><span>MAGE KNIGHT<small>COMPANION</small></span></a>
+    <button class="quiet" id="reset">Reset demo</button>
+  </header>
+  <main id="app" class="shell" aria-live="polite"></main>
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button data-view="play" class="active"><span>⚔</span>Play</button>
+    <button data-view="reference"><span>⌕</span>Reference</button>
+    <button data-view="guides"><span>☷</span>Guides</button>
+    <button data-view="campaigns"><span>✧</span>Campaigns</button>
+  </nav>
+  <script type="module" src="prototype.js"></script>
+</body>
+</html>
