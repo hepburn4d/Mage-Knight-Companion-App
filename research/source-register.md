@@ -17,6 +17,7 @@
 |---|---|---|---|
 | `Mage Knight Board Game: Ultimate Edition Rulebook` (official online PDF) | Official integrated rulebook, September 2018 | Canonical core rules for base game, Lost Legion, Krang and Shades of Tezla; Dummy Player, progression, scenario book | Primary core source. Apocalypse Dragon is separate and later; use its rulebook for its own additions. |
 | `MK_rulebook_EN.pdf` | Official original base-game rulebook (2011) | Historical cross-check and original walkthrough/scenario wording | Superseded for integrated core rules by Ultimate Edition where they differ. |
+| `Mage Knight: Shades of Tezla Expansion Rulebook` (official publisher PDF) | Official expansion rulebook, 2015 | Faction enemy tokens, new enemy abilities, faction tokens, location tiles, Faction Leaders and four solo scenarios | Publisher-hosted PDF verified at MageKnight.net; general rules pp.2–5 and solo scenarios pp.6–13. |
 | `Mage-Knight-The-Apocalypse-Dragon---Rulebook-WEB.pdf` | Official Apocalypse Dragon rulebook | Expansion rules, Proxy Player, campaign higher-level setup, official solo scenarios and variants | Primary source. 48-page PDF; contents identify solo scenario sections through p.41 and Proxy Player p.16–19. |
 | `Mage_Knight--Compendium_of_QA--9_December_2026.pdf` | Unofficial community Q&A compendium | Secondary cross-check for rules questions and known clarifications | Explicitly presupposes Lost Legion changes and says it does not cover Apocalypse Dragon. Do not treat as official. |
 | `Mage_Knight_-_Solo_Progress_Checklist___Score_Tracker.xlsx` | Community checklist / score tracker | Discover candidate scenario names and hero coverage | BASE GAME sheet only for discovery. FAN MADE sheet explicitly excluded. Not an authority. |
@@ -39,7 +40,7 @@
 | `research/sources/shades-of-tezla-solo-detailed.md` | Detailed project transcription of official Shades solo scenarios | Life and Death, Realm of the Dead, Hidden Valley, Lost Relic and higher-level setup | Official Shades rulebook pp.6–13; supersedes abbreviated Shades summary. |
 | `research/opponent-state-machines.md` | Domain specification for the Standard Dummy, Volkare and Proxy Player state machines, including acceptance test vectors and physical-map boundaries | Implementation specification only; all behaviour is sourced to the official rulebooks listed in each section. |
 | `research/validation-report.md` | Repository data validation report | JSON syntax, source references, scenario catalogue, campaign graph and score-band checks | Validates data consistency only; no app runtime tests. |
-| `research/rules-data-model.md` | Rules database model | Rule record schema, source precedence, quick-reference structure and search requirements | Data model proposal; full rule records not yet authored. |
+| `research/rules-data-model.md` | Rules database model | Rule record schema, source precedence, quick-reference structure and search requirements | Data model proposal; 36 concise rule-reference records are now authored across core, Lost Legion, Shades of Tezla and Apocalypse Dragon, with partial topic coverage. |
 | `research/design-foundations.md` | Design system specification | Palette, typography, navigation, reusable components, interaction and responsive principles | Design proposal; exact palette values remain candidates until visual prototype/accessibility review. |
 | `research/campaign-engine-spec.md` | Project domain specification | Campaign instance state, scoring, branching, carry-over and validation requirements | Derived from official Campaign Book and rulebook; not itself a rules source. |
 | `data/scenarios/base-game-solo.json` | Structured official solo scenario data | First Reconnaissance Solo and Solo Conquest | Based on Ultimate Edition printed pp.18–19; First Reconnaissance scoring intentionally limited to what that source specifies. |
@@ -86,20 +87,20 @@
 - Shades of Tezla: Life and Death, Solo; The Realm of the Dead, Solo; The Hidden Valley, Solo; The Lost Relic, Solo.
 - Apocalypse Dragon: the solo scenarios listed above.
 
-The workbook is not sufficient evidence of official status or exact rules. The scenario candidates above remain provisional until their official source is available and checked.
+The workbook is not sufficient evidence of official status or exact rules. The official solo catalogue has since been checked against publisher-issued rulebooks. The workbook remains discovery-only and is not the authority for scenario inclusion or wording.
 
 ## Material gaps
 
-- A copy of the official Lost Legion rulebook/scenario book is not currently listed among the supplied files.
-- A copy of the official Shades of Tezla rulebook/scenario book is not currently listed among the supplied files.
+- The official Lost Legion rulebook is not present as a local project upload, but the publisher-hosted PDF is registered and has been used for the authored rule records and scenario research.
+- The official Shades of Tezla rulebook is not present as a local project upload; the publisher-hosted PDF is now verified and registered, and its general rules and solo scenarios have been checked.
 - The exact edition/revision of the supplied base-game rulebook needs to be established.
 - Any publisher-issued errata/official FAQ for the base game and expansions should be identified and versioned.
 - The official Campaign Book pages 1–8 are covered; photographs are no longer needed once the project transcription and JSON are retained.
-| `data/rules/core-reference.json` | Structured official core-rule reference records | Fifteen original summaries covering Game Flow, Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame/Level Up, Reputation/Influence, Player Turn, Movement, Interaction, Combat, End of Turn, and Wounds/Healing | Derived from the official Ultimate Edition Rulebook, printed pp.1, 3–11; partial coverage only. Each record retains source ID and printed page. |
+| `data/rules/core-reference.json` | Structured official core-rule reference records | Sixteen original summaries covering Game Flow, Setup, Round Sequence, Deed Cards, Units, Skills, Mana, Fame/Level Up, Reputation/Influence, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds/Healing, and Starting at a Higher Level | Derived from the official Ultimate Edition Rulebook, printed pp.1, 3–11; partial coverage only. Each record retains source ID and printed page. |
 
 
 | `data/rules/apocalypse-dragon-reference.json` | Structured official Apocalypse Dragon expansion-rule records | Seven original summaries for Faction Tokens, Possessed Enemies, Psychic Attack/Block, Apocalypse Dragon heads, Destroyed Sites, Horsemen and Quest Cards | Derived from user-supplied official Apocalypse Dragon Rulebook, printed pp.6–15; partial expansion coverage. Scenario-specific instructions remain separate. |
 
 | `data/rules/shades-reference.json` | Structured official Shades of Tezla expansion-rule records | Five original summaries for faction enemy tokens, Defend/Vampiric/Ambush/Pursuit abilities, faction tokens, location tiles and Faction Leaders | Derived from the official publisher-hosted Shades of Tezla Rulebook, printed pp.2–5; scenario-specific procedures remain in scenario data. |
 | `data/rules/lost-legion-reference.json` | Structured official Lost Legion expansion-rule records | Eight original summaries for Walls, Mazes/Labyrinths, Refugee Camp, Thugs/Heroes recruitment, multiple enemy attacks, Arcane Immunity, Reputation rewards and Cooperative Skills in solo play | Derived from official Lost Legion Rulebook, printed pp.4–6; partial expansion coverage. Ultimate Edition takes precedence where it integrates/revises core wording. |
-| `data/rules/core-reference.json` | Core and shared setup rule references | Adds the optional Starting at a Higher Level procedure | Derived from the Apocalypse Dragon Rulebook's explicit reprint of the Shades of Tezla procedure, printed pp.19–20; original Shades booklet was not supplied for direct comparison. |
+| `data/rules/core-reference.json` | Core and shared setup rule references | Adds the optional Starting at a Higher Level procedure | Derived from the original Shades of Tezla Rulebook, p.13, with the later integrated reprint in the Apocalypse Dragon Rulebook, pp.19–20, used for the corrected Regular Unit draw count. |
