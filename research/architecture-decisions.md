@@ -152,6 +152,8 @@ Before implementation, review the following package as one coherent foundation:
 - `research/architecture-decisions.md`
 - `research/rules-data-model.md`
 - `research/campaign-engine-spec.md`
+- `research/opponent-state-machines.md`
+- `research/application-state-and-rules-resolution.md`
 
 The recommended baseline is intentionally simple and can be extended without changing the core separation between game data, domain logic, application state and UI.
 
