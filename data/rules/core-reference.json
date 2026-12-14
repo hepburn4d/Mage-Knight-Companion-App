@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0.0",
+  "status": "partial_official_core_records",
+  "authority_note": "These are original concise summaries of the cited official rules, not a substitute for scenario rules or Site Description cards.",
+  "records": [
+    {
+      "id": "game-flow",
+      "title": "Game Flow",
+      "category": "game_structure",
+      "summary": "Choose a scenario, select Heroes, set up the game using the scenario instructions, play Rounds until the scenario end condition or Round limit is reached, then score using that scenario.",
+      "procedure": [
+        "Choose a scenario and agree any optional variants.",
+        "Determine Hero-selection order; each player selects a Hero and takes its components.",
+        "Set up the game using the Rulebook and the scenario's setup instructions, including any exceptions.",
+        "Play Rounds until the scenario end condition is met or its Round limit is reached.",
+        "Resolve the outcome and scoring exactly as stated by the scenario."
+      ],
+      "keywords": [
+        "scenario",
+        "hero selection",
+        "setup",
+        "play",
+        "outcome",
+        "scoring"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        1
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Scenario instructions can modify the general setup and rules.",
+        "Site Description cards supply rules for particular map sites."
+      ],
+      "related_rule_ids": [
+        "game-setup",
+        "round-sequence",
+        "player-turn"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "round-sequence",
+      "title": "One Round of the Game (Day or Night)",
+      "category": "round_flow",
+      "summary": "A Round alternates Day and Night. Prepare the board and offers, choose Tactics and Round Order, then players take turns until the Round ends or the scenario ends.",
+      "procedure": [
+        "At the start of each new Round, flip the Day/Night board and reroll the Source dice under the setup restrictions.",
+        "Refresh the Unit offer, including the Regular/Elite sequence once a Core tile has been revealed; add Advanced Actions for eligible monasteries.",
+        "Refresh the Advanced Action and Spell offers, then display the appropriate Tactic cards.",
+        "Each player chooses a Tactic in ascending Fame order; ties follow current Round Order. Reorder Round Order tokens by Tactic number.",
+        "Players take turns in Round Order. If a player has no Deed cards in their deck at the start of their turn, they may announce End of Round instead of taking a turn; each other player then gets one final turn.",
+        "Check scenario end conditions after turns and check the Round limit after the Round."
+      ],
+      "keywords": [
+        "Day",
+        "Night",
+        "Round",
+        "Source",
+        "Unit offer",
+        "Advanced Action offer",
+        "Spell offer",
+        "Tactics",
+        "Round Order",
+        "End of Round"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The first Round skips the Round-preparation step because setup has already completed it.",
+        "A player with an empty Deed deck and no cards in hand must announce End of Round if it has not already been announced; if they still have cards in hand, announcing is optional.",
+        "Scenario end conditions and final-turn instructions take precedence as described by the scenario."
+      ],
+      "related_rule_ids": [
+        "game-flow",
+        "player-turn",
+        "dummy-player"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "deed-cards",
+      "title": "Deed Cards",
+      "category": "core_mechanics",
+      "summary": "Deed cards include Action cards, Spells, Artifacts and Wounds. Their play options depend on card type; non-Wound cards may also be played sideways for a basic effect.",
+      "procedure": [
+        "Play a Deed card from hand by placing it in the Play area and resolving its effect.",
+        "An Action card provides its basic effect, or its strong effect when powered with one mana of the required colour.",
+        "A Spell requires one mana of its colour for its basic effect; at Night, its strong effect requires that mana plus one black mana.",
+        "An Artifact provides its basic effect, or may be thrown away for its strong effect.",
+        "A Wound cannot be played. Any other Deed card may be played sideways for Move 1, Influence 1, Attack 1 or Block 1.",
+        "Cards producing similar effects may be combined. At turn end, played Deed cards go to the discard pile; unplayed cards stay in hand unless discarded."
+      ],
+      "keywords": [
+        "Deed",
+        "Action",
+        "Basic Action",
+        "Advanced Action",
+        "Spell",
+        "Artifact",
+        "Wound",
+        "sideways",
+        "power",
+        "strong effect"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Sideways cards cannot provide Ranged Attack, Siege Attack or elemental Attack/Block.",
+        "Wounds cannot be discarded or thrown away by an effect unless that effect explicitly allows it.",
+        "An effect that requires extra mana or another card cannot be used if its cost cannot be paid."
+      ],
+      "related_rule_ids": [
+        "player-turn",
+        "using-mana",
+        "wounds-healing"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "using-units",
+      "title": "Using Units",
+      "category": "core_mechanics",
+      "summary": "Each Unit occupies one Command token. A Ready, unwounded Unit may be activated once per Round; Units ready automatically at the end of the Round.",
+      "procedure": [
+        "Keep recruited Units in the Unit area; they do not enter the Deed deck, hand or discard pile.",
+        "Assign one Command token to each Unit. A token above a Unit means Ready; a token on it means Spent; a Wound card across it means Wounded.",
+        "To activate a Ready, unwounded Unit, move its Command token onto it, then resolve one of its abilities.",
+        "Pay the required mana before using an ability that has a mana cost.",
+        "A newly recruited Unit is Ready and unwounded. If all Command tokens are occupied, disband one Unit to make room.",
+        "At the end of the Round, Units are readied automatically."
+      ],
+      "keywords": [
+        "Unit",
+        "Command token",
+        "Ready",
+        "Spent",
+        "Wounded",
+        "activate",
+        "recruit",
+        "disband",
+        "Banner"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "An effect can modify a Unit ability only if that Unit has the ability being modified.",
+        "A Banner Artifact attached to a Unit grants its basic effect while attached; its strong effect is unavailable. Banner handling at Round end follows the Rulebook."
+      ],
+      "related_rule_ids": [
+        "fame-level-progression",
+        "round-sequence",
+        "wounds-healing"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "using-skills",
+      "title": "Using Skills",
+      "category": "core_mechanics",
+      "summary": "Heroes gain a Skill token whenever they reach an even-numbered Fame level. Skill tokens have different use and refresh timings, shown by their symbols.",
+      "procedure": [
+        "At the start of a game, players have no available Skill tokens.",
+        "Gain one Skill token each time the Hero reaches an even-numbered Fame level.",
+        "Use the Skill token's symbol and the Hero's Skill Description card to determine its effect and timing.",
+        "Once-per-Round Skills used on the player's turn are flipped face down until the next Round, subject to the specific exception printed for Motivation.",
+        "Skills whose effects persist until the player's next turn are placed in the centre of the table while active, then retrieved and flipped face down at the start of that next turn or when the Round ends, whichever comes first.",
+        "Skills without a special timing symbol may be used once each turn."
+      ],
+      "keywords": [
+        "Skill",
+        "Skill token",
+        "even-numbered Fame level",
+        "once per Round",
+        "persistent Skill",
+        "Motivation"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Motivation is identified as an exception to the normal once-per-Round, own-turn restriction for its Skill type.",
+        "Individual Hero Skill text may define the effect; consult the matching Skill Description card."
+      ],
+      "related_rule_ids": [
+        "fame-level-progression",
+        "round-sequence"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "using-mana",
+      "title": "Using Mana",
+      "category": "core_mechanics",
+      "summary": "Basic-colour mana is stored either temporarily as pure mana or persistently as crystals. Gold and black mana are temporary and have different Day/Night restrictions.",
+      "procedure": [
+        "The four basic colours are red, blue, white and green.",
+        "Pure mana is represented by a die or a mana token in the Play area and must be used before the end of the turn.",
+        "Crystals are stored in the Hero's Inventory, with a maximum of three of each basic colour. A crystal may be converted to pure mana during the player's turn.",
+        "Gold and black mana exist only as pure mana; there are no gold or black crystals.",
+        "During Day, gold mana may substitute for any basic colour and black mana cannot be used. During Night, black mana may be used for eligible effects and gold mana cannot be used.",
+        "A player may take one die from the Source when they are ready to spend it. At turn end, reroll dice taken from the Source and return them."
+      ],
+      "keywords": [
+        "mana",
+        "pure mana",
+        "crystal",
+        "Inventory",
+        "Source",
+        "gold",
+        "black",
+        "Day",
+        "Night",
+        "depleted"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Pure mana cannot normally be converted into a crystal.",
+        "During Day, a black Source die is depleted; during Night, a gold Source die is depleted. Depleted dice cannot normally be used.",
+        "A player may not take a Source die and then decline to use its mana."
+      ],
+      "related_rule_ids": [
+        "round-sequence",
+        "deed-cards"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "player-turn",
+      "title": "A Player's Turn",
+      "category": "turn_sequence",
+      "summary": "A player either takes a Regular turn—movement followed by at most one action—or Rests. An empty Deed deck may allow or require the player to announce End of Round.",
+      "procedure": [
+        "Resolve any permitted before-turn or other-player-turn effects before choosing the turn option.",
+        "If the Deed deck is empty at the start of the turn, apply the End of Round rules. A player with no cards in hand must announce if no one has already done so; with cards in hand, the player may announce or continue.",
+        "Choose a Regular turn or Rest. A Regular turn consists of optional movement first, then one action.",
+        "Movement may trigger a mandatory combat. If no mandatory action occurs, choose at most one voluntary action available at the location, or do nothing.",
+        "A player who Rests cannot move, initiate combat or interact. Standard Rest and Slow Recovery depend on whether the hand contains a non-Wound card.",
+        "Announce the end of the turn, reroll and return Source dice, then resolve the End of Turn procedure."
+      ],
+      "keywords": [
+        "turn",
+        "Regular turn",
+        "Rest",
+        "Standard Rest",
+        "Slow Recovery",
+        "End of Round",
+        "mandatory action",
+        "voluntary action"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        6
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "A player who forfeits a turn after End of Round is announced cannot use benefits of the space they occupy.",
+        "At least one card must normally be played or discarded during the turn, except when the hand is empty but the Deed deck was not empty at the beginning of the turn.",
+        "Movement and tile exploration cannot normally occur after the action phase begins.",
+        "Healing effects cannot be played during combat."
+      ],
+      "related_rule_ids": [
+        "round-sequence",
+        "movement",
+        "combat",
+        "interaction",
+        "end-of-turn",
+        "wounds-healing"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "movement",
+      "title": "Movement",
+      "category": "movement",
+      "summary": "During a Regular turn, spend Move points to enter accessible adjacent spaces and reveal tiles. Complete movement before taking an action.",
+      "procedure": [
+        "Generate Move points using cards, Skills, Units and other effects. A non-Wound card may be played sideways for Move 1.",
+        "Spend Move points to enter accessible adjacent spaces using the Day/Night terrain costs. Entering a city always costs 2 Move points.",
+        "Spend 2 Move points to reveal a new tile from the top of the Map Tile deck when adjacent to a legal placement position.",
+        "If two new-tile positions are available, announce which position is being explored before revealing the tile.",
+        "Place and orient tiles according to the fixed corner symbols and the placement restrictions for Countryside and Core tiles.",
+        "Movement and exploration may be alternated, and additional movement effects may be played during the Movement phase."
+      ],
+      "keywords": [
+        "Move",
+        "Move points",
+        "terrain",
+        "Day",
+        "Night",
+        "explore",
+        "map tile",
+        "coastline",
+        "fortified site",
+        "rampaging enemy",
+        "safe space"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        7
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Entering an unconquered fortified site ends movement and is an assault.",
+        "A space occupied by a rampaging enemy cannot be entered until the enemy is defeated; provoking a rampaging enemy by moving between adjacent spaces ends movement and triggers its attack.",
+        "Adventure sites may be passed through without being explored.",
+        "Countryside tiles and Core tiles have different legal-placement requirements; the player must follow the printed tile-placement rules.",
+        "Special movement effects can alter normal accessibility and may require ending on a safe space."
+      ],
+      "related_rule_ids": [
+        "player-turn",
+        "combat",
+        "game-setup"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "interaction",
+      "title": "Interacting with Locals",
+      "category": "interaction",
+      "summary": "Interaction is the action taken at eligible inhabited sites. Add the Reputation modifier once, generate Influence, then spend it on options offered by that site.",
+      "procedure": [
+        "Interaction is available at villages, monasteries, keeps you own, and mage towers or cities conquered by any player.",
+        "At the start of the interaction, apply the modifier shown by the player's current Reputation space. Later Reputation changes during that turn do not change this modifier.",
+        "Generate Influence using cards, Skills, Units and other effects. A non-Wound card may be played sideways for Influence 1.",
+        "At a conquered city, add 1 Influence for each of your Shield tokens on that City card.",
+        "Spend Influence on options listed by the Site Description card or City card. Multiple purchases are allowed if you can pay for them."
+      ],
+      "keywords": [
+        "Influence",
+        "Reputation",
+        "interact",
+        "village",
+        "monastery",
+        "keep",
+        "mage tower",
+        "city",
+        "recruit",
+        "healing"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "A player on the X space of the Reputation track cannot interact.",
+        "The Reputation modifier and city Shield-token bonus apply only once per interaction, regardless of the number of purchases.",
+        "Specific purchase options and costs depend on the relevant Site Description or City card."
+      ],
+      "related_rule_ids": [
+        "reputation-influence",
+        "player-turn",
+        "using-units"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    }
+  ]
+}
