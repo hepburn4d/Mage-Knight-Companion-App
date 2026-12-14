@@ -95,3 +95,8 @@ Editorial note: quick summaries are original paraphrases. They should be checked
 
 The core reference set has since expanded to 12 records. Combat (printed pp.8–10), End of the Turn (p.11), and Wounds and Healing (p.11) are now included. Combat summaries deliberately retain the four-phase structure and flag important resistance, fortification, damage-assignment and outcome exceptions; site-specific results still defer to Site Description and City cards.
 
+
+
+## 9. Setup and progression records
+
+The core-reference set now contains 15 records. The additional official Ultimate Edition records cover full-game setup (printed p.3), Fame and Level Up (pp.3, 5, 11), and Reputation and Influence (pp.3, 8). The records distinguish publisher-text rules from component-derived values: the rulebook confirms the initial central 0 Reputation position and the rule for applying the interaction modifier, but does not enumerate the duplicate L/H track spaces or all Fame line-start values in text. Those values remain explicitly flagged as visual transcriptions pending physical-component confirmation.
