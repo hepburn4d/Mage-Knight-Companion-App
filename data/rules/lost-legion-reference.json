@@ -312,6 +312,156 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "elusive-enemies",
+      "title": "Elusive Enemies",
+      "category": "enemy_abilities",
+      "summary": "Elusive enemies use their higher Armor during Ranged and Siege Attacks unless all of their attacks are successfully blocked. If fully blocked, use their lower Armor during the Attack phase.",
+      "procedure": [
+        "An Elusive enemy has two Armor values. Use the higher value in the Ranged and Siege Attack phase.",
+        "If all attacks from that enemy are successfully blocked, use the lower Armor value in the Attack phase.",
+        "If any attack is not blocked, or the enemy is prevented from attacking, retain the higher Armor for the rest of combat. No damage needs to have been dealt for an attack to count as unblocked.",
+        "If an attack value is reduced to 0 during the Block phase, it counts as successfully blocked.",
+        "Any effect that modifies the enemy's Armor modifies both Armor values simultaneously."
+      ],
+      "keywords": [
+        "Elusive",
+        "Armor",
+        "Ranged Attack",
+        "Siege Attack",
+        "Block phase",
+        "multiple attacks"
+      ],
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion",
+        "shades_of_tezla",
+        "krang",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "All attacks of a multi-attack Elusive enemy must be blocked for the lower Armor to apply."
+      ],
+      "related_rule_ids": [
+        "multiple-enemy-attacks",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "assassination-enemies",
+      "title": "Assassination",
+      "category": "enemy_abilities",
+      "summary": "An unblocked Assassination attack must be assigned entirely to the Hero, not Units. Units may still help block it.",
+      "procedure": [
+        "Resolve the attack in the normal Block phase.",
+        "If any damage from the Assassination attack remains unblocked, assign it to the Hero; it cannot be assigned to a Unit.",
+        "Units may still contribute to blocking the attack."
+      ],
+      "keywords": [
+        "Assassination",
+        "assign damage",
+        "Hero",
+        "Units",
+        "Block"
+      ],
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion",
+        "shades_of_tezla",
+        "krang",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "This changes damage assignment, not whether Units may help block."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "multiple-enemy-attacks"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "cumbersome-enemies",
+      "title": "Cumbersome",
+      "category": "enemy_abilities",
+      "summary": "During the Block phase, spend Move points to reduce a Cumbersome enemy attack, with each Move point reducing one attack by 1 for both blocking and damage assignment.",
+      "procedure": [
+        "During the Block phase, play Move effects and spend Move points; each point reduces one attack of a Cumbersome enemy by 1.",
+        "The reduction applies in both the Block phase and Assign Damage phase if the attack is not blocked.",
+        "An attack reduced to 0 counts as successfully blocked.",
+        "Unused Move points from the Movement phase cannot be carried into this effect; generate Move during combat."
+      ],
+      "keywords": [
+        "Cumbersome",
+        "Move points",
+        "Block phase",
+        "Assign Damage",
+        "attack reduction"
+      ],
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion",
+        "shades_of_tezla",
+        "krang",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "Move points must be generated during combat; surplus Move from the Movement phase is unavailable."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "player-turn"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "unfortified-enemies",
+      "title": "Unfortified",
+      "category": "enemy_abilities",
+      "summary": "Unfortified enemies ignore site fortifications, including when defending fortified sites or when attacked across a wall.",
+      "procedure": [
+        "Ignore site fortifications for an Unfortified enemy.",
+        "This applies when it is part of a fortified site's garrison and when it is attacked across a wall."
+      ],
+      "keywords": [
+        "Unfortified",
+        "fortification",
+        "wall",
+        "fortified site"
+      ],
+      "source_id": "lost_legion_rulebook_2012",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "lost_legion",
+        "shades_of_tezla",
+        "krang",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "This ability removes fortification for the enemy; it does not remove other enemy abilities or resistances."
+      ],
+      "related_rule_ids": [
+        "walls",
+        "combat"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
