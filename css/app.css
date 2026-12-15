@@ -43,3 +43,12 @@
 .crystal-chip.crystal-blue{background:#54849a;border:1px solid #3d6d83;color:#fff}
 .crystal-chip.crystal-white{background:#f4f0e6;border:1px solid #c9c0ae;color:#30271e}
 .crystal-row .crystal-chip strong{color:inherit}
+
+/* Colour-coded crystal shorthand in Dummy opponent choices · v0.5.14 */
+.hero-tile small{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.hero-crystal{display:inline-flex;align-items:center;gap:2px;font:700 10px Inter,sans-serif;white-space:nowrap}
+.hero-crystal-red{color:#a33f36}
+.hero-crystal-green{color:#47764e}
+.hero-crystal-blue{color:#3f748d}
+.hero-crystal-white{color:#81745d}
+.hero-crystal strong{font:800 10px Inter,sans-serif;color:inherit}
