@@ -102,3 +102,9 @@
 .dummy-draw-track{display:flex;width:max-content;min-width:100%;height:48px;align-items:center;gap:7px;padding:3px 4px}
 .dummy-draw-track .dummy-card-pull{flex:0 0 30px}
 .dummy-draw-separator{flex:0 0 14px;display:grid;place-items:center;color:var(--paper-muted);font:700 20px Cinzel,serif}
+
+
+/* Dummy Player action stays above stats and draw history · v0.5.33 */
+.dummy-round-panel>.primary{margin-top:10px}
+.dummy-round-panel>.dummy-stats{margin:14px 0 10px}
+.dummy-round-panel>.dummy-draw-scroll{margin:8px 0 2px}
