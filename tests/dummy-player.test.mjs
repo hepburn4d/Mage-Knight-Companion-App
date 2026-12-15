@@ -26,6 +26,6 @@ assert.equal(short.bonusDraw.length,0);
 const empty=beginDummyTurn(createDummyState({},0));
 assert.equal(empty.phase,"round-end");
 const next=startNewDummyRound({...empty,discardPile:Array(14).fill("red"),lastAddedCardColour:"blue"},()=>0.5);
-assert.equal(next.deck,15);assert.equal(next.discard,0);
+assert.equal(next.deck,15);assert.equal(next.discard,0);assert.deepEqual(next.drawHistory,[]);
 assert.equal(addDummyCrystal(next,"white").crystals.white,1);
 console.log("Dummy Player domain tests passed.");
