@@ -6,16 +6,16 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.5 · Streamlined play dashboard  
+**Version:** v0.5.6 · Integrated Standard Dummy Player round tracker  
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
-The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns, Return city-battle outcomes and a guided Proxy Player mode for Solo Conquest, with player-confirmed objectives and paths.
+The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns, Return city-battle outcomes and a 
 
 ## Product scope
 
 - Official solo scenarios across the base game / Ultimate Edition, The Lost Legion, Krang, Shades of Tezla and The Apocalypse Dragon.
-- Solo opponent support for the standard Dummy Player, Volkare and the optional Apocalypse Dragon Proxy Player.
+- Solo opponent support for the standard Dummy Player and Volkare.
 - Fame and level progression, Reputation, Day/Night and round tracking.
 - Apocalypse Dragon solo campaign tracking and between-scenario carry-over.
 - Searchable official rules, quick reference and scenario guides.
@@ -78,7 +78,7 @@ GitHub Actions also runs this validation when relevant data or test files change
 
 ## Next milestones
 
-1. Complete table-side usability testing of the Proxy Player and Volkare flows, including action-specific outcomes and edge cases.
+1. Complete table-side usability testing of the Standard Dummy Player and Volkare flows, including action-specific outcomes and edge cases.
 2. Improve correction, recovery and persistence behaviour across Play and campaign checkpoints.
 3. Cross-check Fame and Reputation track transcriptions against the physical components.
 4. Review responsive layout, accessibility contrast and offline behaviour on real mobile devices.
