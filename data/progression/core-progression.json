@@ -6,7 +6,7 @@
     "initial_value": 0,
     "initial_level": 1,
     "level_cap": 10,
-    "after_level_cap": "Hero level cannot exceed 10. Fame may continue to accumulate beyond the printed Fame track; retain the full Fame total numerically. Do not infer a physical marker wraparound convention.",
+    "after_level_cap": "Hero level cannot exceed 10. The companion records Fame up to the physical track maximum of 120.",
     "threshold_status": "transcribed_from_physical_track_photo_pending_owner_board_cross_check",
     "missing_thresholds": "None for levels 1–10; confirm row-start values against the user's physical Fame and Reputation board before implementation.",
     "level_up_processing": "At the end of the turn, after rewards from combat and before drawing new cards; process multiple level-ups one at a time.",
@@ -96,8 +96,8 @@
         33
       ]
     },
-    "track_printed_maximum": 119,
-    "beyond_printed_track": "Fame may exceed the printed track while Hero level remains capped at 10. The exact physical marker convention is not encoded; retain total Fame numerically and flag marker display as a UI decision.",
+    "track_printed_maximum": 120,
+    "beyond_printed_track": "The companion Fame control is capped at 120, matching the physical track. Hero level remains capped at 10.",
     "overflow_rule_status": "secondary_clarification_recorded_in_community_qa_pending_primary_source_confirmation",
     "transcribed_level_thresholds": [
       {
@@ -147,11 +147,8 @@
     "initial_track_position": "central_zero",
     "interaction_rule": "At the start of interaction, add the modifier shown at the current Reputation space. If on X, interaction is prohibited. The modifier is applied once per interaction turn; later Reputation changes that turn do not alter the initial modifier.",
     "exact_positions_required": true,
-    "duplicate_modifier_notation": {
-      "L": "lower space, closer to X",
-      "H": "higher space, closer to +5"
-    },
-    "track_values_status": "visual_transcription_from_physical_board_photo_pending_owner_board_cross_check",
+    "duplicate_modifier_notation": {},
+    "track_values_status": "owner-confirmed_exact_track_positions",
     "source_pages": {
       "rulebook": [
         8
@@ -187,62 +184,68 @@
       },
       {
         "index": 4,
-        "label": "-1L",
+        "label": "-1",
         "modifier": -1,
-        "duplicate_group": "minus_one",
-        "relative_position": "closer_to_X"
+        "interaction_allowed": true
       },
       {
         "index": 5,
-        "label": "-1H",
+        "label": "-1",
         "modifier": -1,
-        "duplicate_group": "minus_one",
-        "relative_position": "closer_to_plus_five"
+        "interaction_allowed": true
       },
       {
         "index": 6,
-        "label": "0L",
+        "label": "0",
         "modifier": 0,
-        "duplicate_group": "zero",
-        "relative_position": "closer_to_X",
-        "initial_position": true
+        "interaction_allowed": true
       },
       {
         "index": 7,
-        "label": "0H",
+        "label": "0",
         "modifier": 0,
-        "duplicate_group": "zero",
-        "relative_position": "closer_to_plus_five"
+        "interaction_allowed": true,
+        "initial_position": true
       },
       {
         "index": 8,
-        "label": "+1L",
-        "modifier": 1,
-        "duplicate_group": "plus_one",
-        "relative_position": "closer_to_X"
+        "label": "0",
+        "modifier": 0,
+        "interaction_allowed": true
       },
       {
         "index": 9,
-        "label": "+1H",
+        "label": "1",
         "modifier": 1,
-        "duplicate_group": "plus_one",
-        "relative_position": "closer_to_plus_five"
+        "interaction_allowed": true
       },
       {
         "index": 10,
-        "label": "+2",
-        "modifier": 2,
+        "label": "1",
+        "modifier": 1,
         "interaction_allowed": true
       },
       {
         "index": 11,
-        "label": "+3",
-        "modifier": 3,
+        "label": "2",
+        "modifier": 2,
         "interaction_allowed": true
       },
       {
         "index": 12,
-        "label": "+5",
+        "label": "2",
+        "modifier": 2,
+        "interaction_allowed": true
+      },
+      {
+        "index": 13,
+        "label": "3",
+        "modifier": 3,
+        "interaction_allowed": true
+      },
+      {
+        "index": 14,
+        "label": "5",
         "modifier": 5,
         "interaction_allowed": true
       }
@@ -310,8 +313,8 @@
     "The initial Command token is present at setup; each odd-numbered level-up beginning at level 3 adds another.",
     "Hero Armor and Hand limit values are printed on the Hero-specific Level tokens; do not use a generic table.",
     "Fame row starts for levels 1–10 have been visually transcribed from a photograph of the physical board; verify these values against the user's own board before implementing the derived level calculation.",
-    "Reputation modifier positions including duplicate L/H spaces have been visually transcribed from a photograph of the physical board; verify against the user's own board before implementation.",
-    "The community Q&A compendium (9 December 2026), General Questions / Miscellaneous, records that Heroes cannot exceed level 10 although Fame may exceed the end of the track. This is secondary clarification, not publisher authority; retain numeric Fame without assuming a physical marker wraparound convention."
+    "The community Q&A compendium (9 December 2026), General Questions / Miscellaneous, records that Heroes cannot exceed level 10 although Fame may exceed the end of the track. This is secondary clarification, not publisher authority; retain numeric Fame without assuming a physical marker wraparound convention.",
+    "Reputation track positions and modifiers were confirmed by the project owner: X, -5, -3, -2, -1, -1, 0, 0, 0, 1, 1, 2, 2, 3, 5. The central zero is the initial position."
   ],
   "source_ids": [
     "ultimate_edition_rulebook_2018",
