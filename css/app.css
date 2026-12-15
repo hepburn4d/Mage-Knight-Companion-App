@@ -65,3 +65,13 @@
 .hero-heading{display:flex;align-items:baseline;gap:8px;min-width:0;flex-wrap:nowrap}
 .hero-heading .eyebrow{white-space:nowrap;font-size:9px}
 .hero-heading h2{margin:0;white-space:nowrap}
+
+
+/* Dummy Player simulated card-pull display */
+.dummy-pull-group{display:grid;gap:7px;margin:14px 0}
+.dummy-pull-group>small{color:var(--muted);font-size:.76rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.dummy-card-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dummy-card-pull{display:grid;place-items:center;width:30px;height:42px;border:1px solid rgba(255,255,255,.28);border-radius:5px;color:#fff;font-size:.8rem;font-weight:800;box-shadow:0 2px 5px rgba(0,0,0,.22)}
+.dummy-card-red{background:#a83b35}.dummy-card-green{background:#39734b}.dummy-card-blue{background:#376b9b}.dummy-card-white{background:#e7e3d8;color:#292721;border-color:#b9b2a3}
+.dummy-card-trigger{outline:2px solid var(--accent,#d4ad62);outline-offset:2px;position:relative}
+.dummy-card-trigger:after{content:"3";position:absolute;right:-4px;top:-7px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:var(--accent,#d4ad62);color:#211b12;font-size:.62rem}
