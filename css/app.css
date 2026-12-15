@@ -32,3 +32,5 @@
 .crystal-row .crystal-chip strong{font:600 17px Cinzel,serif}
 .dummy-round-panel .source-line{line-height:1.5}
 @media(max-width:360px){.hero-tile-grid{grid-template-columns:1fr}}
+
+.new-session-title{font-size:clamp(32px,5vw,42px);line-height:1.15;margin:10px 0 20px}
