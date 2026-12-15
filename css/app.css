@@ -86,3 +86,8 @@
 
 /* Remove the Fame tracker card while retaining its layout · v0.5.29 */
 .fame-card{padding:0;background:transparent;border:0;border-radius:0}
+
+
+/* Hero heading matches the Opponent label; Reputation track 30px narrower · v0.5.30 */
+.hero-heading .eyebrow{font-size:10px}
+.reputation-slider{width:calc(100% - 30px);margin-inline:auto}
