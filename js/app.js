@@ -1,5 +1,5 @@
 import {renderReference} from "./reference.js";
-import {renderPlay} from "./play.js?v=0.5.33";
+import {renderPlay} from "./play.js?v=0.5.34";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app");
 const nav=[...document.querySelectorAll(".bottom-nav [data-view]")];
