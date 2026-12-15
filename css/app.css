@@ -108,3 +108,7 @@
 .dummy-round-panel>.primary{margin-top:10px}
 .dummy-round-panel>.dummy-stats{margin:14px 0 10px}
 .dummy-round-panel>.dummy-draw-scroll{margin:8px 0 2px}
+
+
+/* Match Hero name size to the Dummy Player title · v0.5.35 */
+.hero-heading h2{font-size:10px}
