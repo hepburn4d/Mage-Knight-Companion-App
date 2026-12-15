@@ -82,3 +82,7 @@
 /* Crystal counters use colour alone as the label · v0.5.28 */
 .crystal-chip{padding:2px 4px;line-height:1;min-height:0}
 .crystal-row .crystal-chip strong{line-height:1;font-size:16px}
+
+
+/* Remove the Fame tracker card while retaining its layout · v0.5.29 */
+.fame-card{padding:0;background:transparent;border:0;border-radius:0}
