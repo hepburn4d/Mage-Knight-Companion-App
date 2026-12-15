@@ -1,8 +1,8 @@
 # Design Foundations — Visual and Interaction System
 
-**Status:** Foundation proposal for review through the first design prototype.
+**Status:** Ember & Obsidian direction approved; prototype styling in review.
 **Approved direction:** Hybrid — dark framework/navigation, parchment content surfaces, modern functional controls.
-**Version:** v0.1.0 · Design foundations
+**Version:** v0.2.0 · Ember & Obsidian
 
 ## 1. Design intent
 
@@ -21,29 +21,30 @@ Initial palette values are design candidates, not yet locked implementation valu
 
 | Token | Value | Purpose |
 |---|---|---|
-| Obsidian | `#211E1C` | Main app frame, bottom navigation, dark surfaces |
-| Dark leather | `#302923` | Secondary dark surface, raised panels |
-| Antique parchment | `#E5D4B3` | Main content background |
-| Aged ivory | `#F3EBD9` | Cards, reading panels, light text on dark |
-| Burnished gold | `#B58A43` | Primary action, selected state, key emphasis |
-| Muted bronze | `#806443` | Secondary emphasis, dividers, metadata |
+| Obsidian | `#211C1B` | Main app frame, bottom navigation and dark surfaces |
+| Dark umber | `#382923` | Raised panels, cards and secondary dark surfaces |
+| Ember | `#C66A27` | Primary actions, active controls and warm highlights |
+| Antique gold | `#D4AD68` | Borders, selected states, icons and key emphasis |
+| Blood crimson | `#762E30` | Combat, destructive and high-risk states |
+| Ancient parchment | `#E9D9B9` | Main reading and working surfaces |
+| Warm ivory | `#F4EAD5` | Light text on dark surfaces |
 | Success | `#56815C` | Completed / successful state |
 | Warning | `#C28A35` | Caution / pending decision |
-| Danger | `#A94F45` | Failed / destructive / critical |
 | Information | `#54849A` | Neutral information / help |
+
+The palette is inspired by the supplied fantasy artwork: ember-lit orange, near-black armour, antique gold filigree, deep crimson and warm illuminated parchment. The dark framework carries the atmosphere; parchment remains the primary long-form reading surface. Orange is an accent, not a page background.
 
 ### Contrast check
 
-Calculated WCAG contrast for selected pairings:
-- Aged ivory on Obsidian: 13.97:1.
-- Antique parchment on Obsidian: 11.36:1.
-- Aged ivory on Dark leather: 12.06:1.
-- Muted bronze on Aged ivory: 4.63:1.
-- Danger on Aged ivory: 4.55:1.
-- Success on Aged ivory: 3.77:1 (not suitable for normal-size text).
-- Information on Aged ivory: 3.44:1 (not suitable for normal-size text).
+Calculated WCAG contrast for the principal pairings:
+- Warm ivory on Obsidian: 12.11:1.
+- Ancient parchment on Obsidian: 12.11:1.
+- Warm ivory on Dark umber: 10.00:1.
+- Obsidian on Antique gold: 8.00:1.
+- Very dark text (`#171211`) on Ember: 4.86:1.
+- Blood crimson on Ancient parchment: 6.85:1.
 
-Therefore status colours should initially be used as indicators, borders or large labels, not small text on parchment. Before CSS is authored, define darker text-safe status variants and verify every foreground/background pairing at AA. Do not use colour as the only status cue.
+Use very dark text (`#171211`) on Ember primary buttons. Do not use Ember text on parchment; its contrast is insufficient. Status colours should be paired with text, shape or icons and not used as the only status cue. Recheck every final component pairing at WCAG AA when the production token stylesheet is introduced.
 
 Mana colours are reserved for their game meaning. They are not generic app status colours.
 
