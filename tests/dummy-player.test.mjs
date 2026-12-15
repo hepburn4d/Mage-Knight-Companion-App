@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import {createDummyState,beginDummyTurn,finishDummyTurn,startNewDummyRound,addDummyCrystal} from "../js/domain/dummy-player.js";
+import {createDummyState,beginDummyTurn,startNewDummyRound,addDummyCrystal} from "../js/domain/dummy-player.js";
 const initial=createDummyState({red:1,blue:2,green:0,white:0},16,()=>0.5);
 assert.equal(initial.drawPile.length,16);
 assert.deepEqual(["red","green","blue","white"].map(c=>initial.drawPile.filter(x=>x===c).length),[4,4,4,4]);
@@ -16,7 +16,10 @@ assert.equal(zeroCrystalTurn.deck,13);
 assert.equal(zeroCrystalTurn.discard,3);
 assert.equal(zeroCrystalTurn.prompt,"No matching crystals. The Dummy turn ends.");
 assert.equal(zeroCrystalTurn.deck+zeroCrystalTurn.discard,16);
-assert.equal(finishDummyTurn(turn).phase,"ready");
+const secondTurn=beginDummyTurn(turn);
+assert.equal(secondTurn.drawHistory.length,2);
+assert.equal(secondTurn.initialDraw.length,3);
+assert.equal(secondTurn.deck+secondTurn.discard,16);
 const short=beginDummyTurn(createDummyState({red:3},2,()=>0));
 assert.equal(short.initialDraw.length,2);
 assert.equal(short.bonusDraw.length,0);
