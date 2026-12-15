@@ -59,3 +59,9 @@
 .rep-space:last-child{border-right:1px solid #a89068;}
 .rep-space.active{position:relative;z-index:1;outline:2px solid #30271e;outline-offset:-2px;box-shadow:inset 0 0 0 2px #d1a45d;}
 @media(max-width:390px){.rep-space{min-height:48px}}
+
+/* Compact scenario context and keep the Hero label/name on one line. */
+.page-title.scenario-title{margin:0;font:500 9px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.hero-heading{display:flex;align-items:baseline;gap:8px;min-width:0;flex-wrap:nowrap}
+.hero-heading .eyebrow{white-space:nowrap;font-size:9px}
+.hero-heading h2{margin:0;white-space:nowrap}
