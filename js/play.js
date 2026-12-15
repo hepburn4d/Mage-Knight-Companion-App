@@ -32,7 +32,7 @@ if(session.dummy){
  else if(d.phase==="round-ended")turnBody=`<p>End of Round has already been announced. Complete the other players' final turns, then prepare the next round.</p>${pulls}`;
  else turnBody=`<p>${esc(d.prompt||"Dummy turn complete.")}</p>${pulls}<p>Cards remaining: <strong>${d.deck}</strong> · Discard: <strong>${d.discard}</strong></p>${button("Next turn","dummy-begin","primary")}`;
  const opponentHeading=d.heroId?`<span class="opponent-picked"> · ${esc(d.heroId)}</span>`:`<span class="opponent-picked"> · Choose your opponent</span>`;
- const inventory=d.heroId?`<label class="field-label">Crystal inventory</label><div class="crystal-row">${colours.map(c=>`<div class="crystal-chip crystal-${c}"><span>${c}</span><strong>${d.crystals[c]||0}</strong></div>`).join("")}</div>`:"";
+ const inventory=d.heroId?`<label class="field-label">Crystal inventory</label><div class="crystal-row">${colours.map(c=>`<div class="crystal-chip crystal-${c}" aria-label="${c} crystals"><strong>${d.crystals[c]||0}</strong></div>`).join("")}</div>`:"";
  dummyPanel=`<section class="panel dashboard-panel dummy-round-panel"><div class="section-heading opponent-section-heading"><div class="eyebrow">Opponent${opponentHeading}</div></div><div class="dummy-stats"><div><small>Cards remaining</small><strong>${d.deck}</strong></div><div><small>Discard pile</small><strong>${d.discard}</strong></div><div><small>Dummy turn</small><strong>${d.phase==="ready"?"Ready":d.phase==="colour-check"?"Colour check":d.phase==="round-end"||d.phase==="round-ended"?"End of round":"Resolving"}</strong></div></div>${inventory}${turnBody}</section>`;
 }
 root.innerHTML=`<section class="page-head"><h1 class="page-title scenario-title">${esc(session.scenarioName)}</h1></section>
