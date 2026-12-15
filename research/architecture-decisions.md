@@ -258,3 +258,24 @@ The recommended baseline is intentionally simple and can be extended without cha
 - Provide validated JSON export/import and deterministic migrations.
 - Preserve records with unavailable content and warn rather than silently substituting.
 - Surface storage failures; never claim unsaved changes were saved.
+
+
+## ADR-018 — Digitally simulated Standard Dummy deck
+
+**Decision:** The Standard Dummy Player engine owns and simulates a complete, colour-aware Deed deck. The player selects the Dummy Hero; the app initializes that Hero's starting crystal inventory, shuffles the starting deck, draws cards for each Dummy turn, and records the revealed colours. At each new round, the player enters the colour of the newly added Advanced Action and the colour of the Spell that grants the additional crystal.
+
+**Why**
+- The user explicitly wants the app to track Dummy turns and reveal the colours, while the physical cards and crystals remain useful table references.
+- A colour-aware deck makes the crystal-triggered bonus draw deterministic from the app's simulated draw.
+- The original fan-made Dummy Player source provides a useful reference for the seven Hero crystal inventories, 16-card colour distribution, and interaction flow.
+- The app can reduce table administration without simulating the wider physical game.
+
+**Consequences**
+- Dummy card draws are an intentional exception to ADR-012: the Standard Dummy deck is digitally simulated, while physical dice, player decks, map decisions and other physical randomness remain player-owned.
+- The Dummy deck contains individual colour entries, not only a remaining-card counter. The draw pile, discard pile, crystals, turn history and round status are persisted.
+- The starting distribution and Hero crystal setup are attributed to the fan implementation until independently checked against the official components/rules. Fan code is a reference, not an authority.
+- Four colours are supported: red, green, blue and white.
+- Only a full initial three-card draw triggers a colour check. If fewer than three cards are available, those cards are drawn and the next Dummy turn announces End of Round. Bonus draws do not chain.
+- At round preparation, add one selected-colour Advanced Action card to the complete used-card pool, add one crystal of the selected Spell colour, then shuffle the full deck. Do not add an arbitrary generic card or an arbitrary extra card beyond the selected Advanced Action.
+- The physical crystals and cards remain at the table; the app mirrors their colours and tracks the procedure. A mismatch can be corrected through an explicit inventory/deck adjustment.
+- This exception applies only to Standard Dummy. It does not imply digital simulation of Volkare, Proxy, physical player decks or dice.
