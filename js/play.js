@@ -1,4 +1,4 @@
-import {beginDummyTurn,finishDummyTurn,createDummyState,addDummyCrystal,startNewDummyRound} from "./domain/dummy-player.js";
+import {beginDummyTurn,finishDummyTurn,createDummyState,addDummyCrystal,startNewDummyRound} from "./domain/dummy-player.js?v=0.5.24";
 import {loadSession,saveSession,clearSession,getSessionRecoveryNotice} from "./domain/session-store.js";
 import {renderScenarioGuide} from "./scenario-guide.js";
 import {createVolkareState,revealVolkareDeed,resolveVolkareWound,confirmVolkareStep,applyVolkareCombatResult,resolveVolkareCityOutcome,advanceVolkareRound} from "./domain/volkare.js";
