@@ -91,3 +91,7 @@
 /* Hero heading matches the Opponent label; Reputation track 30px narrower · v0.5.30 */
 .hero-heading .eyebrow{font-size:10px}
 .reputation-slider{width:calc(100% - 30px);margin-inline:auto}
+
+
+/* Compact, vertically centred scenario title above the Play dashboard · v0.5.31 */
+.scenario-page-head{display:flex;align-items:center;min-height:34px;margin-bottom:10px}
