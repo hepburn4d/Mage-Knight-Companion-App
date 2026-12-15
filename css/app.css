@@ -54,10 +54,7 @@
 .hero-crystal strong{font:800 10px Inter,sans-serif;color:inherit}
 
 /* Reputation slider: wide contiguous spaces with a centred selection · v0.5.15 */
-.reputation-slider{position:relative;width:100%;overflow:hidden;isolation:isolate;}
-.reputation-slider:before,.reputation-slider:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:14%;pointer-events:none;}
-.reputation-slider:before{left:0;background:linear-gradient(90deg,#f0e3c9 0%,rgba(240,227,201,0) 100%);}
-.reputation-slider:after{right:0;background:linear-gradient(270deg,#f0e3c9 0%,rgba(240,227,201,0) 100%);}
+.reputation-slider{position:relative;width:100%;overflow:hidden;isolation:isolate;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 14%,#000 86%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 14%,#000 86%,transparent 100%);}
 .reputation-track{display:flex;width:300%;gap:0;transform:translateX(calc(16.666667% - var(--rep-index)*6.666667% - 3.333333%));transition:transform .32s ease;}
 .rep-space{flex:0 0 6.666667%;width:6.666667%;min-width:0;min-height:54px;padding:6px 2px;border-radius:0;border-right:0;font-size:clamp(12px,3.4vw,17px);}
 .rep-space:last-child{border-right:1px solid #a89068;}
