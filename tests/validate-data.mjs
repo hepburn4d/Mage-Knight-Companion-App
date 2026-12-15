@@ -95,7 +95,9 @@ for (let i = 1; i < thresholds.length; i += 1) {
 }
 const reputation = progression.reputation.track_positions;
 assert.equal(reputation.filter((space) => space.initial_position).length, 1, "Exactly one starting Reputation space is required");
-assert.equal(reputation.find((space) => space.initial_position)?.label, "0L", "Starting Reputation position must match the recorded component transcription");
+assert.deepEqual(reputation.map((space) => space.label), ["X", "-5", "-3", "-2", "-1", "-1", "0", "0", "0", "1", "1", "2", "2", "3", "5"], "Reputation positions must match the confirmed physical track");
+assert.equal(reputation.find((space) => space.initial_position)?.index, 7, "Starting Reputation position must be the central zero");
+assert.equal(progression.fame.track_printed_maximum, 120, "Fame tracker maximum must match the physical track");
 
 const campaignData = data["data/campaigns/apocalypse-dragon-campaigns-solo.json"];
 const allScoreBands = [];
