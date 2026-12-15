@@ -1,29 +1,20 @@
 import assert from "node:assert/strict";
-import {createDummyState,beginDummyTurn,resolveDummyColour,finishDummyTurn,startNewDummyRound,addDummyCrystal} from "../js/domain/dummy-player.js";
-
-const initial=createDummyState({red:1,blue:2,green:0,white:0},16);
-const first=beginDummyTurn(initial);
-assert.equal(first.deck,13);
-assert.equal(first.discard,3);
-assert.equal(first.phase,"colour-check");
-const bonus=resolveDummyColour(first,"blue");
-assert.equal(bonus.deck,11);
-assert.equal(bonus.discard,5);
-assert.equal(bonus.bonusFlips,2);
-assert.equal(finishDummyTurn(bonus).phase,"ready");
-
-const short=beginDummyTurn(createDummyState({red:1},2));
-assert.equal(short.initialFlips,2);
-assert.equal(short.deck,0);
-assert.equal(short.phase,"complete");
-assert.throws(()=>resolveDummyColour(short,"red"));
-
-const exhausted=beginDummyTurn(createDummyState({red:1,blue:1,green:1},0));
-assert.equal(exhausted.phase,"round-end");
-assert.equal(exhausted.roundEndAnnounced,true);
-const next=startNewDummyRound({...exhausted,discard:14});
-assert.equal(next.deck,15);
-assert.equal(next.discard,0);
-assert.equal(next.roundEndAnnounced,false);
+import {createDummyState,beginDummyTurn,finishDummyTurn,startNewDummyRound,addDummyCrystal} from "../js/domain/dummy-player.js";
+const initial=createDummyState({red:1,blue:2,green:0,white:0},16,()=>0.5);
+assert.equal(initial.drawPile.length,16);
+assert.deepEqual(["red","green","blue","white"].map(c=>initial.drawPile.filter(x=>x===c).length),[4,4,4,4]);
+const turn=beginDummyTurn(initial);
+assert.equal(turn.initialDraw.length,3);
+assert.equal(turn.lastColour,turn.initialDraw[2]);
+assert.equal(turn.bonusDraw.length,Math.min(turn.crystals[turn.lastColour],13));
+assert.equal(turn.drawHistory.length,1);
+assert.equal(finishDummyTurn(turn).phase,"ready");
+const short=beginDummyTurn(createDummyState({red:3},2,()=>0));
+assert.equal(short.initialDraw.length,2);
+assert.equal(short.bonusDraw.length,0);
+const empty=beginDummyTurn(createDummyState({},0));
+assert.equal(empty.phase,"round-end");
+const next=startNewDummyRound({...empty,discardPile:Array(14).fill("red"),lastAddedCardColour:"blue"},()=>0.5);
+assert.equal(next.deck,15);assert.equal(next.discard,0);
 assert.equal(addDummyCrystal(next,"white").crystals.white,1);
 console.log("Dummy Player domain tests passed.");
