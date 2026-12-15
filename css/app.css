@@ -34,3 +34,12 @@
 @media(max-width:360px){.hero-tile-grid{grid-template-columns:1fr}}
 
 .new-session-title{font-size:clamp(32px,5vw,42px);line-height:1.15;margin:10px 0 20px}
+
+/* Dummy crystal inventory: compact four-colour row with full colour fills · v0.5.10 */
+.crystal-row{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.crystal-chip{min-width:0;padding:8px 4px;text-align:center;align-content:center}
+.crystal-chip.crystal-red{background:#a94f45;border:1px solid #8f3e36;color:#fff8ef}
+.crystal-chip.crystal-green{background:#56815c;border:1px solid #426b49;color:#fff}
+.crystal-chip.crystal-blue{background:#54849a;border:1px solid #3d6d83;color:#fff}
+.crystal-chip.crystal-white{background:#f4f0e6;border:1px solid #c9c0ae;color:#30271e}
+.crystal-row .crystal-chip strong{color:inherit}
