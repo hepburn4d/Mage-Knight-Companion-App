@@ -26,24 +26,24 @@ Minimum persistent state:
 - whether End of Round has been announced;
 - remaining Dummy Skill stack and Common Skill offer.
 
-The companion does not need the Dummy's individual card identities for its standard turn algorithm. If the user wants to record exact cards, that should be an optional detail rather than a requirement.
+The companion simulates the Dummy's individual card colours. It does not model Advanced Action card identities or effects: each card is represented by its colour, which is the information required by the Dummy draw algorithm. The starting 16-card colour distribution and Hero crystal inventories are taken from the original fan-made Dummy Player implementation as provisional reference data and must be checked against official components before being labelled official.
 
 ### Turn transition
 
 1. If deck count is zero, set `round_end_announced = true`; do not flip cards.
-2. Otherwise flip up to three cards.
-3. If fewer than three cards were available, the deck is now exhausted; end this turn and announce End of Round on the Dummy's next turn.
-4. If three cards were flipped, inspect only the colour of the last flipped card.
+2. Otherwise draw up to three cards from the app-simulated shuffled colour deck and show their colours.
+3. If fewer than three cards were available, end this turn without a colour check; announce End of Round on the Dummy's next turn.
+4. If exactly three cards were drawn, inspect only the colour of the third card.
 5. If there are no Dummy crystals of that colour, end the turn.
 6. Otherwise flip up to the number of matching crystals. These additional cards do not cause another colour check.
 7. If fewer additional cards were available than required, the Dummy announces End of Round on its next turn.
 
-The UI should show the initial three-card flip separately from any bonus flips. The player confirms that the physical deck was flipped; the app may calculate the expected count and update the counters.
+The UI shows the initial three-card draw separately from any bonus draws, identifies the third card as the trigger, and displays the additional cards. The app updates its simulated draw/discard state and remaining count. The player mirrors the displayed colours with the physical Dummy cards/crystals at the table.
 
 ### New Round transition
 
-- The lowest Advanced Action removed from the offer is added to the Dummy deck, then the deck is shuffled.
-- The lowest Spell removed from the offer goes to the bottom of the Spell deck; add one crystal matching its colour to the Dummy inventory.
+- The lowest Advanced Action removed from the offer is added to the Dummy deck, then the complete used-card pool is shuffled. In the companion, the player records the new card's colour; individual card identity/effect is not simulated.
+- The lowest Spell removed from the offer goes to the bottom of the Spell deck; add one crystal matching its colour to the Dummy inventory. In the companion, the player records that crystal colour.
 - Dummy crystal counts have no three-crystal cap.
 - Reset only the state specified by the scenario and normal round procedure. Do not silently reset the deck, crystals or skill stack.
 
@@ -152,7 +152,7 @@ These are acceptance cases for future pure domain functions. They are not execut
 | Engine | Given | Expected result |
 |---|---|---|
 | Dummy | Deck has 0 cards at turn start | Announce End of Round; flip 0 |
-| Dummy | Deck has 2 cards at turn start | Flip 2; announce End of Round on next Dummy turn |
+| Dummy | Deck has 2 cards at turn start | Draw 2 without a colour check; announce End of Round on next Dummy turn |
 | Dummy | Flip 3; last card colour has 0 crystals | No bonus flips |
 | Dummy | Flip 3; last card colour has 2 crystals; 5 cards remain | Flip 2 additional cards; do not chain-check their colours |
 | Dummy | Flip 3; last card colour has 3 crystals; only 1 card remains | Flip 1 additional card; next Dummy turn announces End of Round |
@@ -171,7 +171,7 @@ These are acceptance cases for future pure domain functions. They are not execut
 
 Pure domain functions should accept explicit state and a confirmed event, then return a new state plus a list of prompts/effects for the UI. They must not read browser storage, mutate DOM state, access a map service or make random physical-game decisions on the player's behalf.
 
-Random selections (Dummy Hero, Tactic, card draws, die rolls) are performed with physical components by the player. The companion records the result. If a future optional digital randomiser is considered, it must be explicitly user-invoked and clearly distinguished from physical component handling.
+Dummy Hero selection remains player-controlled. Standard Dummy deck shuffling and card draws are digitally simulated as an explicit, user-approved exception; their state and results are persisted. Physical player-deck draws, dice rolls, map decisions and all Volkare/Proxy physical outcomes remain player-controlled. The app must make the simulated Dummy draw visible so the player can mirror it with the physical components.
 
 ## 7. Source and uncertainty policy
 
