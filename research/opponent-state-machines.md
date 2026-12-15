@@ -26,7 +26,7 @@ Minimum persistent state:
 - whether End of Round has been announced;
 - remaining Dummy Skill stack and Common Skill offer.
 
-The companion simulates the Dummy's individual card colours. It does not model Advanced Action card identities or effects: each card is represented by its colour, which is the information required by the Dummy draw algorithm. The starting 16-card colour distribution and Hero crystal inventories are taken from the original fan-made Dummy Player implementation as provisional reference data and must be checked against official components before being labelled official.
+The companion simulates the Dummy's individual card colours. It does not model Advanced Action card identities or effects: each card is represented by its colour, which is the information required by the Dummy draw algorithm. The original fan-made Dummy Player implementation uses a starting deck of 16 cards: four red, four green, four blue and four white. This is implementation reference data, not a claim that the official rulebook specifies the colour distribution. The app uses the same starting distribution for every selected Dummy Hero. Hero crystal inventories remain the values encoded in the app's current setup data and should be checked against the physical Hero cards.
 
 ### Turn transition
 
@@ -38,7 +38,7 @@ The companion simulates the Dummy's individual card colours. It does not model A
 6. Otherwise flip up to the number of matching crystals. These additional cards do not cause another colour check.
 7. If fewer additional cards were available than required, the Dummy announces End of Round on its next turn.
 
-The UI shows the initial three-card draw separately from any bonus draws, identifies the third card as the trigger, and displays the additional cards. The app updates its simulated draw/discard state and remaining count. The player mirrors the displayed colours with the physical Dummy cards/crystals at the table.
+The UI shows the initial three-card draw as small coloured card rectangles, identifies the third card as the trigger, and displays any additional cards separately as bonus pulls. The app updates its simulated draw/discard state and remaining count. The player mirrors the displayed colours with the physical Dummy cards/crystals at the table.
 
 ### New Round transition
 
