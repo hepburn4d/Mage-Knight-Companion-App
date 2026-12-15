@@ -75,3 +75,6 @@
 .dummy-card-red{background:#a83b35}.dummy-card-green{background:#39734b}.dummy-card-blue{background:#376b9b}.dummy-card-white{background:#e7e3d8;color:#292721;border-color:#b9b2a3}
 .dummy-card-trigger{outline:2px solid var(--accent,#d4ad62);outline-offset:2px;position:relative}
 .dummy-card-trigger:after{content:"3";position:absolute;right:-4px;top:-7px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:var(--accent,#d4ad62);color:#211b12;font-size:.62rem}
+
+/* Compact Dummy Player heading · v0.5.27 */
+.opponent-section-heading{justify-content:flex-start;margin-bottom:10px}.opponent-section-heading .eyebrow{font-size:10px}.opponent-picked{color:var(--paper-muted);font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}
