@@ -16,7 +16,7 @@ function fameLevel(fame){let level=1;[0,3,8,15,24,35,48,63,80,99].forEach((thres
 function currentReputationIndex(){if(Number.isInteger(session.reputationIndex)&&session.reputationIndex>=0&&session.reputationIndex<reputation.length)return session.reputationIndex;const legacy={"X":0,"-5":1,"-3":2,"-2":3,"-1L":4,"-1H":5,"0L":7,"0H":7,"+1L":9,"+1H":10,"+2":11,"+3":13,"+5":14};return legacy[session.reputation]??7;}
 function updateFame(value){session.fame=Math.max(0,Math.min(120,Math.trunc(Number(value)||0)));const newLevel=fameLevel(session.fame);session.pendingLevelRewards=session.pendingLevelRewards||[];const rewarded=session.highestRewardedLevel??(session.confirmedLevel||1);for(let n=rewarded+1;n<=newLevel;n++)session.pendingLevelRewards.push(n);session.highestRewardedLevel=Math.max(rewarded,newLevel);}
 function levelReward(level){return level%2===0?"Take 1 Skill token and 1 Advanced Action card.":"Take 1 Command token and update your Hero statistics using the next Level token.";}
-function render(root){if(!session){setup(root);return;}if(session.screen==="volkare"){renderVolkare(root);return;}if(session.screen==="proxy"){renderProxy(root);return;}if(session.screen==="guide"){renderScenarioGuide(root,session,()=>{session.screen="";render(root);});return;}
+function render(root){if(!session){setup(root);return;}if(session.screen==="volkare"){renderVolkare(root);return;}if(session.screen==="guide"){renderScenarioGuide(root,session,()=>{session.screen="";render(root);});return;}
 const level=fameLevel(session.fame||0);const pending=session.pendingLevelRewards||[];const reputationIndex=currentReputationIndex();
 let dummyPanel="";
 if(session.dummy){
