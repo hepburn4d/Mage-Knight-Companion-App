@@ -78,3 +78,7 @@
 
 /* Compact Dummy Player heading · v0.5.27 */
 .opponent-section-heading{justify-content:flex-start;margin-bottom:10px}.opponent-section-heading .eyebrow{font-size:10px}.opponent-picked{color:var(--paper-muted);font:600 10px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+
+/* Crystal counters use colour alone as the label · v0.5.28 */
+.crystal-chip{padding:2px 4px;line-height:1;min-height:0}
+.crystal-row .crystal-chip strong{line-height:1;font-size:16px}
