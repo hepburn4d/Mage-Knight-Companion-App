@@ -22,3 +22,13 @@
 /* v0.5.5 dashboard refinements */
 .rep-space.active{color:#30271e}
 .level-reward-note{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;padding-top:9px;border-top:1px solid #c7b28f;color:var(--paper-muted);font-size:12px;line-height:1.4}.level-reward-note .text-action{flex:0 0 auto;padding:5px 0;color:#70522c;font-size:12px;white-space:nowrap}
+
+/* Standard Dummy Player round panel · v0.5.6 */
+.round-chip.night{background:#252a34;border-color:#252a34;color:#f2eadb}.round-chip.night strong{color:#fff}
+.hero-tile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0}
+.hero-tile{min-height:68px;padding:11px;border:1px solid #a89068;border-radius:4px;background:#efe2c8;color:var(--paper-ink);text-align:left;font:600 14px Cinzel,serif;cursor:pointer}
+.hero-tile small{display:block;margin-top:6px;color:var(--paper-muted);font:500 10px Inter,sans-serif;text-transform:capitalize}
+.crystal-white{border-top:3px solid #d8d0bd}
+.crystal-row .crystal-chip strong{font:600 17px Cinzel,serif}
+.dummy-round-panel .source-line{line-height:1.5}
+@media(max-width:360px){.hero-tile-grid{grid-template-columns:1fr}}
