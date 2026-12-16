@@ -656,28 +656,33 @@
       "id": "end-of-turn",
       "title": "End of the Turn",
       "category": "turn_sequence",
-      "summary": "After announcing the turn's end, return Source dice, resolve Forced Withdrawal if needed, clear the Play area, take space and combat benefits, resolve level-ups, then draw to the applicable Hand limit.",
+      "summary": "The End of Turn sequence resolves Forced Withdrawal, clears the Play area, grants the current space benefit, processes combat rewards and Level Ups, then manages the hand and draws to the modified Hand limit. Used Source dice are rerolled and returned before this sequence.",
       "procedure": [
-        "Reroll and return Source dice used during the turn.",
-        "Check whether the Hero is on a safe space. If not, backtrack to a safe space and take one Wound for each space moved while withdrawing.",
-        "Return mana tokens from the Play area to the bank and move played cards to the discard pile, except cards that were thrown away.",
-        "Resolve the end-space benefit, if any, such as a Magical Glade or Crystal Mine.",
-        "Take rewards earned in combat, following the relevant reward procedure.",
-        "Resolve each Fame-track line crossed this turn: update the Level token, gain a Command token or Skill and Advanced Action as indicated by that level.",
-        "Optionally discard non-Wound cards from hand, then draw up to the current Hand limit, including eligible keep/city and Tactic bonuses."
+        "At the end of the turn, reroll and return every Source die used during the turn. The next player may begin their turn while you complete the End of Turn sequence.",
+        "If your Hero is not on a safe space, resolve Forced Withdrawal: move back along the path taken during the turn until reaching a safe space. Take one Wound card into your hand for each space moved. Forced Withdrawal occurs only at the end of the turn; retreating after a failed assault is not itself Forced Withdrawal.",
+        "Clear the Play area. Return all mana tokens there to the bank (the official FAQ/errata clarifies that this means mana tokens, not mana crystals). Put all cards played this turn into the discard pile, except cards that were thrown away; thrown-away cards are removed from the game, while thrown-away Wounds return to the Wound pile.",
+        "Use the benefit of the space where your Hero ends the turn, if it has one. For example, a Magical Glade lets you throw away one Wound from your hand or discard pile (not heal a Unit); a Crystal Mine grants a crystal of its colour if you have fewer than three of that colour.",
+        "Take rewards earned from combat, choosing the order in which to resolve the rewards. If a Unit reward cannot be accommodated under your Command limit, disband a Unit or forfeit the reward. If a Level Up this turn grants a new Command token, you may postpone taking the Unit reward until after that Level Up.",
+        "If your Fame marker crossed one or more Level lines this turn, resolve each Level Up now. Apply the new Armor and Hand limit, gain a Command token at the marked levels, and gain a Skill and Advanced Action at the marked levels as shown on the Fame/Level track.",
+        "Optionally discard any number of non-Wound cards from your hand. Wounds cannot normally be discarded at this step. If no cards were played during the turn, you must discard at least one non-Wound card if you have one.",
+        "Draw cards from your Deed deck up to your current modified Hand limit. Include applicable Keep, conquered City and Tactic bonuses. If you already have more cards than your Hand limit, you do not discard down; you simply draw no cards. If the Deed deck runs out, stop drawing; do not reshuffle the discard pile unless an effect such as Long Night permits it."
       ],
       "keywords": [
         "End of Turn",
         "Forced Withdrawal",
         "safe space",
-        "rewards",
-        "level up",
-        "Fame",
-        "Command token",
-        "Hand limit",
-        "draw cards",
+        "mana tokens",
+        "mana crystals",
+        "Play area",
         "Magical Glade",
-        "Crystal Mine"
+        "Crystal Mine",
+        "combat rewards",
+        "Level Up",
+        "Command limit",
+        "Hand limit",
+        "Keep",
+        "conquered City",
+        "Long Night"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -690,12 +695,14 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Forced Withdrawal adds one Wound per space backtracked.",
-        "A Magical Glade may remove one Wound from hand or discard pile, but cannot heal Units.",
-        "A Crystal Mine grants a crystal only if the Inventory has fewer than three crystals of that colour.",
-        "A Unit reward may be postponed until after a level-up that grants a Command token; otherwise an occupied Command limit requires disbanding a Unit or forfeiting the reward.",
-        "If the player already has more cards than the Hand limit, they do not discard down; they simply draw no cards.",
-        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic permits it."
+        "Forced Withdrawal occurs only at the end of the turn when the Hero is not on a safe space. It causes one Wound per space backtracked.",
+        "Returning to the space from which a failed fortified-site assault began is not itself Forced Withdrawal and does not cause Wounds; Forced Withdrawal applies separately only if that space is unsafe.",
+        "Return mana tokens to the bank during Play-area cleanup. The FAQ/errata clarifies the Ultimate Edition rulebook's wording: return all mana tokens, not mana crystals.",
+        "Magical Glade Wound removal is not Healing, cannot heal Units and cannot be combined with other Healing effects.",
+        "Crystal Mine rewards are limited by the maximum of three crystals of each colour in the Inventory.",
+        "Combat rewards are resolved before Level Ups. A Unit reward may be postponed until after a Level Up that grants a Command token; otherwise a Unit must be disbanded or the reward forfeited if the Command limit is full.",
+        "Cards already in hand above the current Hand limit are not discarded down; the player simply draws no cards.",
+        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic explicitly allows it."
       ],
       "related_rule_ids": [
         "combat",
@@ -712,25 +719,31 @@
       "id": "wounds-healing",
       "title": "Wounds and Healing",
       "category": "health",
-      "summary": "Hero Wounds enter the hand; Unit Wounds are placed on the Unit. Healing points remove Wounds, while Rest normally moves Hero Wounds to the discard pile rather than removing them from the game.",
+      "summary": "Hero Wounds are added to the hand; Unit Wounds are placed on the Unit card. Healing removes Wounds, while Rest and certain effects merely discard Hero Wounds to the discard pile.",
       "procedure": [
-        "When the Hero is wounded, take the required Wound cards into the hand.",
-        "Wound cards cannot normally be played, discarded or used sideways. At the end of a Round, Wounds still in hand are shuffled into the Deed deck.",
-        "A Wounded Unit cannot be activated or assigned damage. It retains its Ready/Spent state and is readied normally at the start of a new Round, but remains unavailable until healed.",
-        "Generate Healing points during the turn or buy them at eligible sites. Healing may be used while Resting but not during combat.",
-        "Spend 1 Healing point to throw away one Wound card from the Hero's hand. Healing a Unit costs Healing points equal to that Unit's level for each Wound removed.",
-        "Resolve all healing before entering combat; unspent Healing points disappear when combat begins."
+        "When the Hero is wounded, take the required Wound cards from the Wound pile and add them to the hand. Wound cards are unusable: they cannot be played, including sideways, and cannot normally be discarded.",
+        "When the Hero discards Wound cards through Standard Rest, Slow Recovery or an effect that permits discarding them, put them in the discard pile. This does not remove them from the game; they may be drawn again.",
+        "At the end of a Round, Wound cards remaining in the Hero's hand are shuffled into the Deed deck with the other Deed cards.",
+        "When a Unit is wounded, place the Wound card across the face of that Unit. A Wounded Unit cannot be activated or assigned damage in combat.",
+        "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated until all its Wounds have been healed.",
+        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Healing is allowed during the player's turn, including while Resting, but not during combat.",
+        "Add together Healing points generated and purchased. Spend one Healing point to throw away one Wound from the Hero's hand, returning it to the Wound pile.",
+        "To heal a Unit, spend Healing points equal to that Unit's level for each Wound removed. Remove one Wound card from the Unit and return it to the Wound pile. A Unit with two Wounds requires two separate healing applications.",
+        "Damage taken during combat may be healed later in the same turn, after combat has ended. Any unspent Healing points are lost when combat begins."
       ],
       "keywords": [
-        "Wound",
+        "Wound cards",
+        "Hero Wounds",
         "Wounded Unit",
-        "Healing",
-        "Heal",
-        "Rest",
+        "Healing points",
+        "Heal X",
+        "Standard Rest",
         "Slow Recovery",
+        "discard pile",
+        "Wound pile",
         "Poison",
         "Magical Glade",
-        "discard pile"
+        "combat"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -743,16 +756,21 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Standard Rest and Slow Recovery discard Wound cards to the discard pile; they do not remove them from the game.",
-        "A Unit with two Wounds, such as from a Poison attack, requires two separate healing applications.",
-        "Effects that heal a Unit remove one Wound from that Unit unless stated otherwise.",
-        "The Magical Glade effect is separate from Healing points and cannot heal Units or be combined with other healing effects."
+        "Wound cards cannot be played sideways, played for their printed effects, or discarded normally. An effect must explicitly permit a Wound to be discarded or thrown away.",
+        "Resting or discarding a Wound by an effect sends it to the discard pile; Healing throws it away to the Wound pile. These are different operations.",
+        "Each Healing point removes one Wound from the Hero's hand. Healing a Unit costs Healing points equal to the Unit's level for each Wound removed.",
+        "A Unit with two Wounds, such as after a Poison attack, needs two healing applications to be fully healed.",
+        "Effects that heal a Unit remove one Wound from that Unit unless the effect specifies otherwise.",
+        "Units cannot be healed during combat. A Unit wounded during the Assign Damage phase cannot be healed in order to participate in the same combat's Attack phase.",
+        "Magical Glade Wound removal is not Healing: it cannot heal Units and cannot be combined with other Healing effects.",
+        "Unspent Healing points disappear when combat begins."
       ],
       "related_rule_ids": [
         "player-turn",
         "combat",
         "end-of-turn",
-        "using-units"
+        "using-units",
+        "discarding-throwing-away"
       ],
       "status": "official_rule",
       "version": "1.0.0"
