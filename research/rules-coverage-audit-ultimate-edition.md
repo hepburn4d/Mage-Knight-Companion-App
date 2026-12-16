@@ -395,3 +395,38 @@ The code review confirms the entries and their rendering, but does not by itself
 ### Result and next audit direction
 
 No new site-description rule records are required. The Reference section already owns these details. Future rules work should focus on the shared Interaction and Combat procedures, cross-links into the existing Reference entries, and expansion/scenario exceptions. Site-description transcription completeness remains open until each relevant official card has been visually checked.
+
+
+## 19. Interaction and Combat — procedural accuracy increment (v0.5.131)
+
+**Status:** Existing core records revised after checking the official Ultimate Edition Rulebook's Interacting with Locals (printed p.8), Combat with Enemies (printed pp.8–10) and enemy/Unit ability summary (printed p.24). The supplied December 2026 Compendium of Questions and Answers was used as a secondary clarification source where the Rulebook summary is terse; it does not override the Rulebook.
+
+### Interaction
+
+The record now makes a key distinction between generating Influence and receiving the Interaction bonuses:
+
+- Influence effects may be played whenever their own timing permits, including outside an Interaction.
+- Reputation modifies Influence only when Interacting with Locals is the chosen Action for the turn.
+- The Reputation modifier is applied immediately when the Interaction is declared; later Reputation changes do not alter it.
+- The Reputation modifier and conquered-City Shield bonus are each applied only once per turn, not once per purchase.
+- The red X prevents the Interaction Action, not every possible action that might reduce Reputation.
+- Unspent Influence disappears when the player moves from Movement to Action.
+- The record now includes immediate use of a recruited Unit, with the restriction that the new Unit's own Influence ability cannot pay for its recruitment.
+- Site-specific purchases and prices remain delegated to the Site Description or City card. The record does not invent a universal purchase menu.
+
+### Combat
+
+The record now makes the phase structure more explicit:
+
+- The four phases are resolved exactly once and in order. The Assign Damage phase is mandatory when unblocked enemy attacks remain; the other phases are optional.
+- Each separate enemy attack is handled individually during the Block phase, including multiple attacks from one enemy.
+- A Unit can be assigned damage only once during a combat, even if its resistance prevents it from taking a Wound.
+- Damage assigned to a resistant Unit is reduced by its Armor once without a Wound; if damage remains, the Unit is Wounded and its Armor reduces the remaining damage again.
+- A Summon ability is ignored if its enemy is defeated in the Ranged and Siege Attack phase; otherwise the summoned token replaces it for Block and Assign Damage and is then discarded.
+- The combat summary distinguishes an assault's return to its origin space from Forced Withdrawal, while retaining the assault's Reputation cost regardless of outcome.
+
+### Source and scope boundary
+
+The Rulebook remains the primary authority. The Compendium clarifies the once-only phase sequence, mandatory damage assignment and one-damage-assignment-per-Unit rule. Walkthrough examples are explanatory only. Enemy-specific abilities, resistance icons, Site Description cards, City cards and scenario overrides remain authoritative for individual cases. Player-versus-Player and cooperative City Assault procedures remain outside the solo companion's playable scope.
+
+**Result:** The two existing records are more precise, but this does not complete the full combat audit. Remaining work includes a systematic ability-by-ability cross-check across base and expansion enemy tokens, and verification of all site-specific combat outcomes against the physical Site Description cards.
