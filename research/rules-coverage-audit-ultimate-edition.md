@@ -185,7 +185,8 @@ The following are still open and must be checked against the complete official s
 - **Skills — first pass completed:** expanded token timing, once-per-Round and persistent Skills, Motivation's other-player-turn exception, and the once-per-turn default. Character-specific ability text remains on the Skill Description cards; solo-specific handling and expansion additions remain to be checked.
 - **Mana — first pass completed:** expanded pure mana and crystals, storage limits, conversion, gold/black restrictions, Source die timing and depletion. Cross-check effect-specific exceptions and expansion changes in later passes.
 - **Mana:** verify pure mana, crystals, Source die timing, depleted dice and Day/Night restrictions.
-- **Setup and round sequence:** verify every shared component, offer, Source, map and player-area step, then compare solo overrides and the exact end-of-round sequence.
+- **Setup — first pass completed:** expanded the shared component/deck/offer preparation, Source composition, map tile construction, Hero area and solo scenario override handling.
+- **Round Sequence — first pass completed:** expanded Round reset, Unit/Advanced Action/Spell offer refresh, monastery cards, Banner/Skill reset, Unit readiness, deck rebuild, hand drawing, Tactic selection, Round Order, end-of-round and scenario-end timing. Scenario-specific final turns remain governed by each scenario record.
 - **Player turn and movement:** validate start-of-turn windows, deck exhaustion, Rest, mandatory actions, map exploration, legal placement, terrain costs and special movement.
 - **Interaction and combat:** validate all options/modifiers, combat phase details, resistances, enemy abilities, damage assignment, Knock Out and site-specific outcomes.
 - **End of Turn, Wounds and progression:** verify exact resolution order, rewards, hand limit, Forced Withdrawal, healing and level-up timing.
@@ -263,3 +264,24 @@ The entry now distinguishes:
 The entry cross-links to Gain Effects, Deed Cards, Round Sequence, Player Turn and End of Turn. Exact exceptions printed on individual cards, and expansion-specific changes, remain subject to the later card/expansion audit.
 
 **Source boundary:** These summaries use the official Ultimate Edition Rulebook's own Skills and Mana sections. The supplied Walkthrough and fan-made reference were used only as secondary cross-checks, not as authority for the rule wording.
+
+
+## 13. Game Setup and Round Sequence — source verification increment (v0.5.125)
+
+**Status:** The two existing records have been expanded against the official Ultimate Edition Rulebook's Game Setup for the Full Game (printed p.3) and One Round of the Game (Day or Night) (printed p.4).
+
+### Game Setup
+
+The expanded record now covers the shared Fame/Reputation board, enemy and Ruin piles, Artifact and Wound supplies, Spell and Advanced Action offers, Common Skill area, Regular/Elite Unit decks, initial Unit offer, Day-side board, Source dice and colour condition, Day Tactics, Round Order, scenario-driven tile deck and starting map, Site Description/Scoring references, Hero starting components and the initial Deed hand.
+
+It explicitly leaves map composition and solo-specific setup to the scenario, and distinguishes actual players from the standard Dummy Player when determining initial Source dice and Unit offer size. Site-specific rules remain on the Site Description cards.
+
+### Round Sequence
+
+The expanded record now follows the official preparation sequence: Day/Night flip, Source reset, Unit offer return/refill and Regular/Elite composition, monastery Advanced Actions, Advanced Action and Spell offer refresh, Tactic display, Banner/Skill reset, optional Banner return, Unit readiness (including Wounded Units, which are not healed), deck shuffle and new hand, Keep/City hand-limit bonuses, Tactic selection, Round Order rearrangement and unclaimed Tactic handling.
+
+It also records turn order, empty-deck End of Round timing, scenario-end checks, final-turn precedence, the prohibition on effects after a player's last turn of the Round, and carry-over of next-draw Hand limit effects from a final turn.
+
+**Important solo boundary:** generic setup counts actual players; scenario-specific solo rules determine the Dummy Player and any special components or card removals. The standard Dummy Player does not automatically increase the initial Unit offer or Source dice. Individual scenario end conditions and final-turn rules remain authoritative over the generic Round sequence.
+
+**Source boundary:** these are summaries of the official Rulebook sections, not fan player-aid procedures. The Scenario Book and Site Description cards remain separate authorities for scenario and site exceptions.
