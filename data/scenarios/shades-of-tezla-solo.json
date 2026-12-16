@@ -139,7 +139,10 @@
         "Liberate a Graveyard by entering as an Action and fighting all enemies. Any survivors remain.",
         "After liberation, reward by placement order: first Advanced Action; second Spell; third Unit (use Ruins-token Unit reward rules); fourth Artifact.",
         "After liberation, any player on the Graveyard may seal it by paying one mana (not an Action); mark it with a Shield and gain +1 Reputation. Each Graveyard may be sealed by only one player; cannot seal if another Hero is there.",
-        "When Blue City is placed, cover it with Necropolis and place the Dark Crusader leader and relevant face-up enemies. Must move into Necropolis to attack; it is not a safe space."
+        "When Blue City is placed, cover it with Necropolis and place the Dark Crusader leader and relevant face-up enemies. Must move into Necropolis to attack; it is not a safe space.",
+        "Start with 1 Fame; whenever you cross a line on the Fame track, gain 1 additional Fame.",
+        "Start with +2 Reputation (a +1 interaction modifier).",
+        "Add one die to the Source and one Unit to the offer."
       ],
       "end_condition": "Both Graveyards sealed and Necromancer defeated",
       "victory_condition": "Seal both Graveyards and defeat Necromancer",
@@ -200,7 +203,10 @@
         "Whenever a rampaging Elementalist enemy is defeated, the player who defeated it may add a new map tile as if explored; it need not be adjacent to that player's Hero.",
         "When White City is placed, cover it with Hidden Valley and place the Elementalist leader plus relevant face-up enemies according to initial leader level. Must move into Hidden Valley to attack; it is not a safe space.",
         "The keep on White City is defended by two green Elementalist enemies instead of the normal grey enemy. If attacked after another player has conquered it, use a random grey enemy as usual.",
-        "Hidden Valley effects cannot be used until it is liberated."
+        "Hidden Valley effects cannot be used until it is liberated.",
+        "Start with 1 Fame; whenever you cross a line on the Fame track, gain 1 additional Fame.",
+        "Start with +2 Reputation (a +1 interaction modifier).",
+        "Add one die to the Source and one Unit to the offer."
       ],
       "end_condition": "High priestess defeated",
       "victory_condition": "Defeat high priestess",
@@ -245,7 +251,8 @@
         "Cities are destroyed: do not use city figures or City cards. Each destroyed-city space costs 2 Move to enter, allows only one character and contains one relic piece.",
         "When a destroyed city is revealed, place a Draconum face down on it. Reveal whenever a player is adjacent (Day or Night). It is not rampaging; entering the space starts combat. If successful, take the relic piece and mark the space with a Shield.",
         "Add one Source die and one Unit to the offer.",
-        "Remove all Elite Units that can only be recruited in cities."
+        "Remove all Elite Units that can only be recruited in cities.",
+        "Start with 9 Fame; whenever you cross a line on the Fame track, gain 1 additional Fame."
       ],
       "end_condition": "All relic pieces collected; player receives one last turn, Dummy does not. If Round ends during this last-turn sequence, game ends immediately.",
       "victory_condition": "Find all relic pieces",
