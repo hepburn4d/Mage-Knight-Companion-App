@@ -638,3 +638,10 @@ The current Vercel commit status is a deployment rate-limit failure, not a repos
 The supplied `City_Reference_Cards.pdf` was inspected directly. It is a single-page composite containing the Blue, White, Green and Red City garrison tables for levels 1–11; it is not the 14 Site Description cards. The four tables were compared visually with the four entries in the production Reference `Cities` group in `js/reference-cards.js`. The displayed enemy-colour combinations and counts match across all four city colours and all eleven levels.
 
 This closes the visual cross-check for the city garrison tables only. It does not verify the full City card text, purchase options, city-specific interaction rules, or the 14 Site Description cards. Those remain subject to the actual physical cards or a complete verified transcription. The reference PDF's creation/modification metadata dates to 2011, so the source register should continue to describe it as a component reference aid rather than a later integrated rules authority.
+
+
+## 30. Inline expandable Rules reference UX (v0.5.142)
+
+The Rules results list now uses native expandable entries rather than navigating to a separate detail view. Each entry retains its source badge, summary, source note, procedure and exceptions. Search indexes the title, summary, keywords, procedure and exceptions so that a matching detail can surface its parent rule entry. Expansion/game filters continue to apply before search, and the search results remain in the same page. Open entries are remembered in memory while the list is re-rendered by search or filter changes. Multiple entries may remain open at once. This keeps the interaction touch-friendly and preserves context on narrow screens.
+
+The old separate detail/back navigation has been removed from this Rules view. No rule content was rewritten as part of this UX change. Entries with no procedure or exception text display a clear note rather than implying a full explanation exists. This is a presentation and search-index improvement, not a claim that the rule catalogue is complete.
