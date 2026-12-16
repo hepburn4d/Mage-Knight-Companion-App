@@ -2,13 +2,13 @@
 
 **Updated:** 2026-12-16  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.145
+**Application version:** v0.5.146
 
 ## Automated validation
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-The latest verified GitHub Actions run before the v0.5.143 applicability correction is **run 49913304656 (run number 574)**. No workflow run is currently reported for the v0.5.143, v0.5.144 or v0.5.145 commits. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+The latest verified GitHub Actions run before the v0.5.143 applicability correction is **run 49913304656 (run number 574)**. No workflow run is currently reported for the v0.5.143, v0.5.144, v0.5.145 or v0.5.146 commits. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
 
 A separate Vercel commit status reports **deployment rate limited — retry in 24 hours**. This is not a failed rules/data validation result. It means no successful deployment is verified for the latest commit. GitHub Pages/live-site behaviour has not been manually checked.
 
