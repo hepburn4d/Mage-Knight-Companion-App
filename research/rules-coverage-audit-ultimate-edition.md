@@ -688,3 +688,49 @@ Added the following source-grounded details to the structured Movement procedure
 No Site Description card rules have been invented or folded into this general Movement record. Site-specific effects remain owned by the relevant card. The expanded record is an original paraphrase of the official source, not a reproduction of its text.
 
 **Audit result:** Movement coverage is materially improved for normal tile exploration, direct movement and player-occupied spaces. The Site Description card dependency and End of Turn Forced Withdrawal cross-reference remain explicit boundaries. This is a page-level source comparison, not a full table-play test of every movement effect or map configuration.
+
+
+## 35. Ultimate Edition Interaction, Combat and End of Turn audit (v0.5.149)
+
+**Source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed pp.8–11. The three existing records were checked against the complete printed sections rather than the quick-reference summary.
+
+### Interacting with Locals — printed p.8
+
+The existing record already represented eligible locations, the Reputation modifier being fixed when the Interaction begins, the red-X restriction, conquered-City Shield bonuses, sideways Influence and the fact that the bonus applies only once per turn. The audit found that several explicit purchase procedures in the Rulebook were not surfaced clearly enough.
+
+Expanded the record to distinguish:
+- Village and monastery Healing-point costs (3 and 2 Influence respectively).
+- The monastery Advanced Action purchase: 6 Influence, taken from the Unit offer, placed on top of the Deed deck, with no Unit-offer replenishment until the next Round.
+- Mage-tower Spell purchase: 7 Influence plus one mana matching the Spell's colour, followed by Spell-offer replenishment.
+- The colour-specific City options: Red-city Artifacts (12 Influence, drawn at End of Turn), Blue-city Spells, White-city recruitment of any Unit type and the 2-Influence Elite Unit addition, and Green-city Advanced Action acquisition.
+
+The general record continues to defer site-specific purchase menus, matching Unit eligibility and rewards to the Site Description or City card. The supplied City Reference Cards page contains the garrison tables only; it is not a substitute for the full City cards or the 14 Site Description cards.
+
+### Combat with Enemies — printed pp.8–10
+
+The existing record had the correct four-phase structure and several key restrictions, but compressed important calculation rules. Added explicit treatment of:
+- Resistance calculation, including the special Cold Fire condition requiring both Ice and Fire Resistance.
+- Sideways-card restrictions in the Ranged/Siege phase and their availability as physical Attack 1 in the final Attack phase.
+- Fortification restrictions during the first phase and their removal during the final Attack phase.
+- Summon timing, replacement of the summoner during Block/Assign Damage and return of the summoner for the final Attack phase.
+- Separate enemy Block checks, elemental Block efficiency, Swift and immediate assignment of Block points.
+- Failed attacks not carrying forward, and the distinction between a successful Block and defeating an enemy.
+- Combat outcomes for failed fortified-site assaults and the boundary between retreat and End of Turn Forced Withdrawal.
+
+The rulebook's individual enemy abilities and site-specific persistence/reward rules remain cross-reference responsibilities; the generic Combat record does not replace enemy-token text or Site Description cards.
+
+### End of the Turn — printed p.11
+
+Expanded the record's reward and progression procedures:
+- Artifact rewards use the draw-one-extra selection procedure.
+- Spell and Advanced Action rewards come from their respective offers; Advanced Actions in the Unit offer are not eligible for this reward procedure.
+- Unit rewards may be taken regardless of recruitment icon or Influence cost, subject to Command capacity and the Level Up postponement exception.
+- Level Up handling now describes the Command-token and Skill/Advanced Action branches.
+- Added the mandatory discard of at least one non-Wound card if no cards were played during the turn.
+- Clarified the Long Night exception when the Deed deck empties during drawing.
+
+The existing sequence still records Forced Withdrawal, Play-area cleanup, space benefits, combat rewards, Level Ups and drawing. The FAQ clarification about returning mana tokens rather than mana crystals remains preserved in the existing record.
+
+### Audit result and remaining limits
+
+These three generic-rule records now contain materially more of the printed procedure and have focused regression assertions. This is a page-level source comparison, not a full physical playthrough. The audit is **not complete overall**: the 14 Site Description cards and complete City cards remain unavailable in readable form; the remaining Rulebook sections still need equivalent depth verification; and the Lost Legion, Shades of Tezla and Apocalypse Dragon expansion audits remain separate workstreams.
