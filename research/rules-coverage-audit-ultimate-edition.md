@@ -670,3 +670,21 @@ The structured scenario records already included Lost Relic's level 3 / 9 Fame s
 A comparison of the structured Solo Conquest Challenge record with the Apocalypse Dragon rulebook (printed pp.41–42) exposed a setup inheritance error. The scenario says it uses all Solo Conquest rules except where indicated, and its additional setup only specifies Hero-dependent Countryside tiles and a Hero-specific Skill set aside. The underlying Solo Conquest map therefore retains the base scenario's two Core City tiles (Ultimate Edition Rulebook, printed p.19). The structured record incorrectly specified one Core City tile despite listing both city levels 5 and 8. Corrected the record to two.
 
 The same record contained the subsequent even-level Skill selection rule twice. The source states it once; the duplicate has been removed. Regression checks now assert the inherited two-city setup and uniqueness of that instruction. Hero-specific tile requirements, Skill tokens, victory objectives and scoring modifiers were checked against printed pp.41–42 and match the source transcription in this pass.
+
+
+## 34. Ultimate Edition Movement rules deep audit (v0.5.148)
+
+**Source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed p.7 (Movement), cross-referenced to the printed p.11 End of the Turn rules for Forced Withdrawal and the Site Description cards for individual site effects.
+
+The Movement record was checked line by line against the official rulebook page. The existing summary correctly covered destination-terrain costs, Day/Night costs, City movement cost, tile exploration cost and orientation, provoking rampaging enemies, fortified-site assaults, adventure-site pass-through, movement-cost reductions and the Movement-phase boundary. The review identified several operational details that were not sufficiently explicit in the structured entry.
+
+Added the following source-grounded details to the structured Movement procedure and exceptions:
+- Tile placement adjacency differs by tile back: Countryside and Core tiles do not use identical placement conditions. The fallback procedure when the Map Tile deck is exhausted uses removed Countryside tiles first, then removed non-City Core tiles; fallback Core tiles have a stricter adjacency requirement.
+- Revealing a monastery adds an Advanced Action to the **Unit offer**, not the Advanced Action offer. Revealing a City requires the scenario-defined City level and the garrison shown by its base.
+- Direct-movement effects are distinct from ordinary Move-point movement: they follow their own text, can bypass normal movement restrictions and may require the destination to be a safe space. Safe-space status is not equivalent to simply being an unoccupied space.
+- Movement through another player's space is allowed, but ending movement there can initiate Player-versus-Player combat. The opponent's presence in their Keep is a special case; prohibited PvP situations can instead lead to Forced Withdrawal at End of Turn.
+- The procedure now explicitly notes that Special and Healing effects may be played during Movement when their timing permits.
+
+No Site Description card rules have been invented or folded into this general Movement record. Site-specific effects remain owned by the relevant card. The expanded record is an original paraphrase of the official source, not a reproduction of its text.
+
+**Audit result:** Movement coverage is materially improved for normal tile exploration, direct movement and player-occupied spaces. The Site Description card dependency and End of Turn Forced Withdrawal cross-reference remain explicit boundaries. This is a page-level source comparison, not a full table-play test of every movement effect or map configuration.
