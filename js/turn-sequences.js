@@ -37,15 +37,11 @@ const sections=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 export function renderTurnSequences(root){
-let active="overview";
-const draw=()=>{
-const section=sections.find(s=>s.id===active)||sections[0];
-root.innerHTML=`<section class="panel turn-guide">
-<nav class="turn-guide-nav" aria-label="Turn sequence topics">${sections.map(s=>`<button type="button" data-turn-section="${s.id}" class="${s.id===active?"active":""}" aria-pressed="${s.id===active}">${esc(s.label)}</button>`).join("")}</nav>
-<section class="turn-guide-section"><div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></section>
-
-</section>`;
-root.querySelectorAll("[data-turn-section]").forEach(button=>button.addEventListener("click",()=>{active=button.dataset.turnSection;draw();}));
-};
-draw();
+ root.innerHTML=`<section class="page-head"><div class="eyebrow">MAGE KNIGHT · GAMEPLAY FLOW</div><h1 class="page-title">Turn Sequences</h1><p class="page-intro">Browse the phases of play. Open any section to see its steps; you can keep several sections open at once.</p></section>
+ <section class="turn-guide-list" aria-label="Turn sequence sections">
+ ${sections.map((section,index)=>`<details class="turn-guide-section" ${index===0?"open":""}>
+  <summary class="turn-guide-section-header"><span class="turn-guide-section-copy"><strong>${esc(section.label)}</strong><small>${esc(section.title)}</small></span><span class="turn-guide-chevron" aria-hidden="true"></span></summary>
+  <div class="turn-guide-section-content"><p class="turn-guide-intro">${esc(section.intro)}</p><div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span><span class="turn-guide-step-chevron" aria-hidden="true"></span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></div>
+ </details>`).join("")}
+ </section>`;
 }
