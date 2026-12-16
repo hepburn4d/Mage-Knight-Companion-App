@@ -241,3 +241,9 @@
 /* Reference search stays with the content, above the card list · v0.5.101 */
 .reference-panel .search-field{margin-bottom:4px}
 .reference-panel .search-count{margin:8px 0 12px}
+
+/* Main landing title treatment · v0.5.105 */
+.home-brand{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;margin:22px auto 30px;padding:12px 0}
+.home-brand img{display:block;width:min(78%,280px);height:auto;margin:0 auto}
+.home-brand-title{margin:0;color:var(--paper);font-family:Cinzel,Georgia,serif;font-size:clamp(19px,5vw,25px);font-weight:600;letter-spacing:.045em;line-height:1.3}
+@media(min-width:700px){.home-brand{margin-top:30px;margin-bottom:38px;gap:16px}}
