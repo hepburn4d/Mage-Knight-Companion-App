@@ -191,8 +191,8 @@
 .turn-guide-step{overflow:hidden;border:1px solid #c7b28f;border-radius:4px;background:#f8f0e1}
 .turn-guide-step summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:9px 11px;cursor:pointer;list-style:none;color:#3e3326;font-size:13px;font-weight:700}
 .turn-guide-step summary::-webkit-details-marker{display:none}
-.turn-guide-step summary:after{content:"＋";margin-left:auto;color:#806b4c;font-size:17px}
-.turn-guide-step[open]>summary:after{content:"−"}
+.turn-guide-step summary:after{content:"＋";margin-left:auto;color:#806b4c;font-size:17px;transition:transform .2s ease}.turn-guide-step[open]>summary:after{transform:rotate(45deg)}
+
 .turn-guide-number{display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#4b4031;color:#f6ead2;font-size:12px}
 .turn-guide-detail{padding:0 13px 13px 47px;color:#514330;font-size:13px;line-height:1.55}
 .turn-guide-detail p{margin:0 0 8px}
