@@ -1,4 +1,4 @@
-import {renderReference} from "./reference.js?v=0.5.102";
+import {renderReference} from "./reference.js?v=0.5.106";
 import {renderPlay} from "./play.js?v=0.5.105";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.102";
 import {renderCampaigns} from "./campaigns.js";
