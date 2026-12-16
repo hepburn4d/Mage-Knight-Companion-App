@@ -33,7 +33,6 @@ export const referenceCardGroups=[
 ["Unfortified","All site fortifications are ignored for such an enemy."],
 ["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply."],
 ["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."]
-]
 ]},
 {title:"Offensive abilities",items:[
 
@@ -48,7 +47,6 @@ export const referenceCardGroups=[
 ["Assassination","Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero."],
 ["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
 ["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
-]
 ]},
 {title:"Unit resistance",items:[
 ["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
