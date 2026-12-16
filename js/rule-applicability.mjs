@@ -1,4 +1,4 @@
-const defaultApplicability={
+export const defaultApplicability={
   ultimate_edition_rulebook_2018:["base_game","lost_legion","krang","shades_of_tezla"],
   lost_legion_rulebook_2013:["lost_legion"],
   shades_of_tezla_rulebook_2015:["shades_of_tezla"],
