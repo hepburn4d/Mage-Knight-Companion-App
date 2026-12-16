@@ -6,8 +6,8 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.137 · Rules game and expansion filters
-**Current stage:** Core solo flows and reference implementation  
+**Version:** v0.5.138 · Rules game and expansion filters
+**Current stage:** Core solo flows and reference implementation; rules audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
 The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns, Return city-battle outcomes and a 
@@ -83,4 +83,4 @@ GitHub Actions also runs this validation when relevant data or test files change
 2. Improve correction, recovery and persistence behaviour across Play and campaign checkpoints.
 3. Cross-check Fame and Reputation track transcriptions against the physical components.
 4. Review responsive layout, accessibility contrast and offline behaviour on real mobile devices.
-5. Continue rules-reference coverage and source validation for less common expansion procedures.
+5. Continue the full rules, scenario, campaign and site-card audit; unresolved source gaps remain documented.
