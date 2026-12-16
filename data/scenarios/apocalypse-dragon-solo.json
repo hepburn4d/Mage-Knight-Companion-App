@@ -348,7 +348,7 @@
       "setup": {
         "map_shape": "wedge",
         "countryside_tiles": 7,
-        "core_city_tiles": 1,
+        "core_city_tiles": 2,
         "core_non_city_tiles": 2,
         "dummy_player": "standard",
         "hero_specific_tile_setup": true,
