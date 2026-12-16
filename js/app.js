@@ -1,5 +1,5 @@
 import {renderReference} from "./reference.js?v=0.5.109";
-import {renderPlay} from "./play.js?v=0.5.112";
+import {renderPlay} from "./play.js?v=0.5.114";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.113";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
