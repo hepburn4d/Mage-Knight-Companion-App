@@ -17,15 +17,15 @@ Therefore, this audit must not treat the Rulebook's table of contents as the who
 
 ## 2. Current data baseline
 
-The repository currently has 58 topics in `data/rules/catalog.json`, marked `partial_records`, and 50 rule records across four files:
+At the start of this audit the repository had 58 topics and 50 rule records. The current repository now has 63 catalogue topics and 55 rule records across four files:
 
 | Data file | Records | Coverage |
 |---|---:|---|
-| `core-reference.json` | 16 | Core and shared rules; partial |
+| `core-reference.json` | 21 | Core and shared rules; partial |
 | `lost-legion-reference.json` | 16 | Expansion rules; partial |
 | `shades-reference.json` | 6 | Expansion rules; partial |
 | `apocalypse-dragon-reference.json` | 12 | Expansion rules; partial |
-| **Total** | **50** | **Not complete** |
+| **Total** | **55** | **Not complete** |
 
 The base-game file currently covers Game Flow, full-game setup, round sequence, Deed cards, Units, Skills, mana, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds and Healing, Fame/Level Up, Reputation/Influence and Starting at a Higher Level.
 
@@ -64,7 +64,7 @@ Status definitions:
 
 ## 4. Specific base-game gaps identified
 
-The clearest omissions are within Basic Game Concepts, where the official rulebook gives separate sections for Effects, Composite Effects, Gain Effects, Discarding and Throwing Away, and Reverting. These concepts should be independently searchable rather than buried in one broad Deed Cards entry.
+The five previously identified omissions within Basic Game Concepts have now been added as independently searchable records: Effects, Composite Effects, Gain Effects, Discarding and Throwing Away, and Reverting. Each is sourced to Ultimate Edition Rulebook p.5 and cross-linked to related rules. The Deed Cards record remains broader than the full card-type detail it needs; the new records close the standalone topic gaps but do not complete the whole Basic Game Concepts audit.
 
 Other areas require a depth check rather than an entirely new top-level record:
 
@@ -94,7 +94,7 @@ The existing solo scenario catalogue and scenario data cover many scenario proce
 
 ## 6. Recommended order of remediation
 
-1. Add dedicated records for Effects, Composite Effects, Gain Effects, Discarding/Throwing Away and Reverting.
+1. **Completed:** add dedicated records for Effects, Composite Effects, Gain Effects, Discarding/Throwing Away and Reverting.
 2. Expand and validate the existing setup, round, turn, movement, interaction, combat and end-of-turn records against their complete printed sections.
 3. Create a solo-relevant enemy-ability checklist using the Rulebook's combat ability summary and verify each ability against its authoritative source.
 4. Audit Site Description and City cards for every solo-relevant site; add references or source-linked records where needed.
@@ -158,3 +158,35 @@ The repository already has broad structural coverage of the 17 dedicated officia
 2. Verify the 17 scenario records against their cited official printed pages, including exact scoring and last-turn timing.
 3. Obtain or locate the full 14 Site Description cards; then audit every solo-relevant site against them.
 4. Complete the generic Rulebook depth checks and missing Basic Game Concepts records already listed above.
+
+
+## 9. Base Rules Audit — first remediation increment (v0.5.121)
+
+**Status:** Five missing Basic Game Concepts topics have been added to the searchable rules data. This is a content increment, not a declaration that the base-game audit is complete.
+
+### Records added
+
+| New record | Official source | Coverage added |
+|---|---|---|
+| Effects | Ultimate Edition Rulebook, p.5 | Effect sources, shorthand effects, rule/value modifications and default duration. |
+| Composite Effects | p.5 | Single-effect resolution, retained restrictions and colour for resistance, Time Bending special case. |
+| Gain Effects | p.5 | Mana and crystal destinations, three-crystal limit, Deed deck destination and offer replenishment timing. |
+| Discarding and Throwing Away | p.5 | Discard pile versus removal from game, including Wound exceptions and destination. |
+| Reverting Actions and Decisions | p.5 | Take-back permission and irreversible boundaries for revealed information, die rolls and player reactions. |
+
+The five records are in `data/rules/core-reference.json` and indexed in `data/rules/catalog.json`. The catalogue now contains 63 topics; the four rule data files contain 55 records in total (21 core records). They are marked as official-rule summaries with printed-page provenance and related-rule links.
+
+### Remaining base-game audit work
+
+The following are still open and must be checked against the complete official sections, not inferred from the quick-reference summaries:
+
+- **Deed Cards:** fully validate Action, Advanced Action, Spell, Artifact and Wound rules, including basic/strong effects, costs, sideways play, card-specific timing and interaction with composite effects.
+- **Units:** check recruitment, command capacity, disbanding, readiness, activation, Banner assignment/return and Unit wound handling.
+- **Skills:** check all timing symbols, persistence, use during other turns and solo handling of interactive Skills.
+- **Mana:** verify pure mana, crystals, Source die timing, depleted dice and Day/Night restrictions.
+- **Setup and round sequence:** verify every shared component, offer, Source, map and player-area step, then compare solo overrides and the exact end-of-round sequence.
+- **Player turn and movement:** validate start-of-turn windows, deck exhaustion, Rest, mandatory actions, map exploration, legal placement, terrain costs and special movement.
+- **Interaction and combat:** validate all options/modifiers, combat phase details, resistances, enemy abilities, damage assignment, Knock Out and site-specific outcomes.
+- **End of Turn, Wounds and progression:** verify exact resolution order, rewards, hand limit, Forced Withdrawal, healing and level-up timing.
+
+**Audit conclusion:** the five standalone topic omissions are closed at the data level. Base-game coverage remains partial pending the depth checks above and the separate Site Description/City card audit.
