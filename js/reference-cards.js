@@ -30,38 +30,38 @@ export const referenceCardGroups=[
 ]},
 {title:"Defensive abilities",items:[
 
-["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site)."],
-["Physical Resistance","All physical Attacks (including cards played sideways) are inefficient (halved)."],
-["Fire Resistance","All Fire Attacks are inefficient (halved). The enemy ignores any non-Attack effects of red cards or Unit abilities powered by red mana."],
-["Ice Resistance","All Ice Attacks are inefficient (halved). The enemy ignores any non-Attack effects of blue cards or Unit abilities powered by blue mana."],
-["Both Fire and Ice Resistance","Also all Cold Fire Attacks are inefficient (halved)."],
-["Elusive","An elusive enemy has an increased Armor value. The lower value is used only in the Attack phase, and only if all of the enemy attacks are successfully Blocked. Any Armor modifications apply to both values."],
-["Unfortified","All site fortifications are ignored for such an enemy."],
-["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply."],
-["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."]
+["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site).", "assets/icons/reference/fortified-type.png"],
+["Physical Resistance","All physical Attacks (including cards played sideways) are inefficient (halved).", "assets/icons/reference/physical-resistance-type.png"],
+["Fire Resistance","All Fire Attacks are inefficient (halved). The enemy ignores any non-Attack effects of red cards or Unit abilities powered by red mana.", "assets/icons/reference/fire-resistance-type.png"],
+["Ice Resistance","All Ice Attacks are inefficient (halved). The enemy ignores any non-Attack effects of blue cards or Unit abilities powered by blue mana.", "assets/icons/reference/ice-resistance-type.png"],
+["Both Fire and Ice Resistance","Also all Cold Fire Attacks are inefficient (halved).", "assets/icons/reference/fire-and-ice-resistance-type.png"],
+["Elusive","An elusive enemy has an increased Armor value. The lower value is used only in the Attack phase, and only if all of the enemy attacks are successfully Blocked. Any Armor modifications apply to both values.", "assets/icons/reference/elusive-type.png"],
+["Unfortified","All site fortifications are ignored for such an enemy.", "assets/icons/reference/unfortified-type.png"],
+["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply.", "assets/icons/reference/arcane-immunity-type.png"],
+["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat.", "assets/icons/reference/defense-type.png"]
 ]},
 {title:"Offensive abilities",items:[
 
-["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved)."],
-["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved)."],
-["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this (others are halved)."],
-["Summon Attack","At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded."],
-["Swift","To block this enemy, you need twice as much Block as its Attack value."],
-["Brutal","If unblocked, it deals twice as much damage as its Attack value."],
-["Poison","If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile."],
-["Paralyze","If a Unit gets wounded because of an attack from an enemy with Paralyze, it is immediately destroyed (removed from the game). If a Hero takes one or more Wounds into his hand from a Paralyzing attack, he must immediately discard any non-Wound cards from his hand."],
-["Assassination","Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero."],
-["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
-["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
+["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/fire-attack-type.png"],
+["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/ice-attack-type.png"],
+["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/cold-fire-attack-type.png"],
+["Summon Attack","At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded.", "assets/icons/reference/summon-attack-type.png"],
+["Swift","To block this enemy, you need twice as much Block as its Attack value.", "assets/icons/reference/swift-type.png"],
+["Brutal","If unblocked, it deals twice as much damage as its Attack value.", "assets/icons/reference/brutal-type.png"],
+["Poison","If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile.", "assets/icons/reference/poison-type.png"],
+["Paralyze","If a Unit gets wounded because of an attack from an enemy with Paralyze, it is immediately destroyed (removed from the game). If a Hero takes one or more Wounds into his hand from a Paralyzing attack, he must immediately discard any non-Wound cards from his hand.", "assets/icons/reference/paralyse-type.png"],
+["Assassination","Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero.", "assets/icons/reference/assassin-type.png"],
+["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked.", "assets/icons/reference/cumbersom-type.png"],
+["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand.", "assets/icons/reference/vampiric-type.png"]
 ]},
 {title:"Unit resistance",items:[
-["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
-["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana."],
-["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana."],
-["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent."],
+["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent.", "assets/icons/reference/physical-resistance.png"],
+["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana.", "assets/icons/reference/fire-resistance.png"],
+["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana.", "assets/icons/reference/ice-resistance.png"],
+["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent.", "assets/icons/reference/fire-and-ice-resistance.png"],
 ["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
 ["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."],
-["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
+["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked.", "assets/icons/reference/multiple-attack.png"]
 ]},
 
 ];
