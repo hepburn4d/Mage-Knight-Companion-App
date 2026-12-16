@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.128 · Expand End of Turn, Wounds and Healing rules references
+**Version:** v0.5.129 · Expand Fame, Level Up and Reputation rules references
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
