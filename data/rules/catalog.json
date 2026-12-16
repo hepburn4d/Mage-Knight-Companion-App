@@ -1243,6 +1243,120 @@
       "record_ids": [
         "apocalypse-dragon-publisher-faq"
       ]
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "effect",
+        "Move X",
+        "Heal X",
+        "effect timing",
+        "duration",
+        "card effect",
+        "Unit ability",
+        "Skill"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "effects"
+      ]
+    },
+    {
+      "id": "composite-effects",
+      "title": "Composite Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "composite effect",
+        "Maximal Effect",
+        "Concentration",
+        "Magic Talent",
+        "colour",
+        "resistance",
+        "limitations"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "composite-effects"
+      ]
+    },
+    {
+      "id": "gain-effects",
+      "title": "Gain Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "gain",
+        "mana token",
+        "crystal",
+        "three crystals",
+        "Deed card",
+        "Advanced Action",
+        "Spell",
+        "Artifact",
+        "offer replenishment",
+        "Unit offer"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "gain-effects"
+      ]
+    },
+    {
+      "id": "discarding-throwing-away",
+      "title": "Discarding and Throwing Away",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "discard",
+        "discard pile",
+        "throw away",
+        "remove from game",
+        "Wound",
+        "Wound pile"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "discarding-throwing-away"
+      ]
+    },
+    {
+      "id": "reverting",
+      "title": "Reverting Actions and Decisions",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "revert",
+        "take back",
+        "undo",
+        "new information",
+        "map tile",
+        "enemy token",
+        "die roll",
+        "decision"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "reverting"
+      ]
     }
   ]
 }
