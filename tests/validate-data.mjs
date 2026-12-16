@@ -80,6 +80,15 @@ assert(movementRule.procedure.some((step)=>step.includes("Advanced Action card t
 assert(movementRule.procedure.some((step)=>step.includes("safe space")),"Movement must describe safe-space requirements for direct movement");
 assert(movementRule.procedure.some((step)=>step.includes("another player's figure")),"Movement must describe movement through player-occupied spaces");
 
+const interactionRule=records.find((record)=>record.id==="interaction");
+const combatRule=records.find((record)=>record.id==="combat");
+const endTurnRule=records.find((record)=>record.id==="end-of-turn");
+assert(interactionRule.procedure.some((step)=>step.includes("Unit offer (not the Advanced Action offer)")),"Monastery Advanced Actions must come from the Unit offer");
+assert(interactionRule.procedure.some((step)=>step.includes("12 Influence")),"Red-city Artifact purchase cost must be represented");
+assert(combatRule.procedure.some((step)=>step.includes("Cold Fire is halved only")),"Combat must preserve the Cold Fire dual-resistance exception");
+assert(combatRule.procedure.some((step)=>step.includes("fortification no longer restricts targets")),"Fortification must not restrict the final Attack phase");
+assert(endTurnRule.procedure.some((step)=>step.includes("draw one more Artifact")),"Artifact reward selection must include the extra draw");
+assert(endTurnRule.procedure.some((step)=>step.includes("must discard at least one non-Wound card")),"No-card-played End of Turn discard rule must be represented");
 const coralRule=records.find((record)=>record.id==="coral-set-aside");
 const campaignSetupRule=records.find((record)=>record.id==="campaign-higher-level-setup");
 const multipleDummyRule=records.find((record)=>record.id==="multiple-dummy-players");
