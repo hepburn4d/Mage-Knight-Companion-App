@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.38 · Dummy Player heading alignment
+**Version:** v0.5.39 · Dummy Player panel control order
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
