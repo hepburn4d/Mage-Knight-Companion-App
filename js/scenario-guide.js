@@ -24,7 +24,33 @@ async function findScenario(id){
   const groups=await Promise.all(files.map(file=>fetch("./data/scenarios/"+file).then(r=>{if(!r.ok)throw Error("Scenario data unavailable");return r.json();})));
   const records=groups.flatMap(group=>group.scenarios||[]);
   const record=records.find(item=>item.id===id);
-  return record ? resolveScenarioInheritance(record, records) : null;
+  if (!record) return null;
+  const resolved = resolveScenarioInheritance(record, records);
+  const sourceGroup = groups.find(group => (group.scenarios || []).some(item => item.id === id));
+  if (sourceGroup?.common) resolved.shared_rules = sourceGroup.common;
+  return resolved;
 }
 function rows(value){if(!value)return "";if(Array.isArray(value))return value.map(item=>`<li>${esc(typeof item==="string"?item:JSON.stringify(item))}</li>`).join("");if(typeof value==="object")return Object.entries(value).map(([key,val])=>`<li><strong>${esc(key.replaceAll("_"," "))}:</strong> ${esc(typeof val==="string"?val:JSON.stringify(val))}</li>`).join("");return `<li>${esc(value)}</li>`;}
-export async function renderScenarioGuide(root,session,onBack){root.innerHTML=`<button class="detail-back" id="guide-back">← Session</button><section class="page-head"><div class="eyebrow">${esc(session.expansion)}</div><h1 class="page-title">${esc(session.scenarioName)}</h1></section><div class="empty-state">Loading scenario…</div>`;root.querySelector("#guide-back").onclick=onBack;try{const record=await findScenario(session.scenarioId);if(!record){root.querySelector(".empty-state").textContent="Scenario details are not yet available.";return;}const sections=[["Setup",record.setup],["Starting modifiers",record.starting_modifiers],["Special rules",record.special_rules],["End condition",record.end_condition||record.scenario_end||record.end_conditions],["Victory condition",record.victory_condition],["Scoring",record.scoring]];root.innerHTML=`<button class="detail-back" id="guide-back">← Session</button><section class="page-head"><div class="eyebrow">${esc(session.expansion)}</div><h1 class="page-title">${esc(session.scenarioName)}</h1></section><section class="panel">${sections.filter(([,value])=>value!==undefined&&value!==null).map(([title,value])=>`<section class="guide-section"><h2>${esc(title)}</h2><ul class="detail-list">${rows(value)}</ul></section>`).join("")}<div class="source-line">Official scenario data · ${esc(session.expansion)} · p. ${esc((record.source_pages||record.printed_pages||[]).join(", ")||"see rulebook")}</div></section>`;root.querySelector("#guide-back").onclick=onBack;}catch(error){root.querySelector(".empty-state").textContent="Scenario details could not be loaded.";console.error(error);}}
+export function scenarioGuideSections(record){
+  return [
+    ["Setup",record.setup],
+    ["Map",record.map],
+    ["Difficulty",record.difficulty],
+    ["Starting modifiers",record.starting_modifiers],
+    ["Blitz rules",record.blitz_rules],
+    ["Unit offer",record.unit_offer],
+    ["Phases",record.phases],
+    ["Turn algorithm",record.turn_algorithm],
+    ["Portal",record.portal],
+    ["Round end",record.round_end],
+    ["When Volkare is attacked",record.attacked_player],
+    ["Combat outcomes",record.combat_outcome],
+    ["Shared Volkare rules",record.shared_rules],
+    ["Special rules",record.special_rules],
+    ["End conditions",record.end_conditions||record.end_condition||record.scenario_end],
+    ["Victory condition",record.victory_condition],
+    ["Scoring",record.scoring],
+    ["Notes",record.notes]
+  ].filter(([,value])=>value!==undefined&&value!==null);
+}
+export async function renderScenarioGuide(root,session,onBack){root.innerHTML=`<button class="detail-back" id="guide-back">← Session</button><section class="page-head"><div class="eyebrow">${esc(session.expansion)}</div><h1 class="page-title">${esc(session.scenarioName)}</h1></section><div class="empty-state">Loading scenario…</div>`;root.querySelector("#guide-back").onclick=onBack;try{const record=await findScenario(session.scenarioId);if(!record){root.querySelector(".empty-state").textContent="Scenario details are not yet available.";return;}const sections=scenarioGuideSections(record);root.innerHTML=`<button class="detail-back" id="guide-back">← Session</button><section class="page-head"><div class="eyebrow">${esc(session.expansion)}</div><h1 class="page-title">${esc(session.scenarioName)}</h1></section><section class="panel">${sections.filter(([,value])=>value!==undefined&&value!==null).map(([title,value])=>`<section class="guide-section"><h2>${esc(title)}</h2><ul class="detail-list">${rows(value)}</ul></section>`).join("")}<div class="source-line">Official scenario data · ${esc(session.expansion)} · p. ${esc((record.source_pages||record.printed_pages||[]).join(", ")||"see rulebook")}</div></section>`;root.querySelector("#guide-back").onclick=onBack;}catch(error){root.querySelector(".empty-state").textContent="Scenario details could not be loaded.";console.error(error);}}
