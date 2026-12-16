@@ -254,3 +254,8 @@
 .bottom-nav{z-index:8}
 @media(prefers-reduced-motion:reduce){.reference-dock{transition:none}}
 @media(min-width:700px){.reference-content{padding-bottom:110px}.reference-dock{width:min(calc(100% - 40px),900px)}}
+
+/* Mage Knight title on the new-session landing screen · v0.5.100 */
+.home-brand{display:flex;justify-content:center;align-items:center;width:min(100%,560px);margin:18px auto 22px;padding:0 4px}
+.home-brand img{display:block;width:100%;height:auto;max-width:520px;object-fit:contain}
+@media(min-width:700px){.home-brand{margin-top:26px;margin-bottom:28px}}
