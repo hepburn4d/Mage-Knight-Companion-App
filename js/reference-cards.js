@@ -22,12 +22,7 @@ export const referenceCardGroups=[
 ["Graveyard Tile","Eternal Night: During the Day, Night rules apply in a graveyard. Imbued With Magic: At Night, if you start your turn in a graveyard, then you gain a black mana token. Movement: The move cost of the graveyard space is determined by the terrain type shown on the space it covers (just like a ruins tile). The fact that Night rules apply while in a graveyard does not affect the Move cost of the terrain it is in (so to move into a forest space that has a graveyard in it will still cost 3 Move points during the day).", "assets/icons/reference/graveyard-icon.png"],
 ["Draconum","When Revealed: Place a red Draconum enemy token face up on this space. Effect: No one can enter a space that is occupied by a Draconum enemy token. Draconum can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge a Draconum from an adjacent space as your action. Reward: If you defeat the Draconum, discard its token and gain Reputation +2.","assets/icons/reference/draconum.webp"]
 ]},
-{title:"Cities",items:[
-["Blue City","Level 1: Grey ×1, Purple ×1 Level 2: Purple ×2 Level 3: Purple ×1, White ×1 Level 4: Grey ×1, Purple ×1, White ×1 Level 5: Purple ×2, White ×1 Level 6: Purple ×1, White ×2 Level 7: Grey ×1, Purple ×2, White ×1 Level 8: Purple ×2, White ×2 Level 9: Purple ×1, White ×3 Level 10: Grey ×1, Purple ×2, White ×2 Level 11: Purple ×2, White ×3"],
-["White City","Level 1: White ×1 Level 2: Grey ×1, White ×1 Level 3: White ×2 Level 4: Grey ×2, White ×1 Level 5: Grey ×1, White ×2 Level 6: Grey ×3, White ×1 Level 7: Grey ×2, White ×2 Level 8: Grey ×1, White ×3 Level 9: Grey ×3, White ×2 Level 10: Grey ×2, White ×3 Level 11: Grey ×1, White ×4"],
-["Green City","Level 1: Grey ×1, Tan ×1 Level 2: Tan ×2 Level 3: Grey ×2, Tan ×1 Level 4: Grey ×2, Tan ×1, White ×1 Level 5: Tan ×2, White ×1 Level 6: Grey ×2, Tan ×1, White ×1 Level 7: Grey ×1, Tan ×2, White ×1 Level 8: Tan ×2, White ×2 Level 9: Grey ×1, Tan ×3, White ×1 Level 10: Grey ×1, Tan ×2, White ×2 Level 11: Tan ×2, White ×3"],
-["Red City","Level 1: White ×1 Level 2: Tan ×1, Purple ×1 Level 3: Tan ×1, White ×1 Level 4: Tan ×1, Purple ×2 Level 5: Tan ×1, Purple ×1, White ×1 Level 6: Tan ×2, Purple ×2 Level 7: Tan ×2, Purple ×2, White ×1 Level 8: Tan ×1, Purple ×1, White ×2 Level 9: Tan ×2, Purple ×2, White ×1 Level 10: Tan ×2, Purple ×1, White ×2 Level 11: Tan ×1, Purple ×1, White ×3"]
-]},
+
 {title:"Defensive abilities",items:[
 
 ["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site).", "assets/icons/reference/fortified-type.png"],
@@ -64,4 +59,10 @@ export const referenceCardGroups=[
 ["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked.", "assets/icons/reference/multiple-attack.png"]
 ]},
 
+{title:"Cities",items:[
+["Blue City","Level 1: Grey ×1, Purple ×1 Level 2: Purple ×2 Level 3: Purple ×1, White ×1 Level 4: Grey ×1, Purple ×1, White ×1 Level 5: Purple ×2, White ×1 Level 6: Purple ×1, White ×2 Level 7: Grey ×1, Purple ×2, White ×1 Level 8: Purple ×2, White ×2 Level 9: Purple ×1, White ×3 Level 10: Grey ×1, Purple ×2, White ×2 Level 11: Purple ×2, White ×3"],
+["White City","Level 1: White ×1 Level 2: Grey ×1, White ×1 Level 3: White ×2 Level 4: Grey ×2, White ×1 Level 5: Grey ×1, White ×2 Level 6: Grey ×3, White ×1 Level 7: Grey ×2, White ×2 Level 8: Grey ×1, White ×3 Level 9: Grey ×3, White ×2 Level 10: Grey ×2, White ×3 Level 11: Grey ×1, White ×4"],
+["Green City","Level 1: Grey ×1, Tan ×1 Level 2: Tan ×2 Level 3: Grey ×2, Tan ×1 Level 4: Grey ×2, Tan ×1, White ×1 Level 5: Tan ×2, White ×1 Level 6: Grey ×2, Tan ×1, White ×1 Level 7: Grey ×1, Tan ×2, White ×1 Level 8: Tan ×2, White ×2 Level 9: Grey ×1, Tan ×3, White ×1 Level 10: Grey ×1, Tan ×2, White ×2 Level 11: Tan ×2, White ×3"],
+["Red City","Level 1: White ×1 Level 2: Tan ×1, Purple ×1 Level 3: Tan ×1, White ×1 Level 4: Tan ×1, Purple ×2 Level 5: Tan ×1, Purple ×1, White ×1 Level 6: Tan ×2, Purple ×2 Level 7: Tan ×2, Purple ×2, White ×1 Level 8: Tan ×1, Purple ×1, White ×2 Level 9: Tan ×2, Purple ×2, White ×1 Level 10: Tan ×2, Purple ×1, White ×2 Level 11: Tan ×1, Purple ×1, White ×3"]
+]},,
 ];
