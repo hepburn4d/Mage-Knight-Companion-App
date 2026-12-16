@@ -49,10 +49,7 @@ export const referenceCardGroups=[
 ["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
 ["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
 ]]
-]},{title:"Combat reference",items:[
-["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
-]},
-{title:"Unit reference",items:[
+]},{title:"Unit reference",items:[
 ["Unit reference","",null,[
 ["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
 ["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana."],
@@ -61,5 +58,8 @@ export const referenceCardGroups=[
 ["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
 ["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."]
 ]]
-}
+},
+{title:"Combat reference",items:[
+["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
+]},
 ];
