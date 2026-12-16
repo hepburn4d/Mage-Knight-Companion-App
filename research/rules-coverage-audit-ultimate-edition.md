@@ -285,3 +285,22 @@ It also records turn order, empty-deck End of Round timing, scenario-end checks,
 **Important solo boundary:** generic setup counts actual players; scenario-specific solo rules determine the Dummy Player and any special components or card removals. The standard Dummy Player does not automatically increase the initial Unit offer or Source dice. Individual scenario end conditions and final-turn rules remain authoritative over the generic Round sequence.
 
 **Source boundary:** these are summaries of the official Rulebook sections, not fan player-aid procedures. The Scenario Book and Site Description cards remain separate authorities for scenario and site exceptions.
+
+
+## 14. Player Turn and Movement — source verification increment (v0.5.126)
+
+**Status:** The existing Player Turn (printed p.6) and Movement (printed pp.6–7) records have been expanded against the official Ultimate Edition Rulebook.
+
+### Player Turn
+
+The expanded record distinguishes pre-turn effects, the Regular turn and Rest options, the Movement and Action phases, mandatory combat/action interruptions, the minimum-card-play/discard requirement, Standard Rest, Slow Recovery, and the turn-closing Source-die and End of Turn sequence. It makes clear that Resting removes the Movement and Action phases but does not prohibit all Special Effects, Healing effects, eligible Skills/Unit abilities or applicable end-of-turn space benefits. Standard Rest and Slow Recovery discard cards to the discard pile; neither is Healing.
+
+The record also cross-references the empty-Deed-deck End of Round rule, and the special exception for an empty hand when the Deed deck was not empty at the beginning of the turn. Competitive/cooperative Round Order token flip rules are not treated as solo procedures.
+
+### Movement
+
+The expanded record captures destination-terrain movement costs, Day/Night values, inaccessible terrain, the City cost, tile exploration cost and placement/orientation constraints, the ability to interleave movement and exploration, and the restriction on repowering cards after a tile reveal. It distinguishes rampaging enemies from fortified sites and adventure-site spaces, and records the movement-ending consequences of provoking or assaulting.
+
+Movement-cost reductions, directly granted movement and the safe-space/Forced Withdrawal boundary are linked to the relevant effects and End of Turn rules rather than replacing those sections.
+
+**Scope note:** The official Rulebook's generic Movement section does not contain the full rules for every individual site or scenario-specific enemy. Site Description cards and Scenario Book instructions remain authoritative for those cases. The supplied walkthrough is supplementary explanation, not the authority for these records.
