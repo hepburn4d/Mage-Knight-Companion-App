@@ -304,3 +304,18 @@ The expanded record captures destination-terrain movement costs, Day/Night value
 Movement-cost reductions, directly granted movement and the safe-space/Forced Withdrawal boundary are linked to the relevant effects and End of Turn rules rather than replacing those sections.
 
 **Scope note:** The official Rulebook's generic Movement section does not contain the full rules for every individual site or scenario-specific enemy. Site Description cards and Scenario Book instructions remain authoritative for those cases. The supplied walkthrough is supplementary explanation, not the authority for these records.
+
+
+## 15. Interaction and Combat — source verification increment (v0.5.127)
+
+**Status:** The existing Interacting with Locals and Combat with Enemies records have been expanded against the official Ultimate Edition Rulebook (Interaction and Combat sections, printed pp.8–10). The expansion focuses on general procedures; site and enemy-token-specific details remain in their authoritative references.
+
+### Interaction
+
+The record now states the red-X Reputation restriction, the once-per-interaction Reputation modifier, Influence generation, the sideways-card rule, the conquered-City Shield-token bonus, the ability to alternate Influence generation and spending, and the fact that multiple purchases can be made where affordable. It explicitly defers available goods, prices, recruitment eligibility and delivery timing to the relevant Site Description or City card.
+
+### Combat
+
+The record now lays out the four combat phases in order and distinguishes their attack types and constraints. It records the one-combat-per-turn rule, multiple enemies in a single combat, the fortified-site restriction in the Ranged and Siege Attack phase, the final Attack phase's broader attack eligibility, and the timing of Summon. It also flags special enemy abilities and the different resistance rules for enemies and Units rather than flattening them into one generic damage rule.
+
+**Accuracy boundary:** the combat procedure is a navigational summary, not an exhaustive substitute for every enemy ability, Unit resistance, Site Description card or scenario rule. The detailed ability reference and card/token text must be consulted for specific effects. Multiplayer-only Player-versus-Player combat is outside this solo audit.
