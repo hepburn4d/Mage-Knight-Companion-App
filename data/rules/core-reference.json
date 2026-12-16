@@ -230,22 +230,28 @@
       "id": "using-skills",
       "title": "Using Skills",
       "category": "core_mechanics",
-      "summary": "Heroes gain a Skill token whenever they reach an even-numbered Fame level. Skill tokens have different use and refresh timings, shown by their symbols.",
+      "summary": "Skill tokens are gained through Fame progression and used according to their printed timing symbols. Some are once per Round, some persist through other players' turns until your next turn, and those without a special symbol may be used once each turn.",
       "procedure": [
-        "At the start of a game, players have no available Skill tokens.",
-        "Gain one Skill token each time the Hero reaches an even-numbered Fame level.",
-        "Use the Skill token's symbol and the Hero's Skill Description card to determine its effect and timing.",
-        "Once-per-Round Skills used on the player's turn are flipped face down until the next Round, subject to the specific exception printed for Motivation.",
-        "Skills whose effects persist until the player's next turn are placed in the centre of the table while active, then retrieved and flipped face down at the start of that next turn or when the Round ends, whichever comes first.",
-        "Skills without a special timing symbol may be used once each turn."
+        "Each character has its own set of Skill tokens. At the start of the game, players have no Skill tokens available.",
+        "Each time a Hero reaches an even-numbered Fame level, that player gains a Skill token and places it face up in front of them.",
+        "Players may gain Skill tokens belonging to their own character or to other characters in the game. Once a Skill token is in the game, it may be used in the same way regardless of which character set it came from.",
+        "The icons on a Skill token show its use and timing. Consult the corresponding character's Skill Description card for the full effect.",
+        "A Skill token with the once-per-Round symbol may be used only once per Round, on your turn. After use, flip it face down; it becomes available again at the start of the next Round.",
+        "Motivation is the stated exception to the own-turn restriction: it may also be used during another player's turn. It cannot be used after your last turn of the Round.",
+        "A Skill token with the persistent-until-next-turn symbol may be used once per Round. When used, announce it and place the token in the centre of the table. Its effect remains active through other players' turns until the start of your next turn, or until the Round ends if that happens first. Then take it back and flip it face down; it becomes available again at the start of the next Round.",
+        "Skill tokens without a special timing symbol may be used once each turn."
       ],
       "keywords": [
         "Skill",
         "Skill token",
+        "Fame level",
         "even-numbered Fame level",
+        "Skill Description card",
         "once per Round",
         "persistent Skill",
-        "Motivation"
+        "Motivation",
+        "other player's turn",
+        "next turn"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -258,12 +264,15 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Motivation is identified as an exception to the normal once-per-Round, own-turn restriction for its Skill type.",
-        "Individual Hero Skill text may define the effect; consult the matching Skill Description card."
+        "Motivation may be used during another player's turn, unlike the normal own-turn restriction for its once-per-Round symbol; it cannot be used after your last turn of the Round.",
+        "Persistent Skills affect other players while active and expire at the start of your next turn, or at Round end if that comes first.",
+        "Skills without a special timing symbol are once per turn, not once per Round.",
+        "The token icon indicates timing, but the character's Skill Description card supplies the detailed ability text."
       ],
       "related_rule_ids": [
         "fame-level-progression",
-        "round-sequence"
+        "round-sequence",
+        "player-turn"
       ],
       "status": "official_rule",
       "version": "1.0.0"
@@ -272,21 +281,30 @@
       "id": "using-mana",
       "title": "Using Mana",
       "category": "core_mechanics",
-      "summary": "Basic-colour mana is stored either temporarily as pure mana or persistently as crystals. Gold and black mana are temporary and have different Day/Night restrictions.",
+      "summary": "Basic-colour mana is stored as temporary pure mana or persistent crystals. Gold and black mana are temporary special colours with Day/Night restrictions; Source dice are taken only when their mana is to be spent.",
       "procedure": [
-        "The four basic colours are red, blue, white and green.",
-        "Pure mana is represented by a die or a mana token in the Play area and must be used before the end of the turn.",
-        "Crystals are stored in the Hero's Inventory, with a maximum of three of each basic colour. A crystal may be converted to pure mana during the player's turn.",
-        "Gold and black mana exist only as pure mana; there are no gold or black crystals.",
-        "During Day, gold mana may substitute for any basic colour and black mana cannot be used. During Night, black mana may be used for eligible effects and gold mana cannot be used.",
-        "A player may take one die from the Source when they are ready to spend it. At turn end, reroll dice taken from the Source and return them."
+        "The four basic mana colours are red, blue, white and green. They can exist as pure mana or as crystals.",
+        "Pure mana is represented by a mana die or mana token in the Play area. When gained, it must be used before the end of the player's turn or it disappears.",
+        "Crystals are mana tokens stored in the player's Inventory on their Hero card. A player may store up to three crystals of each basic colour.",
+        "A crystal may be turned into pure mana at any moment during the player's turn. Pure mana cannot be turned into crystals unless an effect specifically allows it.",
+        "Gold and black are special mana colours and exist only as pure mana; they cannot be stored as crystals.",
+        "During Day, gold mana may be used as any one basic colour, while black mana cannot be used. During Night, black mana may be used to amplify eligible basic-colour effects, while gold mana cannot be used.",
+        "The Source represents pure mana in the world. During a turn, a player may take one mana die from the Source when they are ready to use the mana shown on it. They must use that mana and cannot take a die and then decline to spend it.",
+        "At the end of the turn, reroll each die taken from the Source and return it to the Source.",
+        "During Day, any Source die showing black mana is immediately depleted. During Night, any Source die showing gold mana is immediately depleted. Depleted dice generally cannot be used and should be placed in the depleted area of the Source."
       ],
       "keywords": [
         "mana",
+        "basic colours",
+        "red",
+        "blue",
+        "white",
+        "green",
         "pure mana",
         "crystal",
         "Inventory",
         "Source",
+        "mana die",
         "gold",
         "black",
         "Day",
@@ -304,13 +322,19 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Pure mana cannot normally be converted into a crystal.",
-        "During Day, a black Source die is depleted; during Night, a gold Source die is depleted. Depleted dice cannot normally be used.",
-        "A player may not take a Source die and then decline to use its mana."
+        "A player may store no more than three crystals of each basic colour; an effect that would grant a fourth crystal of a colour instead grants a mana token of that colour to the Play area as pure mana.",
+        "Gold mana is usable only during Day and substitutes for one basic colour; black mana is usable only during Night and has no effect by itself, instead amplifying basic-colour mana for eligible effects.",
+        "Gold and black mana cannot be crystallized.",
+        "Pure mana cannot normally be crystallized; a card or effect must specifically allow it.",
+        "Source dice are taken only when the player is ready to spend their mana; a taken die cannot be left unused.",
+        "Black Source dice are depleted during Day; gold Source dice are depleted during Night. Depleted dice cannot generally be used."
       ],
       "related_rule_ids": [
         "round-sequence",
-        "deed-cards"
+        "deed-cards",
+        "gain-effects",
+        "player-turn",
+        "end-of-turn"
       ],
       "status": "official_rule",
       "version": "1.0.0"
