@@ -142,3 +142,9 @@
 .dummy-colour-select option[value="green"]{background:#56815c;color:#fff}
 .dummy-colour-select option[value="blue"]{background:#54849a;color:#fff}
 .dummy-colour-select option[value="white"]{background:#f4f0e6;color:#30271e}
+
+
+/* Simplified Play dashboard headings and Fame controls below progression · v0.5.41 */
+.dashboard-panel>.section-heading{justify-content:flex-end;margin-top:0}
+.fame-card .fame-control{margin-top:10px}
+.dummy-round-panel>.dummy-inventory-heading{justify-content:flex-start}
