@@ -257,3 +257,10 @@
 .reference-floating-bar button:focus-visible,.reference-floating-bar input:focus-visible{outline:3px solid #e7c27c;outline-offset:2px}
 #card-groups{scroll-margin-top:76px}
 @media(prefers-reduced-motion:reduce){.reference-floating-bar{transition:none}}
+
+
+/* Tighter Play dashboard spacing · v0.5.107 */
+.dashboard-panel{padding-top:12px}
+.dummy-round-panel{padding-block:11px}
+.dummy-round-panel>p:first-child{margin:0 0 6px;line-height:1.35}
+.dummy-round-panel .hero-tile-grid{margin:6px 0 4px;gap:7px}
