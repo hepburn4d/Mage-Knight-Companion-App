@@ -543,3 +543,40 @@ The six-round duration, two City setup (first friendly, second destroyed), four 
 This increment does not claim that every Apocalypse Dragon solo scenario has been exhaustively audited. It checks the five existing records most closely connected to the Dragon/Horsemen progression, but does not re-audit First Reconnaissance, For the Council, The Fractured Lands, Solo Conquest Challenge, campaign branch conditions or every map diagram. Those remain separate checks. Scenario instructions remain authoritative over the general expansion reference.
 
 **Result:** The Against the Dragon solo record now captures the important site-destruction and aerial-attack edge cases. The other reviewed scenario records were retained where their existing transcriptions matched the official source.
+
+
+## 23. Remaining Apocalypse expansion solo scenarios (v0.5.135)
+
+**Sources:** Supplied *Mage Knight: The Apocalypse Dragon* rulebook, printed pp.24–25, 40–42; base-game Rulebook, printed p.19 for inherited Solo Conquest city levels and setup. The solo records were checked against the actual scenario entries, not inferred from the prior summary.
+
+### For the Council — Solo (pp.24–25)
+
+Corrected and completed setup:
+- The Countryside stack begins with a tile containing a Village on top; the remaining required Countryside tiles are selected randomly.
+- One standard Dummy Player is used. Remove the four competitive Spells and the competitive interactive Skill; use the cooperative interactive Skill if available.
+- Quest rules apply. The human player chooses Tactics first; the Dummy Player takes one random remaining Tactic. Both used Tactics are removed at the end of the first Day.
+
+The scenario ends at the end of the second Day. Victory requires Reputation +2 or higher. Score Quest points as the base, add (or subtract) Quest points equal to the Reputation modifier, and score -10 Quest points if the Reputation marker is on X. No Fame-based achievement scoring was substituted for the source's Quest-point scoring.
+
+### The Fractured Lands — Solo (pp.40–41)
+
+Retained the seven Countryside, one City and two Core non-city tile setup, with the City at level 2. Added the omitted standard Dummy Player and solo card/Skill preparation: remove four competitive Spells and the competitive interactive Skill; use the cooperative interactive Skill if available.
+
+Expanded the movement rules faithfully:
+- Teleport during movement to a safe space with no site and the same terrain, paying 1 Move per revealed space teleported.
+- Teleporting does not provoke rampaging enemies.
+- The portal, a space with a defeated rampaging enemy, and a burned monastery count as no-site spaces if safe.
+- Normal movement, teleporting and revealing new tiles may be alternated during movement.
+- A newly revealed tile grants 1 Fame and may be oriented in any direction before placement.
+
+The scenario ends at the end of the second Day. Scoring uses Fame, standard Achievements and Greatest Quester; no titles or City scoring.
+
+### Solo Conquest Challenge (pp.41–42; inherited base-game Solo Conquest rules p.19)
+
+Corrected a setup error: the two Cities are the first revealed City at level 5 and the second revealed City at level 8. The previous record incorrectly represented this as a single City level of 2. The scenario explicitly inherits the base-game Solo Conquest rules except where it says otherwise, so its standard Dummy Player/card/Skill setup, six-round duration, Tactic procedure and last-turn rule are inherited rather than invented as new expansion-specific rules.
+
+The Hero-specific Countryside tile requirements, set-aside Skills, additional victory objectives and score modifications were checked against printed pp.41–42 and retained in their existing structured fields. The special Level Up handling is stated explicitly: at level 2 take the set-aside Hero Skill instead of flipping two Skills, while still taking an Advanced Action; at later even levels 4, 6, 8 and 10 choose one of the two flipped Skills and do not take from Common Skills.
+
+### Scope and accuracy boundary
+
+This audit covers these three remaining solo scenario records. It does not audit competitive/cooperative variants, all campaign branches, or the source's optional cross-scenario variants. The Solo Conquest Challenge's hero objectives and scoring remain represented as structured data and should be surfaced by the companion UI; this data audit does not constitute a full interactive playthrough.
