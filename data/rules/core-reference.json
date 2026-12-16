@@ -639,7 +639,8 @@
         "Enemy abilities can alter damage assignment and Wound consequences. In particular, Poison, Paralyze, Assassination and Brutal have distinct effects; consult the enemy ability reference rather than treating them as ordinary damage.",
         "Resistance rules differ for enemies and Units. Do not apply Unit resistance handling to enemy attack resistance or vice versa.",
         "Assaulting a fortified site costs 1 Reputation regardless of the combat outcome. The relevant Site Description card governs site-specific defenders and rewards.",
-        "Combat ends the player's Action for the turn; the player cannot perform a second Action afterwards."
+        "Combat ends the player's Action for the turn; the player cannot perform a second Action afterwards.",
+        "If, during a single combat, the Hero receives Wound cards into their hand equal to or greater than the Hero's unmodified Hand limit, the Hero is Knocked Out: immediately discard all non-Wound cards from hand. This threshold counts Wounds taken into hand during that combat, not Wounds already in hand before it."
       ],
       "related_rule_ids": [
         "player-turn",
