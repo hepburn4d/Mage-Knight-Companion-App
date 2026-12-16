@@ -85,6 +85,12 @@ for (const scenario of scenarioCatalogue) {
   assert(sourceIds.has(scenario.source_id), `Unregistered scenario source: ${scenario.id}`);
   assert(data[scenario.data_file], `Missing scenario data file: ${scenario.data_file}`);
 }
+for (const scenario of scenarioCatalogue) {
+  assert(["none", "standard_dummy", "volkare"].includes(scenario.opponent_type), `Invalid opponent type: ${scenario.id}`);
+  assert.equal(scenario.opponent_type, scenario.opponent, `Opponent type mismatch: ${scenario.id}`);
+}
+const firstRecon = scenarioCatalogue.find((scenario) => scenario.id === "first_reconnaissance_solo");
+assert(firstRecon.setup_options?.some((option) => option.id === "introductory_no_dummy"), "First Reconnaissance must expose its official introductory no-Dummy option");
 
 const progression = data["data/progression/core-progression.json"];
 const thresholds = progression.fame.transcribed_level_thresholds;
