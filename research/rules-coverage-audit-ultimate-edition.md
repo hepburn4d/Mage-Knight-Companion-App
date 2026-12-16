@@ -654,3 +654,12 @@ A data-level review found three applicability labels that are not expansion IDs:
 Applicability resolution is now handled by a small pure helper. The `coral` and `apocalypse_dragon_campaigns` tags resolve to The Apocalypse Dragon expansion; `solo` is treated as a play-mode qualifier for Apocalypse Dragon rulebook records. Cooperative-only records remain excluded, while a record explicitly marked for both cooperative and solo play is included. Base Game rules remain inherited whenever an expansion is selected.
 
 Automated validation now asserts all of these cases, including that the Coral-specific rule is not shown in Base Game only. This closes the known applicability-tag mismatch in the current structured rule data; future new tags must be added to the mapping or expressed using a supported expansion identifier.
+
+
+## 32. Shades of Tezla solo Blitz setup inheritance (v0.5.144)
+
+The solo variants of **The Realm of the Dead** (printed p.10), **The Hidden Valley** (printed p.11) and **The Lost Relic** (printed p.13) inherit the scenario's Blitz setup modifiers. The official rulebook lists these additional effects: start with 1 Fame and gain 1 additional Fame whenever crossing a Fame-track line; start with +2 Reputation; add one Source die and one Unit to the offer. Lost Relic additionally starts at level 3 with 9 Fame.
+
+The structured scenario records already included Lost Relic's level 3 / 9 Fame start, but omitted its Fame-track crossing bonus. The Realm of the Dead and Hidden Valley records omitted all four shared Blitz modifiers. These have now been added to their special-rule lists. Focused automated assertions protect these details and the Lost Relic starting values.
+
+The check also identified and removed a duplicated transcription of the same even-level Skill selection instruction in Solo Conquest Challenge's rule list? No: that duplicate is in the Apocalypse Dragon scenario record and remains queued for a separate correction after its source check. This change is limited to the Shades solo setup omissions.
