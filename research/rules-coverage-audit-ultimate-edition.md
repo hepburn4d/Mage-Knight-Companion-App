@@ -595,3 +595,14 @@ Source mapping:
 This is an origin/provenance label, not a claim that a rule applies exclusively to that expansion. The structured `applies_to` fields continue to express compatibility and scope; for example, some Lost Legion rules are used by later expansions. No separate Krang-specific rule record currently exists in the Rules catalogue, so no Krang badge is fabricated. Records whose source cannot be mapped receive a neutral “Source unclassified” label rather than an assumed origin.
 
 The source key uses small badges and dots rather than colouring entire cards, preserving the parchment reading surface and existing contrast. No rules content or source records were changed.
+
+
+## 25. Rules game and expansion filters (v0.5.137)
+
+Added an expandable “Show rules for” filter directly beneath Rules search. It offers Base Game, The Lost Legion, Krang, Shades of Tezla and The Apocalypse Dragon. Base Game is selected by default; expansion choices can be combined. Selecting any expansion automatically retains Base Game rules because expansions build on the core game. A “Base Game only” reset is provided.
+
+Filtering uses each record's `applies_to` list, not its source badge. This preserves inherited rules: for example, Lost Legion records whose `applies_to` includes Apocalypse Dragon remain visible when that expansion is selected. Source badges continue to identify provenance independently.
+
+For catalogue-only entries backed by a `data_file` (such as Volkare, Proxy Player and solo scenario collections), the loader now retains catalogue metadata and applies a conservative source-based default where no explicit `applies_to` list exists. Explicit structured-record applicability always takes precedence. Cooperative-only Apocalypse Dragon entries remain outside the solo companion's visible rule set unless explicitly marked for solo use.
+
+The filter is in-memory for the current Rules view; it does not change stored scenario data or player session state. Search results and result counts update immediately. Returning from a detail page retains the active game selections.
