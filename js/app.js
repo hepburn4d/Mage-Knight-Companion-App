@@ -1,5 +1,5 @@
 import {renderReference} from "./reference.js?v=0.5.73";
-import {renderPlay} from "./play.js?v=0.5.58";
+import {renderPlay} from "./play.js?v=0.5.75";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
 function setView(next){view=next;nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));if(view==="play"){renderPlay(root);return;}if(view==="reference"){renderReference(root);return;}if(view==="rules"){renderRules(root);return;}renderCampaigns();}
