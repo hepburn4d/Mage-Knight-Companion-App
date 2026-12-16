@@ -154,3 +154,17 @@
 .dummy-stats>.dummy-round-stat{display:flex;align-items:center;justify-content:center;padding:0;background:transparent;border:0}
 .dummy-round-stat .round-chip{width:100%;min-width:0;min-height:100%;padding:7px 5px;gap:4px;flex-direction:column}
 .dummy-round-stat .round-chip strong{font-size:13px}
+
+
+/* Level-up rewards use compact game-piece symbols · v0.5.45 */
+.level-reward-note{align-items:center;min-height:48px}
+.level-reward-display{display:flex;align-items:center;min-width:0}
+.level-reward-icons{display:inline-flex;align-items:center;gap:9px;height:38px}
+.reward-token{display:grid;place-items:center;flex:0 0 auto;border:2px solid #30271e;background:#d8c49e;box-shadow:0 1px 2px #0003}
+.reward-token svg{display:block;width:17px;height:20px}
+.reward-skill{width:34px;height:24px;border-radius:2px}
+.reward-skill svg{width:15px;height:17px}
+.reward-command{width:31px;height:31px;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%);border:0;outline:2px solid #30271e;outline-offset:-2px}
+.reward-command svg{width:18px;height:21px}
+.reward-card{display:block;width:26px;height:38px;object-fit:cover;border:2px solid #30271e;border-radius:3px;box-shadow:0 1px 3px #0004}
+.level-reward-note .reward-ack{margin-left:auto}
