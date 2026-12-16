@@ -76,6 +76,9 @@ for (const topic of topics) {
 
 const referenceCardsSource=await readFile(new URL("../js/reference-cards.js",import.meta.url),"utf8");
 const multipleAttackEntries=referenceCardsSource.match(/^\["Multiple Attacks"/gm)??[];
+const villagePosition=referenceCardsSource.indexOf('["Village"');
+const monasteryPosition=referenceCardsSource.indexOf('["Monastery"');
+assert(villagePosition>=0&&monasteryPosition>villagePosition,"Village must appear before Monastery in the reference list");
 assert.equal(multipleAttackEntries.length,1,"Reference must contain exactly one Multiple Attacks entry");
 const psychicAttackLine=referenceCardsSource.split("\n").find((line)=>line.startsWith('["Psychic Attack"'));
 assert(psychicAttackLine?.includes("assets/icons/reference/psychic-attack-type.svg"),"Psychic Attack must reference its icon");
