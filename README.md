@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.149 · Interaction, Combat and End of Turn audit
+**Version:** v0.5.150 · Reference card corrections
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
