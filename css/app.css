@@ -283,3 +283,6 @@
 .turn-guide-detail{padding:0 8px 14px 41px;color:#514330;font-size:13px;line-height:1.6}
 .turn-guide-detail p{margin:0}
 @media(min-width:620px){.turn-guide-section-content{padding:16px 18px 12px}.turn-guide-steps{grid-template-columns:minmax(0,1fr)}}
+
+/* Volkare round-end action: full-width primary button with separation from the preceding control. */
+.panel>.volkare-round-end{margin-top:18px}
