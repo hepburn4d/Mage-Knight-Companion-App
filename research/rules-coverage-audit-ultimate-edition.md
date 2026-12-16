@@ -611,3 +611,12 @@ The filter is in-memory for the current Rules view; it does not change stored sc
 ## 26. Solo applicability marker correction (v0.5.138)
 
 A review of the Apocalypse Dragon rulebook p.45 “Multiple Dummy Players (Cooperative or Solo)” record found that its `applies_to` values are play modes (`cooperative`, `solo`), not game/expansion identifiers. The v0.5.137 filter treated those values as expansion identifiers, so the explicitly solo-compatible optional variant was hidden even when The Apocalypse Dragon was selected. The filter now recognises the `solo` marker for this Apocalypse Dragon source and shows the record when that expansion is selected. A cooperative-only record without `solo` remains excluded. This is a targeted compatibility rule; other records continue to use their explicit game/expansion applicability or conservative catalogue defaults.
+
+
+## 27. Campaign graph and scenario-reference validation (v0.5.139)
+
+The official solo campaign transcription (Campaign Book pp.2–8) was compared with both campaign definitions and the campaign transition code. The Short Campaign's S1 choice, S2 and S3 progression, Dragon-defeated / not-defeated branch and terminal S4/S5 outcomes are represented. The Long Campaign's L1–L4 sequence, both Dragon outcomes converging on L7, and all three L7 paths to L8 are represented. The campaign UI supports the nested Solo Conquest / Solo Blitz choice on the loyalist path.
+
+The existing tests covered score-band boundary calculations but did not verify campaign graph integrity or that each referenced scenario exists in the official solo catalogue. Added automated checks for unique campaign/section IDs, valid start and transition targets, reachability of every section, official scenario references and contiguous inclusive score bands. This is structural validation of the transcription and code model; it does not replace a physical campaign playthrough or visual confirmation of the campaign book photographs.
+
+The source transcription and structured data remain aligned on campaign paths and score thresholds in this review. Carry-over instructions continue to be a player-confirmed checklist; the app does not track physical cards, Units, crystals or Reputation marker movement automatically.
