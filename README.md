@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.100 · Mage Knight title on solo setup screen
+**Version:** v0.5.101 · Dedicated Flow destination and simplified Reference search
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
@@ -28,9 +28,10 @@ Approved visual direction: a hybrid of a dark Obsidian/leather framework, parchm
 
 Primary destinations:
 - Play
-- Reference (Reference Cards and Turn Sequences)
+- Reference (searchable Reference Cards)
+- Flow (Turn Sequences)
 - Rules
-- Campaign
+- Campaign (retained, temporarily hidden from primary navigation)
 
 Mobile-first, touch-friendly, accessible and usable during live play.
 
