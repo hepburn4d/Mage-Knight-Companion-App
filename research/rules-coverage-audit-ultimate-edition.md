@@ -645,3 +645,12 @@ This closes the visual cross-check for the city garrison tables only. It does no
 The Rules results list now uses native expandable entries rather than navigating to a separate detail view. Each entry retains its source badge, summary, source note, procedure and exceptions. Search indexes the title, summary, keywords, procedure and exceptions so that a matching detail can surface its parent rule entry. Expansion/game filters continue to apply before search, and the search results remain in the same page. Open entries are remembered in memory while the list is re-rendered by search or filter changes. Multiple entries may remain open at once. This keeps the interaction touch-friendly and preserves context on narrow screens.
 
 The old separate detail/back navigation has been removed from this Rules view. No rule content was rewritten as part of this UX change. Entries with no procedure or exception text display a clear note rather than implying a full explanation exists. This is a presentation and search-index improvement, not a claim that the rule catalogue is complete.
+
+
+## 31. Expansion applicability aliases (v0.5.143)
+
+A data-level review found three applicability labels that are not expansion IDs: `coral` (Hero-specific), `apocalypse_dragon_campaigns` (campaign mode), and `solo` (play mode). The previous Rules filter only recognised the `solo` marker through a narrow special case. It therefore hid Coral's set-aside rule and the Apocalypse Dragon campaign higher-level setup record when the corresponding expansion was selected.
+
+Applicability resolution is now handled by a small pure helper. The `coral` and `apocalypse_dragon_campaigns` tags resolve to The Apocalypse Dragon expansion; `solo` is treated as a play-mode qualifier for Apocalypse Dragon rulebook records. Cooperative-only records remain excluded, while a record explicitly marked for both cooperative and solo play is included. Base Game rules remain inherited whenever an expansion is selected.
+
+Automated validation now asserts all of these cases, including that the Coral-specific rule is not shown in Base Game only. This closes the known applicability-tag mismatch in the current structured rule data; future new tags must be added to the mapping or expressed using a supported expansion identifier.
