@@ -1,4 +1,4 @@
-import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=0.5.143";
+import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=0.5.147";
 const files=["core-reference.json","lost-legion-reference.json","shades-reference.json","apocalypse-dragon-reference.json"];
 let indexPromise;
 const gameOptions=[
