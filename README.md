@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.120 · Complete inherited Volkare scenario guide details
+**Version:** v0.5.121 · Add five missing base-game rules topics
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
@@ -45,7 +45,7 @@ Mobile-first, touch-friendly, accessible and usable during live play.
 - Every structured rule/scenario record should retain source provenance and printed page references.
 - Unresolved source gaps must be marked, not filled by guesswork.
 
-See [the source register](research/source-register.md) and [the structured source registry](data/references/sources.json).
+See [the source register](research/source-register.md) and [the structured source registry](data/references/sources.json). The [Ultimate Edition rules coverage audit](research/rules-coverage-audit-ultimate-edition.md) tracks completeness and outstanding verification.
 
 ## Repository structure
 
