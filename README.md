@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.132 · Audit enemy abilities and attack types across expansions
+**Version:** v0.5.133 · Clarify possessed enemies and Apocalypse Dragon head combat
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
