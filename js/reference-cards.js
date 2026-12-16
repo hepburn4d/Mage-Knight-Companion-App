@@ -54,7 +54,7 @@ export const referenceCardGroups=[
 ["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana.", "assets/icons/reference/fire-resistance.png"],
 ["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana.", "assets/icons/reference/ice-resistance.png"],
 ["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent.", "assets/icons/reference/fire-and-ice-resistance.png"],
-["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked.", "assets/icons/reference/multiple-attack.png"]
+["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked.", "assets/icons/reference/multiple-attack.png"],
 ["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
 ]},
 
