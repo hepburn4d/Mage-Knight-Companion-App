@@ -37,6 +37,10 @@ export const referenceCardGroups=[
 ["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."]
 ]],
 ["Offensive abilities","",null,[
+["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved)."],
+["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved)."],
+["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this (others are halved)."],
+["Summon Attack","At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded."],
 ["Swift","To block this enemy, you need twice as much Block as its Attack value."],
 ["Brutal","If unblocked, it deals twice as much damage as its Attack value."],
 ["Poison","If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile."],
@@ -46,10 +50,16 @@ export const referenceCardGroups=[
 ["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
 ]]
 ]},{title:"Combat reference",items:[
-["Offensive attack types","Fire Attack – Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved). Ice Attack – Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved). Cold Fire Attack – Only Cold Fire Blocks are efficient when blocking this (others are halved). Summon Attack – At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded."],
 ["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
 ]},
 {title:"Unit reference",items:[
-["Unit resistances","Physical Resistance – Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent. Fire Resistance – Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana. Ice Resistance – Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana. Both Fire and Ice Resistance – Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent. Combat with enemies: If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again). Player vs. Player: If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."]
-]}
+["Unit reference","",null,[
+["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
+["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana."],
+["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana."],
+["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent."],
+["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
+["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."]
+]]
+}
 ];
