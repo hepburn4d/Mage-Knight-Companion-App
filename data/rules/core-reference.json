@@ -817,6 +817,228 @@
       "supporting_source_ids": [
         "apocalypse_dragon_rulebook_2026"
       ]
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "category": "core_mechanics",
+      "summary": "Cards, Units, Skills and some Tactics provide effects. Effects may use shorthand such as Move X or Heal X, or may modify rules or grant something outside the normal rules.",
+      "procedure": [
+        "Deed cards, Units, Skill tokens and some Tactic cards provide effects that may be used on a turn, subject to their own timing and restrictions.",
+        "Resolve shorthand effects such as Move X as the corresponding points, using the definitions in the relevant rules sections.",
+        "When an effect modifies values or rules, the modification begins immediately and normally lasts until the end of the current turn unless the effect states otherwise.",
+        "When an effect allows something outside the normal rules, follow the effect text and retain any restrictions it does not explicitly remove."
+      ],
+      "keywords": [
+        "effect",
+        "Move X",
+        "Heal X",
+        "effect timing",
+        "duration",
+        "card effect",
+        "Unit ability",
+        "Skill"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Specific card, Unit, Skill and Tactic text can define a different duration or timing.",
+        "The rulebook directs players to the official FAQ when an effect or interaction between effects is unclear."
+      ],
+      "related_rule_ids": [
+        "deed-cards",
+        "using-units",
+        "using-skills",
+        "using-mana",
+        "composite-effects",
+        "gain-effects"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "composite-effects",
+      "title": "Composite Effects",
+      "category": "core_mechanics",
+      "summary": "Some cards let you play another card or token's effect as part of their own. The combined play is treated as one effect, but each included effect keeps its limitations and colour for resistance.",
+      "procedure": [
+        "When a card permits it, play the effect of another card or token as part of that card's effect. Some effects permit repeating this, such as Maximal Effect.",
+        "Treat the complete combination as playing a single effect; do not split it into separate uses to bypass a restriction.",
+        "Respect all limitations of each included effect.",
+        "For resistance purposes, each included effect retains its own colour even when its mana cost is not paid."
+      ],
+      "keywords": [
+        "composite effect",
+        "Maximal Effect",
+        "Concentration",
+        "Magic Talent",
+        "colour",
+        "resistance",
+        "limitations"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The rulebook gives Determination as an example: Maximal Effect cannot use its Block against different enemy attacks.",
+        "Time Bending must be set aside after it is played; if another card is used to play Time Bending, that other card is set aside instead."
+      ],
+      "related_rule_ids": [
+        "effects",
+        "deed-cards",
+        "combat",
+        "using-mana"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "gain-effects",
+      "title": "Gain Effects",
+      "category": "core_mechanics",
+      "summary": "Gain effects place mana, crystals or new Deed cards in the appropriate area. Crystal limits and offer replenishment timing differ by reward type.",
+      "procedure": [
+        "When an effect grants a mana token, take the matching colour token and put it in your Play area as pure mana.",
+        "When an effect grants a crystal, put the matching token in your Inventory. If you already have three crystals of that colour, gain a mana token of that colour in your Play area instead.",
+        "Unless stated otherwise, a newly gained Advanced Action, Spell or Artifact is placed on top of your Deed deck.",
+        "When gaining a card from the Spell or Advanced Action offer, immediately shift the remaining cards down and refill the top slot.",
+        "A Unit or Advanced Action taken from the Unit offer is not replaced immediately; refill that offer at the start of the next Round."
+      ],
+      "keywords": [
+        "gain",
+        "mana token",
+        "crystal",
+        "three crystals",
+        "Deed card",
+        "Advanced Action",
+        "Spell",
+        "Artifact",
+        "offer replenishment",
+        "Unit offer"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "A card's own text or a scenario rule may specify a different destination or timing.",
+        "Combat rewards and Artifacts are gained at the end of the turn under the End of Turn rules."
+      ],
+      "related_rule_ids": [
+        "using-mana",
+        "deed-cards",
+        "round-sequence",
+        "end-of-turn"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "discarding-throwing-away",
+      "title": "Discarding and Throwing Away",
+      "category": "core_mechanics",
+      "summary": "Discarding puts a card into your discard pile; throwing a card away removes it from the game. Wounds have special restrictions and destinations.",
+      "procedure": [
+        "When instructed to discard a card, put it in your discard pile.",
+        "You may not discard a Wound card unless the effect explicitly allows it.",
+        "When instructed to throw away a Wound, return it to the Wound pile.",
+        "When instructed to throw away any other card, remove it from the game and return it to the box."
+      ],
+      "keywords": [
+        "discard",
+        "discard pile",
+        "throw away",
+        "remove from game",
+        "Wound",
+        "Wound pile"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "An effect may explicitly permit discarding a Wound.",
+        "Throwing away a Wound does not remove it from the game; it returns to the Wound pile."
+      ],
+      "related_rule_ids": [
+        "deed-cards",
+        "wounds-healing",
+        "player-turn",
+        "end-of-turn"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "reverting",
+      "title": "Reverting Actions and Decisions",
+      "category": "core_mechanics",
+      "summary": "Players may normally take back actions and decisions during their turn, but cannot rewind past revealed information, a die roll or another player's specific reaction.",
+      "procedure": [
+        "Unless players agree otherwise, a player may take back actions and decisions made during their own turn; the rulebook recommends allowing this to keep play moving.",
+        "A player cannot revert to a point before new information is revealed, such as a map tile, enemy token or card.",
+        "A player cannot revert past a die roll or another player's specific reaction to the player's actions.",
+        "After one of those boundaries is crossed, decisions, movement, played cards, used Skills and Unit abilities, and spent mana must remain as they were."
+      ],
+      "keywords": [
+        "revert",
+        "take back",
+        "undo",
+        "new information",
+        "map tile",
+        "enemy token",
+        "die roll",
+        "decision"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Players may agree to a different take-back policy, although the rulebook does not recommend doing so.",
+        "The other-player-reaction example is usually relevant to Player versus Player combat; the information-reveal and die-roll boundaries remain relevant in solo play."
+      ],
+      "related_rule_ids": [
+        "player-turn",
+        "movement",
+        "combat",
+        "effects"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
