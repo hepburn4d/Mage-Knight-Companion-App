@@ -647,8 +647,7 @@
         "wounds-healing",
         "end-of-turn",
         "fame-level-progression",
-        "reputation-influence",
-        "enemy-token-abilities"
+        "reputation-influence"
       ],
       "status": "official_rule",
       "version": "1.0.0"
