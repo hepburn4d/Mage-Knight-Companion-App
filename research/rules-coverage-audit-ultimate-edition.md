@@ -319,3 +319,18 @@ The record now states the red-X Reputation restriction, the once-per-interaction
 The record now lays out the four combat phases in order and distinguishes their attack types and constraints. It records the one-combat-per-turn rule, multiple enemies in a single combat, the fortified-site restriction in the Ranged and Siege Attack phase, the final Attack phase's broader attack eligibility, and the timing of Summon. It also flags special enemy abilities and the different resistance rules for enemies and Units rather than flattening them into one generic damage rule.
 
 **Accuracy boundary:** the combat procedure is a navigational summary, not an exhaustive substitute for every enemy ability, Unit resistance, Site Description card or scenario rule. The detailed ability reference and card/token text must be consulted for specific effects. Multiplayer-only Player-versus-Player combat is outside this solo audit.
+
+
+## 16. End of Turn, Wounds and Healing — source verification increment (v0.5.128)
+
+**Status:** Existing End of the Turn and Wounds and Healing records expanded against the official Ultimate Edition Rulebook, printed p.11 and the related combat wound rules. The End of Turn mana-return wording also reflects the supplied FAQ/errata clarification.
+
+### End of Turn
+
+The sequence now separates Source die return, Forced Withdrawal, Play-area cleanup, space benefits, combat rewards, Level Ups and hand management. It records the distinction between Forced Withdrawal and retreat after a failed fortified-site assault; the Magical Glade and Crystal Mine benefits; reward/Command-limit handling; and modified Hand limit bonuses. The mana cleanup wording uses the FAQ clarification that mana tokens, not mana crystals, are returned to the bank.
+
+### Wounds and Healing
+
+The record now distinguishes Hero Wounds in hand, Unit Wounds on Unit cards, discarding Wounds to the discard pile, and throwing Wounds away to the Wound pile. It documents Unit readiness while wounded, healing costs, when Healing is permitted, the combat restriction, and the loss of unspent Healing points when combat begins. The Combat record now also calls out the Knocked Out threshold based on Wounds taken into hand during a single combat.
+
+**Accuracy boundary:** The audit does not attempt to enumerate every card-specific healing or Wound-discard effect. Site-specific Healing purchases remain governed by the relevant Site Description cards. The Magical Glade effect is deliberately kept separate from Healing points.
