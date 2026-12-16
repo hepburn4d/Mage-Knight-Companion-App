@@ -364,7 +364,6 @@
         "Hero-specific countryside tile requirements: Goldyx uses base-game tiles 4, 9, 11 (Mage Towers); Tovak uses 3, 4, 10, 11 (exactly one Keep or Mage Tower); Wolfhawk uses a base-game Dungeon tile and Monster Den tile plus Lost Legion Maze tiles (7 or 9, 6 or 10, 12, 14); Braevalar uses base-game Monastery tiles 5 and 7; Coral uses base-game Dungeon tiles and Apocalypse Dragon Ziggurat tiles 7, 9, 16, 17. Remaining Countryside tiles are random.",
         "At the first Level Up (level 2), take the Hero-specific Skill set aside during setup instead of flipping two Skills; still take one Advanced Action from the offer.",
         "At subsequent even-numbered Level Ups (levels 4, 6, 8 and 10), choose one of the two Skills flipped; you cannot take a Skill from the Common Skills.",
-        "At subsequent even-numbered level-ups (4, 6, 8, 10), choose one of the two Skills flipped; cannot take from Common Skills.",
         "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
       ],
       "end_condition": "Uses Solo Conquest end condition: conquer both cities; human player gets one last turn, Dummy does not.",
