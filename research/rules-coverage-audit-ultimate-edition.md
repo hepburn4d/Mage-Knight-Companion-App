@@ -603,6 +603,11 @@ Added an expandable “Show rules for” filter directly beneath Rules search. I
 
 Filtering uses each record's `applies_to` list, not its source badge. This preserves inherited rules: for example, Lost Legion records whose `applies_to` includes Apocalypse Dragon remain visible when that expansion is selected. Source badges continue to identify provenance independently.
 
-For catalogue-only entries backed by a `data_file` (such as Volkare, Proxy Player and solo scenario collections), the loader now retains catalogue metadata and applies a conservative source-based default where no explicit `applies_to` list exists. Explicit structured-record applicability always takes precedence. Cooperative-only Apocalypse Dragon entries remain outside the solo companion's visible rule set unless explicitly marked for solo use.
+For catalogue-only entries backed by a `data_file` (such as Volkare, Proxy Player and solo scenario collections), the loader now retains catalogue metadata and applies a conservative source-based default where no explicit `applies_to` list exists. Explicit structured-record applicability always takes precedence. Records explicitly marked for solo use are included in the solo companion when their source expansion is selected; cooperative-only records without a solo marker remain excluded.
 
 The filter is in-memory for the current Rules view; it does not change stored scenario data or player session state. Search results and result counts update immediately. Returning from a detail page retains the active game selections.
+
+
+## 26. Solo applicability marker correction (v0.5.138)
+
+A review of the Apocalypse Dragon rulebook p.45 “Multiple Dummy Players (Cooperative or Solo)” record found that its `applies_to` values are play modes (`cooperative`, `solo`), not game/expansion identifiers. The v0.5.137 filter treated those values as expansion identifiers, so the explicitly solo-compatible optional variant was hidden even when The Apocalypse Dragon was selected. The filter now recognises the `solo` marker for this Apocalypse Dragon source and shows the record when that expansion is selected. A cooperative-only record without `solo` remains excluded. This is a targeted compatibility rule; other records continue to use their explicit game/expansion applicability or conservative catalogue defaults.
