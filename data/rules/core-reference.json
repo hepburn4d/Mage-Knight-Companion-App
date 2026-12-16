@@ -451,19 +451,22 @@
       "category": "movement",
       "summary": "During the Movement phase of a Regular turn, spend Move points to enter adjacent spaces and reveal new tiles. Movement and exploration can be interleaved, but entering a fortified site or provoking a rampaging enemy can end movement and trigger combat.",
       "procedure": [
-        "Generate Move points using Deed cards, Skills, Units and other permitted effects. Non-Wound Deed cards may also be played sideways for Move 1.",
-        "To move, spend the Move cost shown for the terrain of the space you are entering on the Day/Night board; the terrain of the space you leave does not affect the cost. Use the appropriate Day or Night costs. A red X indicates inaccessible terrain unless an effect permits entry.",
-        "Move to adjacent spaces as far as your Move points allow. Entering a city costs 2 Move points.",
-        "You may reveal a new tile when you occupy a space adjacent to a legal position for a new tile. Spend 2 Move points, take the top tile from the Map Tile deck, and place it in that position.",
-        "If two or more legal new-tile positions are available from your space, announce which position you are exploring before revealing the tile.",
-        "Place tiles only in positions permitted by the fixed corner symbols and map shape. Do not place tiles behind the coastline. Orient each tile in the fixed direction matching the starting tile; players do not choose its orientation.",
-        "You may alternate moving and exploring, and may play additional effects to add Move points during the Movement phase. New Move points add to any unspent points already available.",
+        "Generate Move points using Deed cards, Skills, Units and other permitted effects. Non-Wound Deed cards may also be played sideways for Move 1. Special and Healing effects may also be played during Movement when their timing permits.",
+        "To move, spend the Move cost shown for the terrain of the space you are entering on the Day/Night board; the terrain of the space you leave does not affect the cost. Use the appropriate Day or Night costs. A red X indicates inaccessible terrain under normal movement unless an effect permits entry.",
+        "Move to accessible adjacent spaces as far as your Move points allow. Entering a city costs 2 Move points regardless of the terrain shown on its space.",
+        "You may reveal a new tile when you occupy a space adjacent to a legal position for a new tile. Spend 2 Move points and take the top tile from the Map Tile deck. If two or more legal positions are available from your space, announce which position you are exploring before revealing the tile.",
+        "Place tiles only in positions permitted by the fixed corner symbols and map shape; do not place tiles behind the coastline. Countryside tiles must be placed adjacent to at least two other tiles, or adjacent to a tile bordering at least two other tiles. Core tiles must be adjacent to at least two other tiles.",
+        "Orient each tile in the fixed direction matching the starting tile; players do not choose its orientation. If the Map Tile deck is empty, use a Countryside tile removed from the game during setup; once those are exhausted, use removed non-City Core tiles, placing these so they are adjacent to at least three other tiles. If no such tiles remain, no further tiles can be explored.",
+        "When a newly revealed tile contains a monastery, draw an Advanced Action card and add it to the Unit offer, not the Advanced Action offer. When a city is revealed, take its City card, determine its level from the scenario, set the City figure to that level and draw the garrison enemies indicated by its base onto the City card.",
+        "You may alternate moving and exploring, and may play additional effects to add Move points during the Movement phase, including after revealing a tile. New Move points add to any unspent points already available.",
         "You may play new cards after revealing a tile, but you cannot change or power cards that were played before the tile was revealed; a previously played card's power choice is fixed when played.",
         "An undefeated rampaging enemy occupies its space: you cannot enter that space. If you move from a space adjacent to a rampaging enemy to another space adjacent to that same enemy, you provoke it; movement immediately ends and you must fight it.",
-        "Entering a fortified site (such as a Keep, Mage Tower or City) ends movement and initiates an assault. You cannot pass through an unconquered fortified site without assaulting it.",
-        "Entering an adventure-site space does not by itself force you to explore or fight there; you may treat it as an empty space during movement unless you choose to enter the site as your action.",
-        "Effects that reduce terrain Move costs apply to subsequent movement for the duration stated, cannot reduce a cost below 0, and may be applied in any order when multiple such effects are used. Effects that directly move a figure follow their own text.",
-        "Unless an effect explicitly allows otherwise, movement and tile exploration occur only during the Movement phase. After an action begins, you cannot move or explore again that turn."
+        "Entering an unconquered fortified site (Keep, Mage Tower or City) ends movement and initiates an assault. Entering an opponent's Keep also ends movement; if its owner is present, this is a Player-versus-Player attack, otherwise resolve the Keep's garrison as instructed by the rules.",
+        "Entering an adventure-site space does not by itself force you to explore or fight there; you may treat it as an empty space during movement, even if enemies are present. Choosing to enter the site is a separate Action.",
+        "Effects that reduce terrain Move costs apply to subsequent movement for the duration stated, cannot reduce a cost below 0, and may be applied in any order when multiple such effects are used.",
+        "Effects that directly move a figure do not pay normal movement costs and may allow movement through otherwise inaccessible spaces or spaces occupied by rampaging enemies or fortified sites, unless the effect says otherwise. If an effect requires the figure to end in a safe space, a safe space must be normally accessible and must not be an unconquered fortified site or an opponent-owned Keep.",
+        "Unless an effect explicitly allows otherwise, movement and tile exploration occur only during the Movement phase. After an Action begins, you cannot move or explore again that turn.",
+        "You may pass through a space occupied by another player's figure, and may reveal tiles from that space before continuing. If you end movement there, this normally initiates Player-versus-Player combat; an attack on another player is your Action for the turn. Special cases where Player-versus-Player combat is prohibited are resolved under the End of Turn Forced Withdrawal rules."
       ],
       "keywords": [
         "Movement",
@@ -499,13 +502,16 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "The cost is determined by the terrain of the destination space, not the space being left. Use the Day/Night board's relevant terrain values.",
-        "A red X means inaccessible under normal movement; an effect may specifically permit entry. If movement effects allow entry into dangerous terrain, the player must still finish in a safe space or resolve Forced Withdrawal under End of Turn rules.",
+        "The cost is determined by the terrain of the destination space, not the space being left. Use the Day/Night board's relevant terrain values; entering a City always costs 2 Move.",
+        "A red X means inaccessible under normal movement; an effect may specifically permit entry. If an effect permits entry into dangerous terrain, the player must still finish in a safe space or resolve Forced Withdrawal under End of Turn rules.",
+        "Direct movement effects follow their own text: they do not pay ordinary Move costs and may cross otherwise inaccessible or occupied spaces unless restricted. A required safe destination must be normally accessible and not an unconquered fortified site or an opponent-owned Keep.",
         "An undefeated rampaging enemy's space cannot be entered. Moving from adjacent to the same enemy to another adjacent space provokes its attack and immediately ends movement.",
-        "Entering an unconquered fortified site ends movement and initiates an assault; the defenders are not treated as rampaging enemies.",
-        "Adventure-site spaces can be passed through without choosing to enter the site; site entry is a separate action choice.",
-        "Tile placement is constrained by map shape, coastline, fixed corner symbols and orientation. The scenario defines the map boundary and tile composition.",
+        "Entering an unconquered fortified site ends movement and initiates an assault. Entering an opponent-owned Keep also ends movement; whether this becomes Player-versus-Player combat depends on whether its owner is present.",
+        "Adventure-site spaces can be passed through without choosing to enter the site; site entry is a separate Action choice.",
+        "Tile placement is constrained by map shape, coastline, fixed corner symbols, orientation and tile-back-specific adjacency rules. If the normal tile deck is exhausted, use the specified removed tiles in order; fallback tiles have a stricter placement requirement.",
+        "Newly revealed monasteries add an Advanced Action to the Unit offer. Newly revealed Cities require their City card, scenario-defined level and garrison setup.",
         "Move points can be added during movement, including after a tile is revealed, but a card already played cannot be repowered or otherwise modified after that reveal.",
+        "Players may pass through another player's space, but ending movement there can initiate Player-versus-Player combat. Where that combat is prohibited, Forced Withdrawal applies at End of Turn.",
         "Unless specifically permitted by an effect, movement and exploration cannot occur outside the Movement phase."
       ],
       "related_rule_ids": [
@@ -518,7 +524,7 @@
         "using-units"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "interaction",
