@@ -22,7 +22,7 @@ const level=fameLevel(session.fame||0);const pending=session.pendingLevelRewards
 let dummyPanel="";
 if(session.dummy){
  const d=session.dummy;
- const inventories={Norowas:{red:0,green:1,blue:0,white:2},Tovak:{red:1,green:0,blue:2,white:0},Goldyx:{red:0,green:2,blue:1,white:0},Arythea:{red:2,green:0,blue:0,white:1},Wolfhawk:{red:0,green:0,blue:1,white:2},Braevalar:{red:0,green:1,blue:2,white:0},Krang:{red:2,green:1,blue:0,white:0}};
+ const inventories={Norowas:{red:0,green:1,blue:0,white:2},Tovak:{red:1,green:0,blue:2,white:0},Goldyx:{red:0,green:2,blue:1,white:0},Arythea:{red:2,green:0,blue:0,white:1},Wolfhawk:{red:0,green:0,blue:1,white:2},Braevalar:{red:0,green:1,blue:2,white:0},Krang:{red:2,green:1,blue:0,white:0},Coral:{red:1,green:0,blue:0,white:2}};
  const colours=["red","green","blue","white"];
  let turnBody="";
  const cardStrip=(cards,trigger=false)=>cards.map((c,i)=>`<span class="dummy-card-pull dummy-card-${c} ${trigger&&i===2?"dummy-card-trigger":""}" title="${c}${trigger&&i===2?" · colour check":""}" aria-label="${c}${trigger&&i===2?" · colour check":""}">${c[0].toUpperCase()}</span>`).join("");
