@@ -505,3 +505,41 @@ The work updates only the existing two rule records; it does not duplicate scena
 The Psychic Attack record remains separate because it describes the attack/block rules shared by possessed enemies and other Apocalypse Dragon encounters. No additional Psychic Attack rules were inferred from the head procedure.
 
 **Result:** The possessed-enemy and Dragon-head records now provide a more operational solo reference, with token placement, modifier scope, attack commitment, level-marker timing and Control-head behaviour stated explicitly. Individual scenario setup, starting levels and scenario overrides remain governed by their own official scenario entries.
+
+
+## 22. Apocalypse Dragon solo scenario audit — solo setup, turn procedures and edge cases (v0.5.134)
+
+**Status:** Checked the existing Apocalypse Dragon solo scenario records against the supplied Apocalypse Dragon Rulebook's solo scenario entries (printed pp.24–25, 28, 30, 34 and 38), with particular attention to the two Dragon scenarios and the Horsemen scenario. The work remains limited to official solo procedures.
+
+### Against the Dragon — Solo (printed p.34; shared Dragon procedures pp.31–32)
+
+The setup, four-round limit, starting head levels, required Core non-city tile *3*, friendly City, standard Dummy Player and scenario end condition were checked against the source. The solo Dragon-turn schedule is correctly represented: destroy a site on its first turn, no action on its second, attack a player on its third, no action on its fourth, and destroy a site on its fifth and later turns. The Dragon stops taking turns after the End of Round is announced or after it is attacked in its lair for the first time.
+
+The existing transcription needed more precise operational boundaries, now added to the scenario record:
+
+- A city cannot be destroyed, and a burned monastery is not an eligible undestroyed site.
+- When destroying a site, remove enemy tokens; place a Destroyed Site token only if the target was not a rampaging enemy. A Hero on the space suffers no negative effect.
+- If no Destroyed Site tokens remain, the Dragon considers only rampaging enemies; if none remain, it destroys no site.
+- When the Dragon attacks, a player who chooses to take their turn in advance flips their Round Order token, uses everything as on their turn, performs End of Turn, and skips their next turn. If they decline, they cannot use their normal one mana die or once-per-turn Skills and do not perform End of Turn.
+- The four non-Control heads attack at the current Round's level; they cannot be attacked or defeated during this aerial attack. Site protection ignores Arcane Immunity. Fortified sites and Crystal Mines prevent two chosen heads; other inhabited sites prevent one; a Magical Glade can prevent matching heads by spending the corresponding basic mana.
+- If site protection is used, the site is destroyed after combat, except a City. The attacked player gains Fame equal to the Round number and is marked as already attacked.
+
+The lair placement and the scenario's fixed Core non-city tile *3* requirement were retained.
+
+### Against the Apocalypse — Solo (printed p.28)
+
+The three-round duration, four Countryside tiles with one Ziggurat, one Core City tile, one Core non-city Pyramid tile, friendly City, and standard Dummy Player setup were checked. The two end conditions are both required: at least two Destroyed Site tokens in the player's Inventory, and at least one conquered floor in both the Ziggurat and Pyramid. The record's solo Tactic order, removal timing, last turn, and scoring entries match the source transcription. No data correction was needed in this pass.
+
+### Against the Horsemen — Solo (printed p.30; map and Horsemen procedures pp.28–29)
+
+The four-round duration, special map, four level-2 Horsemen, standard Dummy Player and solo Tactic handling were checked. The record's movement toward the central Magical Glade, revelation of face-down Horsemen on revealed spaces, and ritual/central-space end procedure were reviewed against the shared scenario rules. The optional Horsemen's Horses variant is explicitly identified as optional in the standalone scenario, while the campaign-book paths that require it remain separately identified. No change was made to those rules in this increment.
+
+### Apocalypse is Here — Solo (printed p.38)
+
+The six-round duration, two City setup (first friendly, second destroyed), four level-4 Horsemen, level-5 Dragon heads, Dummy Player and removal of competitive cards/Skill were checked. The solo Tactic order and end condition (Dragon defeated, then one last human turn) match the source. Scoring for each Horseman, each non-Control head, defeating all heads, early completion, remaining Dummy cards and an unannounced End of Round was also checked. No data correction was needed in this pass.
+
+### Accuracy boundary
+
+This increment does not claim that every Apocalypse Dragon solo scenario has been exhaustively audited. It checks the five existing records most closely connected to the Dragon/Horsemen progression, but does not re-audit First Reconnaissance, For the Council, The Fractured Lands, Solo Conquest Challenge, campaign branch conditions or every map diagram. Those remain separate checks. Scenario instructions remain authoritative over the general expansion reference.
+
+**Result:** The Against the Dragon solo record now captures the important site-destruction and aerial-attack edge cases. The other reviewed scenario records were retained where their existing transcriptions matched the official source.
