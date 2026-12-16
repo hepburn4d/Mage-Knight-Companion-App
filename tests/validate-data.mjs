@@ -104,6 +104,12 @@ const lostRelicRules=scenarioById.lost_relic_solo.special_rules.join(" ").toLowe
 assert(scenarioById.lost_relic_solo.setup.starting_level===3&&scenarioById.lost_relic_solo.setup.starting_fame===9,"Lost Relic must retain its level 3 / 9 Fame start");
 assert(lostRelicRules.includes("cross a line on the fame track"),"Lost Relic must include its official Blitz Fame bonus");
 
+
+const dragonScenarios=data["data/scenarios/apocalypse-dragon-solo.json"].scenarios;
+const soloChallenge=dragonScenarios.find((scenario)=>scenario.id==="solo_conquest_challenge");
+assert.equal(soloChallenge.setup.core_city_tiles,2,"Solo Conquest Challenge inherits the two-city Solo Conquest map setup");
+assert.equal(soloChallenge.special_rules.filter((rule)=>rule.toLowerCase().includes("subsequent even-numbered")).length,1,"Solo Conquest Challenge must not duplicate its even-level Skill rule");
+
 const scenarioCatalogue = data["data/scenarios/official-solo-catalog.json"].dedicated_solo_scenarios;
 unique(scenarioCatalogue, "official solo scenario catalogue");
 for (const scenario of scenarioCatalogue) {
