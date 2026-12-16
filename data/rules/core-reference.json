@@ -852,26 +852,31 @@
       "id": "fame-level-progression",
       "title": "Fame and Level Up",
       "category": "progression",
-      "summary": "Fame is both the score measure and the progression track. At the end of a turn, gain one level for each Fame-track line crossed; alternating level rewards increase Command capacity or grant a Skill and an Advanced Action.",
+      "summary": "Fame advances the Hero along the Fame track and triggers Level Ups when the Shield token crosses a printed line. Level Ups are resolved at the end of the turn, after combat rewards and before drawing cards. Odd-numbered levels increase Command capacity and Hero statistics; even-numbered levels grant a Skill and an Advanced Action.",
       "procedure": [
-        "Move the Fame marker by the amount of Fame gained. Fame is not a separate experience-point pool.",
-        "Do not process a level-up immediately when a line is crossed during combat; wait until the End of the Turn sequence.",
-        "After combat rewards, process each Fame-track line crossed this turn, one level at a time.",
-        "At a Command-token level, remove the top Level token to reveal the next Hero Armor and Hand limit values, then flip the removed token to its shield side and add it to the Unit area as a Command token.",
-        "At a Skill level, reveal the top two Skill tokens. Choose one and place the other in the Common Skills area, or take an available Common Skill and place both revealed Hero Skills in that area. Then take the appropriate Advanced Action card and put it on top of the Deed deck.",
-        "The five Hero Level tokens show Hero-specific Armor and Hand limit values for level bands 1–2, 3–4, 5–6, 7–8 and 9–10."
+        "Whenever you gain Fame, move your Shield token forward by that amount on the Fame track. The row containing the token indicates your current Fame level.",
+        "Crossing a printed line on the Fame track grants one Level Up. If multiple lines are crossed in a turn, resolve each Level Up in order during the End of Turn sequence, after combat rewards and before drawing new cards.",
+        "At a Level Up marked with the Command/Level token symbol (odd-numbered levels 3, 5, 7 and 9), remove the top octagonal Level token from your Level pile. This reveals the new Armor and Hand limit values for the next pair of Fame levels. Flip the removed token to its shield side and place it in your Unit area as a new Command token, increasing your Command limit by one.",
+        "At a Level Up marked with the Skill symbol (even-numbered levels 2, 4, 6, 8 and 10), reveal the top two Skill tokens from your character's Skill pile.",
+        "You may take one of the two revealed Skills and place it face up in your gained Skills area; put the other revealed Skill in the Common Skills area. Then take any one Advanced Action from the Advanced Action offer.",
+        "Alternatively, you may take one available Skill from the Common Skills area. If you do, put both of your newly revealed Skills into the Common Skills area and take the Advanced Action card in the lowest position of the Advanced Action offer.",
+        "Put the gained Advanced Action on top of your Deed deck and refresh the Advanced Action offer by shifting the remaining cards down and adding a new card to the top position.",
+        "Use the five Level tokens to determine Hero statistics: each token covers two Fame levels (1–2, 3–4, 5–6, 7–8 and 9–10). The visible token supplies the current Armor and Hand limit values."
       ],
       "keywords": [
         "Fame",
-        "level",
-        "level up",
-        "experience",
+        "Fame track",
+        "Level Up",
+        "level 2",
+        "level 3",
         "Command token",
-        "Skill",
-        "Advanced Action",
+        "Command limit",
+        "Skill token",
+        "Common Skills",
+        "Advanced Action offer",
         "Armor",
         "Hand limit",
-        "Fame track"
+        "level 10"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -889,17 +894,20 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Level-up rewards are processed at the end of the turn, after combat rewards and before drawing new cards.",
-        "Crossing multiple lines in one turn requires processing multiple level-ups in sequence.",
-        "The official rulebook identifies level-up triggers as crossing track lines; it does not provide a textual numeric table of all line-start Fame values in the extracted rules text.",
-        "The Fame line-start values in the companion's progression data are a visual transcription from a component photograph and remain pending confirmation against the owner's physical board.",
-        "The supplied community Q&A says Hero level cannot exceed 10 while Fame can continue beyond the printed track. This is secondary clarification, not a publisher rulebook statement; do not encode marker wraparound as an official rule."
+        "Level Ups are not resolved immediately when Fame is gained; resolve them in the End of Turn sequence after combat rewards and before drawing new cards.",
+        "Crossing multiple Fame-track lines in one turn requires multiple Level Ups, resolved one at a time.",
+        "At Skill levels, choosing a Skill from the Common Skills area changes the Advanced Action choice: take the lowest-position card in the offer, not any card.",
+        "At Command levels, the removed Level token becomes a Command token; this increases Command limit as well as revealing the next Armor and Hand limit values.",
+        "The five Level tokens cover paired Fame levels, so a new token changes statistics at the next odd-numbered level and remains current for the following even-numbered level.",
+        "The official rulebook's printed track and components define the exact Fame thresholds. The numeric thresholds in progression data are a visual transcription and remain flagged for physical-component confirmation; do not treat the walkthrough's example totals as a complete threshold table.",
+        "The supplied community Q&A gives a clarification on Fame beyond the printed track and the level cap; that secondary clarification is not being presented as a core rulebook procedure here."
       ],
       "related_rule_ids": [
         "game-setup",
         "end-of-turn",
         "using-skills",
-        "using-units"
+        "using-units",
+        "round-sequence"
       ],
       "status": "official_rule",
       "version": "1.0.0"
@@ -908,28 +916,31 @@
       "id": "reputation-influence",
       "title": "Reputation and Influence",
       "category": "interaction",
-      "summary": "Reputation changes the Influence modifier applied when interacting. Check the current Reputation space when interaction begins; the modifier is applied once, and the X space prohibits interaction.",
+      "summary": "Reputation tracks how local people regard the Hero and modifies Influence during an interaction. It is separate from Fame: it can rise or fall, and reaching the X space prevents interaction.",
       "procedure": [
-        "Track Reputation separately from Fame using the Reputation marker.",
-        "At the start of an interaction, read the modifier shown by the current Reputation space and add that positive or negative amount to Influence immediately.",
-        "If the marker is on X, interaction is not allowed.",
-        "Any Reputation changes later during the same turn do not change the modifier already applied.",
-        "Add Influence from cards, Skills and Units. In a conquered city, add one Influence for each of your Shield tokens on that City card.",
-        "Spend the resulting Influence on the options printed on the relevant Site Description or City card. The Reputation and city Shield modifiers apply once, regardless of how many purchases are made."
+        "At setup, place the Reputation Shield token on the central 0 space of the Reputation track.",
+        "Move the token when a rule or reward changes Reputation. Defeating rampaging Orc Marauders increases Reputation by 1 each; defeating rampaging Draconum increases it by 2 each.",
+        "Assaulting a fortified site costs 1 Reputation. Burning a monastery costs 3 Reputation immediately when you announce the attempt.",
+        "At the start of an interaction, read the modifier shown at the token's current Reputation space and add that positive or negative amount to your Influence total.",
+        "If the token is on the X space when the interaction would begin, you cannot interact at all.",
+        "After the interaction begins, later Reputation changes during the same turn do not change the modifier already applied.",
+        "Add Influence from cards, Skills and Units. When interacting in a conquered City, also add 1 Influence for each of your Shield tokens on that City card.",
+        "Spend the resulting Influence on options listed by the relevant Site Description or City card. The Reputation modifier and conquered-City Shield bonus each apply only once for the interaction, no matter how many purchases you make."
       ],
       "keywords": [
         "Reputation",
-        "Influence",
-        "interaction modifier",
+        "central 0",
+        "Influence modifier",
         "X space",
-        "central zero",
-        "L",
-        "H",
-        "village",
-        "monastery",
-        "keep",
-        "mage tower",
-        "city"
+        "Orc Marauders",
+        "Draconum",
+        "rampaging enemy",
+        "fortified site",
+        "assault",
+        "burn monastery",
+        "-1 Reputation",
+        "-3 Reputation",
+        "interaction"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -943,14 +954,21 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "The rulebook says the starting marker goes on the central 0 space; it does not enumerate every printed track space or distinguish the duplicate L/H positions in text.",
-        "Exact track labels currently stored in progression data are transcribed visually from a board photograph and await owner-board confirmation.",
-        "Reputation is not Fame and does not itself trigger Hero level-ups."
+        "Reputation is separate from Fame and does not trigger Level Ups.",
+        "Reputation gained for defeating Orc Marauders and Draconum applies to rampaging enemies; the rulebook notes that these enemies encountered elsewhere are not generally worth Reputation.",
+        "Assaulting a fortified site costs 1 Reputation whether or not the assault succeeds.",
+        "Burning a monastery costs 3 Reputation immediately when the attempt is announced.",
+        "The Reputation modifier is fixed when the interaction begins. Reputation changes later in the turn do not retroactively change it.",
+        "The X space prevents interaction entirely; it is not merely a negative Influence modifier.",
+        "The rulebook states that the starting position is the central 0 space and refers to the modifier shown on the track, but does not enumerate every printed track-space value in text. Exact numeric track labels remain a visual component transcription pending physical-board confirmation.",
+        "Site-specific rewards and costs remain governed by the relevant Site Description and City cards."
       ],
       "related_rule_ids": [
         "game-setup",
         "interaction",
-        "fame-level-progression"
+        "fame-level-progression",
+        "combat",
+        "end-of-turn"
       ],
       "status": "official_rule",
       "version": "1.0.0"
