@@ -1,52 +1,55 @@
 # Repository Validation Report
 
-**Updated:** 2026-12-14  
+**Updated:** 2026-12-16  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.1 · Proxy Player refinement
+**Application version:** v0.5.140
 
 ## Automated validation
 
-The repository has a dependency-free Node.js validation script at `tests/validate-data.mjs`. GitHub Actions runs JavaScript syntax checks, domain tests for Standard Dummy Player, Volkare, Proxy Player and campaign scoring, then validates structured game data.
+The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-The most recent fully completed validation before the v0.5.1 changes passed all checks, including Proxy Player domain tests. A later test run exposed a malformed newline in the newly added portal-removal test; this was corrected in commit `8a1c68afca04130e11e171052d1e7022f83acfa6`. The validation run for that correction is pending and must be checked before treating it as passed.
+The latest verified GitHub Actions run for the current audit work is **run 49913304656 (run number 574)**. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+
+A separate Vercel commit status reports **deployment rate limited — retry in 24 hours**. This is not a failed rules/data validation result. It means no successful deployment is verified for the latest commit. GitHub Pages/live-site behaviour has not been manually checked.
 
 ## Structured data baseline
 
-- 17 JSON files are covered by the current repository validation.
-- 20 source records are registered.
-- 8 official playable Heroes are catalogued.
-- 58 searchable rules topics link to authored records or structured data.
-- 50 concise source-linked rule-reference records are authored.
-- 17 dedicated official solo scenarios are catalogued.
+- 20 registered sources.
+- 8 official playable Heroes.
+- 63 searchable Rules catalogue topics.
+- 55 concise source-linked rule-reference records across four rule files.
+- 17 dedicated official solo scenarios.
+- Two Apocalypse Dragon campaigns: 13 sections total.
+- 18 campaign score tables.
 - Standard Dummy Player, Volkare and Proxy Player are modelled as distinct opponent systems.
-- Two Apocalypse Dragon campaigns contain 13 sections and 72 contiguous score bands; branch targets resolve.
 
-These figures describe repository data coverage, not exhaustive transcription of every rulebook procedure.
+These figures describe repository structure and test coverage, not exhaustive transcription of every rulebook, Site Description card or scenario procedure.
 
-## Proxy Player source and implementation boundary
+## Audit qualifications and unresolved source gaps
 
-The Proxy Player implementation is grounded in *The Apocalypse Dragon Rulebook*, printed pages 16–19. It tracks objective-card draws, colour-triggered extra Deed draws, objective Shields, crystals, movement allowance, objective completion, round preparation and portal removal at turn end.
-
-The app presents the official objective categories and action-specific guidance. The player still determines the closest eligible site, valid path, map obstacles, rampaging enemy encounters, fortified-site interruption and the physical outcome of each action. This is intentional: the companion has no digital map and must not claim to calculate map-dependent decisions.
-
-The guided flow is not yet a complete automated simulation of the Proxy Player. Interaction choices, offer removals, enemy-token selection and site-specific physical outcomes remain player-confirmed. Table-side testing against the printed rulebook is still required.
-
-## Other rules qualifications
-
+- The 14 official Site Description cards have not been supplied as a complete readable set. The supplied `City_Reference_Cards.pdf` is a one-page city garrison-level reference, not the Site Description card set. Site-by-site rules therefore cannot yet be declared fully verified.
 - Fame thresholds for levels 1–10 are transcribed values pending confirmation against the physical board. The app requires the player to confirm level manually.
 - Reputation L/H positions remain a visual transcription pending physical-component confirmation.
 - Volkare Race Level score multiplier mapping remains unresolved where the source does not explicitly map labels to multipliers.
 - Scenario-specific and map-dependent procedures remain player-confirmed.
-- Community references are secondary clarification only; official rulebooks and scenario books remain the authority.
+- The official solo scenario catalogue has structural coverage; individual scenario procedures still need a complete line-by-line source audit and end-to-end playthroughs.
+- The Campaign Book solo transcription and structured campaign paths/score bands have been compared. Automated graph tests now cover reachability and references, but a physical campaign playthrough has not been performed.
+
+## Opponent implementation boundary
+
+The Standard Dummy Player, Volkare and Proxy Player are distinct systems. The scenario guide resolves Volkare's Blitz inheritance recursively, applies child overrides, and has regression tests for inherited sections, missing parents, circular inheritance and non-mutation.
+
+The Proxy Player guide presents the official objective categories and action-specific guidance. The player still determines the closest eligible site, valid path, map obstacles, rampaging enemy encounters, fortified-site interruption and physical outcomes. The companion has no digital map and must not claim to calculate map-dependent decisions. Table-side testing against printed pages 16–19 remains outstanding.
 
 ## Deployment and device testing
 
-GitHub Pages deployment must be checked independently from the validation workflow. A successful build does not by itself prove that the latest version has been deployed. Browser, iOS/Android and offline/PWA behaviour have not been verified by automated CI; real-device testing remains outstanding.
+The latest commit has no verified successful deployment: the Vercel status is rate-limited. No manual browser, iOS/Android, offline or GitHub Pages test has been performed in this audit pass. A successful GitHub Actions validation does not prove deployment or device behaviour.
 
-## Next validation priorities
+## Next audit priorities
 
-1. Confirm the current v0.5.1 CI run and Pages deployment.
-2. Table-test Proxy Player turn sequencing and each action against printed pages 16–19.
-3. Deepen Volkare combat and city-resolution guidance, especially retreat, partial kills and phase transitions.
-4. Test session recovery, corrections and campaign checkpoints.
-5. Verify Fame and Reputation tracks against the physical components.
+1. Obtain and verify the complete 14 Site Description cards.
+2. Finish line-by-line checks of all 17 official solo scenario records against their cited primary-source pages.
+3. Finish the remaining depth checks in the integrated Ultimate Edition Rulebook and expansion rulebooks.
+4. Confirm Fame and Reputation component transcriptions.
+5. Resolve or explicitly retain the Volkare Race Level multiplier ambiguity.
+6. Perform guided table tests of Standard Dummy, Volkare, Proxy Player and campaign flows, then verify deployment and real-device behaviour.
