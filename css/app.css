@@ -256,3 +256,30 @@
 .dummy-round-panel{padding-block:11px}
 .dummy-round-panel>p:first-child{margin:0 0 6px;line-height:1.35}
 .dummy-round-panel .hero-tile-grid{margin:6px 0 4px;gap:7px}
+
+/* Single-page, touch-friendly Flow accordion · v0.5.110 */
+.page-intro{max-width:680px;margin:8px 0 0;color:#c9baa2;font-size:13px;line-height:1.5}
+.turn-guide-list{display:grid;gap:10px}
+.turn-guide-section{padding:0;overflow:hidden;border:1px solid #8f7958;border-radius:5px;background:#f0e3c9;color:#463a2b;box-shadow:0 2px 5px #0002}
+.turn-guide-section-header{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;padding:12px 15px;cursor:pointer;list-style:none;background:#e8d8b8}
+.turn-guide-section-header::-webkit-details-marker{display:none}
+.turn-guide-section-copy{display:grid;gap:3px;min-width:0}
+.turn-guide-section-copy strong{font:700 16px Cinzel,serif;color:#382d21}
+.turn-guide-section-copy small{font:12px Inter,sans-serif;color:#725f44}
+.turn-guide-chevron,.turn-guide-step-chevron{flex:0 0 11px;width:11px;height:11px;border-right:2px solid #806b4c;border-bottom:2px solid #806b4c;transform:rotate(45deg) translateY(-3px);transition:transform .18s ease}
+.turn-guide-section[open]>.turn-guide-section-header{border-bottom:1px solid #c7b28f;background:#e2cfaa}
+.turn-guide-section[open]>.turn-guide-section-header .turn-guide-chevron{transform:rotate(225deg) translate(-2px,-1px)}
+.turn-guide-section-content{padding:13px 14px 10px}
+.turn-guide-intro{margin:0 0 8px;color:#725f44;font-size:13px;line-height:1.5}
+.turn-guide-steps{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0}
+.turn-guide-step{border:0;border-top:1px solid #c7b28f;border-radius:0;background:transparent}
+.turn-guide-step summary{display:flex;align-items:center;gap:10px;min-height:54px;padding:9px 3px;cursor:pointer;list-style:none;color:#3e3326;font-size:13px;font-weight:700}
+.turn-guide-step summary::-webkit-details-marker{display:none}
+.turn-guide-step summary:after{content:none}
+.turn-guide-step-chevron{margin-left:auto;transform:rotate(45deg) translateY(-3px)}
+.turn-guide-step[open]>.turn-guide-step-summary .turn-guide-step-chevron{transform:rotate(225deg) translate(-2px,-1px)}
+.turn-guide-step[open]>summary .turn-guide-step-chevron{transform:rotate(225deg) translate(-2px,-1px)}
+.turn-guide-number{flex-basis:28px;width:28px;height:28px;font-size:12px}
+.turn-guide-detail{padding:0 8px 14px 41px;color:#514330;font-size:13px;line-height:1.6}
+.turn-guide-detail p{margin:0}
+@media(min-width:620px){.turn-guide-section-content{padding:16px 18px 12px}.turn-guide-steps{grid-template-columns:minmax(0,1fr)}}
