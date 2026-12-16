@@ -39,8 +39,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 export function renderTurnSequences(root){
  root.innerHTML=`<section class="turn-guide-list" aria-label="Turn sequence sections">
  ${sections.map((section,index)=>`<details class="turn-guide-section" ${index===0?"open":""}>
-  <summary class="turn-guide-section-header"><span class="turn-guide-section-copy"><strong>${esc(section.label)}</strong><small>${esc(section.title)}</small></span><span class="turn-guide-chevron" aria-hidden="true"></span></summary>
-  <div class="turn-guide-section-content"><p class="turn-guide-intro">${esc(section.intro)}</p><div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span><span class="turn-guide-step-chevron" aria-hidden="true"></span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></div>
+  <summary class="turn-guide-section-header"><span class="turn-guide-section-copy"><strong>${esc(section.label)}</strong><small>${esc(section.title)}</small></span><span class="turn-guide-toggle" aria-hidden="true">+</span></summary>
+  <div class="turn-guide-section-content"><p class="turn-guide-intro">${esc(section.intro)}</p><div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span><span class="turn-guide-toggle" aria-hidden="true">+</span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></div>
  </details>`).join("")}
  </section>`;
 }
