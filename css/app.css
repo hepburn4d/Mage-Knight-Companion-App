@@ -247,3 +247,13 @@
 .home-brand img{display:block;width:min(78%,280px);height:auto;margin:0 auto}
 .home-brand-title{margin:0;color:var(--paper);font-family:Cinzel,Georgia,serif;font-size:clamp(19px,5vw,25px);font-weight:600;letter-spacing:.045em;line-height:1.3}
 @media(min-width:700px){.home-brand{margin-top:30px;margin-bottom:38px;gap:16px}}
+
+
+/* Context-aware Reference toolbar · v0.5.106 */
+.reference-floating-bar{position:fixed;z-index:8;top:env(safe-area-inset-top,0px);left:50%;display:flex;align-items:center;gap:8px;width:min(calc(100% - 24px),876px);padding:9px;background:rgba(41,35,31,.96);border:1px solid #66533d;border-top:0;border-radius:0 0 7px 7px;box-shadow:0 5px 18px #0006;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform:translate(-50%,-120%);opacity:0;pointer-events:none;transition:transform .2s ease,opacity .2s ease}
+.reference-floating-bar.is-visible{transform:translate(-50%,0);opacity:1;pointer-events:auto}
+.reference-floating-search{flex:1;min-width:0;min-height:42px;padding:9px 12px;border:1px solid #8b7656;border-radius:4px;background:#f3ebd9;color:#30271e;font:14px Inter,sans-serif}
+.reference-floating-jump{flex:0 0 auto;min-width:64px;min-height:42px;padding:8px 12px;border:1px solid #b58a43;border-radius:4px;background:#d4bd91;color:#30271e;font:700 12px Inter,sans-serif}
+.reference-floating-bar button:focus-visible,.reference-floating-bar input:focus-visible{outline:3px solid #e7c27c;outline-offset:2px}
+#card-groups{scroll-margin-top:76px}
+@media(prefers-reduced-motion:reduce){.reference-floating-bar{transition:none}}
