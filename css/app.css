@@ -123,3 +123,9 @@
 .dummy-inventory-heading .field-label{margin:0}
 .dummy-inventory-heading .opponent-section-title{color:var(--gold);font-size:10px;white-space:nowrap}
 .dummy-inventory-heading-empty{justify-content:flex-end;margin-bottom:8px}
+
+
+/* Dummy Player controls lead the panel; crystal inventory anchors its bottom · v0.5.39 */
+.dummy-round-panel>.dummy-inventory-heading{margin-top:12px}
+.dummy-round-panel>.dummy-inventory-heading-empty{margin-top:12px}
+.dummy-round-panel>.crystal-row{margin-bottom:0}
