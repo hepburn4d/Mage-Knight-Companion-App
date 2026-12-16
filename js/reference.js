@@ -3,10 +3,10 @@ import {renderTurnSequences} from "./turn-sequences.js?v=0.5.72";const esc=s=>St
 function renderDescription(value){const text=String(value??"");const label=/\b([A-Z][A-Za-z0-9’'&()/\-]*(?:\s+(?:[A-Z][A-Za-z0-9’'&()/\-]*|a|and|of|the|to|vs\.)){0,4}):(?=\s|$)/g;let html="",cursor=0,match;while((match=label.exec(text))){if(match[1].length>42)continue;const prefix=text.slice(cursor,match.index);html+=esc(prefix);if(text.slice(0,match.index).trim())html+="<br>";html+="<strong>"+esc(match[1])+":</strong>";cursor=match.index+match[0].length;}return html+esc(text.slice(cursor));}
 const cityTokenAssets={Grey:"assets/icons/reference/castle-token.png",White:"assets/icons/reference/city-token.png",Purple:"assets/icons/reference/mage-tower-token.png",Tan:"assets/icons/reference/dungeon-token.png"};
 function renderCityLevels(description){
- const levels=[...String(description??"").matchAll(/Level\\s+(\\d+):\\s*(.*?)(?=\\s*Level\\s+\\d+:|$)/g)];
+ const levels=[...String(description??"").matchAll(/Level\s+(\d+):\s*(.*?)(?=\s*Level\s+\d+:|$)/g)];
  const legend=Object.entries(cityTokenAssets).map(([name,path])=>`<span class="city-token-legend-item"><img src="${path}" alt="" loading="lazy" decoding="async">${name}</span>`).join("");
  const rows=levels.map(([,level,contents])=>{
-  const tokens=[...contents.matchAll(/(Grey|Purple|White|Tan)\\s*×\\s*(\\d+)/g)];
+  const tokens=[...contents.matchAll(/(Grey|Purple|White|Tan)\s*×\s*(\d+)/g)];
   const tokenMarkup=tokens.map(([,colour,count])=>`<span class="city-token" role="img" aria-label="${colour} token ×${count}" title="${colour} token ×${count}"><img src="${cityTokenAssets[colour]}" alt="" loading="lazy" decoding="async"><span class="city-token-count">${count}</span></span>`).join("");
   return `<div class="city-level-row"><span class="city-level-number">Lv ${level}</span><div class="city-level-tokens">${tokenMarkup||'<span class="city-level-empty">No tokens</span>'}</div></div>`;
  }).join("");
