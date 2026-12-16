@@ -430,3 +430,38 @@ The record now makes the phase structure more explicit:
 The Rulebook remains the primary authority. The Compendium clarifies the once-only phase sequence, mandatory damage assignment and one-damage-assignment-per-Unit rule. Walkthrough examples are explanatory only. Enemy-specific abilities, resistance icons, Site Description cards, City cards and scenario overrides remain authoritative for individual cases. Player-versus-Player and cooperative City Assault procedures remain outside the solo companion's playable scope.
 
 **Result:** The two existing records are more precise, but this does not complete the full combat audit. Remaining work includes a systematic ability-by-ability cross-check across base and expansion enemy tokens, and verification of all site-specific combat outcomes against the physical Site Description cards.
+
+
+## 20. Enemy abilities, attack types and movement traits — cross-expansion audit (v0.5.132)
+
+**Status:** The existing Reference card groups were checked against the Ultimate Edition Rulebook's Enemy Token Abilities reference (printed p.24), The Lost Legion rules (new attack types and faction enemy rules), Shades of Tezla rules (new enemy abilities and Ambush/Pursuit traits), and The Apocalypse Dragon rulebook (Psychic Attack). The December 2026 Compendium of Questions and Answers was used only as secondary clarification.
+
+### Structural corrections
+
+The Lost Legion rules explicitly clarify that Fire Attack, Ice Attack, Cold Fire Attack, Summon Attack and Multiple Attacks are attack types/properties, not offensive abilities. These entries have been moved into a separate **Attack types and combat properties** group. The **Offensive abilities** group now contains Swift, Brutal, Poison, Paralyze, Assassination, Cumbersome and Vampiric.
+
+The defensive entry previously labelled **Defense** is now labelled **Defend**, matching the official ability name. Its description now explains that Defend may protect the enemy itself or another enemy, each Defend ability applies to only one attacked enemy, the player chooses its recipient, and a Defend ability is ignored if its source enemy is defeated before it is applied. The Compendium provides further timing examples; those are not presented as new official card text.
+
+### Attack types and properties
+
+- Fire, Ice and Cold Fire Attack entries now describe Block efficiency in terms of the attack type.
+- Summon Attack now avoids assuming every Summon draws a brown token: faction rules and scenarios can specify the summoned token. It records that the Summon ability is ignored if the summoner is defeated in the first combat phase, and that the summoner cannot be targeted while the summoned enemy is present.
+- Multiple Attacks is now grouped with attack properties, not Unit resistances. It states that each attack is handled separately and that an enemy is successfully blocked only when all its attacks are blocked.
+- Psychic Attack is added from The Apocalypse Dragon rulebook. It is neither physical nor elemental, gains no offensive enemy-ability bonuses, is efficiently blocked only by Psychic Block, allows Influence to be spent as Psychic Block, and uses Unit level as Armor when assigning Psychic damage to a Unit.
+
+### Defensive and offensive abilities
+
+The existing resistance, Fortified, Elusive, Unfortified and Arcane Immunity entries were retained, with their meanings checked against the official enemy-ability summary. Defend is clarified as above. Offensive ability descriptions were checked against the Rulebook and expansion reference: Swift changes the Block requirement; Brutal doubles unblocked damage; Poison and Paralyze alter Wound consequences; Assassination prevents assigning that attack's damage to Units; Cumbersome can be reduced with Movement points during the Block phase; Vampiric increases Armor for the rest of combat as its attacks wound Units or add Wounds to a player's hand.
+
+### Enemy movement traits
+
+Ambush and Pursuit from Shades of Tezla are now represented in a separate **Enemy movement traits** group, rather than being mixed with combat-token abilities. Their descriptions summarise the movement and attack triggers, Wall interactions, safe locations and the fact that scenario instructions determine which Hero is pursued. The Pursuit entry intentionally directs players to the scenario for the target and any scenario-specific movement rules.
+
+### Accuracy boundaries
+
+- The app's compact reference is not a substitute for the printed enemy token, scenario card or expansion rules.
+- The Compendium contains detailed interpretations and examples for grouped attacks, Defend timing, Pursuit edge cases and Summon targeting. These have not all been encoded as general rules because some are clarifications or interpretations rather than concise base rules.
+- Apocalypse Dragon possessed enemies can modify Armor, attacks and Fame, and may add Psychic Attacks; the possessed-token and Apocalypse Dragon head procedures remain in the Apocalypse Dragon rules reference and scenario data rather than being duplicated here.
+- The existing Unit resistance entries remain separate from enemy-token abilities. Player-versus-Player-only resistance details are not expanded in this solo-focused reference.
+
+**Result:** The enemy reference now distinguishes abilities, attack types and movement traits; corrects the Defend label and adds the Apocalypse Dragon Psychic Attack. A further card-by-card inventory of every faction token and scenario-specific enemy remains outside this general-reference increment.
