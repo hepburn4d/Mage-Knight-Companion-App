@@ -89,6 +89,11 @@ assert(combatRule.procedure.some((step)=>step.includes("Cold Fire is halved only
 assert(combatRule.procedure.some((step)=>step.includes("fortification no longer restricts targets")),"Fortification must not restrict the final Attack phase");
 assert(endTurnRule.procedure.some((step)=>step.includes("draw one more Artifact")),"Artifact reward selection must include the extra draw");
 assert(endTurnRule.procedure.some((step)=>step.includes("must discard at least one non-Wound card")),"No-card-played End of Turn discard rule must be represented");
+assert.equal(endTurnRule.procedure.filter((step)=>step.startsWith("Take rewards earned from combat")).length,1,"End of Turn combat rewards must appear once in the sequence");
+assert(endTurnRule.procedure.findIndex((step)=>step.includes("Use the benefit of the space"))<endTurnRule.procedure.findIndex((step)=>step.startsWith("Take rewards earned from combat")),"Space benefits must resolve before combat rewards");
+assert(endTurnRule.procedure.findIndex((step)=>step.startsWith("Take rewards earned from combat"))<endTurnRule.procedure.findIndex((step)=>step.startsWith("If your Fame marker crossed")),"Combat rewards must resolve before Level Ups");
+assert(endTurnRule.procedure.findIndex((step)=>step.startsWith("If your Fame marker crossed"))<endTurnRule.procedure.findIndex((step)=>step.startsWith("Before drawing")),"Level Ups must resolve before the draw step");
+
 const coralRule=records.find((record)=>record.id==="coral-set-aside");
 const campaignSetupRule=records.find((record)=>record.id==="campaign-higher-level-setup");
 const multipleDummyRule=records.find((record)=>record.id==="multiple-dummy-players");
