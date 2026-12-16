@@ -74,6 +74,12 @@ for (const topic of topics) {
   }
 }
 
+const movementRule=records.find((record)=>record.id==="movement");
+assert(movementRule.procedure.some((step)=>step.includes("removed Countryside tiles")),"Movement must describe tile-deck exhaustion fallback");
+assert(movementRule.procedure.some((step)=>step.includes("Advanced Action card to the Unit offer")),"Movement must describe the monastery reveal offer");
+assert(movementRule.procedure.some((step)=>step.includes("safe space")),"Movement must describe safe-space requirements for direct movement");
+assert(movementRule.procedure.some((step)=>step.includes("another player's figure")),"Movement must describe movement through player-occupied spaces");
+
 const coralRule=records.find((record)=>record.id==="coral-set-aside");
 const campaignSetupRule=records.find((record)=>record.id==="campaign-higher-level-setup");
 const multipleDummyRule=records.find((record)=>record.id==="multiple-dummy-players");
