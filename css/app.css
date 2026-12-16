@@ -129,3 +129,16 @@
 .dummy-round-panel>.dummy-inventory-heading{margin-top:12px}
 .dummy-round-panel>.dummy-inventory-heading-empty{margin-top:12px}
 .dummy-round-panel>.crystal-row{margin-bottom:0}
+
+
+/* Dummy Player discard selectors reflect the selected card colour · v0.5.40 */
+.dummy-colour-select{font-weight:700;text-transform:capitalize;border-width:2px;transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.dummy-colour-select.colour-red{background:#a94f45;border-color:#8f3e36;color:#fff8ef}
+.dummy-colour-select.colour-green{background:#56815c;border-color:#426b49;color:#fff}
+.dummy-colour-select.colour-blue{background:#54849a;border-color:#3d6d83;color:#fff}
+.dummy-colour-select.colour-white{background:#f4f0e6;border-color:#c9c0ae;color:#30271e}
+.dummy-colour-select option{font-weight:700;text-transform:capitalize}
+.dummy-colour-select option[value="red"]{background:#a94f45;color:#fff8ef}
+.dummy-colour-select option[value="green"]{background:#56815c;color:#fff}
+.dummy-colour-select option[value="blue"]{background:#54849a;color:#fff}
+.dummy-colour-select option[value="white"]{background:#f4f0e6;color:#30271e}
