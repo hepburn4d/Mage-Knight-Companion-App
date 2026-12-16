@@ -376,24 +376,40 @@
       "id": "player-turn",
       "title": "A Player's Turn",
       "category": "turn_sequence",
-      "summary": "A player either takes a Regular turn—movement followed by at most one action—or Rests. An empty Deed deck may allow or require the player to announce End of Round.",
+      "summary": "A turn begins with permitted special and healing effects, then the player takes a Regular turn or Rests (unless they announce End of Round or must miss the turn). A Regular turn has one Movement phase followed by at most one Action phase; the turn then closes with Source dice returned and End of Turn procedures.",
       "procedure": [
-        "Resolve any permitted before-turn or other-player-turn effects before choosing the turn option.",
-        "If the Deed deck is empty at the start of the turn, apply the End of Round rules. A player with no cards in hand must announce if no one has already done so; with cards in hand, the player may announce or continue.",
-        "Choose a Regular turn or Rest. A Regular turn consists of optional movement first, then one action.",
-        "Movement may trigger a mandatory combat. If no mandatory action occurs, choose at most one voluntary action available at the location, or do nothing.",
-        "A player who Rests cannot move, initiate combat or interact. Standard Rest and Slow Recovery depend on whether the hand contains a non-Wound card.",
-        "Announce the end of the turn, reroll and return Source dice, then resolve the End of Turn procedure."
+        "Resolve effects that may be used before your turn or during another player's turn, subject to their timing and restrictions.",
+        "If your Round Order token is face down, flip it face up and miss this turn. Apply any scenario/cooperative or competitive rules that caused it to be face down; this is not a solo base-game procedure.",
+        "If your Deed deck is empty at the start of your turn, you may announce End of Round instead of taking the turn. If your hand is also empty, you must announce it if it has not already been announced. If you announce End of Round, do not take a normal turn; follow the final-turn rules.",
+        "Otherwise choose a Regular turn or Rest. Special effects and healing effects may be played at any time after the turn starts and before you announce its end, including before choosing Regular turn or Rest. Healing effects cannot be played during combat.",
+        "A Regular turn has a Movement phase followed by an Action phase. You may move and explore during the Movement phase, then take at most one action. If movement causes a mandatory combat or assault, that is your action; you cannot take another action afterwards.",
+        "During your turn, Move and Influence effects may be played at any time, but movement and exploration are normally allowed only during the Movement phase. Unspent Move and Influence points are lost when the Action phase begins.",
+        "If no mandatory action occurred, choose one available action at your location (for example, combat, interaction or a relevant site action), or choose to do nothing. You cannot move or reveal tiles after beginning an action.",
+        "Normally, you must play or discard at least one card during the turn. The exception is when your hand is empty but your Deed deck was not empty at the beginning of the turn. Apply the detailed discard and Wound restrictions in Deed Cards and Discarding and Throwing Away.",
+        "When Resting, you cannot move, explore, initiate combat or interact with locals. You may still play permitted Special and Healing effects, use eligible Skills and Unit abilities, and receive applicable end-of-turn space benefits.",
+        "If you have at least one non-Wound card in hand when Resting, take a Standard Rest: discard one non-Wound card and any number of Wound cards to your discard pile. This is discarding, not Healing.",
+        "If your hand contains only Wound cards when Resting, reveal it and take a Slow Recovery: discard one Wound card to your discard pile.",
+        "When you have finished, announce that your turn is over. First reroll and return any Source dice you used. Then notify the next player according to Round Order, and resolve your End of Turn procedure. No effects may be played during the End of Turn sequence."
       ],
       "keywords": [
-        "turn",
+        "Player turn",
         "Regular turn",
         "Rest",
         "Standard Rest",
         "Slow Recovery",
-        "End of Round",
+        "Movement phase",
+        "Action phase",
         "mandatory action",
-        "voluntary action"
+        "voluntary action",
+        "special effects",
+        "Healing effects",
+        "Move points",
+        "Influence points",
+        "minimum turn",
+        "End of Round",
+        "Round Order token",
+        "Source dice",
+        "end of turn"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -406,10 +422,13 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "A player who forfeits a turn after End of Round is announced cannot use benefits of the space they occupy.",
+        "An empty Deed deck permits End of Round to be announced instead of taking a turn; an empty hand as well makes the announcement mandatory if it has not already been announced. See Round Sequence for the other players' final turns.",
         "At least one card must normally be played or discarded during the turn, except when the hand is empty but the Deed deck was not empty at the beginning of the turn.",
-        "Movement and tile exploration cannot normally occur after the action phase begins.",
-        "Healing effects cannot be played during combat."
+        "Resting removes the Movement and Action phases: no movement, exploration, combat initiation or interaction. It does not prevent all card, Skill, Unit or space-benefit effects.",
+        "Standard Rest discards a non-Wound card and any number of Wounds; Slow Recovery requires revealing a hand containing only Wounds and discarding one Wound. These cards go to the discard pile; this is not Healing.",
+        "Special effects and Healing effects can be played before choosing Regular turn or Rest, but Healing effects cannot be played during combat.",
+        "Move and Influence points from earlier phases are lost when the Action phase begins. Movement and tile exploration cannot normally be performed outside the Movement phase.",
+        "Do not play effects during the End of Turn sequence."
       ],
       "related_rule_ids": [
         "round-sequence",
@@ -417,7 +436,11 @@
         "combat",
         "interaction",
         "end-of-turn",
-        "wounds-healing"
+        "wounds-healing",
+        "deed-cards",
+        "discarding-throwing-away",
+        "using-skills",
+        "using-units"
       ],
       "status": "official_rule",
       "version": "1.0.0"
@@ -426,27 +449,44 @@
       "id": "movement",
       "title": "Movement",
       "category": "movement",
-      "summary": "During a Regular turn, spend Move points to enter accessible adjacent spaces and reveal tiles. Complete movement before taking an action.",
+      "summary": "During the Movement phase of a Regular turn, spend Move points to enter adjacent spaces and reveal new tiles. Movement and exploration can be interleaved, but entering a fortified site or provoking a rampaging enemy can end movement and trigger combat.",
       "procedure": [
-        "Generate Move points using cards, Skills, Units and other effects. A non-Wound card may be played sideways for Move 1.",
-        "Spend Move points to enter accessible adjacent spaces using the Day/Night terrain costs. Entering a city always costs 2 Move points.",
-        "Spend 2 Move points to reveal a new tile from the top of the Map Tile deck when adjacent to a legal placement position.",
-        "If two new-tile positions are available, announce which position is being explored before revealing the tile.",
-        "Place and orient tiles according to the fixed corner symbols and the placement restrictions for Countryside and Core tiles.",
-        "Movement and exploration may be alternated, and additional movement effects may be played during the Movement phase."
+        "Generate Move points using Deed cards, Skills, Units and other permitted effects. Non-Wound Deed cards may also be played sideways for Move 1.",
+        "To move, spend the Move cost shown for the terrain of the space you are entering on the Day/Night board; the terrain of the space you leave does not affect the cost. Use the appropriate Day or Night costs. A red X indicates inaccessible terrain unless an effect permits entry.",
+        "Move to adjacent spaces as far as your Move points allow. Entering a city costs 2 Move points.",
+        "You may reveal a new tile when you occupy a space adjacent to a legal position for a new tile. Spend 2 Move points, take the top tile from the Map Tile deck, and place it in that position.",
+        "If two or more legal new-tile positions are available from your space, announce which position you are exploring before revealing the tile.",
+        "Place tiles only in positions permitted by the fixed corner symbols and map shape. Do not place tiles behind the coastline. Orient each tile in the fixed direction matching the starting tile; players do not choose its orientation.",
+        "You may alternate moving and exploring, and may play additional effects to add Move points during the Movement phase. New Move points add to any unspent points already available.",
+        "You may play new cards after revealing a tile, but you cannot change or power cards that were played before the tile was revealed; a previously played card's power choice is fixed when played.",
+        "An undefeated rampaging enemy occupies its space: you cannot enter that space. If you move from a space adjacent to a rampaging enemy to another space adjacent to that same enemy, you provoke it; movement immediately ends and you must fight it.",
+        "Entering a fortified site (such as a Keep, Mage Tower or City) ends movement and initiates an assault. You cannot pass through an unconquered fortified site without assaulting it.",
+        "Entering an adventure-site space does not by itself force you to explore or fight there; you may treat it as an empty space during movement unless you choose to enter the site as your action.",
+        "Effects that reduce terrain Move costs apply to subsequent movement for the duration stated, cannot reduce a cost below 0, and may be applied in any order when multiple such effects are used. Effects that directly move a figure follow their own text.",
+        "Unless an effect explicitly allows otherwise, movement and tile exploration occur only during the Movement phase. After an action begins, you cannot move or explore again that turn."
       ],
       "keywords": [
-        "Move",
+        "Movement",
+        "Movement phase",
         "Move points",
-        "terrain",
+        "terrain cost",
         "Day",
         "Night",
+        "inaccessible terrain",
+        "city movement cost",
         "explore",
         "map tile",
         "coastline",
-        "fortified site",
+        "tile orientation",
+        "corner symbols",
         "rampaging enemy",
-        "safe space"
+        "provoking",
+        "fortified site",
+        "assault",
+        "adventure site",
+        "Move cost reduction",
+        "safe space",
+        "forced withdrawal"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -459,16 +499,23 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Entering an unconquered fortified site ends movement and is an assault.",
-        "A space occupied by a rampaging enemy cannot be entered until the enemy is defeated; provoking a rampaging enemy by moving between adjacent spaces ends movement and triggers its attack.",
-        "Adventure sites may be passed through without being explored.",
-        "Countryside tiles and Core tiles have different legal-placement requirements; the player must follow the printed tile-placement rules.",
-        "Special movement effects can alter normal accessibility and may require ending on a safe space."
+        "The cost is determined by the terrain of the destination space, not the space being left. Use the Day/Night board's relevant terrain values.",
+        "A red X means inaccessible under normal movement; an effect may specifically permit entry. If movement effects allow entry into dangerous terrain, the player must still finish in a safe space or resolve Forced Withdrawal under End of Turn rules.",
+        "An undefeated rampaging enemy's space cannot be entered. Moving from adjacent to the same enemy to another adjacent space provokes its attack and immediately ends movement.",
+        "Entering an unconquered fortified site ends movement and initiates an assault; the defenders are not treated as rampaging enemies.",
+        "Adventure-site spaces can be passed through without choosing to enter the site; site entry is a separate action choice.",
+        "Tile placement is constrained by map shape, coastline, fixed corner symbols and orientation. The scenario defines the map boundary and tile composition.",
+        "Move points can be added during movement, including after a tile is revealed, but a card already played cannot be repowered or otherwise modified after that reveal.",
+        "Unless specifically permitted by an effect, movement and exploration cannot occur outside the Movement phase."
       ],
       "related_rule_ids": [
         "player-turn",
+        "game-setup",
         "combat",
-        "game-setup"
+        "end-of-turn",
+        "deed-cards",
+        "using-skills",
+        "using-units"
       ],
       "status": "official_rule",
       "version": "1.0.0"
