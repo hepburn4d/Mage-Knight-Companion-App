@@ -148,3 +148,9 @@
 .dashboard-panel>.section-heading{justify-content:flex-end;margin-top:0}
 .fame-card .fame-control{margin-top:10px}
 .dummy-round-panel>.dummy-inventory-heading{justify-content:flex-start}
+
+
+/* Move round and Day/Night indicator into Dummy Player stats · v0.5.42 */
+.dummy-stats>.dummy-round-stat{display:flex;align-items:center;justify-content:center;padding:0;background:transparent;border:0}
+.dummy-round-stat .round-chip{width:100%;min-width:0;min-height:100%;padding:7px 5px;gap:4px;flex-direction:column}
+.dummy-round-stat .round-chip strong{font-size:13px}
