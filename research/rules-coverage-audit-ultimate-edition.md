@@ -349,3 +349,49 @@ The record now distinguishes the odd-numbered Command/Level rewards from the eve
 The record now captures the starting central 0 position, Reputation gains for defeating rampaging Orc Marauders and Draconum, the Reputation cost of assaulting a fortified site and burning a monastery, and the X-space interaction prohibition. It reiterates that the modifier is applied when interaction begins and is not recalculated after later Reputation changes that turn.
 
 **Accuracy boundary:** Exact numeric labels on every Reputation space and the Fame track thresholds are not enumerated in the rulebook's extracted text. Those values remain marked as visual component transcriptions pending confirmation against the physical board; the audit does not convert walkthrough examples or unverified image readings into authoritative numeric tables. Fame beyond the printed track and the maximum-level edge case remain outside this expansion pending a focused check of the supplied FAQ and component wording.
+
+
+## 18. Reference Map Icons — site-description audit (v0.5.130)
+
+**Status:** Existing Reference content inspected and reconciled with the official source hierarchy. This increment corrects one clear transcription error and records remaining accuracy checks; it does not create duplicate site-description rules records.
+
+### Existing implementation
+
+The production Reference view renders the exported `referenceCardGroups` in `js/reference-cards.js`. Its **Map icons** group contains 11 entries:
+
+- Crystal Mines
+- Magical Glade
+- Monastery
+- Monster Den
+- Spawning Grounds
+- Tomb
+- Village
+- Walls
+- Deep Mines
+- Refugee Camp
+- Maze
+- Labyrinth
+
+Correction: the list above contains **12** entries (not 11); all twelve are already present. The separate **Tokens** group holds Ancient Ruins, Hidden Valley, Necropolis, Graveyard, Marauding Orcs, Mage Tower, Keep, Dungeon and Draconum. The **Cities** group holds the four city garrison tables. City-specific reference data is therefore already represented and must not be duplicated as new Rules topics.
+
+### Source authority and intended division
+
+The Ultimate Edition Rulebook's Player Turn section identifies the inhabited sites and adventure sites and directs users to the relevant Site Description cards for their site-specific options. The Lost Legion Rulebook's New Map Features section explicitly says the Site Description cards provide the complete rules for each site, with further explanation in the expansion rulebook. The rulebook remains the authority for shared procedures; Site Description cards own local site options, costs, restrictions and rewards; City cards own their garrison details; scenario books can override these for a particular scenario.
+
+The repository Reference implementation is therefore the correct home for the existing site descriptions. Rules records should link to these entries rather than restate them.
+
+### Findings from the implementation review
+
+1. **Tomb — clear text correction:** the conquered-site paragraph currently says “enter a conquered dungeon” and “random brown enemy token”. This is inconsistent with the Tomb entry's own red Draconum enemy and with the Tomb-specific reference in the supplied official rules material. Corrected to “conquered tomb” and “random red Draconum enemy token”.
+2. **Map icon inventory:** all twelve entries listed above exist in the Map icons group. Do not treat the City tables, Tokens group or enemy ability groups as missing site descriptions.
+3. **Solo scope:** some descriptions preserve multiplayer wording (for example, plundering a Village during another player's turn, and other-player access to Maze/Labyrinth paths). These clauses are not actionable in solo play, but have not been silently rewritten or deleted. Keep the source-faithful wording; where a solo-facing explanation is added later, label multiplayer-only clauses as not applicable in this companion.
+4. **Walls:** this is a map feature rather than an inhabited/adventure site. Its presence in Map icons is appropriate and its rules should remain cross-linked to Movement and Combat.
+5. **City data:** the four colour-specific City entries and their garrison levels are already rendered in a dedicated Cities group. The City Reference Cards PDF supports those garrison tables only; it is not a substitute for the broader Site Description cards.
+
+### Remaining verification boundary
+
+The code review confirms the entries and their rendering, but does not by itself prove every cost, restriction and reward is a verbatim/complete transcription of the physical Site Description cards. The supplied Lost Legion rulebook confirms that its three replacement Site Description cards cover Monster Den/Spawning Grounds, Keep/Mage Tower and Ruins/City, and provides additional explanation for several map features. The Ultimate Edition rulebook and supplied source material provide the general site procedures. A card-by-card visual check of all physical Site Description cards and City cards remains a separate accuracy task; do not infer missing text from fan player aids.
+
+### Result and next audit direction
+
+No new site-description rule records are required. The Reference section already owns these details. Future rules work should focus on the shared Interaction and Combat procedures, cross-links into the existing Reference entries, and expansion/scenario exceptions. Site-description transcription completeness remains open until each relevant official card has been visually checked.
