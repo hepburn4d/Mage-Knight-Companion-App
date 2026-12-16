@@ -168,3 +168,6 @@
 .reward-command svg{width:18px;height:21px}
 .reward-card{display:block;width:26px;height:38px;object-fit:cover;border:2px solid #30271e;border-radius:3px;box-shadow:0 1px 3px #0004}
 .level-reward-note .reward-ack{margin-left:auto}
+
+/* Scenario-aware session setup · v0.5.47 */
+.scenario-opponent-summary{margin:12px 0 4px;padding:10px 12px;border-left:3px solid var(--gold);background:#f0e3c9;color:var(--paper-ink);font-size:13px}.setup-option{display:flex;align-items:center;gap:9px;margin:16px 0 6px;color:var(--paper-ink);font-size:13px;font-weight:600}.setup-option input{width:20px;height:20px;accent-color:#8a632e}.setup-track-details{margin-top:16px;padding-top:12px;border-top:1px solid #c7b28f}.setup-track-details summary{color:var(--paper-muted);font-size:13px;font-weight:700;cursor:pointer;padding:6px 0}.setup-track-details[open]{padding-bottom:4px}
