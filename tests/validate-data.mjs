@@ -5,6 +5,7 @@
  */
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { isRuleApplicable } from "../js/rule-applicability.mjs";
 
 const jsonFiles = [
   "data/references/sources.json",
@@ -72,6 +73,17 @@ for (const topic of topics) {
     assert(data[topic.data_file], `Missing structured topic data file: ${topic.id} -> ${topic.data_file}`);
   }
 }
+
+const coralRule=records.find((record)=>record.id==="coral-set-aside");
+const campaignSetupRule=records.find((record)=>record.id==="campaign-higher-level-setup");
+const multipleDummyRule=records.find((record)=>record.id==="multiple-dummy-players");
+assert(coralRule && isRuleApplicable(coralRule,["apocalypse_dragon"]),"Coral-specific rule must appear with The Apocalypse Dragon selected");
+assert(campaignSetupRule && isRuleApplicable(campaignSetupRule,["apocalypse_dragon"]),"Apocalypse Dragon campaign setup rule must appear with its expansion selected");
+assert(multipleDummyRule && isRuleApplicable(multipleDummyRule,["apocalypse_dragon"]),"Solo-compatible multiple Dummy Players variant must appear with its expansion selected");
+assert(!isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to:["cooperative"]},["apocalypse_dragon"]),"Cooperative-only rules must remain excluded from the solo companion");
+assert(isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to:["cooperative","solo"]},["apocalypse_dragon"]),"Rules explicitly marked for both cooperative and solo play must remain visible in solo");
+assert(!isRuleApplicable(coralRule,["base_game"]),"Coral-specific rule must not appear in Base Game only");
+assert(isRuleApplicable({source_id:"ultimate_edition_rulebook_2018"},["apocalypse_dragon"]),"Core rules must remain inherited when an expansion is selected");
 for (const record of records) {
   assert(sourceIds.has(record.source_id), `Unregistered source for rule record: ${record.id}`);
   for (const relatedId of record.related_rule_ids ?? []) {
