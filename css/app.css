@@ -349,3 +349,24 @@
 .rule-filter-hint{grid-column:1/-1;margin:2px 0 0;color:#776348;font-size:11px;line-height:1.4}
 .rule-filter-reset{grid-column:1/-1;justify-self:start;min-height:34px;padding:6px 10px;border:1px solid #a89068;border-radius:3px;background:transparent;color:#5b4931;font:600 11px Inter,sans-serif}
 @media(max-width:360px){.rule-game-options{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Inline expandable Rules entries · v0.5.142 */
+.rule-entry{margin:0;border-bottom:1px solid #d8c8aa;background:rgba(255,250,239,.55)}
+.rule-entry:first-child{border-top:1px solid #d8c8aa}
+.rule-entry>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px;padding:13px 12px;cursor:pointer;list-style:none}
+.rule-entry>summary::-webkit-details-marker{display:none}
+.rule-entry-heading{display:grid;gap:5px;min-width:0;flex:1}
+.rule-entry-heading .result-title-row{margin:0;justify-content:flex-start;flex-wrap:wrap}
+.rule-entry-heading .result-title-row strong{font-size:14px;line-height:1.35;color:#392f22}
+.rule-entry-summary{font-size:12px;line-height:1.5;color:#76644c}
+.rule-entry-chevron{width:9px;height:9px;flex:0 0 auto;border-right:2px solid #8a7657;border-bottom:2px solid #8a7657;transform:rotate(45deg) translateY(-2px);transition:transform .18s ease}
+.rule-entry[open]>summary{background:#efe4d0}
+.rule-entry[open]>summary .rule-entry-chevron{transform:rotate(225deg) translate(-2px,-1px)}
+.rule-entry-body{padding:2px 14px 16px;background:#f8f0e1;color:#403629;font-size:13px;line-height:1.65;overflow-wrap:anywhere}
+.rule-entry-body h3{margin:14px 0 7px;color:#665137;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.rule-entry-body .detail-list{margin:0;padding-left:21px}
+.rule-entry-body .detail-list li{padding:3px 0 5px}
+.rule-entry-no-detail{margin:7px 0;color:#776348;font-size:12px;font-style:italic}
+@media(max-width:420px){.rule-entry>summary{padding:12px 9px;gap:9px}.rule-entry-heading .result-title-row strong{font-size:13px}.rule-entry-body{padding:2px 11px 14px;font-size:13px;line-height:1.7}}
+@media(prefers-reduced-motion:reduce){.rule-entry-chevron{transition:none}}
