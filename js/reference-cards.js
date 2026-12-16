@@ -1,5 +1,5 @@
 export const referenceCardGroups=[
-{title:"Sites & locations",items:[
+{title:"",items:[
 ["Crystal Mines","Mining: If you end your turn on a mine, gain one mana crystal of the color that the mine produces to your Inventory.","assets/icons/reference/crystal-mines.svg"],
 ["Magical Glade","Healing Essence: If you end your turn on a magical glade, you can throw away one Wound card from your hand or discard pile. This is not the same as Healing and the effect cannot be combined with other Healing effects. Imbued With Magic: If you start your turn on a magical glade during the day, you gain a gold mana token. If you start your turn on a magical glade during the Night, you gain a black mana token."],
 ["Monastery","Recruiting: Units with the monastery icon can be recruited here. Healing: You can buy 1 point of Healing for 2 Influence here. Training: When a monastery is revealed, put the top card of the Advanced Actions deck face up in the Units offer. Advanced Actions in the Units offer can be bought at any monastery for 6 Influence. Burning a Monastery: You can try to burn a monastery as your action for the turn. If you do, you get Reputation -3. Draw a random violet enemy token to fight. Your Units cannot be used in this combat. If you defeat the enemy, mark the space with a Shield token and get an Artifact as your reward. The monastery is now destroyed."],
@@ -18,9 +18,7 @@ export const referenceCardGroups=[
 ["Labyrinth","Entering: You may enter a labyrinth as your action. If you do so, you may choose one ready unwounded Unit to accompany you. You cannot use any Unit other than the chosen one during the entire action. Then choose a path and fight. Choosing Path: Pay 2, 4, or 6 Move. Move points left from the Move phase cannot be used for this. Combat: Draw and fight a red Draconum enemy token. Whether you defeat it or not, discard it afterwards (next time, a new token will be drawn). Reward: If you defeat it, claim your reward according to the amount of Move points you have paid: Two crystals of your choice, a Spell, or an Artifact. In all three cases, you also gain an Advanced Action. Put your shield on the corresponding spot on the map to mark this path as conquered. Partially Conquered: Another player may enter the labyrinth, but will have to choose another path. No player may successfully conquer the same labyrinth twice, and each path may be conquered only once."],
 ["Hidden Valley Tile","Healing Essence: If you end your turn on a Hidden Valley Tile, you can throw away one Wound card from your hand or discard pile. This is not the same as Healing and the effect cannot be combined with other Healing effects. Imbued With Magic: If you start your turn on a Hidden Valley Tile during the day, you gain a gold mana token. If you start your turn on a Hidden Valley Tile during the Night, you gain a black mana token. Movement: The move cost of the hidden valley space is 2."],
 ["Necropolis Tile","Eternal Night: During the Day, Night rules apply in a Necropolis Tile. Imbued With Magic: At Night, if you start your turn on a Necropolis Tile, then you gain a black mana token. Movement: The move cost of the necropolis space is 2."],
-["Graveyard Tile","Eternal Night: During the Day, Night rules apply in a graveyard. Imbued With Magic: At Night, if you start your turn in a graveyard, then you gain a black mana token. Movement: The move cost of the graveyard space is determined by the terrain type shown on the space it covers (just like a ruins tile). The fact that Night rules apply while in a graveyard does not affect the Move cost of the terrain it is in (so to move into a forest space that has a graveyard in it will still cost 3 Move points during the day)."]
-]},
-{title:"Enemy tokens",items:[
+["Graveyard Tile","Eternal Night: During the Day, Night rules apply in a graveyard. Imbued With Magic: At Night, if you start your turn in a graveyard, then you gain a black mana token. Movement: The move cost of the graveyard space is determined by the terrain type shown on the space it covers (just like a ruins tile). The fact that Night rules apply while in a graveyard does not affect the Move cost of the terrain it is in (so to move into a forest space that has a graveyard in it will still cost 3 Move points during the day)."],
 ["Marauding Orcs","When Revealed: Place a green Orc enemy token face up on this space. Effect: No one can enter a space that is occupied by an Orc enemy token. Orcs can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge Orcs from an adjacent space as your action. Reward: If you defeat the Orcs, discard their token and gain Reputation +1."],
 ["Draconum","When Revealed: Place a red Draconum enemy token face up on this space. Effect: No one can enter a space that is occupied by a Draconum enemy token. Draconum can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge a Draconum from an adjacent space as your action. Reward: If you defeat the Draconum, discard its token and gain Reputation +2."]
 ]},
@@ -49,17 +47,15 @@ export const referenceCardGroups=[
 ["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
 ["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
 ]]
-]},{title:"Unit reference",items:[
-["Unit reference","",null,[
+]},{title:"Unit resistance",items:[
 ["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
 ["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana."],
 ["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana."],
 ["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent."],
 ["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
 ["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."]
-]]
 ]},
-{title:"Combat reference",items:[
+{title:"",items:[
 ["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
 ]},
 ];
