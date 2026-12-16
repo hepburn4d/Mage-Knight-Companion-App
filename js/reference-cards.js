@@ -24,10 +24,6 @@ export const referenceCardGroups=[
 ["Marauding Orcs","When Revealed: Place a green Orc enemy token face up on this space. Effect: No one can enter a space that is occupied by an Orc enemy token. Orcs can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge Orcs from an adjacent space as your action. Reward: If you defeat the Orcs, discard their token and gain Reputation +1."],
 ["Draconum","When Revealed: Place a red Draconum enemy token face up on this space. Effect: No one can enter a space that is occupied by a Draconum enemy token. Draconum can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge a Draconum from an adjacent space as your action. Reward: If you defeat the Draconum, discard its token and gain Reputation +2."]
 ]},
-{title:"Terrain & tile reminders",items:[
-["Hidden Valley, Necropolis & Graveyard","The supplied sheet gives separate Healing Essence, Imbued With Magic, Eternal Night and Movement reminders for these tiles; see their individual entries in Sites & locations."],
-["Maze & Labyrinth","The sheet gives entry, path cost, combat, reward and partially-conquered reminders for both sites; see their individual entries in Sites & locations."]
-]},
 {title:"Enemy token abilities",items:[
 ["Defensive abilities","",null,[
 ["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site)."],
