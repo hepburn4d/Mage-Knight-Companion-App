@@ -620,3 +620,14 @@ The official solo campaign transcription (Campaign Book pp.2–8) was compared w
 The existing tests covered score-band boundary calculations but did not verify campaign graph integrity or that each referenced scenario exists in the official solo catalogue. Added automated checks for unique campaign/section IDs, valid start and transition targets, reachability of every section, official scenario references and contiguous inclusive score bands. This is structural validation of the transcription and code model; it does not replace a physical campaign playthrough or visual confirmation of the campaign book photographs.
 
 The source transcription and structured data remain aligned on campaign paths and score thresholds in this review. Carry-over instructions continue to be a player-confirmed checklist; the app does not track physical cards, Units, crystals or Reputation marker movement automatically.
+
+
+## 28. Current audit checkpoint and validation evidence (v0.5.140)
+
+The repository baseline was re-counted from the live structured files: 63 Rules catalogue topics, 55 rule records across four reference files, 17 dedicated official solo scenarios, eight Heroes and 20 registered sources. The two Apocalypse Dragon campaigns contain 13 sections and 18 score tables.
+
+GitHub Actions run 49913304656 (run 574) passed after the v0.5.139 campaign graph tests were added. This confirms syntax, existing domain tests and structured-data validation, including campaign scoring and the new graph/reference assertions. It does not establish rulebook accuracy, browser behaviour, table-play accuracy or deployment success.
+
+The current Vercel commit status is a deployment rate-limit failure, not a repository validation failure. No successful deployment or manual mobile/browser test is claimed.
+
+**Outstanding source-dependent blocker:** the full set of 14 official Site Description cards is still not available in a complete readable form. The supplied City Reference Cards PDF is only a one-page city garrison-level reference. The actual site-card audit cannot be completed from that file or from fan-made summaries without risking invented or incorrectly attributed rules. The physical board Fame/Reputation values and Volkare Race Level multiplier mapping also remain explicit verification items.
