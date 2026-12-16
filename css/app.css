@@ -209,3 +209,13 @@
 .turn-guide-step:last-child{border-bottom:0}
 .turn-guide-step summary{padding-inline:4px}
 .turn-guide-detail{padding-bottom:14px}
+
+
+/* Fame level-up reward is a centred, full-card tap target · v0.5.75 */
+.level-reward-note{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;margin-top:10px;padding:8px 12px;border:2px solid #56815c;border-radius:7px;background:#263b2b;color:#f3ebd9;cursor:pointer;appearance:none;-webkit-appearance:none;transition:background-color .15s ease,border-color .15s ease,transform .12s ease}
+.level-reward-note .level-reward-display{display:flex;align-items:center;justify-content:center;width:100%;min-width:0}
+.level-reward-note .level-reward-icons{justify-content:center}
+.level-reward-note:active{transform:scale(.985);background:#34533a}
+.level-reward-note:focus-visible{outline:3px solid #d4ad62;outline-offset:3px}
+.level-reward-note:hover{background:#304a35;border-color:#79a77e}
+.reward-command{clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
