@@ -2,6 +2,7 @@ export const referenceCardGroups=[
 {title:"",items:[
 ["Crystal Mines","Mining: If you end your turn on a mine, gain one mana crystal of the color that the mine produces to your Inventory.","assets/icons/reference/crystal-mines.svg"],
 ["Magical Glade","Healing Essence: If you end your turn on a magical glade, you can throw away one Wound card from your hand or discard pile. This is not the same as Healing and the effect cannot be combined with other Healing effects. Imbued With Magic: If you start your turn on a magical glade during the day, you gain a gold mana token. If you start your turn on a magical glade during the Night, you gain a black mana token."],
+["Marauding Orcs","When Revealed: Place a green Orc enemy token face up on this space. Effect: No one can enter a space that is occupied by an Orc enemy token. Orcs can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge Orcs from an adjacent space as your action. Reward: If you defeat the Orcs, discard their token and gain Reputation +1."],
 ["Monastery","Recruiting: Units with the monastery icon can be recruited here. Healing: You can buy 1 point of Healing for 2 Influence here. Training: When a monastery is revealed, put the top card of the Advanced Actions deck face up in the Units offer. Advanced Actions in the Units offer can be bought at any monastery for 6 Influence. Burning a Monastery: You can try to burn a monastery as your action for the turn. If you do, you get Reputation -3. Draw a random violet enemy token to fight. Your Units cannot be used in this combat. If you defeat the enemy, mark the space with a Shield token and get an Artifact as your reward. The monastery is now destroyed."],
 ["Mage Tower","When Revealed: Place a violet enemy token face down on this space. The token is revealed during the Day if a player is adjacent to it. While Unconquered: Can be assaulted and you get Reputation -1. The defending enemy is fortified. If successfully assaulted, mark it with a Shield token and gain a Spell as your reward. While Conquered: Any player can recruit Units and buy Spells here. Spells can be bought for 7 Influence plus a mana that is the same color as the Spell being bought."],
 ["Keep","When Revealed: Place a grey enemy token face down on this space. This token is revealed during the Day if a player is adjacent to it. Unconquered Keep: Can be assaulted and you get Reputation -1. The defending enemies are fortified. If successfully assaulted, mark it with a Shield token. You now own that keep. Other Players’ Keeps: Can be assaulted and you get Reputation -1. If the owner is not present, draw a random grey enemy token as the defenders. They are fortified. If successful, you get half Fame (rounded up) for defeating the defenders and you replace the owner’s Shield token with one of your own. Your Keep: You can recruit Units with the keep icon here. If you end your turn on or adjacent to a keep you own, your Hand limit is 1 higher for each Keep you own."],
@@ -19,11 +20,10 @@ export const referenceCardGroups=[
 ["Hidden Valley Tile","Healing Essence: If you end your turn on a Hidden Valley Tile, you can throw away one Wound card from your hand or discard pile. This is not the same as Healing and the effect cannot be combined with other Healing effects. Imbued With Magic: If you start your turn on a Hidden Valley Tile during the day, you gain a gold mana token. If you start your turn on a Hidden Valley Tile during the Night, you gain a black mana token. Movement: The move cost of the hidden valley space is 2."],
 ["Necropolis Tile","Eternal Night: During the Day, Night rules apply in a Necropolis Tile. Imbued With Magic: At Night, if you start your turn on a Necropolis Tile, then you gain a black mana token. Movement: The move cost of the necropolis space is 2."],
 ["Graveyard Tile","Eternal Night: During the Day, Night rules apply in a graveyard. Imbued With Magic: At Night, if you start your turn in a graveyard, then you gain a black mana token. Movement: The move cost of the graveyard space is determined by the terrain type shown on the space it covers (just like a ruins tile). The fact that Night rules apply while in a graveyard does not affect the Move cost of the terrain it is in (so to move into a forest space that has a graveyard in it will still cost 3 Move points during the day)."],
-["Marauding Orcs","When Revealed: Place a green Orc enemy token face up on this space. Effect: No one can enter a space that is occupied by an Orc enemy token. Orcs can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge Orcs from an adjacent space as your action. Reward: If you defeat the Orcs, discard their token and gain Reputation +1."],
 ["Draconum","When Revealed: Place a red Draconum enemy token face up on this space. Effect: No one can enter a space that is occupied by a Draconum enemy token. Draconum can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge a Draconum from an adjacent space as your action. Reward: If you defeat the Draconum, discard its token and gain Reputation +2."]
 ]},
-{title:"Enemy token abilities",items:[
-["Defensive abilities","",null,[
+{title:"Defensive abilities",items:[
+
 ["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site)."],
 ["Physical Resistance","All physical Attacks (including cards played sideways) are inefficient (halved)."],
 ["Fire Resistance","All Fire Attacks are inefficient (halved). The enemy ignores any non-Attack effects of red cards or Unit abilities powered by red mana."],
@@ -33,8 +33,10 @@ export const referenceCardGroups=[
 ["Unfortified","All site fortifications are ignored for such an enemy."],
 ["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply."],
 ["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."]
-]],
-["Offensive abilities","",null,[
+]
+]},
+{title:"Offensive abilities",items:[
+
 ["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved)."],
 ["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved)."],
 ["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this (others are halved)."],
@@ -46,16 +48,16 @@ export const referenceCardGroups=[
 ["Assassination","Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero."],
 ["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
 ["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
-]]
-]},{title:"Unit resistance",items:[
+]
+]},
+{title:"Unit resistance",items:[
 ["Physical Resistance","Makes the Unit less vulnerable to physical Attacks of enemies and physical Attacks of an opponent."],
 ["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana."],
 ["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana."],
 ["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent."],
 ["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
-["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."]
-]},
-{title:"",items:[
+["Player vs. Player","If the Unit is resistant to at least one element included in the opponent’s attack, the opponent has to spend twice as much damage to wound that Unit."],
 ["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
 ]},
+
 ];
