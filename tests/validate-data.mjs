@@ -91,6 +91,19 @@ for (const record of records) {
   }
 }
 
+
+const shadesScenarios=data["data/scenarios/shades-of-tezla-solo.json"].scenarios;
+const scenarioById=Object.fromEntries(shadesScenarios.map((scenario)=>[scenario.id,scenario]));
+for (const id of ["realm_of_the_dead_solo","hidden_valley_solo"]) {
+  const rules=scenarioById[id].special_rules.join(" ").toLowerCase();
+  assert(rules.includes("start with 1 fame")&&rules.includes("cross a line on the fame track"),`${id} must include its official Blitz Fame bonus`);
+  assert(rules.includes("start with +2 reputation"),`${id} must include its official Blitz Reputation bonus`);
+  assert(rules.includes("one die to the source")&&rules.includes("one unit to the offer"),`${id} must include its official Blitz supply bonuses`);
+}
+const lostRelicRules=scenarioById.lost_relic_solo.special_rules.join(" ").toLowerCase();
+assert(scenarioById.lost_relic_solo.setup.starting_level===3&&scenarioById.lost_relic_solo.setup.starting_fame===9,"Lost Relic must retain its level 3 / 9 Fame start");
+assert(lostRelicRules.includes("cross a line on the fame track"),"Lost Relic must include its official Blitz Fame bonus");
+
 const scenarioCatalogue = data["data/scenarios/official-solo-catalog.json"].dedicated_solo_scenarios;
 unique(scenarioCatalogue, "official solo scenario catalogue");
 for (const scenario of scenarioCatalogue) {
