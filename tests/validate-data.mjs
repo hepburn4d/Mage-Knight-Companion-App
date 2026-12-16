@@ -74,6 +74,13 @@ for (const topic of topics) {
   }
 }
 
+const referenceCardsSource=await readFile(new URL("../js/reference-cards.js",import.meta.url),"utf8");
+const multipleAttackEntries=referenceCardsSource.match(/^\["Multiple Attacks"/gm)??[];
+assert.equal(multipleAttackEntries.length,1,"Reference must contain exactly one Multiple Attacks entry");
+const psychicAttackLine=referenceCardsSource.split("\n").find((line)=>line.startsWith('["Psychic Attack"'));
+assert(psychicAttackLine?.includes("assets/icons/reference/psychic-attack-type.svg"),"Psychic Attack must reference its icon");
+await readFile(new URL("../assets/icons/reference/psychic-attack-type.svg",import.meta.url),"utf8");
+
 const movementRule=records.find((record)=>record.id==="movement");
 assert(movementRule.procedure.some((step)=>step.includes("Countryside tile removed from the game during setup")),"Movement must describe tile-deck exhaustion fallback");
 assert(movementRule.procedure.some((step)=>step.includes("Advanced Action card to the Unit offer")),"Movement must describe the monastery reveal offer");
