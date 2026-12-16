@@ -182,7 +182,8 @@ The following are still open and must be checked against the complete official s
 
 - **Deed Cards — first pass completed:** the record now covers Action (Basic/Advanced), Spell and Artifact play/powering, Wounds, sideways effects and restrictions, cumulative effects, end-of-turn disposition and additional costs. Still cross-check expansion-specific changes and card interactions when the expansion audit is performed.
 - **Units — first pass completed:** expanded the record to cover Unit area and Command token states, recruitment/disbanding, activation and mana costs, readying effects, ability-modification limits, Banner assignment and Round-end handling. Cross-check expansion-specific Unit and Banner rules during the expansion audit; Unit Wound detail remains cross-linked to Wounds and Healing.
-- **Skills:** check all timing symbols, persistence, use during other turns and solo handling of interactive Skills.
+- **Skills — first pass completed:** expanded token timing, once-per-Round and persistent Skills, Motivation's other-player-turn exception, and the once-per-turn default. Character-specific ability text remains on the Skill Description cards; solo-specific handling and expansion additions remain to be checked.
+- **Mana — first pass completed:** expanded pure mana and crystals, storage limits, conversion, gold/black restrictions, Source die timing and depletion. Cross-check effect-specific exceptions and expansion changes in later passes.
 - **Mana:** verify pure mana, crystals, Source die timing, depleted dice and Day/Night restrictions.
 - **Setup and round sequence:** verify every shared component, offer, Source, map and player-area step, then compare solo overrides and the exact end-of-round sequence.
 - **Player turn and movement:** validate start-of-turn windows, deck exhaustion, Rest, mandatory actions, map exploration, legal placement, terrain costs and special movement.
@@ -231,3 +232,34 @@ The updated entry now covers:
 - The rule not to discard or Ready a Spent Unit at the end of the player's turn; Units Ready automatically at Round end.
 
 The entry links to Fame/Level Up, Round Sequence, Wounds and Healing, Gain Effects and End of Turn. The Unit Wound treatment is still shared with the Wounds and Healing record rather than duplicated here. Expansion-specific Unit and Banner changes remain to be checked against their expansion rulebooks.
+
+
+## 12. Using Skills and Using Mana — source verification increment (v0.5.124)
+
+**Status:** Both records have been expanded against the corresponding sections of the official Ultimate Edition Rulebook (printed p.5).
+
+### Using Skills
+
+The entry now distinguishes the three timing types shown by Skill-token symbols:
+
+- Once per Round, normally usable on your turn and flipped face down after use.
+- Persistent until the start of your next turn, announced and placed in the centre of the table; this can affect other players while active and expires at Round end if that comes first.
+- No special timing symbol: usable once each turn.
+
+It also records the stated Motivation exception, which can be used during another player's turn but not after your last turn of the Round. The record makes clear that token icons determine timing while the matching Skill Description card supplies the actual ability. Skill acquisition and choice during Fame level-up remain owned by the Fame/Level Up record and need their own depth check.
+
+### Using Mana
+
+The entry now distinguishes:
+
+- Four basic colours and their pure-mana/crystal forms.
+- Pure mana's Play-area location and end-of-turn expiry.
+- Crystal storage in the Inventory, the three-per-colour limit and conversion to pure mana.
+- Gold and black as special pure-only colours.
+- Gold's Day substitution for a basic colour and black's Night-only amplification role.
+- Taking Source dice only at the moment the mana is to be spent, with no option to take and leave unused.
+- Rerolling and returning Source dice at turn end, and the Day/Night depletion rules.
+
+The entry cross-links to Gain Effects, Deed Cards, Round Sequence, Player Turn and End of Turn. Exact exceptions printed on individual cards, and expansion-specific changes, remain subject to the later card/expansion audit.
+
+**Source boundary:** These summaries use the official Ultimate Edition Rulebook's own Skills and Mana sections. The supplied Walkthrough and fan-made reference were used only as secondary cross-checks, not as authority for the rule wording.
