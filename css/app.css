@@ -176,3 +176,29 @@
 .reference-tabs{display:flex;gap:8px;margin-bottom:14px}.reference-tabs button{flex:1;min-height:44px;border:1px solid #8e7958;border-radius:4px;background:#302923;color:#e8dcc4;font:600 12px Inter,sans-serif}.reference-tabs button.active{background:#d4bd91;color:#30271e;border-color:#b58a43}.reference-intro{margin:8px 0 0;color:var(--text-muted);font-size:13px}.reference-group{margin-top:22px}.reference-group h2{margin:0 0 8px;font:600 16px Cinzel,serif}.reference-card{border-bottom:1px solid #c7b28f}.reference-card summary{display:flex;align-items:center;gap:12px;min-height:64px;cursor:pointer;list-style:none;font-weight:650}.reference-card summary::-webkit-details-marker{display:none}.reference-icon-placeholder{display:grid;place-items:center;flex:0 0 46px;width:46px;height:46px;border:1px dashed #8a7657;border-radius:4px;background:#e8dcc5;color:#786447;font-size:9px;font-weight:800;letter-spacing:.06em}.reference-card-body{padding:0 4px 14px 58px}.reference-card-body p{margin:0;color:#463a2b;font-size:13px;line-height:1.55}.reference-card-body small,.reference-source{display:block;margin-top:10px;color:#806b4c;font-size:10px}.reference-source{margin:10px 2px 0;color:#b9aa94}
 /* Expanded reference descriptions use the full card width beneath the icon. */
 .reference-card:not(.ability-card) > .reference-card-body{padding-left:4px}
+
+
+/* Interactive solo turn sequence guide · v0.5.68 */
+.turn-guide{display:grid;gap:14px}
+.turn-guide-intro{margin:0;color:var(--text-muted);font-size:13px;line-height:1.5}
+.turn-guide-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.turn-guide-nav button{min-height:44px;padding:9px 10px;border:1px solid #8e7958;border-radius:4px;background:#302923;color:#e8dcc4;font:600 12px Inter,sans-serif;text-align:left}
+.turn-guide-nav button.active{background:#d4bd91;color:#30271e;border-color:#b58a43}
+.turn-guide-section{padding:14px;background:#f0e3c9;border:1px solid #c7b28f;border-radius:5px;color:#463a2b}
+.turn-guide-section h3{margin:0 0 5px;font:700 17px Cinzel,serif;color:#463a2b}
+.turn-guide-section>p{margin:0;color:#725f44;font-size:12px;line-height:1.5}
+.turn-guide-steps{display:grid;gap:8px;margin-top:12px}
+.turn-guide-step{overflow:hidden;border:1px solid #c7b28f;border-radius:4px;background:#f8f0e1}
+.turn-guide-step summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:9px 11px;cursor:pointer;list-style:none;color:#3e3326;font-size:13px;font-weight:700}
+.turn-guide-step summary::-webkit-details-marker{display:none}
+.turn-guide-step summary:after{content:"＋";margin-left:auto;color:#806b4c;font-size:17px}
+.turn-guide-step[open]>summary:after{content:"−"}
+.turn-guide-number{display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:#4b4031;color:#f6ead2;font-size:12px}
+.turn-guide-detail{padding:0 13px 13px 47px;color:#514330;font-size:13px;line-height:1.55}
+.turn-guide-detail p{margin:0 0 8px}
+.turn-guide-detail ul{margin:6px 0 0;padding-left:18px}
+.turn-guide-detail li{margin:4px 0}
+.turn-guide-branch{margin-top:8px;padding:8px 10px;border-left:3px solid #9b7a43;background:#eee0c3}
+.turn-guide-branch strong{display:block;margin-bottom:3px;color:#624a25}
+.turn-guide-source{margin:0;color:var(--text-muted);font-size:11px;line-height:1.45}
+@media(min-width:620px){.turn-guide-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.turn-guide-section{padding:18px}.turn-guide-steps{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
