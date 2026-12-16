@@ -36,14 +36,22 @@ export const referenceCardGroups=[
 ["Elusive","An elusive enemy has an increased Armor value. The lower value is used only in the Attack phase, and only if all of the enemy attacks are successfully Blocked. Any Armor modifications apply to both values.", "assets/icons/reference/elusive-type.png"],
 ["Unfortified","All site fortifications are ignored for such an enemy.", "assets/icons/reference/unfortified-type.png"],
 ["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply.", "assets/icons/reference/arcane-immunity-type.png"],
-["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat.", "assets/icons/reference/defense-type.png"]
+["Defend","When you attack an enemy with Defend, it increases the Armor of the first enemy you attack in that combat by its Defend value, until the end of combat. An enemy with Defend may protect itself or another enemy. Each Defend ability can be applied to only one attacked enemy, and you choose which eligible enemy receives it. If the enemy with Defend is defeated before using its ability, ignore that ability.", "assets/icons/reference/defense-type.png"]
+]},
+{title:"Attack types and combat properties",items:[
+["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this attack; other Block types are halved.", "assets/icons/reference/fire-attack-type.png"],
+["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this attack; other Block types are halved.", "assets/icons/reference/ice-attack-type.png"],
+["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this attack; all other Block types are halved.", "assets/icons/reference/cold-fire-attack-type.png"],
+["Summon Attack","At the start of the Block phase, draw the enemy token specified by the scenario or faction rules. It replaces the summoning enemy for the Block and Assign Damage phases, then is discarded. If the summoning enemy was defeated in the Ranged and Siege Attack phase, ignore its Summon ability. While the summoned enemy is present, effects cannot target the summoner.", "assets/icons/reference/summon-attack-type.png"],
+["Multiple Attacks","Handle each separate attack individually during the Block phase or Assign Damage phase. Effects that prevent an enemy from attacking prevent all of its attacks. An enemy is successfully blocked only if all of its attacks are blocked.", "assets/icons/reference/multiple-attack.png"],
+["Psychic Attack","Apocalypse Dragon attack type. A Psychic Attack is neither physical nor elemental and cannot benefit from an enemy's offensive abilities. Only Psychic Block is efficient; all other Block types are halved. Influence may be spent as Psychic Block, and Influence from the same source may be used against different Psychic Attacks. When assigning Psychic damage to a Unit, use the Unit's level as its Armor; use the Hero's normal Armor for damage assigned to the Hero."]
 ]},
 {title:"Offensive abilities",items:[
 
-["Fire Attack","Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/fire-attack-type.png"],
-["Ice Attack","Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/ice-attack-type.png"],
-["Cold Fire Attack","Only Cold Fire Blocks are efficient when blocking this (others are halved).", "assets/icons/reference/cold-fire-attack-type.png"],
-["Summon Attack","At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded.", "assets/icons/reference/summon-attack-type.png"],
+
+
+
+
 ["Swift","To block this enemy, you need twice as much Block as its Attack value.", "assets/icons/reference/swift-type.png"],
 ["Brutal","If unblocked, it deals twice as much damage as its Attack value.", "assets/icons/reference/brutal-type.png"],
 ["Poison","If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile.", "assets/icons/reference/poison-type.png"],
@@ -57,10 +65,14 @@ export const referenceCardGroups=[
 ["Fire Resistance","Makes the Unit less vulnerable to Fire Attacks of enemies and Fire Attacks of an opponent. It also ignores non-Attack effects of opponents’ red cards or Unit abilities powered by red mana.", "assets/icons/reference/fire-resistance.png"],
 ["Ice Resistance","Makes the Unit less vulnerable to Ice Attacks of enemies and Ice Attacks of an opponent. It also ignores non-Attack effects of opponents’ blue cards or Unit abilities powered by blue mana.", "assets/icons/reference/ice-resistance.png"],
 ["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent.", "assets/icons/reference/fire-and-ice-resistance.png"],
-["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked.", "assets/icons/reference/multiple-attack.png"],
-["Combat with enemies","If the Unit is assigned damage from an attack it is resistant to, the damage is reduced by its Armor first (without taking Wounds). If any damage remains, continue as normal (wound the Unit and reduce the damage by its Armor again)."],
+
+["Combat with enemies","If a Unit is assigned damage from an attack it resists, first reduce the damage by its Armor without giving it a Wound. If damage remains, give the Unit a Wound and reduce the remaining damage by its Armor again. A Unit may be assigned damage only once during a Combat Phase, even if resistance prevents it from taking a Wound."],
 ]},
 
+{title:"Enemy movement traits",items:[
+["Ambush","An Ambusher can attack your Hero from up to two spaces away when your movement meets the Ambush conditions: move directly from a space within two spaces of the enemy to another space within two spaces of it, ending adjacent or with a clear revealed space between you (no mountains or lakes). With Lost Legion, the route may not cross a Wall. Challenging an Ambusher as your Action still requires adjacency. Movement effects that do not provoke Rampaging Enemies also do not trigger Ambush."],
+["Pursuit","A pursuing enemy follows the Hero assigned by the scenario. When that Hero ends their Movement phase, move each pursuing token one space toward the closest eligible revealed space, following the expansion's movement restrictions. If a pursuing enemy was already adjacent and can attack, it does not move; the Hero fights it as their Action. Multiple pursuing enemies that can attack join the same combat. Pursuing enemies are Rampaging Enemies: they cannot be entered, can be challenged from an adjacent space, and may join an assault as provoked enemies. They cannot attack a Hero in a fortified location they are not assaulting or a location where Interaction is possible. Unresolved pursuit movement and attack timing is scenario-dependent; follow the scenario instructions."]
+]},
 {title:"Cities",items:[
 ["Blue City","Level 1: Grey ×1, Purple ×1 Level 2: Purple ×2 Level 3: Purple ×1, White ×1 Level 4: Grey ×1, Purple ×1, White ×1 Level 5: Purple ×2, White ×1 Level 6: Purple ×1, White ×2 Level 7: Grey ×1, Purple ×2, White ×1 Level 8: Purple ×2, White ×2 Level 9: Purple ×1, White ×3 Level 10: Grey ×1, Purple ×2, White ×2 Level 11: Purple ×2, White ×3","assets/icons/reference/blue-city.png"],
 ["White City","Level 1: White ×1 Level 2: Grey ×1, White ×1 Level 3: White ×2 Level 4: Grey ×2, White ×1 Level 5: Grey ×1, White ×2 Level 6: Grey ×3, White ×1 Level 7: Grey ×2, White ×2 Level 8: Grey ×1, White ×3 Level 9: Grey ×3, White ×2 Level 10: Grey ×2, White ×3 Level 11: Grey ×1, White ×4","assets/icons/reference/white-city.png"],
