@@ -286,3 +286,27 @@
 
 /* Volkare round-end action: full-width primary button with separation from the preceding control. */
 .panel>.volkare-round-end{margin-top:18px}
+
+
+/* Flow accordions: plus controls rotate into an X when expanded · v0.5.115 */
+.turn-guide-toggle{
+  display:grid;
+  place-items:center;
+  flex:0 0 28px;
+  width:28px;
+  height:28px;
+  margin-left:auto;
+  border:1px solid #9a8158;
+  border-radius:50%;
+  background:#f3e7cf;
+  color:#604a2d;
+  font:500 23px/1 Inter,sans-serif;
+  transition:transform .2s ease,background-color .2s ease,color .2s ease;
+}
+.turn-guide-section[open]>.turn-guide-section-header .turn-guide-toggle,
+.turn-guide-step[open]>summary .turn-guide-toggle{
+  transform:rotate(45deg);
+  background:#d8c39b;
+  color:#382d21;
+}
+.turn-guide-step .turn-guide-toggle{flex-basis:26px;width:26px;height:26px;font-size:21px}
