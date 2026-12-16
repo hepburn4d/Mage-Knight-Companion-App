@@ -181,7 +181,7 @@ The five records are in `data/rules/core-reference.json` and indexed in `data/ru
 The following are still open and must be checked against the complete official sections, not inferred from the quick-reference summaries:
 
 - **Deed Cards — first pass completed:** the record now covers Action (Basic/Advanced), Spell and Artifact play/powering, Wounds, sideways effects and restrictions, cumulative effects, end-of-turn disposition and additional costs. Still cross-check expansion-specific changes and card interactions when the expansion audit is performed.
-- **Units:** check recruitment, command capacity, disbanding, readiness, activation, Banner assignment/return and Unit wound handling.
+- **Units — first pass completed:** expanded the record to cover Unit area and Command token states, recruitment/disbanding, activation and mana costs, readying effects, ability-modification limits, Banner assignment and Round-end handling. Cross-check expansion-specific Unit and Banner rules during the expansion audit; Unit Wound detail remains cross-linked to Wounds and Healing.
 - **Skills:** check all timing symbols, persistence, use during other turns and solo handling of interactive Skills.
 - **Mana:** verify pure mana, crystals, Source die timing, depleted dice and Day/Night restrictions.
 - **Setup and round sequence:** verify every shared component, offer, Source, map and player-area step, then compare solo overrides and the exact end-of-round sequence.
@@ -212,3 +212,22 @@ The record now explicitly covers:
 The entry is cross-linked to Effects, Composite Effects, Gain Effects, Discarding and Throwing Away, Mana, Wounds and Healing, Player Turn and End of Turn. This closes the generic Deed Cards first-pass gap; expansion-specific differences and card-by-card interactions remain for the later expansion audit.
 
 **Source boundary:** the supplied Walkthrough adds useful component taxonomy and setup context, but the record above is based on the Rulebook's own Deed Cards section. The fan-made player aid and Q&A compendium were not used as authority for these statements.
+
+
+## 11. Using Units — source verification increment (v0.5.123)
+
+**Status:** The Using Units record has been expanded against the official Ultimate Edition Rulebook's Using Units section (printed p.4).
+
+The updated entry now covers:
+
+- Regular and Elite Unit decks and the fact that card backs no longer matter once Units are in play.
+- Recruited Units remaining in the Unit area, outside the Deed deck, hand and discard pile.
+- One Command token per Unit and the Ready, Spent and Wounded states.
+- The Command-token limit on the number of Units controlled.
+- Newly recruited Units entering Ready and unwounded, including when a Unit must be disbanded to make room.
+- Activating one ability, paying any required mana first, and combining Unit effects with other effects.
+- Ready-a-Unit effects and the restriction that an effect can modify only an ability the Unit possesses.
+- Banner assignment, its basic-only effect while attached, discard when the Unit is destroyed/disbanded or another Banner replaces it, and the Round-end keep-or-return choice.
+- The rule not to discard or Ready a Spent Unit at the end of the player's turn; Units Ready automatically at Round end.
+
+The entry links to Fame/Level Up, Round Sequence, Wounds and Healing, Gain Effects and End of Turn. The Unit Wound treatment is still shared with the Wounds and Healing record rather than duplicated here. Expansion-specific Unit and Banner changes remain to be checked against their expansion rulebooks.
