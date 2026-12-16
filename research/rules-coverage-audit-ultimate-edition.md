@@ -580,3 +580,18 @@ The Hero-specific Countryside tile requirements, set-aside Skills, additional vi
 ### Scope and accuracy boundary
 
 This audit covers these three remaining solo scenario records. It does not audit competitive/cooperative variants, all campaign branches, or the source's optional cross-scenario variants. The Solo Conquest Challenge's hero objectives and scoring remain represented as structured data and should be surfaced by the companion UI; this data audit does not constitute a full interactive playthrough.
+
+
+## 24. Rules source identification and provenance display (v0.5.136)
+
+The searchable Rules reference now displays a source badge on every result and detail page, with a compact colour key above the results. The badge is derived from each structured record's existing `source_id`; rule text and source attribution are not rewritten by the presentation layer.
+
+Source mapping:
+- `ultimate_edition_rulebook_2018` → **Base Game** (muted green). The note explains that these foundational rules also remain in use with compatible expansions; the Ultimate Edition integrates material from more than the original base game.
+- `lost_legion_rulebook_2013` → **The Lost Legion** (muted blue).
+- `shades_of_tezla_rulebook_2015` → **Shades of Tezla** (muted violet).
+- `apocalypse_dragon_rulebook_2026` → **The Apocalypse Dragon** (muted amber).
+
+This is an origin/provenance label, not a claim that a rule applies exclusively to that expansion. The structured `applies_to` fields continue to express compatibility and scope; for example, some Lost Legion rules are used by later expansions. No separate Krang-specific rule record currently exists in the Rules catalogue, so no Krang badge is fabricated. Records whose source cannot be mapped receive a neutral “Source unclassified” label rather than an assumed origin.
+
+The source key uses small badges and dots rather than colouring entire cards, preserving the parchment reading surface and existing contrast. No rules content or source records were changed.
