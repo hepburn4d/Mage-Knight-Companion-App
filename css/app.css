@@ -328,3 +328,24 @@
 .rule-detail-source{margin-top:10px}
 .rule-source-note{margin:12px 0 16px;padding:9px 11px;border-left:3px solid #8a9d83;background:#eee4cf;color:#665641;font-size:12px;line-height:1.45}
 @media(max-width:420px){.rule-source-legend{gap:7px 10px}.rule-source-badge{font-size:8px;padding:4px 5px}.result-title-row{align-items:flex-start}.result-title-row .rule-source-badge{white-space:normal;text-align:center}}
+
+
+/* Expandable game/expansion filter for Rules · v0.5.137 */
+.rule-game-filter{margin:9px 0 12px;border:1px solid #c1ad89;border-radius:4px;background:#efe3cc;color:#433728}
+.rule-game-filter>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:10px 12px;cursor:pointer;list-style:none}
+.rule-game-filter>summary::-webkit-details-marker{display:none}
+.rule-game-filter>summary>span:first-child{display:grid;gap:3px}
+.rule-game-filter>summary strong{font-size:13px}
+.rule-game-filter>summary small{color:#776348;font-size:11px}
+.rule-filter-chevron{width:9px;height:9px;border-right:2px solid #806b4c;border-bottom:2px solid #806b4c;transform:rotate(45deg) translateY(-2px);transition:transform .18s ease}
+.rule-game-filter[open] .rule-filter-chevron{transform:rotate(225deg) translate(-2px,-1px)}
+.rule-game-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:0 12px 12px;border-top:1px solid #c7b28f}
+.rule-game-option{display:flex;align-items:center;gap:8px;min-height:42px;padding:8px;border:1px solid #c9b895;border-radius:4px;background:#f5ecd9;color:#514330;font-size:12px;font-weight:600;cursor:pointer}
+.rule-game-option input{width:17px;height:17px;margin:0;accent-color:#71896d;flex:0 0 auto}
+.rule-game-lost-legion input{accent-color:#64899b}
+.rule-game-krang input{accent-color:#a47a48}
+.rule-game-shades input{accent-color:#8b70a1}
+.rule-game-apocalypse input{accent-color:#b8794e}
+.rule-filter-hint{grid-column:1/-1;margin:2px 0 0;color:#776348;font-size:11px;line-height:1.4}
+.rule-filter-reset{grid-column:1/-1;justify-self:start;min-height:34px;padding:6px 10px;border:1px solid #a89068;border-radius:3px;background:transparent;color:#5b4931;font:600 11px Inter,sans-serif}
+@media(max-width:360px){.rule-game-options{grid-template-columns:minmax(0,1fr)}}
