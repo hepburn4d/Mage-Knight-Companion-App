@@ -696,19 +696,14 @@
       "category": "turn_sequence",
       "summary": "The End of Turn sequence resolves Forced Withdrawal, clears the Play area, grants the current space benefit, processes combat rewards and Level Ups, then manages the hand and draws to the modified Hand limit. Used Source dice are rerolled and returned before this sequence.",
       "procedure": [
-        "At the end of the turn, reroll and return every Source die used during the turn. The next player may begin their turn while you complete the End of Turn sequence.",
-        "If your Hero is not on a safe space, resolve Forced Withdrawal: move back along the path taken during the turn until reaching a safe space. Take one Wound card into your hand for each space moved. Forced Withdrawal occurs only at the end of the turn; retreating after a failed assault is not itself Forced Withdrawal.",
-        "Clear the Play area. Return all mana tokens there to the bank (the official FAQ/errata clarifies that this means mana tokens, not mana crystals). Put all cards played this turn into the discard pile, except cards that were thrown away; thrown-away cards are removed from the game, while thrown-away Wounds return to the Wound pile.",
-        "Use the benefit of the space where your Hero ends the turn, if it has one. For example, a Magical Glade lets you throw away one Wound from your hand or discard pile (not heal a Unit); a Crystal Mine grants a crystal of its colour if you have fewer than three of that colour.",
-        "Resolve combat rewards before Level Ups, in any order. For an Artifact reward, draw one more Artifact than the number gained, put one on the bottom of the Artifact deck, and place the rest on top of your Deed deck in any order. Spells and Advanced Actions come from their respective offers and replenish those offers; an Advanced Action in the Unit offer cannot be gained this way. A Unit reward may be any Unit in the Unit offer, regardless of type or cost.",
-        "If a Unit reward cannot fit under your Command limit, disband a Unit or forfeit the reward. If a Level Up this turn grants a Command token, you may postpone taking the Unit reward until after resolving that Level Up.",
-        "For each Level Up, advance the Level tile and apply its new Armor and Hand limit. At Command-token levels, flip the removed Level token to its Shield side and add it to your Unit area. At Skill/Advanced Action levels, reveal two Skills and follow the level-up choice: take one and return the other to Common Skills, or take an available opponent Skill and return both revealed Skills to Common Skills; gain the corresponding Advanced Action from the offer.",
-        "Take rewards earned from combat, choosing the order in which to resolve the rewards. If a Unit reward cannot be accommodated under your Command limit, disband a Unit or forfeit the reward. If a Level Up this turn grants a new Command token, you may postpone taking the Unit reward until after that Level Up.",
-        "Before drawing, you may discard any number of non-Wound cards. If you played no cards during the turn, you must discard at least one non-Wound card if you have one.",
-        "If your Fame marker crossed one or more Level lines this turn, resolve each Level Up now. Apply the new Armor and Hand limit, gain a Command token at the marked levels, and gain a Skill and Advanced Action at the marked levels as shown on the Fame/Level track.",
-        "Optionally discard any number of non-Wound cards from your hand. Wounds cannot normally be discarded at this step. If no cards were played during the turn, you must discard at least one non-Wound card if you have one.",
-        "Draw cards from your Deed deck up to your current modified Hand limit. Include applicable Keep, conquered City and Tactic bonuses. If you already have more cards than your Hand limit, you do not discard down; you simply draw no cards. If the Deed deck runs out, stop drawing; do not reshuffle the discard pile unless an effect such as Long Night permits it.",
-        "If the Deed deck empties during drawing, stop; do not reshuffle the discard pile unless a specific effect such as the Long Night Tactic permits it. Long Night can be used during the draw itself."
+        "At the end of the turn, reroll and return every mana die used during the turn to the Source. The next player may begin their turn while you complete this sequence.",
+        "If your Hero is not on a safe space, resolve Forced Withdrawal: backtrack along the path taken during the turn until reaching a safe space, taking one Wound card into your hand for each space moved. Retreating after a failed assault is not itself Forced Withdrawal.",
+        "Clear the Play area. Return mana tokens there to the bank (the official FAQ/errata clarifies that this means mana tokens, not mana crystals). Put all played cards into the discard pile, except cards thrown away; thrown-away cards are removed from the game, while thrown-away Wounds return to the Wound pile.",
+        "Use the benefit of the space where your Hero ends the turn, if any. A Magical Glade lets you throw away one Wound from your hand or discard pile (it does not Heal a Unit); a Crystal Mine grants a crystal of its colour if you have fewer than three of that colour.",
+        "Take rewards earned from combat, in any order. For Artifact rewards, draw one more Artifact than the number gained, put one on the bottom of the Artifact deck, and place the rest on top of your Deed deck in any order. Take Spells or Advanced Actions from their matching offers, put them on top of your Deed deck and replenish the offer; an Advanced Action in the Unit offer cannot be gained this way. A Unit reward may be any Unit in the Unit offer, regardless of type or cost.",
+        "If a Unit reward cannot fit under your Command limit, disband a Unit or forfeit the reward. If a Level Up this turn grants a new Command token, you may postpone taking the Unit reward until after resolving that Level Up.",
+        "If your Fame marker crossed one or more Level lines this turn, resolve each Level Up now. Advance the Level tile and apply its new Armor and Hand limit. At Command-token levels, flip the removed Level token to its Shield side and add it to your Unit area. At Skill/Advanced Action levels, reveal two Skills: either take one and put the other in Common Skills, or take an available Skill from another player's Common Skills and put both revealed Skills in Common Skills. Also take the Advanced Action specified by the Level Up procedure and refresh the Advanced Action offer.",
+        "Before drawing, you may discard any number of non-Wound cards. If you played no cards during the turn, you must discard at least one non-Wound card if you have one. Draw from your Deed deck up to your current Hand limit, including applicable Keep, conquered-City and Tactic bonuses. If your hand is already above the limit, do not discard down; simply draw no cards. If the Deed deck empties, stop unless an effect such as the Long Night Tactic allows you to reshuffle and continue; Long Night may be used during the draw itself."
       ],
       "keywords": [
         "End of Turn",
@@ -740,18 +735,16 @@
       "exceptions": [
         "Forced Withdrawal occurs only at the end of the turn when the Hero is not on a safe space. It causes one Wound per space backtracked.",
         "Returning to the space from which a failed fortified-site assault began is not itself Forced Withdrawal and does not cause Wounds; Forced Withdrawal applies separately only if that space is unsafe.",
-        "Return mana tokens to the bank during Play-area cleanup. The FAQ/errata clarifies the Ultimate Edition rulebook's wording: return all mana tokens, not mana crystals.",
-        "Magical Glade Wound removal is not Healing, cannot heal Units and cannot be combined with other Healing effects.",
+        "Return mana tokens to the bank during Play-area cleanup. The FAQ/errata clarifies the Ultimate Edition rulebook's wording: return mana tokens, not mana crystals.",
+        "Magical Glade Wound removal is not Healing: it cannot heal Units and cannot be combined with other Healing effects.",
         "Crystal Mine rewards are limited by the maximum of three crystals of each colour in the Inventory.",
-        "Combat rewards are resolved before Level Ups. A Unit reward may be postponed until after a Level Up that grants a Command token; otherwise a Unit must be disbanded or the reward forfeited if the Command limit is full.",
-        "Cards already in hand above the current Hand limit are not discarded down; the player simply draws no cards.",
-        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic explicitly allows it.",
         "Artifact rewards use a draw-one-extra selection: return one drawn Artifact to the bottom of its deck and put the remaining gained Artifacts on top of the Deed deck in any order.",
         "Spell and Advanced Action rewards are taken from their matching offers and replenish them; an Advanced Action in the Unit offer is not eligible for this reward procedure.",
         "A Unit reward can be any Unit in the Unit offer regardless of its recruitment icon or Influence cost. If Command capacity is full, disband a Unit or forfeit the reward, unless a Level Up this turn grants a Command token and the reward is postponed until after that Level Up.",
-        "At the appropriate Level Up, the Skill and Advanced Action choice follows the exact Level tile procedure; the two revealed Skills are either split between the player and Common Skills, or both returned to Common Skills when taking an available Skill from another player.",
+        "At the appropriate Level Up, follow the Level tile's Skill/Advanced Action choice. The two revealed Skills are either split between the player and Common Skills, or both returned to Common Skills when taking an available Skill from another player.",
         "If no cards were played during the turn, discard at least one non-Wound card if possible before drawing.",
-        "The Long Night Tactic may be used during the draw when the Deed deck becomes empty, allowing drawing to continue according to that Tactic."
+        "Cards already in hand above the current Hand limit are not discarded down; the player simply draws no cards.",
+        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic explicitly allows it. Long Night may be used when the deck empties during the draw."
       ],
       "related_rule_ids": [
         "combat",
@@ -762,7 +755,7 @@
         "round-sequence"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "wounds-healing",
