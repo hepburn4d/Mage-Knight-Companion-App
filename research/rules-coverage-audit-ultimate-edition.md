@@ -357,7 +357,7 @@ The record now captures the starting central 0 position, Reputation gains for de
 
 ### Existing implementation
 
-The production Reference view renders the exported `referenceCardGroups` in `js/reference-cards.js`. Its **Map icons** group contains 11 entries:
+The production Reference view renders the exported `referenceCardGroups` in `js/reference-cards.js`. Its **Map icons** group contains 12 entries:
 
 - Crystal Mines
 - Magical Glade
@@ -372,7 +372,7 @@ The production Reference view renders the exported `referenceCardGroups` in `js/
 - Maze
 - Labyrinth
 
-Correction: the list above contains **12** entries (not 11); all twelve are already present. The separate **Tokens** group holds Ancient Ruins, Hidden Valley, Necropolis, Graveyard, Marauding Orcs, Mage Tower, Keep, Dungeon and Draconum. The **Cities** group holds the four city garrison tables. City-specific reference data is therefore already represented and must not be duplicated as new Rules topics.
+The separate **Tokens** group holds Ancient Ruins, Hidden Valley, Necropolis, Graveyard, Marauding Orcs, Mage Tower, Keep, Dungeon and Draconum. The **Cities** group holds the four city garrison tables. City-specific reference data is therefore already represented and must not be duplicated as new Rules topics.
 
 ### Source authority and intended division
 
