@@ -1,5 +1,5 @@
 export const referenceCardGroups=[
-{title:"",items:[
+{title:"Icons",items:[
 ["Crystal Mines","Mining: If you end your turn on a mine, gain one mana crystal of the color that the mine produces to your Inventory.","assets/icons/reference/crystal-mines.svg"],
 ["Magical Glade","Healing Essence: If you end your turn on a magical glade, you can throw away one Wound card from your hand or discard pile. This is not the same as Healing and the effect cannot be combined with other Healing effects. Imbued With Magic: If you start your turn on a magical glade during the day, you gain a gold mana token. If you start your turn on a magical glade during the Night, you gain a black mana token.","assets/icons/reference/magical-glade.webp"],
 ["Marauding Orcs","When Revealed: Place a green Orc enemy token face up on this space. Effect: No one can enter a space that is occupied by an Orc enemy token. Orcs can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge Orcs from an adjacent space as your action. Reward: If you defeat the Orcs, discard their token and gain Reputation +1.","assets/icons/reference/marauding-orcs.webp"],
@@ -21,6 +21,12 @@ export const referenceCardGroups=[
 ["Necropolis Tile","Eternal Night: During the Day, Night rules apply in a Necropolis Tile. Imbued With Magic: At Night, if you start your turn on a Necropolis Tile, then you gain a black mana token. Movement: The move cost of the necropolis space is 2."],
 ["Graveyard Tile","Eternal Night: During the Day, Night rules apply in a graveyard. Imbued With Magic: At Night, if you start your turn in a graveyard, then you gain a black mana token. Movement: The move cost of the graveyard space is determined by the terrain type shown on the space it covers (just like a ruins tile). The fact that Night rules apply while in a graveyard does not affect the Move cost of the terrain it is in (so to move into a forest space that has a graveyard in it will still cost 3 Move points during the day)."],
 ["Draconum","When Revealed: Place a red Draconum enemy token face up on this space. Effect: No one can enter a space that is occupied by a Draconum enemy token. Draconum can be provoked into combat by a player who moves from one space adjacent to them to another space adjacent to them. Action: You can challenge a Draconum from an adjacent space as your action. Reward: If you defeat the Draconum, discard its token and gain Reputation +2."]
+]},
+{title:"Cities",items:[
+["Blue City","Level 1: Grey ×1, Purple ×1 Level 2: Purple ×2 Level 3: Purple ×1, White ×1 Level 4: Grey ×1, Purple ×1, White ×1 Level 5: Purple ×2, White ×1 Level 6: Purple ×1, White ×2 Level 7: Grey ×1, Purple ×2, White ×1 Level 8: Purple ×2, White ×2 Level 9: Purple ×1, White ×3 Level 10: Grey ×1, Purple ×2, White ×2 Level 11: Purple ×2, White ×3"],
+["White City","Level 1: White ×1 Level 2: Grey ×1, White ×1 Level 3: White ×2 Level 4: Grey ×2, White ×1 Level 5: Grey ×1, White ×2 Level 6: Grey ×3, White ×1 Level 7: Grey ×2, White ×2 Level 8: Grey ×1, White ×3 Level 9: Grey ×3, White ×2 Level 10: Grey ×2, White ×3 Level 11: Grey ×1, White ×4"],
+["Green City","Level 1: Grey ×1, Tan ×1 Level 2: Tan ×2 Level 3: Grey ×2, Tan ×1 Level 4: Grey ×2, Tan ×1, White ×1 Level 5: Tan ×2, White ×1 Level 6: Grey ×2, Tan ×1, White ×1 Level 7: Grey ×1, Tan ×2, White ×1 Level 8: Tan ×2, White ×2 Level 9: Grey ×1, Tan ×3, White ×1 Level 10: Grey ×1, Tan ×2, White ×2 Level 11: Tan ×2, White ×3"],
+["Red City","Level 1: White ×1 Level 2: Tan ×1, Purple ×1 Level 3: Tan ×1, White ×1 Level 4: Tan ×1, Purple ×2 Level 5: Tan ×1, Purple ×1, White ×1 Level 6: Tan ×2, Purple ×2 Level 7: Tan ×2, Purple ×2, White ×1 Level 8: Tan ×1, Purple ×1, White ×2 Level 9: Tan ×2, Purple ×2, White ×1 Level 10: Tan ×2, Purple ×1, White ×2 Level 11: Tan ×1, Purple ×1, White ×3"]
 ]},
 {title:"Defensive abilities",items:[
 
