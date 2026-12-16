@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** 0.5.49 · Reference cards and navigation
+**Version:** v0.5.49 · Reference cards and navigation
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
@@ -26,11 +26,11 @@ The source register, official scenario data, campaign model and proposed archite
 
 Approved visual direction: a hybrid of a dark Obsidian/leather framework, parchment reading surfaces and modern functional controls.
 
-Primary destinations proposed:
+Primary destinations:
 - Play
-- Reference
-- Guides
-- Campaigns
+- Reference (Reference Cards and Turn Sequences)
+- Rules
+- Campaign
 
 Mobile-first, touch-friendly, accessible and usable during live play.
 
