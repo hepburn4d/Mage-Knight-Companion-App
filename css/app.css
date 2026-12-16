@@ -231,3 +231,8 @@
 .reward-token.reward-command{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;padding:0;border:0;background:transparent;box-shadow:none;outline:0;clip-path:none}
 .reward-command svg{display:block;width:36px;height:36px;overflow:visible}
 .reward-command svg polygon{vector-effect:non-scaling-stroke}
+
+
+/* Keep the Fame reward acknowledgement in the parchment palette · v0.5.95 */
+.level-reward-note:hover{background:linear-gradient(145deg,#f7ebd0 0%,#e8d4ad 52%,#d6bd8f 100%);border-color:#9a753c;color:#30271e}
+.level-reward-note:active{background:linear-gradient(145deg,#dfc99f 0%,#d2b987 52%,#c2a875 100%);border-color:#8a6736;color:#30271e}
