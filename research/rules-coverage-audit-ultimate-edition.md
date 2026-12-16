@@ -665,7 +665,7 @@ The structured scenario records already included Lost Relic's level 3 / 9 Fame s
 
 
 
-## 33. Apocalypse Dragon Solo Conquest Challenge setup (v0.5.145)
+## 33. Apocalypse Dragon Solo Conquest Challenge setup (v0.5.146)
 
 A comparison of the structured Solo Conquest Challenge record with the Apocalypse Dragon rulebook (printed pp.41–42) exposed a setup inheritance error. The scenario says it uses all Solo Conquest rules except where indicated, and its additional setup only specifies Hero-dependent Countryside tiles and a Hero-specific Skill set aside. The underlying Solo Conquest map therefore retains the base scenario's two Core City tiles (Ultimate Edition Rulebook, printed p.19). The structured record incorrectly specified one Core City tile despite listing both city levels 5 and 8. Corrected the record to two.
 
