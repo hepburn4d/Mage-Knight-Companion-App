@@ -72,8 +72,8 @@ Fonts should be self-hosted only if licence terms permit; otherwise use a system
 Four bottom destinations:
 - Play
 - Reference
-- Guides
-- Campaigns
+- Rules
+- Campaign
 
 Use one icon per destination, with a short text label. The selected destination uses a restrained gold treatment. Keep labels visible; icon-only navigation would make less familiar sections harder to identify.
 
@@ -131,11 +131,12 @@ The active Play screen should prioritise:
 
 Only the relevant opponent engine is shown. Do not display empty panels for engines that are not in use. Physical board state remains outside the app.
 
-## 8. Reference and Guides
+## 8. Reference and Rules
 
 ### Reference
-- Search first.
-- Show a concise answer first, with official source/page immediately available.
+- Reference contains Reference Cards and Turn Sequences as internal sections.
+- Reference Cards cover the supplied Quick Reference Sheet sections with reserved icon-art placeholders.
+- Rules remains a separate searchable destination, with source/page immediately available.
 - Distinguish core rules from scenario overrides.
 - Show expansion/variant applicability.
 - Provide a deeper rule detail view without forcing the user to navigate through a hierarchy.
