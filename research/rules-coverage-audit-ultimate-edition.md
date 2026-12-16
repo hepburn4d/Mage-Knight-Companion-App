@@ -334,3 +334,18 @@ The sequence now separates Source die return, Forced Withdrawal, Play-area clean
 The record now distinguishes Hero Wounds in hand, Unit Wounds on Unit cards, discarding Wounds to the discard pile, and throwing Wounds away to the Wound pile. It documents Unit readiness while wounded, healing costs, when Healing is permitted, the combat restriction, and the loss of unspent Healing points when combat begins. The Combat record now also calls out the Knocked Out threshold based on Wounds taken into hand during a single combat.
 
 **Accuracy boundary:** The audit does not attempt to enumerate every card-specific healing or Wound-discard effect. Site-specific Healing purchases remain governed by the relevant Site Description cards. The Magical Glade effect is deliberately kept separate from Healing points.
+
+
+## 17. Fame, Level Up and Reputation — source verification increment (v0.5.129)
+
+**Status:** Existing Fame and Level Up and Reputation and Influence records expanded against the official Ultimate Edition Rulebook (Fame/Level components, printed pp.3 and 5; End of Turn, p.11; Interacting with Locals, p.8; Combat outcomes, p.9). The walkthrough is used only as supplementary explanation, not as the authority for the procedures.
+
+### Fame and Level Up
+
+The record now distinguishes the odd-numbered Command/Level rewards from the even-numbered Skill rewards and describes the two Skill-choice paths. Choosing one of the two newly revealed Skills allows any Advanced Action from the offer; choosing a Common Skill instead requires taking the lowest-position Advanced Action. The gained card is placed on top of the Deed deck and the offer is replenished. It also records the paired-level role of the five Level tokens and the correct timing after combat rewards and before drawing.
+
+### Reputation
+
+The record now captures the starting central 0 position, Reputation gains for defeating rampaging Orc Marauders and Draconum, the Reputation cost of assaulting a fortified site and burning a monastery, and the X-space interaction prohibition. It reiterates that the modifier is applied when interaction begins and is not recalculated after later Reputation changes that turn.
+
+**Accuracy boundary:** Exact numeric labels on every Reputation space and the Fame track thresholds are not enumerated in the rulebook's extracted text. Those values remain marked as visual component transcriptions pending confirmation against the physical board; the audit does not convert walkthrough examples or unverified image readings into authoritative numeric tables. Fame beyond the printed track and the maximum-level edge case remain outside this expansion pending a focused check of the supplied FAQ and component wording.
