@@ -1,3 +1,6 @@
 /* Reference card artwork · v0.5.50 */
 .reference-card-icon{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;border:1px solid #c7b28f;border-radius:4px;background:#f3ebd9}
 .reference-card summary{display:flex;align-items:center;gap:12px}
+
+/* Keep untitled follow-on reference entries visually connected to the section above. */
+.reference-group-contiguous{margin-top:0;padding-top:0;}
