@@ -1,0 +1,115 @@
+# Rules Reference Coverage Audit — Ultimate Edition
+
+**Audit status:** First-pass audit completed; reference is not complete.  
+**Application build at audit start:** v0.5.118  
+**Primary source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, September 2018, supplied project PDF.  
+**Scope:** Solo-play companion. Competitive Player-versus-Player and cooperative city-assault procedures are not required as playable guides, but shared rules that affect solo play remain in scope.
+
+## 1. What counts as complete
+
+The Ultimate Edition rulebook explicitly divides rules authority across three physical sources:
+
+1. The Rulebook supplies general rules and phase procedures.
+2. Site Description cards supply the specific rules for individual map sites.
+3. The Scenario Book supplies scenario setup, special rules, end conditions and scoring.
+
+Therefore, this audit must not treat the Rulebook's table of contents as the whole game. A complete solo reference must also account for solo-relevant site rules and official solo scenario rules. Where a site or scenario card/book owns the rule, the searchable reference should point to that source rather than duplicate or flatten its exceptions.
+
+## 2. Current data baseline
+
+The repository currently has 58 topics in `data/rules/catalog.json`, marked `partial_records`, and 50 rule records across four files:
+
+| Data file | Records | Coverage |
+|---|---:|---|
+| `core-reference.json` | 16 | Core and shared rules; partial |
+| `lost-legion-reference.json` | 16 | Expansion rules; partial |
+| `shades-reference.json` | 6 | Expansion rules; partial |
+| `apocalypse-dragon-reference.json` | 12 | Expansion rules; partial |
+| **Total** | **50** | **Not complete** |
+
+The base-game file currently covers Game Flow, full-game setup, round sequence, Deed cards, Units, Skills, mana, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds and Healing, Fame/Level Up, Reputation/Influence and Starting at a Higher Level.
+
+These are useful summaries, but the number of records is not proof of completeness. Several records combine multiple distinct rules, and the current Deed Cards record is notably broader than the detail it actually captures.
+
+## 3. Rulebook audit matrix
+
+Status definitions:
+- **Covered — verify depth:** a record exists, but it still needs detailed rule-by-rule validation.
+- **Partial — expand:** a record exists but omits identifiable sub-rules or cross-references.
+- **Missing — add:** no suitable standalone searchable record was found.
+- **Out of solo scope:** multiplayer-only procedure; do not add as a solo flow, but retain any shared mechanics needed elsewhere.
+
+| Rulebook section | Printed pages | Existing coverage | Status / action |
+|---|---:|---|---|
+| Game Flow | 1 | Game Flow | Covered — verify solo-specific framing and scenario precedence. |
+| Game Setup for the Full Game | 3 | Game Setup for the Full Game | Partial — validate every shared pile, offer, Source, map, Hero area and solo setup exception. |
+| One Round of the Game (Day or Night) | 4 | One Round of the Game | Partial — check offer refresh order, Unit offer alternation, Tactics, Round Order, last turns and scenario-end timing. |
+| Basic Game Concepts — Deed Cards | 4–5 | Deed Cards | Partial — expand card-type play rules, sideways play restrictions, discard versus throw away, costs and timing. |
+| Basic Game Concepts — Using Units | 4–5 | Using Units | Partial — verify disbanding, readiness, activation, banners, wounds, Unit effects and recruitment interactions. |
+| Basic Game Concepts — Using Skills | 4–5 | Using Skills | Covered — verify all timing symbols, persistent Skills and solo handling of interactive Skills. |
+| Basic Game Concepts — Using Mana | 4–5 | Using Mana | Covered — verify all Source, pure-mana, crystal and Day/Night restrictions. |
+| Basic Game Concepts — Effects | 5 | No distinct record | Missing — add general effect timing, duration and interaction principles. |
+| Basic Game Concepts — Composite Effects | 5 | No distinct record | Missing — add rules for resolving multiple effects as one effect and preserving limitations/colour. |
+| Basic Game Concepts — Gain Effects | 5 | No distinct record | Missing — add gaining mana, crystals and cards, including offer replenishment timing. |
+| Basic Game Concepts — Discarding and Throwing Away | 5 | Partial wording inside Deed Cards / Wounds | Partial — add a dedicated record distinguishing discard, throw away, Wounds and card removal. |
+| Basic Game Concepts — Reverting | 5 | No distinct record | Missing — add take-back limits, especially the point at which revealed information or another player's reaction makes decisions irreversible. |
+| A Player's Turn | 6 | A Player's Turn | Partial — verify pre-turn effects, face-down Round Order token, forfeit rules, Rest variants, mandatory/voluntary actions and effect windows. |
+| Movement | 7 | Movement | Partial — check terrain costs, map exploration and placement, accessibility, rampaging enemies, safe spaces, special movement and site entry. |
+| Interacting with Locals | 8 | Interacting with Locals; Reputation and Influence | Partial — interaction options are partly on Site Description/City cards; verify all modifiers, purchase timing and restrictions. |
+| Combat with Enemies | 8–10 | Combat with Enemies | Partial — validate all four phases, attack/block efficiency, resistance, damage assignment, Knock Out, retreat, fortified sites and combat outcomes. |
+| End of the Turn | 11 | End of the Turn | Partial — verify exact order for dice, Forced Withdrawal, space benefits, combat rewards, level-up, discard and draw. |
+| Wounds and Healing | 11 | Wounds and Healing | Covered — verify all distinctions between Hero Wounds, Unit Wounds, Rest, healing and special site effects. |
+| Player versus Player Combat | 12–13 | No solo reference | Out of solo scope — do not add a multiplayer guide. Shared effects already used in solo remain in their owning records. |
+| Cooperative City Assault | 13 | No solo reference | Out of solo scope — do not add a cooperative procedure. |
+
+## 4. Specific base-game gaps identified
+
+The clearest omissions are within Basic Game Concepts, where the official rulebook gives separate sections for Effects, Composite Effects, Gain Effects, Discarding and Throwing Away, and Reverting. These concepts should be independently searchable rather than buried in one broad Deed Cards entry.
+
+Other areas require a depth check rather than an entirely new top-level record:
+
+- **Setup:** the record should be checked line by line against the shared game area and player area setup. Solo setup rules and scenario overrides must remain explicit.
+- **Round sequence:** ensure the full sequence includes the first-round exception, Source reset, Unit offer composition, offer refresh, Tactic selection, order and the end-of-round/scenario-end interaction.
+- **Player turn:** verify the before-turn/other-player-turn effect window, face-down Round Order token, empty-deck decision, mandatory actions, Rest and Slow Recovery, and the restriction on effects after the last turn.
+- **Movement:** verify terrain and Day/Night costs, tile placement rules, legal exploration positions, rampaging enemies, fortified sites and movement exceptions.
+- **Interaction:** distinguish the general Influence/Reputation procedure from site-specific purchase options supplied by Site Description cards.
+- **Combat:** validate each phase and the detailed enemy abilities. The printed summary on page 24 is a useful checklist, not a replacement for the full combat rules.
+- **End of Turn:** verify the complete sequence and the ordering of rewards, level-ups, discards and drawing.
+- **Wounds and Healing:** preserve the different handling of Hero Wounds, Wounded Units, Rest, healing points and special site effects.
+
+## 5. Rules that live outside the generic Rulebook
+
+### Site Description and City cards
+
+The Rulebook directs players to these cards for the rules of particular map sites. The audit must inventory the solo-relevant sites and verify that each has an accessible reference or a clear pointer to its physical card. General rules should not duplicate every site-specific effect.
+
+### Scenario Book
+
+The Scenario Book has three parts: General Principles, Variants and Scenario List. For this solo companion:
+- General principles that affect solo map construction or play need a searchable reference.
+- Official solo variants need to be represented accurately and distinguished from general rules.
+- Scenario-specific setup, special rules, end conditions and scoring should remain attached to the individual scenario records.
+
+The existing solo scenario catalogue and scenario data cover many scenario procedures, but that is a separate coverage check from the generic Rulebook audit.
+
+## 6. Recommended order of remediation
+
+1. Add dedicated records for Effects, Composite Effects, Gain Effects, Discarding/Throwing Away and Reverting.
+2. Expand and validate the existing setup, round, turn, movement, interaction, combat and end-of-turn records against their complete printed sections.
+3. Create a solo-relevant enemy-ability checklist using the Rulebook's combat ability summary and verify each ability against its authoritative source.
+4. Audit Site Description and City cards for every solo-relevant site; add references or source-linked records where needed.
+5. Audit Scenario Book General Principles, Variants and all official solo scenarios separately.
+6. Repeat the audit against the Lost Legion, Shades of Tezla and Apocalypse Dragon sources, preserving edition precedence and avoiding duplicate rules.
+
+## 7. Completion criteria
+
+The Rules reference can be called complete for solo play only when:
+- Every solo-relevant general rule in the integrated Ultimate Edition Rulebook has a record or an explicit, useful source pointer.
+- Every omitted multiplayer-only section is documented as out of scope rather than silently forgotten.
+- Every solo-relevant site rule has a verified reference to its Site Description/City card or a source-linked summary.
+- Every official solo scenario's setup, special rules, end conditions and scoring are covered in its scenario data.
+- Every expansion rule is checked against the correct official expansion source, with integrated Ultimate Edition wording taking precedence where applicable.
+- Search terms, terminology, exceptions and cross-links have been checked.
+- Data validation and app-level search tests pass.
+
+**Conclusion:** the current Rules section is a useful partial reference, not a complete solo rules reference. This document records the first-pass gaps; it does not claim the site-card and scenario-book audits are finished.
