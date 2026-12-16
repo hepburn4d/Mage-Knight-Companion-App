@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { resolveScenarioInheritance } from "../js/scenario-guide.js";
+import { resolveScenarioInheritance, scenarioGuideSections } from "../js/scenario-guide.js";
 
 const volkare = JSON.parse(await readFile(new URL("../data/scenarios/volkare-solo.json", import.meta.url), "utf8"));
 const blitz = volkare.scenarios.find((scenario) => scenario.id === "volkares_return_blitz");
@@ -21,6 +21,10 @@ assert.deepEqual(resolved.end_conditions, epic.end_conditions, "Epic end conditi
 assert.deepEqual(resolved.scoring, epic.scoring, "Epic scoring must be inherited");
 assert.equal("inherits" in resolved, false, "Resolved record must not retain inheritance metadata");
 assert.equal("inherits" in blitz, true, "Source record must not be mutated");
+const sectionNames = scenarioGuideSections({ ...resolved, shared_rules: volkare.common }).map(([name]) => name);
+for (const required of ["Map", "Difficulty", "Blitz rules", "Phases", "Turn algorithm", "Shared Volkare rules", "End conditions", "Scoring"]) {
+  assert(sectionNames.includes(required), `Blitz guide must display ${required}`);
+}
 
 assert.throws(
   () => resolveScenarioInheritance({ id: "child", inherits: "missing" }, []),
