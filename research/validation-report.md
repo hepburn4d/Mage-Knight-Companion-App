@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-16  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.146
+**Application version:** v0.5.148
 
 ## Automated validation
 
@@ -54,3 +54,8 @@ The latest commit has no verified successful deployment: the Vercel status is ra
 4. Confirm Fame and Reputation component transcriptions.
 5. Resolve or explicitly retain the Volkare Race Level multiplier ambiguity.
 6. Perform guided table tests of Standard Dummy, Volkare, Proxy Player and campaign flows, then verify deployment and real-device behaviour.
+
+
+## Latest source audit update (v0.5.148)
+
+The Ultimate Edition Movement section (printed p.7) has received a line-by-line comparison with the supplied official September 2018 rulebook. The structured Movement entry now explicitly covers tile-deck exhaustion and fallback placement, tile-back adjacency rules, monastery and City reveal effects, direct movement and safe spaces, movement through player-occupied spaces, and the relevant Forced Withdrawal boundary. See section 34 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). This content update has not yet been validated by a new automated workflow run or live gameplay test.
