@@ -662,4 +662,11 @@ The solo variants of **The Realm of the Dead** (printed p.10), **The Hidden Vall
 
 The structured scenario records already included Lost Relic's level 3 / 9 Fame start, but omitted its Fame-track crossing bonus. The Realm of the Dead and Hidden Valley records omitted all four shared Blitz modifiers. These have now been added to their special-rule lists. Focused automated assertions protect these details and the Lost Relic starting values.
 
-The check also identified and removed a duplicated transcription of the same even-level Skill selection instruction in Solo Conquest Challenge's rule list? No: that duplicate is in the Apocalypse Dragon scenario record and remains queued for a separate correction after its source check. This change is limited to the Shades solo setup omissions.
+
+
+
+## 33. Apocalypse Dragon Solo Conquest Challenge setup (v0.5.145)
+
+A comparison of the structured Solo Conquest Challenge record with the Apocalypse Dragon rulebook (printed pp.41–42) exposed a setup inheritance error. The scenario says it uses all Solo Conquest rules except where indicated, and its additional setup only specifies Hero-dependent Countryside tiles and a Hero-specific Skill set aside. The underlying Solo Conquest map therefore retains the base scenario's two Core City tiles (Ultimate Edition Rulebook, printed p.19). The structured record incorrectly specified one Core City tile despite listing both city levels 5 and 8. Corrected the record to two.
+
+The same record contained the subsequent even-level Skill selection rule twice. The source states it once; the duplicate has been removed. Regression checks now assert the inherited two-city setup and uniqueness of that instruction. Hero-specific tile requirements, Skill tokens, victory objectives and scoring modifiers were checked against printed pp.41–42 and match the source transcription in this pass.
