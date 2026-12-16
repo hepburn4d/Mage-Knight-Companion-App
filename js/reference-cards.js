@@ -1,4 +1,3 @@
-export const referenceSource="Mage Knight Board Game Quick Reference Sheet (2015), pp. 1–2";
 export const referenceCardGroups=[
 {title:"Sites & locations",items:[
 ["Crystal Mines","Mining: If you end your turn on a mine, gain one mana crystal of the color that the mine produces to your Inventory.","assets/icons/reference/crystal-mines.svg"],
