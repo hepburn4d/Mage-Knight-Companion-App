@@ -631,3 +631,10 @@ GitHub Actions run 49913304656 (run 574) passed after the v0.5.139 campaign grap
 The current Vercel commit status is a deployment rate-limit failure, not a repository validation failure. No successful deployment or manual mobile/browser test is claimed.
 
 **Outstanding source-dependent blocker:** the full set of 14 official Site Description cards is still not available in a complete readable form. The supplied City Reference Cards PDF is only a one-page city garrison-level reference. The actual site-card audit cannot be completed from that file or from fan-made summaries without risking invented or incorrectly attributed rules. The physical board Fame/Reputation values and Volkare Race Level multiplier mapping also remain explicit verification items.
+
+
+## 29. City garrison reference visual cross-check (v0.5.141)
+
+The supplied `City_Reference_Cards.pdf` was inspected directly. It is a single-page composite containing the Blue, White, Green and Red City garrison tables for levels 1–11; it is not the 14 Site Description cards. The four tables were compared visually with the four entries in the production Reference `Cities` group in `js/reference-cards.js`. The displayed enemy-colour combinations and counts match across all four city colours and all eleven levels.
+
+This closes the visual cross-check for the city garrison tables only. It does not verify the full City card text, purchase options, city-specific interaction rules, or the 14 Site Description cards. Those remain subject to the actual physical cards or a complete verified transcription. The reference PDF's creation/modification metadata dates to 2011, so the source register should continue to describe it as a component reference aid rather than a later integrated rules authority.
