@@ -7,14 +7,15 @@
       "id": "apocalypse-possessed-enemies",
       "title": "Possessed Enemy Tokens",
       "category": "expansion_rules",
-      "summary": "A possessed enemy combines a possessed enemy token with a normal circular enemy token. The possessed token modifies the normal enemy and grants a Faction token when defeated.",
+      "summary": "A possessed enemy combines a possessed enemy token with a normal circular enemy token of the indicated colour. The possessed token modifies the normal enemy's Armor, top Attack and Fame, may add an attack, and awards a Faction token when defeated.",
       "procedure": [
-        "Shuffle possessed enemy tokens face down at the start of the game; if the pile runs out, reshuffle its discards.",
-        "When instructed to draw a possessed enemy, draw one possessed token and one normal enemy token of the indicated colour.",
-        "Place the normal circular enemy token on the possessed enemy token.",
-        "Apply the possessed token's modifiers to the normal enemy's Armor, top Attack, and Fame as shown. It may also add an attack, including a Psychic Attack.",
-        "When defeated, gain the Faction token specified by the instruction that caused the possessed enemy to be drawn, in addition to any other rewards.",
-        "If all possessed enemy tokens are already in use, do not place a possessed token with another possessed enemy."
+        "Shuffle the possessed enemy tokens face down at the start of the game. If the pile runs out, reshuffle its discards to form a new pile.",
+        "When instructed to draw a possessed enemy, draw one possessed enemy token and one normal circular enemy token of the indicated colour.",
+        "Place the normal circular enemy token on top of the possessed enemy token.",
+        "Apply the modifiers shown on the possessed token to the normal enemy: modify its Armor, the value of its topmost Attack, and its Fame. The possessed token may also add an additional attack, including a Psychic Attack.",
+        "If the normal enemy's topmost Attack is a Summon Attack, apply the possessed token's Attack modifier to the topmost Attack of the enemy summoned by that Summon instead.",
+        "When the possessed enemy is defeated, gain the Apocalypse Faction token specified by the effect that instructed you to draw it, in addition to its other combat rewards.",
+        "If all possessed enemy tokens are already in use, draw and use the indicated normal enemy without placing a possessed enemy token beneath it."
       ],
       "keywords": [
         "possessed enemy",
@@ -34,16 +35,17 @@
         "apocalypse_dragon"
       ],
       "exceptions": [
-        "The circular enemy token determines the enemy type; the possessed token supplies the modifiers and additional effects.",
-        "The possessed token can modify the enemy's topmost Attack, or the summoned enemy's topmost Attack if the enemy's top attack is a Summon.",
-        "Possessed enemies always reward a Faction token when defeated."
+        "The normal circular token determines the enemy type and its printed abilities; the possessed token supplies the indicated modifiers and any additional attack.",
+        "The Attack modifier applies to the enemy's topmost Attack only. If that Attack is Summon, modify the summoned enemy's topmost Attack instead.",
+        "Possessed enemies award the Faction token specified by the instruction that caused them to be drawn.",
+        "Do not add a possessed token when all possessed enemy tokens are already in use."
       ],
       "related_rule_ids": [
         "combat",
         "faction-tokens"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "psychic-attacks",
@@ -88,15 +90,19 @@
       "id": "apocalypse-dragon-heads",
       "title": "Combat Versus the Apocalypse Dragon",
       "category": "expansion_rules",
-      "summary": "The Apocalypse Dragon has five separately tracked heads. Attack the four non-Control heads to reduce their levels; the Control head follows the highest remaining level and is never attacked.",
+      "summary": "The Apocalypse Dragon has five separately tracked heads. The four non-Control heads can be attacked to reduce their levels; the Control head follows the highest level of the other heads and can never be attacked.",
       "procedure": [
-        "Use the Dragon figure to cover the three map spaces specified by the scenario. Those spaces are not safe spaces.",
-        "Set each head's level using the scenario instructions and a neutral Shield token. Each head is a separate enemy and has Arcane Immunity.",
-        "To reduce a head by one level, make an Attack at least equal to its current Armor. A larger attack may reduce multiple levels if it reaches the required multiple of Armor.",
-        "Mark each level reduced with a player Shield token, beginning at the current level. All attacks targeting a particular head must be played in the same attack during that combat phase.",
-        "Resolve the heads' attacks and blocks using the normal combat phases. The Control head may grant attack bonuses or summon possessed enemies depending on its level.",
-        "After combat ends, lower each head's level marker to the next unmarked level. If level 1 was marked, that head is defeated and its level marker is removed.",
-        "Gain the Fame shown on the Dragon token for each level reduced. Adjust the Control head to the highest level of the other heads; no Fame is gained for reducing Control."
+        "Place the Dragon figure over the three map spaces specified by the scenario. These spaces are not safe spaces. To attack the Dragon, move into one of the three spaces covered by its figure.",
+        "Set each head to the level specified by the scenario, using a neutral Shield token as its level marker. Each head is a separate enemy, has Arcane Immunity, and uses the Armor and Attack values shown for its current level.",
+        "The Control head's level is always equal to the highest level of any of the other four heads. The Control head cannot be attacked.",
+        "To reduce a non-Control head by one level, make a successful attack with total Attack value equal to or greater than that head's current Armor. An Attack value equal to a multiple of its Armor may reduce it by multiple levels.",
+        "Mark each level reduced with one of your Shield tokens, starting at the head's current level. Do not move the neutral level marker during combat. All Attack abilities targeting a particular head must be played together in the same attack during that combat phase.",
+        "You may target other enemies, including other Dragon heads, with the same attack. Apply Fortified and resistance restrictions normally to each affected target.",
+        "Resolve the heads' attacks using the normal Block and Assign Damage phases. The attacks used are those shown at the level indicated by each head's level marker.",
+        "At Control levels 4, 8 and 12, the Control head does not make its own attack; instead, add its indicated bonus Attack value to each attack made by the other heads. At Control levels 3, 7 and 11, it uses its Summon attack to summon one or more Apocalypse possessed enemies. At other levels, resolve the Control head's attack as shown on its token.",
+        "Summoned enemies from the Control head are discarded after they have been blocked or have assigned their damage. They award no Fame or Faction tokens.",
+        "After all combat is over, move each non-Control head's level marker down to the next level not marked with a player's Shield token. If level 1 was marked, that head is defeated and its level marker is removed. Adjust the Control head's level to the highest remaining level among the other heads.",
+        "Gain the Fame shown on the Dragon token for each level you reduced. No Fame is gained for reducing the Control head."
       ],
       "keywords": [
         "Apocalypse Dragon",
@@ -120,18 +126,18 @@
       ],
       "exceptions": [
         "The Control head may never be attacked and never has player Shield tokens on it.",
-        "The Control head's level equals the highest level of any other head.",
-        "At Control levels 4, 8 and 12 it adds a bonus Attack to each other head's attacks; at levels 3, 7 and 11 it summons possessed enemies.",
-        "If a head's level 1 is marked, it does not attack. If all four other heads have level 1 marked, Control does not attack.",
-        "The Dragon is defeated when all four non-Control heads are reduced below level 1; Control is then defeated automatically.",
-        "The Dragon's level markers move only after all combat is over."
+        "The Control head's level equals the highest level of any of the other four heads.",
+        "At Control levels 4, 8 and 12 it grants its indicated bonus Attack value to each of the other heads' attacks instead of attacking. At levels 3, 7 and 11 it summons Apocalypse possessed enemies as its attack.",
+        "If level 1 on a head is marked with a player's Shield token, that head does not attack. If level 1 on each of the other four heads is marked, the Control head does not attack.",
+        "The Dragon is defeated when all four non-Control heads have been reduced below level 1; the Control head is then defeated automatically.",
+        "Head level markers move only after all combat is over."
       ],
       "related_rule_ids": [
         "combat",
         "apocalypse-possessed-enemies"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "four-horsemen",
@@ -522,5 +528,6 @@
       "status": "official_faq",
       "version": "1.0.0"
     }
-  ]
+  ],
+  "version": "1.0.1"
 }
