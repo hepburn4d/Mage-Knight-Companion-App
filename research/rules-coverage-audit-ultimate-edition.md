@@ -27,7 +27,7 @@ At the start of this audit the repository had 58 topics and 50 rule records. The
 | `apocalypse-dragon-reference.json` | 12 | Expansion rules; partial |
 | **Total** | **55** | **Not complete** |
 
-The base-game file currently covers Game Flow, full-game setup, round sequence, Deed cards, Units, Skills, mana, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds and Healing, Fame/Level Up, Reputation/Influence and Starting at a Higher Level.
+The base-game file currently covers Game Flow, full-game setup, round sequence, Deed cards, Units, Skills, mana, Player Turn, Movement, Interaction, Combat, End of Turn, Wounds and Healing, Fame/Level Up, Reputation/Influence and Starting at a Higher Level. The Deed Cards record has since been expanded against the complete printed Rulebook section on p.4 (the printed page header labels the section Basic Game Concepts, p.5 in the running contents/page references used by the catalogue). It now distinguishes Action, Spell, Artifact and Wound handling, sideways play, cumulative effects, end-of-turn card disposition and additional costs.
 
 These are useful summaries, but the number of records is not proof of completeness. Several records combine multiple distinct rules, and the current Deed Cards record is notably broader than the detail it actually captures.
 
@@ -180,7 +180,7 @@ The five records are in `data/rules/core-reference.json` and indexed in `data/ru
 
 The following are still open and must be checked against the complete official sections, not inferred from the quick-reference summaries:
 
-- **Deed Cards:** fully validate Action, Advanced Action, Spell, Artifact and Wound rules, including basic/strong effects, costs, sideways play, card-specific timing and interaction with composite effects.
+- **Deed Cards — first pass completed:** the record now covers Action (Basic/Advanced), Spell and Artifact play/powering, Wounds, sideways effects and restrictions, cumulative effects, end-of-turn disposition and additional costs. Still cross-check expansion-specific changes and card interactions when the expansion audit is performed.
 - **Units:** check recruitment, command capacity, disbanding, readiness, activation, Banner assignment/return and Unit wound handling.
 - **Skills:** check all timing symbols, persistence, use during other turns and solo handling of interactive Skills.
 - **Mana:** verify pure mana, crystals, Source die timing, depleted dice and Day/Night restrictions.
@@ -190,3 +190,25 @@ The following are still open and must be checked against the complete official s
 - **End of Turn, Wounds and progression:** verify exact resolution order, rewards, hand limit, Forced Withdrawal, healing and level-up timing.
 
 **Audit conclusion:** the five standalone topic omissions are closed at the data level. Base-game coverage remains partial pending the depth checks above and the separate Site Description/City card audit.
+
+
+## 10. Deed Cards — source verification increment (v0.5.122)
+
+**Status:** The generic Deed Cards summary has been expanded against the complete Deed Cards section in the supplied Ultimate Edition Rulebook. The rulebook's printed page number for this section is 4; it sits within Basic Game Concepts (catalogue references may group the broader concept material under page 5).
+
+The record now explicitly covers:
+
+- The Deed-card family: Basic and Advanced Action cards, Spells, Artifacts and Wounds.
+- Playing a card from hand into the Play area.
+- Action-card basic and strong effects, and how the Action card's colour is determined.
+- Spell basic/strong effects, Night restriction and mana requirements, and Spell colour.
+- Artifact basic effect versus throwing it away for its strong effect.
+- Wounds being unplayable, and the four permitted sideways effects for other Deed cards.
+- Sideways restrictions: no Ranged Attack, Siege Attack or elemental Attack/Block.
+- Combining similar effects cumulatively, including across different card types.
+- Played-card discard and unplayed-card retention at turn end.
+- Additional mana, discard and throw-away costs, including the Wound exception.
+
+The entry is cross-linked to Effects, Composite Effects, Gain Effects, Discarding and Throwing Away, Mana, Wounds and Healing, Player Turn and End of Turn. This closes the generic Deed Cards first-pass gap; expansion-specific differences and card-by-card interactions remain for the later expansion audit.
+
+**Source boundary:** the supplied Walkthrough adds useful component taxonomy and setup context, but the record above is based on the Rulebook's own Deed Cards section. The fan-made player aid and Q&A compendium were not used as authority for these statements.
