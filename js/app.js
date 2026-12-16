@@ -1,4 +1,4 @@
-import {renderReference} from "./reference.js?v=0.5.62";
+import {renderReference} from "./reference.js?v=0.5.63";
 import {renderPlay} from "./play.js?v=0.5.58";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
