@@ -116,15 +116,17 @@
         "core_city_tiles": 1,
         "core_non_city_tiles": 2,
         "city": "Friendly; human and Dummy each place one Shield; neither is leader.",
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "countryside_tile_stack": "Place a Countryside tile with a Village on top; shuffle all remaining Countryside tiles and randomly select the rest required.",
+        "cards_and_skills": "Use one standard Dummy Player. Remove the four competitive Spells and the competitive interactive Skill; use the cooperative interactive Skill if available."
       },
       "special_rules": [
-        "Use Quest rules for this scenario.",
-        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic.",
-        "At the end of the first Day, remove both used Tactics from the game."
+        "Use the Quests rules for this scenario.",
+        "When taking Tactics, the human player chooses first; the Dummy Player takes one random remaining Tactic.",
+        "At the end of the first Day, remove both used Tactic cards from the game."
       ],
       "end_condition": "At the end of the second Day.",
-      "victory_condition": "Reputation +2 or higher.",
+      "victory_condition": "Have Reputation +2 or higher at the end of the second Day.",
       "scoring": {
         "base": "Quest points",
         "add_reputation_modifier": true,
@@ -316,15 +318,16 @@
         "core_city_tiles": 1,
         "core_non_city_tiles": 2,
         "city_level": 2,
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "cards_and_skills": "Use one standard Dummy Player. Remove the four competitive Spells and the competitive interactive Skill; use the cooperative interactive Skill if available."
       },
       "special_rules": [
-        "Use Quests rules and the Greatest Quester variant.",
-        "During movement, teleport to a safe space with no site and the same terrain by spending 1 Move per revealed space teleported; teleporting does not provoke rampaging enemies.",
-        "Portal, defeated rampaging-enemy spaces and burned monasteries count as spaces with no site if safe.",
-        "Movement may alternate between normal movement, teleporting and revealing new map tiles.",
-        "Revealing a new map tile grants 1 Fame; orient the tile in any direction before placing it.",
-        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+        "Use the Quests rules and the Greatest Quester variant.",
+        "During movement on your turn, teleport to a safe space with no site and the same terrain as your current space by spending 1 Move per revealed space teleported. Teleporting does not provoke rampaging enemies.",
+        "The portal space, a space with a defeated rampaging enemy, and a space with a burned monastery count as spaces with no site, provided they are safe.",
+        "During movement, you may alternate between normal movement, teleporting and revealing new map tiles as much as you like.",
+        "When revealing a new map tile, score 1 Fame and orient the tile in any direction before placing it.",
+        "When taking Tactics, the human player chooses first; the Dummy Player takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactic cards from the game."
       ],
       "end_condition": "At the end of the second Day.",
       "scoring": {
@@ -347,16 +350,20 @@
         "countryside_tiles": 7,
         "core_city_tiles": 1,
         "core_non_city_tiles": 2,
-        "city_level": 2,
         "dummy_player": "standard",
         "hero_specific_tile_setup": true,
-        "hero_specific_skill_set_aside": true
+        "hero_specific_skill_set_aside": true,
+        "city_levels": [
+          5,
+          8
+        ],
+        "cards_and_skills": "Inherit Solo Conquest setup: one standard Dummy Player; remove the four competitive Spells and the competitive interactive Skill; use the cooperative interactive Skill if available."
       },
       "special_rules": [
-        "Uses all Solo Conquest rules except where this scenario indicates otherwise.",
+        "Use all Solo Conquest rules except where this scenario indicates otherwise. This includes the six-round length, solo Tactic selection/removal, and one last human turn after both cities are conquered.",
         "Hero-specific countryside tile requirements: Goldyx uses base-game tiles 4, 9, 11 (Mage Towers); Tovak uses 3, 4, 10, 11 (exactly one Keep or Mage Tower); Wolfhawk uses a base-game Dungeon tile and Monster Den tile plus Lost Legion Maze tiles (7 or 9, 6 or 10, 12, 14); Braevalar uses base-game Monastery tiles 5 and 7; Coral uses base-game Dungeon tiles and Apocalypse Dragon Ziggurat tiles 7, 9, 16, 17. Remaining Countryside tiles are random.",
-        "Set aside Hero-specific Skill: Arythea Power of Pain; Goldyx Glittering Fortune; Norowas Bonds of Loyalty; Tovak Shield Mastery; Wolfhawk Know Your Prey; Krang Puppet Master; Braevalar Shapeshift; Coral Treasure Hunter.",
-        "First Level Up at level 2: take the set-aside Skill instead of flipping two Skills; still take one Advanced Action from the offer.",
+        "At the first Level Up (level 2), take the Hero-specific Skill set aside during setup instead of flipping two Skills; still take one Advanced Action from the offer.",
+        "At subsequent even-numbered Level Ups (levels 4, 6, 8 and 10), choose one of the two Skills flipped; you cannot take a Skill from the Common Skills.",
         "At subsequent even-numbered level-ups (4, 6, 8, 10), choose one of the two Skills flipped; cannot take from Common Skills.",
         "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
       ],
