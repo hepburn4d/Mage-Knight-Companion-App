@@ -231,3 +231,6 @@
 .reward-token.reward-command{display:grid;place-items:center;flex:0 0 36px;width:36px;height:36px;padding:0;border:0;background:transparent;box-shadow:none;outline:0;clip-path:none}
 .reward-command svg{display:block;width:36px;height:36px;overflow:visible}
 .reward-command svg polygon{vector-effect:non-scaling-stroke}
+
+/* Extracted reference artwork from MK_Reference_v3.pdf, page 5 · v0.5.77 */
+.reference-card-icon.reference-sprite{display:block;flex:0 0 44px;width:44px;height:44px;background-repeat:no-repeat;background-size:176px 176px;border-radius:5px}
