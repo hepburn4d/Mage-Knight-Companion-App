@@ -2,13 +2,13 @@
 
 **Updated:** 2026-12-16  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.141
+**Application version:** v0.5.143
 
 ## Automated validation
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-The latest verified GitHub Actions run for the current audit work is **run 49913304656 (run number 574)**. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+The latest verified GitHub Actions run before the v0.5.143 applicability correction is **run 49913304656 (run number 574)**. No workflow run is currently reported for the v0.5.143 commit. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
 
 A separate Vercel commit status reports **deployment rate limited — retry in 24 hours**. This is not a failed rules/data validation result. It means no successful deployment is verified for the latest commit. GitHub Pages/live-site behaviour has not been manually checked.
 
@@ -34,6 +34,7 @@ These figures describe repository structure and test coverage, not exhaustive tr
 - Scenario-specific and map-dependent procedures remain player-confirmed.
 - The official solo scenario catalogue has structural coverage; individual scenario procedures still need a complete line-by-line source audit and end-to-end playthroughs.
 - The Campaign Book solo transcription and structured campaign paths/score bands have been compared. Automated graph tests now cover reachability and references, but a physical campaign playthrough has not been performed.
+- Rules applicability now explicitly maps Hero-specific `coral` and campaign-mode `apocalypse_dragon_campaigns` tags to The Apocalypse Dragon filter. Solo/cooperative mode tags are interpreted separately; cooperative-only material remains excluded. Six focused local logic cases passed, but the full repository validation suite has not yet been run against v0.5.143.
 
 ## Opponent implementation boundary
 
