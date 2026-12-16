@@ -97,17 +97,21 @@
       "id": "deed-cards",
       "title": "Deed Cards",
       "category": "core_mechanics",
-      "summary": "Deed cards include Action cards, Spells, Artifacts and Wounds. Their play options depend on card type; non-Wound cards may also be played sideways for a basic effect.",
+      "summary": "Deed cards are Action cards (Basic and Advanced), Spells, Artifacts and Wounds. Each type has its own play and powering rules; non-Wound cards may also be played sideways for a limited basic effect.",
       "procedure": [
-        "Play a Deed card from hand by placing it in the Play area and resolving its effect.",
-        "An Action card provides its basic effect, or its strong effect when powered with one mana of the required colour.",
-        "A Spell requires one mana of its colour for its basic effect; at Night, its strong effect requires that mana plus one black mana.",
-        "An Artifact provides its basic effect, or may be thrown away for its strong effect.",
-        "A Wound cannot be played. Any other Deed card may be played sideways for Move 1, Influence 1, Attack 1 or Block 1.",
-        "Cards producing similar effects may be combined. At turn end, played Deed cards go to the discard pile; unplayed cards stay in hand unless discarded."
+        "All cards sharing the Deed-card back are Deed cards: Action cards (Basic and Advanced), Spells, Artifacts and Wounds. At the start of the game, players have only Basic Action cards in their Deed deck.",
+        "To play a Deed card from your hand, put it in your Play area and perform its stated effect.",
+        "An Action card, whether Basic or Advanced, provides its basic effect, or its strong effect when powered by one mana of the colour depicted for that strong effect.",
+        "A Spell provides its basic effect when powered by one mana of its depicted colour. During Night, it may instead provide its strong effect when powered by one mana of that colour plus one black mana. A Spell's colour is the colour required for its basic effect.",
+        "An Artifact provides its basic effect when played, or its strong effect when it is thrown away (removed from the game).",
+        "A Wound card cannot be played. Any non-Wound Deed card may be played sideways into the Play area to provide one of: Move 1, Influence 1, Attack 1 or Block 1.",
+        "Cards that provide similar effects, including cards of different types, may be played together. Stack them and add their effects to produce a cumulative effect.",
+        "At the end of the turn, all played Deed cards go to your discard pile. Unplayed cards remain in your hand unless you choose to discard one or more of them.",
+        "Some effects require extra mana, or require you to discard or throw away another card. You cannot play such an effect if you cannot pay the required cost or perform the required card action."
       ],
       "keywords": [
         "Deed",
+        "Deed card",
         "Action",
         "Basic Action",
         "Advanced Action",
@@ -116,7 +120,16 @@
         "Wound",
         "sideways",
         "power",
-        "strong effect"
+        "strong effect",
+        "basic effect",
+        "cumulative effect",
+        "discard",
+        "throw away",
+        "mana cost",
+        "Move 1",
+        "Influence 1",
+        "Attack 1",
+        "Block 1"
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
@@ -129,14 +142,22 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Sideways cards cannot provide Ranged Attack, Siege Attack or elemental Attack/Block.",
-        "Wounds cannot be discarded or thrown away by an effect unless that effect explicitly allows it.",
-        "An effect that requires extra mana or another card cannot be used if its cost cannot be paid."
+        "Sideways cards cannot provide Ranged Attack, Siege Attack, or any elemental Attack or Block (Fire, Ice or Cold Fire).",
+        "Wound cards cannot be played, discarded or thrown away to pay a card effect unless that effect explicitly allows it.",
+        "An Action card's colour is determined by the colour required for its strong effect; a Spell's colour is determined by the colour required for its basic effect.",
+        "A Spell's strong effect is available only at Night and requires its depicted-colour mana plus one black mana.",
+        "An Artifact's strong effect removes the Artifact from the game; it is not a discard.",
+        "An effect requiring extra mana or another card cannot be used when its cost cannot be paid."
       ],
       "related_rule_ids": [
         "player-turn",
         "using-mana",
-        "wounds-healing"
+        "wounds-healing",
+        "effects",
+        "composite-effects",
+        "discarding-throwing-away",
+        "gain-effects",
+        "end-of-turn"
       ],
       "status": "official_rule",
       "version": "1.0.0"
