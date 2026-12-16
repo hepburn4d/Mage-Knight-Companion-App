@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.112 · Volkare tracker note cleanup
+**Version:** v0.5.113 · Simplified Flow heading
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
