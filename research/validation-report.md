@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-16  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.140
+**Application version:** v0.5.141
 
 ## Automated validation
 
@@ -27,7 +27,7 @@ These figures describe repository structure and test coverage, not exhaustive tr
 
 ## Audit qualifications and unresolved source gaps
 
-- The 14 official Site Description cards have not been supplied as a complete readable set. The supplied `City_Reference_Cards.pdf` is a one-page city garrison-level reference, not the Site Description card set. Site-by-site rules therefore cannot yet be declared fully verified.
+- The 14 official Site Description cards have not been supplied as a complete readable set. The supplied `City_Reference_Cards.pdf` is a one-page composite of the four city garrison tables. Those tables have now been visually compared with the four City entries in `js/reference-cards.js` and match at levels 1–11. This does not verify full City card text or the Site Description card set; site-by-site rules therefore cannot yet be declared fully verified.
 - Fame thresholds for levels 1–10 are transcribed values pending confirmation against the physical board. The app requires the player to confirm level manually.
 - Reputation L/H positions remain a visual transcription pending physical-component confirmation.
 - Volkare Race Level score multiplier mapping remains unresolved where the source does not explicitly map labels to multipliers.
