@@ -465,3 +465,43 @@ Ambush and Pursuit from Shades of Tezla are now represented in a separate **Enem
 - The existing Unit resistance entries remain separate from enemy-token abilities. Player-versus-Player-only resistance details are not expanded in this solo-focused reference.
 
 **Result:** The enemy reference now distinguishes abilities, attack types and movement traits; corrects the Defend label and adds the Apocalypse Dragon Psychic Attack. A further card-by-card inventory of every faction token and scenario-specific enemy remains outside this general-reference increment.
+
+
+## 21. Apocalypse Dragon possessed enemies and head combat — focused expansion audit (v0.5.133)
+
+**Status:** The existing Apocalypse Dragon reference records were checked against the supplied Apocalypse Dragon Rulebook, especially the possessed enemy rules (printed p.7) and Apocalypse Dragon head/combat rules (printed pp.10–11). The Psychic Attack reference (printed p.8) was cross-checked because possessed tokens and the Control head can introduce Psychic Attacks.
+
+### Possessed enemy tokens
+
+The record now distinguishes the two physical tokens and makes the modifier application explicit:
+
+- The normal circular enemy token sits on top and determines the enemy type and its printed abilities.
+- The possessed token supplies the indicated Armor, topmost Attack and Fame modifiers, and may add an additional attack such as a Psychic Attack.
+- The Attack modifier applies to the normal enemy's topmost Attack only. If that topmost Attack is Summon, the modifier instead applies to the summoned enemy's topmost Attack.
+- Defeating the possessed enemy grants the Apocalypse Faction token specified by the effect that caused it to be drawn, in addition to other combat rewards.
+- If all possessed enemy tokens are already in use, use the indicated normal enemy without placing a possessed token beneath it.
+
+This replaces the shorter prior wording that could be read as applying the Attack modifier to all attacks, or as allowing a possessed token to be reused when the pile is exhausted.
+
+### Apocalypse Dragon heads
+
+The head procedure now includes several operational details that were too compressed in the previous summary:
+
+- The Dragon figure covers the three spaces specified by the scenario; they are not safe spaces. A Hero must move into one of those spaces to attack the Dragon.
+- Each head is a separate enemy with Arcane Immunity and its own level-dependent Armor and Attack values.
+- The Control head follows the highest level among the other four heads and can never be attacked.
+- A successful attack reduces a non-Control head by one level when its total Attack reaches the current Armor. A multiple of that Armor can reduce multiple levels.
+- Mark every level reduced with the player's Shield token, starting at the current level. Do not move the neutral level marker until combat has ended. All Attack abilities against one head must be committed together in the same attack during that combat phase.
+- Other enemies, including other Dragon heads, may be included in the same attack. Fortification and resistance restrictions apply normally.
+- The Control head's special levels are now explicit: at levels 4, 8 and 12 it adds its indicated bonus Attack to each other head's attacks; at levels 3, 7 and 11 it summons Apocalypse possessed enemies. At other levels, resolve its attack from the token as normal.
+- Control-summoned enemies are discarded after blocking or assigning damage and award no Fame or Faction tokens.
+- Head level markers move only after all combat is over. The Control head is then adjusted to the highest remaining level; it is never awarded Fame.
+- A head marked at level 1 does not attack. The Control head also does not attack when all four other heads have level 1 marked.
+
+### Scope and source boundaries
+
+The work updates only the existing two rule records; it does not duplicate scenario setup or scoring rules. Initial head levels remain scenario-specific and continue to come from the official solo scenario records. The solo companion does not add cooperative Dragon attacks or other multiplayer procedures.
+
+The Psychic Attack record remains separate because it describes the attack/block rules shared by possessed enemies and other Apocalypse Dragon encounters. No additional Psychic Attack rules were inferred from the head procedure.
+
+**Result:** The possessed-enemy and Dragon-head records now provide a more operational solo reference, with token placement, modifier scope, attack commitment, level-marker timing and Control-head behaviour stated explicitly. Individual scenario setup, starting levels and scenario overrides remain governed by their own official scenario entries.
