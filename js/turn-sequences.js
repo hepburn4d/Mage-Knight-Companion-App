@@ -42,8 +42,7 @@ const draw=()=>{
 const section=sections.find(s=>s.id===active)||sections[0];
 root.innerHTML=`<section class="panel turn-guide">
 <nav class="turn-guide-nav" aria-label="Turn sequence topics">${sections.map(s=>`<button type="button" data-turn-section="${s.id}" class="${s.id===active?"active":""}" aria-pressed="${s.id===active}">${esc(s.label)}</button>`).join("")}</nav>
-<section class="turn-guide-section"><h3>${esc(section.title)}</h3><p>${esc(section.intro)}</p>
-<div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></section>
+<section class="turn-guide-section"><div class="turn-guide-steps">${section.steps.map(([title,description],i)=>`<details class="turn-guide-step"><summary><span class="turn-guide-number">${i+1}</span><span>${esc(title)}</span></summary><div class="turn-guide-detail"><p>${esc(description)}</p></div></details>`).join("")}</div></section>
 
 </section>`;
 root.querySelectorAll("[data-turn-section]").forEach(button=>button.addEventListener("click",()=>{active=button.dataset.turnSection;draw();}));
