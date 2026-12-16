@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.80 · Add ability and resistance reference icons
+**Version:** v0.5.81 · Lazy-load reference artwork
 **Current stage:** Core solo flows and reference implementation  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
