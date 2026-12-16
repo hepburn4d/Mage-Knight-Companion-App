@@ -113,3 +113,48 @@ The Rules reference can be called complete for solo play only when:
 - Data validation and app-level search tests pass.
 
 **Conclusion:** the current Rules section is a useful partial reference, not a complete solo rules reference. This document records the first-pass gaps; it does not claim the site-card and scenario-book audits are finished.
+
+
+## 8. Second-pass audit — official solo scenarios and site-card material
+
+**Status:** Scenario-data inventory completed against the repository catalogue and the supplied official rulebooks. Individual scenario text still needs line-by-line verification before the Rules section can be called complete.
+
+### Official solo scenario inventory
+
+The repository's `official-solo-catalog.json` lists 17 dedicated official solo entries:
+
+| Source / expansion | Entries | Data coverage |
+|---|---:|---|
+| Base Game / Ultimate Edition | 2 | Both have setup, special rules, end condition and scoring in `base-game-solo.json`. |
+| The Lost Legion | 3 | Epic and Quest have structured phases/end conditions/scoring. Blitz is abbreviated and relies on inheritance from Epic; verify that the app resolves every inherited rule and scoring field. |
+| Shades of Tezla | 4 | All four records contain setup, special rules, end condition, victory condition and scoring. |
+| Apocalypse Dragon | 8 | All eight records contain setup, special rules, end condition and scoring; most also specify victory conditions, with scenario-specific exceptions. |
+| **Total** | **17** | Catalogue coverage exists; content-level validation remains open. |
+
+The catalogue correctly distinguishes dedicated solo scenarios from the Ultimate Edition's general permission to convert other missions using Solo Conquest-style modifications. That permission must not be presented as an official dedicated solo write-up or as a balance guarantee.
+
+### Scenario-data findings requiring follow-up
+
+- **First Reconnaissance — Solo:** the Ultimate Edition's solo variant is four rounds with a Dummy Player and no titles. The repository notes that later Apocalypse Dragon material has a solo summary; confirm that the app does not combine the two sources in a way that obscures which scoring text is being used.
+- **Solo Conquest:** the base-game record has the standard setup, removed competitive cards, Tactic procedure, last-turn rule and scenario scoring. Verify every number and timing against printed p.19 and the scoring card.
+- **Volkare's Return — Blitz:** the data record is an abbreviated variant with an `inherits` relationship and no standalone end/scoring fields. This is acceptable only if the consuming code reliably merges the inherited Epic record and applies all Blitz-specific overrides. Treat as a high-priority validation item.
+- **Volkare scenarios:** these use a different opponent engine, not the standard Dummy Player. Verify the shared Volkare setup, Unit/Source count changes, deck exhaustion, combat phases, and each scenario's end/scoring conditions against The Lost Legion source.
+- **Shades of Tezla:** four dedicated solo records are present. Check all starting modifiers, faction-specific rules, and any optional/higher-level setup notes against the expansion book; do not silently treat variants as mandatory.
+- **Apocalypse Dragon:** eight dedicated solo records are present. Check the detailed turn algorithms and exceptional end conditions carefully, particularly For the Council, Against the Apocalypse, Against the Horsemen, Against the Dragon, Apocalypse is Here, The Fractured Lands and Solo Conquest Challenge. Confirm campaign-only variants are clearly labelled as such.
+
+### Site Description and City cards
+
+The supplied `City_Reference_Cards.pdf` is a single-page visual reference showing the four city garrison-level tables. It is not the set of 14 Site Description cards described by the official walkthrough. The supplied Ultimate Edition walkthrough states that there are 14 Site Description cards and that each provides the rules for its corresponding map location. The generic rulebook also directs players to those cards for site-specific rules.
+
+Consequently, the current project materials do not provide a complete, readable inventory of all 14 site descriptions. The city-level reference page is useful supporting material, but it does not close the site-card audit. Until the actual Site Description cards (or a verified complete transcription) are available, the following remain open: site-by-site costs and rewards, interaction options, combat/setup exceptions, and any expansion-specific site variants. The companion should retain a clear pointer to the physical card wherever the card remains the authority; do not infer missing site text from summaries or fan-made aids.
+
+### Revised audit conclusion
+
+The repository already has broad structural coverage of the 17 dedicated official solo scenarios, but structural presence is not the same as verified accuracy. Volkare's Blitz inheritance is a specific implementation check. The site-card layer remains materially incomplete because the uploaded City Reference Cards file contains only the four city-level tables, not the 14 Site Description cards. The Rules reference therefore remains **not complete** for solo play.
+
+### Next verification order
+
+1. Inspect the scenario-loading code and test inherited Volkare Blitz data against Epic plus Blitz overrides.
+2. Verify the 17 scenario records against their cited official printed pages, including exact scoring and last-turn timing.
+3. Obtain or locate the full 14 Site Description cards; then audit every solo-relevant site against them.
+4. Complete the generic Rulebook depth checks and missing Basic Game Concepts records already listed above.
