@@ -524,16 +524,18 @@
       "id": "interaction",
       "title": "Interacting with Locals",
       "category": "interaction",
-      "summary": "Interacting with Locals is an Action at an eligible inhabited site. Apply the current Reputation modifier once, generate Influence, then spend it on the options available at that site.",
+      "summary": "Interacting with Locals is an Action at an eligible inhabited site. Generate and spend Influence using that site's options; only this Action receives the Reputation modifier and conquered-City Shield bonus.",
       "procedure": [
-        "Choose Interacting with Locals as your Action while at an eligible inhabited site. Check its Site Description card for available purchases and any site-specific rules.",
-        "If your Reputation marker is on the red X space, locals refuse to interact and you cannot take this Action.",
-        "At the start of the interaction, apply the modifier shown on your Reputation track to your Influence total. This modifier is fixed for the interaction; later Reputation changes during the same turn do not alter it.",
-        "Generate Influence using Deed cards, Skills, Units and other effects. A non-Wound Deed card may be played sideways for Influence 1.",
-        "If interacting in a conquered City, add one Influence for each of your Shield tokens on that City card. This City bonus and the Reputation modifier each apply once for the interaction, not once per purchase.",
-        "Spend Influence on any number and combination of the purchases offered at the site, provided you can afford them. You may alternate between generating Influence and spending it.",
-        "Recruit only Units permitted by the site's recruitment icon and currently available in the Unit offer, unless a specific site or scenario rule says otherwise. Recruiting does not immediately replenish the Unit offer.",
-        "Resolve purchases and their delivery timing as specified by the relevant Site Description card, City card or purchase rule."
+        "Choose Interacting with Locals as your Action while at an eligible inhabited site. Check its Site Description card or City card for the options available there.",
+        "Influence effects may be played at any time when their timing permits, including outside an Interaction. However, the Reputation modifier and conquered-City Shield bonus apply only when Interacting with Locals is the chosen Action for the turn.",
+        "When you declare the Interaction, immediately apply the Reputation modifier shown at your current track position. If your marker is on the red X space, you cannot interact at all.",
+        "If interacting in a conquered City, add one Influence for each of your Shield tokens on that City card. Apply the Reputation modifier and this City Shield bonus only once per turn, regardless of how many things you buy.",
+        "Generate Influence using Deed cards, Skills, Units and other effects. Any non-Wound Deed card may be played sideways to provide Influence 1. You may alternate between generating Influence and spending it.",
+        "Total the Influence provided by your cards and effects, together with the applicable Reputation modifier and City Shield bonus. Later Reputation changes during the turn do not alter the modifier already applied.",
+        "Spend Influence on any number and combination of the purchases offered at the site, provided you can afford them. Site-specific costs, eligibility and delivery timing are defined by the relevant Site Description or City card.",
+        "You may recruit a Unit from the Unit offer only if one of its recruitment icons matches the site. A newly recruited Unit may be used immediately, but its own Influence ability cannot be used to pay for its recruitment.",
+        "Recruiting does not immediately replenish the Unit offer. A newly gained Unit stays in your Unit area; follow Using Units if you have no free Command token.",
+        "Any unspent Influence disappears when you move from the Movement phase to the Action phase; it does not carry into the Action phase."
       ],
       "keywords": [
         "Influence",
@@ -562,18 +564,23 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "A player on the red X space of the Reputation track cannot interact at all.",
-        "The Reputation modifier is applied once at the start of the interaction; subsequent Reputation changes that turn do not change it.",
-        "At a conquered City, add one Influence for each Shield token belonging to the player on that City card. This is applied once per interaction.",
+        "A player on the red X space of the Reputation track cannot Interact with Locals, but may still take other actions that reduce Reputation.",
+        "Reputation modifies Influence only when Interacting with Locals is chosen as the Action. It does not modify Influence generated for another purpose, such as during Movement or Combat.",
+        "The Reputation modifier is fixed immediately when the Interaction is declared; later Reputation changes that turn do not alter it.",
+        "The Reputation modifier and bonus from Shield tokens on a conquered City card apply only once per turn, not once per purchase.",
+        "Influence effects can be played outside an Interaction when their own timing permits; the Reputation and City Shield bonuses do not apply outside an Interaction.",
+        "Any unspent Influence is lost when the player moves from the Movement phase to the Action phase.",
         "Specific purchases, costs, eligibility and delivery timing depend on the relevant Site Description or City card. Do not infer a universal menu for all inhabited sites.",
-        "The Unit offer is not immediately replenished when a Unit is recruited; it is refreshed at the start of a new Round."
+        "A newly recruited Unit may be used immediately, except that its own Influence ability cannot pay for its recruitment. The Unit offer is not immediately replenished."
       ],
       "related_rule_ids": [
         "reputation-influence",
         "player-turn",
         "using-units",
         "game-setup",
-        "round-sequence"
+        "round-sequence",
+        "gain-effects",
+        "deed-cards"
       ],
       "status": "official_rule",
       "version": "1.0.0"
@@ -582,17 +589,19 @@
       "id": "combat",
       "title": "Combat with Enemies",
       "category": "combat",
-      "summary": "Enemy combat has four ordered phases: Ranged and Siege Attack, Block, Assign Damage and Attack. Resolve each enemy's abilities, resistances, fortifications and damage separately, while observing the one-combat-per-turn limit.",
+      "summary": "Enemy combat resolves through four phases exactly once: Ranged and Siege Attack, Block, Assign Damage and Attack. Resolve each enemy attack and special ability correctly, then apply combat and site outcomes.",
       "procedure": [
         "Combat can begin through an assault on a fortified site, choosing an adventure-site combat action, burning a monastery, challenging adjacent rampaging enemies, or provoking a rampaging enemy during movement.",
-        "Reveal or draw all enemies involved in the combat. Only one enemy combat may occur during a player's turn, but a single combat may include multiple enemies when the rules cause them to join.",
-        "Ranged and Siege Attack phase: use only Ranged Attacks and Siege Attacks. Siege Attacks can target fortified enemies; Ranged Attacks cannot target enemies protected by fortification. If an enemy is fortified both by its site and its own Fortified ability, it cannot be targeted in this phase. Physical, Fire, Ice and Cold Fire resistance/inefficiency rules modify the effective Attack values.",
-        "Resolve each Ranged or Siege Attack against its selected enemy. An enemy is defeated when the effective attack value meets or exceeds its applicable Armor. Discard defeated enemy tokens and gain the Fame shown on them; do not resolve Level Up until the end of the turn. If all enemies are defeated, combat ends.",
-        "Block phase: resolve enemy abilities that occur at the start of this phase, including Summon. Then use Block effects against enemy attacks. Each enemy's attacks are handled separately; a Block must meet or exceed the relevant attack value to block it. Apply elemental Block efficiency, Swift and other enemy abilities.",
-        "Assign Damage phase: each unblocked enemy deals its damage. Assign damage according to the rules, including Unit eligibility, Hero Armor, Unit Armor, resistances and enemy abilities such as Brutal, Poison, Paralyze and Assassination. A Unit that is Wounded is not automatically destroyed unless a rule or ability says so; Paralyze is a specific exception.",
-        "Attack phase: use regular Attacks as well as any unused Ranged and Siege Attacks. Fortification restrictions no longer apply in this phase. Resolve resistance and Armor, defeat enemies, discard their tokens and gain Fame.",
-        "Resolve any remaining combat consequences, including a failed assault's return to the space from which it began, Reputation loss for assaulting, site ownership and Shield placement, and scenario/site rewards as applicable.",
-        "After combat, continue only with effects or procedures permitted by the turn and End of Turn rules. Combat consumes the turn's Action; the player cannot take a second Action."
+        "Reveal or draw all enemies involved. A single combat may include multiple enemies; a move can provoke more than one rampaging enemy, and an assault can combine site defenders with rampaging enemies. Only one enemy combat may occur during a player's turn.",
+        "Resolve the four combat phases in order, exactly once. The Ranged and Siege Attack, Block and Attack phases are optional; the Assign Damage phase is mandatory whenever unblocked enemy attacks remain.",
+        "Ranged and Siege Attack phase: use only Ranged Attacks and Siege Attacks. Ranged Attacks cannot target enemies protected by fortification; Siege Attacks can target enemies fortified once. An enemy fortified both by its site and its own Fortified ability cannot be targeted in this phase. Resolve each attack against its chosen target or group, applying relevant resistance and Armor.",
+        "Enemies defeated in the Ranged and Siege Attack phase are immediately removed from the combat and do not attack. Gain the Fame shown on each defeated enemy, but do not resolve Level Up until the end of the turn.",
+        "Block phase: resolve abilities that occur at the start of this phase, including Summon. Then block any number of enemy attacks. Handle each separate enemy attack individually, including multiple attacks from one enemy. Apply elemental Block efficiency and abilities such as Swift; a Block must meet the effective attack value to block that attack.",
+        "Assign Damage phase: each unblocked attack from an enemy that survived earlier phases deals its damage. Choose the order of unblocked attacks and assign damage to eligible Units and/or your Hero under the damage rules. A Unit can be assigned damage only once during a combat, even if resistance prevents it from taking a Wound.",
+        "When assigning damage to a Unit resistant to that attack, first reduce the damage by the Unit's Armor without taking a Wound. If damage remains, the Unit takes a Wound and reduces the remaining damage by its Armor again. Apply special abilities such as Brutal, Poison, Paralyze and Assassination as written.",
+        "Attack phase: use any remaining Attacks, including unused Ranged and Siege Attacks, and combine attack types as permitted. Fortification restrictions no longer apply in this phase. Resolve enemy resistance and Armor; discard defeated enemies and gain their Fame.",
+        "Resolve remaining combat consequences. A failed assault on a fortified site returns the Hero to the space from which the assault began; this is not the same as Forced Withdrawal. Apply the Reputation loss for the assault regardless of its outcome, and follow the relevant Site Description, City card or scenario for ownership, Shield placement and rewards.",
+        "Combat uses the player's Action for the turn; after combat, the player cannot take a second Action. Continue only with effects and procedures permitted by the turn and End of Turn rules."
       ],
       "keywords": [
         "combat",
@@ -630,14 +639,16 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Only one enemy combat is allowed per player turn, although multiple enemies may be included in one combat when the rules require or permit it.",
+        "Only one enemy combat is allowed per player turn, although a single combat can include multiple enemies.",
+        "The four combat phases are resolved once and in order. The Assign Damage phase is mandatory when unblocked enemy attacks remain; the other phases are optional.",
         "Only Ranged and Siege Attacks are usable in the first phase. Regular Attacks and sideways Attack 1 effects are not Ranged or Siege Attacks.",
-        "Fortification limits targets during the Ranged and Siege Attack phase. An enemy fortified both by its site and its own Fortified ability is protected even from Siege Attacks in that phase.",
+        "Fortification restricts targets during the Ranged and Siege Attack phase. An enemy fortified both by its site and its own Fortified ability cannot be targeted even by Siege Attacks in that phase.",
         "Fortification does not restrict attacks in the final Attack phase.",
-        "Each enemy attack is handled separately. A Block must meet the relevant attack value; apply elemental inefficiency and special enemy abilities before determining whether it is blocked.",
-        "Summon is resolved at the start of the Block phase; the summoned enemy replaces the summoning enemy for the Block and Assign Damage phases, then the summoned token is discarded.",
-        "Enemy abilities can alter damage assignment and Wound consequences. In particular, Poison, Paralyze, Assassination and Brutal have distinct effects; consult the enemy ability reference rather than treating them as ordinary damage.",
-        "Resistance rules differ for enemies and Units. Do not apply Unit resistance handling to enemy attack resistance or vice versa.",
+        "Each enemy attack is handled separately during the Block phase. A Block must meet the effective attack value after elemental inefficiency and special abilities.",
+        "Summon is resolved at the start of the Block phase; the summoned enemy replaces the summoning enemy for the Block and Assign Damage phases, then the summoned token is discarded. If the summoning enemy was defeated in the first phase, its Summon ability is ignored.",
+        "A Unit can be assigned damage only once during a combat, even if resistance prevents it from taking a Wound.",
+        "Resistance rules differ for enemies and Units. When a resistant Unit is assigned damage, its Armor reduces the damage once without a Wound; if damage remains, it is Wounded and its Armor reduces the remaining damage again.",
+        "Enemy abilities can alter damage assignment and Wound consequences. Poison, Paralyze, Assassination and Brutal have distinct effects; consult the enemy ability reference rather than treating them as ordinary damage.",
         "Assaulting a fortified site costs 1 Reputation regardless of the combat outcome. The relevant Site Description card governs site-specific defenders and rewards.",
         "Combat ends the player's Action for the turn; the player cannot perform a second Action afterwards.",
         "If, during a single combat, the Hero receives Wound cards into their hand equal to or greater than the Hero's unmodified Hand limit, the Hero is Knocked Out: immediately discard all non-Wound cards from hand. This threshold counts Wounds taken into hand during that combat, not Wounds already in hand before it."
@@ -648,7 +659,8 @@
         "wounds-healing",
         "end-of-turn",
         "fame-level-progression",
-        "reputation-influence"
+        "reputation-influence",
+        "using-units"
       ],
       "status": "official_rule",
       "version": "1.0.0"
