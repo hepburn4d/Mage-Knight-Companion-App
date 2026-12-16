@@ -29,10 +29,27 @@ export const referenceCardGroups=[
 ["Maze & Labyrinth","The sheet gives entry, path cost, combat, reward and partially-conquered reminders for both sites; see their individual entries in Sites & locations."]
 ]},
 {title:"Enemy token abilities",items:[
-["Defensive abilities","Fortified – Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site). Physical Resistance – All physical Attacks (including cards played sideways) are inefficient (halved). Fire Resistance – All Fire Attacks are inefficient (halved). The enemy ignores any non-Attack effects of red cards or Unit abilities powered by red mana. Ice Resistance – All Ice Attacks are inefficient (halved). The enemy ignores any non-Attack effects of blue cards or Unit abilities powered by blue mana. Both Fire and Ice Resistance – Also all Cold Fire Attacks are inefficient (halved). Elusive – An elusive enemy has an increased Armor value. The lower value is used only in the Attack phase, and only if all of the enemy attacks are successfully Blocked. Any Armor modifications apply to both values. Unfortified – All site fortifications are ignored for such an enemy. Arcane Immunity – The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply. Defense – The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."],
-["Offensive abilities","Swift – To block this enemy, you need twice as much Block as its Attack value. Brutal – If unblocked, it deals twice as much damage as its Attack value. Poison – If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile. Paralyze – If a Unit gets wounded because of an attack from an enemy with Paralyze, it is immediately destroyed (removed from the game). If a Hero takes one or more Wounds into his hand from a Paralyzing attack, he must immediately discard any non-Wound cards from his hand. Assassination – Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero. Cumbersome – In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked. Vampiric – An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
-]},
-{title:"Combat reference",items:[
+["Defensive abilities","",null,[
+["Fortified","Only Siege Attacks can be used against this enemy in the Ranged and Siege Attacks phase (no attacks at all if it also defends a fortified site)."],
+["Physical Resistance","All physical Attacks (including cards played sideways) are inefficient (halved)."],
+["Fire Resistance","All Fire Attacks are inefficient (halved). The enemy ignores any non-Attack effects of red cards or Unit abilities powered by red mana."],
+["Ice Resistance","All Ice Attacks are inefficient (halved). The enemy ignores any non-Attack effects of blue cards or Unit abilities powered by blue mana."],
+["Both Fire and Ice Resistance","Also all Cold Fire Attacks are inefficient (halved)."],
+["Elusive","An elusive enemy has an increased Armor value. The lower value is used only in the Attack phase, and only if all of the enemy attacks are successfully Blocked. Any Armor modifications apply to both values."],
+["Unfortified","All site fortifications are ignored for such an enemy."],
+["Arcane Immunity","The enemy is not affected by any non-Attack/Block effects. Effects that directly affect enemy attacks still apply."],
+["Defense","The first enemy that you attack in combat (either in the Ranged phase or the normal Attack phase) has its Armor value increased by the value of the Defend ability, until the end of that combat."]
+]],
+["Offensive abilities","",null,[
+["Swift","To block this enemy, you need twice as much Block as its Attack value."],
+["Brutal","If unblocked, it deals twice as much damage as its Attack value."],
+["Poison","If a Unit gets wounded because of an attack from an enemy with Poison, it is given two Wound cards instead of one. For each Wound a Hero takes into his hand from a Poisonous attack, he also puts one Wound into his discard pile."],
+["Paralyze","If a Unit gets wounded because of an attack from an enemy with Paralyze, it is immediately destroyed (removed from the game). If a Hero takes one or more Wounds into his hand from a Paralyzing attack, he must immediately discard any non-Wound cards from his hand."],
+["Assassination","Damage from this attack cannot be assigned to Units; if unblocked, it has to be all assigned to the hero."],
+["Cumbersome","In the Block phase, you may spend Move points; for each Move point spent, the attack is reduced by 1 for the rest of the turn. An attack reduced to 0 is considered successfully blocked."],
+["Vampiric","An enemy with the Vampiric ability has its Armor value increased by 1, for the rest of the combat, for each Unit its attacks wound and for each Wound its attacks cause to be added to a player’s hand."]
+]]
+]},{title:"Combat reference",items:[
 ["Offensive attack types","Fire Attack – Only Ice and Cold Fire Blocks are efficient when blocking this (others are halved). Ice Attack – Only Fire and Cold Fire Blocks are efficient when blocking this (others are halved). Cold Fire Attack – Only Cold Fire Blocks are efficient when blocking this (others are halved). Summon Attack – At the start of the Block phase, draw a random brown token for this enemy. It replaces the enemy in the Block and Assign Damage phases, then it is discarded."],
 ["Multiple attacks","Each Attack has to be handled (blocked or get their damage assigned) separately. Effects that prevent an enemy from attacking prevent all its attacks. An enemy is considered successfully blocked if all its Attacks are blocked."]
 ]},
