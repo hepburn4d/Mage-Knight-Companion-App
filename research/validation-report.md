@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.231
+**Application version:** v0.5.287
 
 ## Automated validation
 
@@ -576,3 +576,14 @@ Checkpoint 112 test correction: the first audit assertion still expected a separ
 
 
 Checkpoint 112 structured-data validation correction: the repository-wide validator retains the established `end_conditions`, `victory_condition` and `scoring` audit dimension contract. Preserved those dimension labels alongside the more granular scenario-specific coverage labels (including `inherited_scoring` for Blitz), rather than weakening the validator. The targeted guide tests passed in run 1188; the structured-data validator exposed this compatibility requirement. Source build advanced to v0.5.283; validation and Pages deployment are pending.
+
+
+## Checkpoint 113 — Shades of Tezla source provenance (v0.5.287)
+
+Reviewed the four dedicated Shades of Tezla solo scenario records against the supplied official expansion rulebook: Life and Death (printed pp.6–7), The Realm of the Dead (pp.9–10), The Hidden Valley (pp.10–11), and The Lost Relic (pp.12–13). The structured setup, special rules, scenario end, victory conditions and scoring were checked against their solo sections. The existing scenario guide exposes their Round limits, shared solo procedures, scenario-specific sections and scoring.
+
+The review identified a provenance gap for The Lost Relic: its higher-level character preparation explicitly cites printed pp.13–14, but the scenario-level source pages ended at p.13. Added a separate official setup audit for the higher-level preparation procedure on pp.13–14. The guide's existing source-page resolver now combines these references and reports pp.12–14. Regression coverage asserts the setup audit dimensions, higher-level preparation section and complete guide provenance.
+
+Also aligned the application module cache-busting version with the current app build. The repository's HTML shell and README were already at v0.5.286 while js/app.js still imported its modules with v0.5.283 query strings; v0.5.287 now consistently versions those imports. Site Description cards were not changed. This is a source/data/guide consistency audit, not a physical table playthrough.
+
+The v0.5.286 validation run 1200 passed. v0.5.287 validation and Pages deployment are pending verification.
