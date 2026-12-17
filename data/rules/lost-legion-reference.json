@@ -185,9 +185,9 @@
         "swift",
         "block all"
       ],
-      "source_id": "lost_legion_rulebook_2013",
+      "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
-        5
+        4
       ],
       "applies_to": [
         "lost_legion"
@@ -201,7 +201,10 @@
         "apocalypse-dragon-heads"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1",
+      "supporting_source_ids": [
+        "lost_legion_rulebook_2013"
+      ]
     },
     {
       "id": "arcane-immunity",
@@ -351,7 +354,10 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "shades_of_tezla_rulebook_2015"
+      ]
     },
     {
       "id": "assassination-enemies",
