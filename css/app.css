@@ -1147,6 +1147,29 @@ body::before{
   outline-offset:-3px;
 }
 
+
+/* Clean footer navigation artwork and remove the redundant active-tab plate · v0.5.286 */
+.bottom-nav{
+  background-color:transparent !important;
+  background-image:url("../assets/Ornate%20Dark%20Leather%20Tab%20Bar.png");
+  background-repeat:no-repeat;
+  background-position:center bottom;
+  background-size:100% 100%;
+}
+.bottom-nav button.active{
+  border-color:transparent !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  color:#f4dba9;
+}
+/* Keep the version label directly beneath the content panel. */
+#app.app-shell{padding-bottom:0}
+.app-footer{
+  margin:0 !important;
+  padding:0 12px !important;
+  line-height:1.2;
+}
+
 /* Use the supplied dark leather-and-gold plaque for the three key actions.
    Text and click behaviour remain live HTML controls above the artwork. */
 #app button.primary[data-action="start"],
