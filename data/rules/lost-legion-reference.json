@@ -55,7 +55,10 @@
         "Pay 2, 4 or 6 Move points. Move points left over from the Movement phase cannot be used; generate new Move effects during the action if needed.",
         "Reveal and fight the site's enemy: a tan enemy in a Maze or a red Draconum in a Labyrinth.",
         "If the enemy is defeated, claim the reward corresponding to the Move cost paid and mark that path with a Shield token.",
-        "Each path can be conquered only once. Another player may use a different unmarked path; once all paths are marked, the site cannot be entered again."
+        "Each path can be conquered only once. Another player may use a different unmarked path; once all paths are marked, the site cannot be entered again.",
+        "Community Q&A clarification (secondary source): You must be standing on the site to enter; being adjacent is insufficient, and you cannot enter a Maze or Labyrinth already marked with one of your Shield tokens.",
+        "Community Q&A clarification (secondary source): Movement-phase Move left unspent is lost when entering. Newly generated Action-phase Move can pay the path cost, and excess may carry into combat if the effect allows.",
+        "Community Q&A clarification (secondary source): Heal points generated during the Movement phase remain available while walking through the site, but any unspent Heal is lost when combat begins."
       ],
       "keywords": [
         "Maze",
@@ -84,7 +87,10 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "refugee-camp",
