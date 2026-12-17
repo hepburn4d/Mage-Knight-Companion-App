@@ -981,3 +981,22 @@ The rulebook directs players to the Site Description cards for the specific trap
 ### Regression protection
 
 Added assertions for the no-Unit-use rule, trap attack prevention/reduction distinction and floor-based mana-dice count. Oasis interaction and starting-turn Move 2 were checked against the same printed page and required no change.
+
+
+## 45. Apocalypse Dragon campaign carry-over setup audit (v0.5.163)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.21.
+
+### Starting at a higher level during a campaign
+
+Compared the campaign higher-level setup record with the complete printed procedure. The record already covered retaining cards from the previous scenario instead of drawing a fresh selection, campaign-defined starting level and Faction token selection, crystal purchases, Wound removal, returning Basic Action cards and other discarded cards, Banner Artifact placement, Reputation movement towards 0 and the starting-Reputation bonus, and replenishing missing Advanced Actions.
+
+The replenishment procedure was too general. It now specifies that the basic requirement is one Advanced Action for each even-numbered level, and identifies the exact cards shuffled back into the Advanced Actions deck: the Advanced Actions offer, Advanced Actions in the Units offer, and thrown-away Advanced Actions. It also explicitly preserves Advanced Actions that other players did not choose for the next scenario; those are not returned to the deck at this stage. One random Advanced Action is then drawn and kept for each card still missing.
+
+### Multiple Dummy Players variant
+
+Also checked the optional Multiple Dummy Players variant on printed p.45. The existing record correctly states that it may be used in solo or cooperative play, that each Dummy may use the normal Dummy Player or Proxy Player variant, and that all Tactic cards become available again if there are not enough at the start of a Round. No change was required.
+
+### Validation and scope
+
+Added regression checks for the Advanced Action requirement and exact replenishment pool, including the exclusion of unchosen cards belonging to other players. This pass covers the general campaign carry-over procedure and the named optional Dummy variant; it does not replace the separate scenario-by-scenario campaign progression audit.
