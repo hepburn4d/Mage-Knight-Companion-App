@@ -64,6 +64,18 @@
     "dummy_unflipped_cards": 1,
     "last_round_end_not_announced": 5,
     "cooperative_city_leader_bonus": 10,
-    "cooperative_city_leader_bonus_solo": false
+    "solo_conquest_city_leader_interpretation": {
+      "status": "unresolved_open_question",
+      "official_solo_conquest_rulebook": "The Ultimate Edition Solo Conquest scoring list on printed page 19 does not explicitly list City Leader victory points.",
+      "scoring_card": "The scoring card places City Leader victory points under the heading Conquest Scenarios.",
+      "secondary_community_source": "community_qa_2026_12_09",
+      "secondary_community_entry": "O31",
+      "secondary_community_printed_page": 40,
+      "interpretations": [
+        "Include City Leader victory points because Solo Conquest is a Conquest scenario.",
+        "Do not include City Leader victory points because the Solo Conquest scoring instructions do not explicitly award them."
+      ],
+      "implementation": "Do not automatically add or exclude City Leader victory points. Keep this as a table-level scoring choice until an authoritative clarification is available."
+    }
   }
 }
