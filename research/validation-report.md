@@ -476,3 +476,25 @@ Source build advanced from v0.5.265 to **v0.5.266** for the checkpoint 107 audit
 GitHub Actions validation **run 1138** (`50081683096`) passed on commit `33992fb0b6f064d88d6d247e0e68b2ab1f6eb1a2`. All workflow steps succeeded, including JavaScript syntax, Map Icons, the complete Ultimate Edition core-rules depth suite, Movement/Interaction, combat, End of Turn/Wounds, End of Round/scoring, Fame/Level/achievement, Reputation/Influence, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence/recovery and structured-data validation. The Mana-specific regression assertions passed as part of the core-rules depth step.
 
 GitHub Pages deployment **run 1589** (`50081681081`) completed successfully on the same commit. Its Jekyll build, artifact upload and Deploy to GitHub Pages job all succeeded. This verifies publication of source build **v0.5.266**.
+
+## Checkpoint 108 — Base-game solo scenarios (Ultimate Edition)
+
+The dedicated base-game solo scenario audit has now covered both Ultimate Edition entries against the supplied September 2018 rulebook, printed pp.18–19.
+
+- **First Reconnaissance — Solo (p.18):** confirmed four Rounds, two-player setup with eight Countryside tiles, one standard Dummy Player, Solo Conquest Tactic selection/removal, ascending-number Countryside order, no city conquest/entry, 1 Fame per newly revealed tile, no Elite Units, delayed Spell/Advanced Action reveal, standard Achievements without titles, and the optional pressure-free alternative that ignores the Dummy Player.
+- **Solo Conquest (p.19):** confirmed six Rounds, Wedge setup (7 Countryside, 2 city and 2 non-city Core tiles), city levels 5 then 8, standard Dummy Player, removal of competitive Spells 109–112 and the marked interactive Skill, solo Tactic procedure, final-turn timing, victory condition and all five printed scoring bonuses. Optional city-level adjustment and Megapolis are recorded as variants rather than default setup.
+- **Data correction:** removed the shared competitive Spell/interactive Skill removal from the First Reconnaissance record. Those removals are specific to Solo Conquest in the Ultimate Edition text. This prevents Solo Conquest setup from being incorrectly imposed on First Reconnaissance.
+- **Source separation:** Apocalypse Dragon p.23 is a later distinct First Reconnaissance Solo variant; its Spell/Skill removals, Gold Unit exclusion and goal/time scoring are not blended into the Ultimate Edition p.18 variant.
+- **Unresolved interpretation:** Compendium O31 City Leader scoring for Solo Conquest remains explicitly open; no scoring choice was hard-coded. Compendium Setup S1–S5 remains a secondary clarification for initially placed Wedge tiles.
+- **Regression tests:** extended tests/scenario-guide.test.mjs with scenario-specific assertions for both entries, including the corrected scope of card/Skill removal and unresolved City Leader scoring.
+- **Implementation boundary:** no new game automation or UI was introduced; scenario procedures remain reference data and player-administered.
+
+### Updated audit progress register
+
+- Map Icons catalogue: 16/16 first-pass targeted checks complete.
+- Dedicated official solo scenarios: 17 catalogued; 13 have now received targeted source work, including both base-game entries. Four Shades of Tezla scenarios still need their first full targeted audit. The 13 targeted records remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 18/18 first-pass topic depth checks complete.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla systematic audit remains outstanding.
+- Physical Site Description card inventory: closed and untouched.
+
+Source build advanced from v0.5.270 to **v0.5.271**. Automated validation and GitHub Pages deployment are pending verification.
