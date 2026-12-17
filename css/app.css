@@ -531,3 +531,18 @@ summary,
 
 /* Keep the third-card marker fully inside the clipped draw-history viewport · v0.5.238 */
 .dummy-card-trigger:after{top:-2px}
+
+
+/* Overlapped, colour-only Dummy Player draw history · v0.5.239 */
+.dummy-draw-track{gap:0}
+.dummy-draw-track .dummy-card-pull{
+  position:relative;
+  z-index:1;
+  flex:0 0 30px;
+  width:30px;
+  margin-left:-11px;
+  box-shadow:2px 2px 5px rgba(0,0,0,.3);
+}
+.dummy-draw-track .dummy-card-pull.dummy-card-first{margin-left:0}
+.dummy-draw-track .dummy-card-pull.dummy-card-trigger{z-index:2}
+.dummy-draw-separator{position:relative;z-index:3;flex:0 0 14px;margin:0 10px}
