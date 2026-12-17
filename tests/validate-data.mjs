@@ -770,6 +770,10 @@ assert(!firstReconSelector.optional_variants?.some(v=>v.id==="volkare-camp-in-pl
 
 // Rules Reference completion checkpoint v0.5.341.
 // The only intentionally unindexed rule record is PvP combat, outside this solo-only product.
+const coreRules=data["data/rules/core-reference.json"].records;
+const lostLegionRules=data["data/rules/lost-legion-reference.json"].records;
+const shadesRules=data["data/rules/shades-reference.json"].records;
+const apocalypseRules=data["data/rules/apocalypse-dragon-reference.json"].records;
 const allRuleRecords=[...coreRules,...lostLegionRules,...shadesRules,...apocalypseRules];
 const ruleRecordIds=new Set(allRuleRecords.map(record=>record.id));
 const soloUnindexed=["forced-withdrawal","greatest-quester","apocalypse-dragon-in-place-of-city","randomized-apocalypse-dragon-head-levels","alternative-random-mana-crystal-rewards","mage-knight-in-a-city","apocalypse-dragon-quest-card-faq","apocalypse-dragon-general-faq"];
