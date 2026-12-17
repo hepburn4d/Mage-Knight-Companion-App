@@ -270,6 +270,8 @@ console.log([
 
 const shadesRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
 const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
+const elusiveRule = shadesRules.procedure.find((step) => step.startsWith("Elusive:"));
+assert(elusiveRule.includes("two Armor values") && elusiveRule.includes("Ranged and Siege Attack phases") && elusiveRule.includes("all of that enemy's attacks") && elusiveRule.includes("prevented from attacking") && elusiveRule.includes("reduced to 0") && elusiveRule.includes("both values simultaneously"), "Elusive must preserve its two Armor values, attack-phase timing, successful-block condition, zeroed attack and simultaneous modifiers");
 const assassinationRule = shadesRules.procedure.find((step) => step.startsWith("Assassination:"));
 assert(assassinationRule.includes("go directly after the Hero") && assassinationRule.includes("cannot be assigned to a Unit") && assassinationRule.includes("all resulting damage") && assassinationRule.includes("additional effects") && assassinationRule.includes("blocked with help from Units"), "Assassination must direct unblocked damage and its additional effects to the Hero while retaining Unit-assisted blocking");
 assert(ambushRule.includes("cannot contain mountains or lakes") && ambushRule.includes("cannot cross a wall") && ambushRule.includes("adjacent space"), "Ambush must preserve the terrain, wall and rampaging-enemy route restrictions");
