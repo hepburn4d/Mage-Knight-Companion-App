@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.230
+**Application version:** v0.5.231
 
 ## Automated validation
 
@@ -130,3 +130,24 @@ Official *The Apocalypse Dragon* rulebook, printed p.8, audited for Oasis, Ziggu
 Floor enemy mapping verified against the printed table: Ziggurat — Green/Purple/Brown on floors 1/2/3; Pyramid — Gray/White/Red on floors 1/2/3. Floor rewards remain directed to the physical Site Description cards rather than duplicated or inferred here. The Site Description card inventory/UI remains closed and unchanged.
 
 Added dedicated Map Icons regression tests and wired them into GitHub Actions. Application build/cache versions advanced to v0.5.230. Automated validation passed in GitHub Actions run 977 (run ID 50063023671), including JavaScript syntax, Map Icons assertions, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured-data validation. GitHub Pages deployment run 1370 (run ID 50063043221) completed successfully on the checkpoint 94 report commit. This verifies the Pages workflow, not manual browser/device behaviour.
+
+
+## Checkpoint 95 — Lost Legion Map Icons audit
+
+Official *The Lost Legion* rulebook, printed pp.4–5, checked against the existing Walls, Deep Mines, Refugee Camp, Maze and Labyrinth references. The Maze/Labyrinth procedures were also cross-checked against the supplied Q&A compendium where the reference explicitly labels secondary-source clarifications.
+
+The Refugee Camp entry now states the official recruitment cost modifiers: village-recruitable Units retain normal cost; Units requiring a keep, mage tower or monastery cost +1 Influence; city-only Units cost +3 Influence. It also clarifies that normal interaction rules apply, including Reputation modifiers and recruiting multiple Units. Walls, Deep Mines, Maze and Labyrinth were checked against their official expansion procedures; no unsupported changes were made to those entries. Existing maze/labyrinth Q&A clarifications remain explicitly identified as secondary-source material.
+
+Added regression assertions for all five entries, including wall movement/fortification/provocation rules, Deep Mines crystal choice, Refugee Camp costs, and maze/labyrinth companion Unit, path costs, enemy types, reward and partial-conquest rules. The physical Site Description card inventory remains closed and untouched.
+
+### Audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16 top-level site entries. 8 have now received a targeted official-source audit (Crystal Mines, Magical Glade, Village, Monastery, Monster Den, Spawning Grounds and Tomb remain, plus Volkare’s Camp = 8 remaining). Pyramid, Ziggurat, Oasis, Walls, Deep Mines, Refugee Camp, Maze and Labyrinth are audited.
+- Dedicated official solo scenarios: 17 catalogued. 11 have received targeted source work on scenario setup/overrides/end conditions/scoring (8 Apocalypse Dragon and 3 Volkare/Lost Legion entries); 6 still need their first full targeted scenario audit (2 base-game and 4 Shades of Tezla). The 11 are not yet fully signed off end-to-end.
+- Integrated Ultimate Edition core rules: 18 solo-relevant topic areas in the first-pass matrix; the five missing Basic Game Concepts topics have been added, but depth validation of the complete sections remains open.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It is not part of the remaining workload and will not be reopened.
+
+This register separates catalogue presence from content-level verification. A single overall completion percentage would be misleading until the remaining core and expansion sub-rule checks are decomposed into equally sized testable units.
+
+Application version advanced to v0.5.231. GitHub Actions validation and Pages deployment are pending for this checkpoint.
