@@ -1887,7 +1887,7 @@ body{
 html{
   min-height:100%;
   background-color:#e7d4b0;
-  background-image:url("../assets/paper-background.jpg");
+  background-image:url("../assets/paper-background-mirrored.svg");
   background-repeat:repeat-y;
   background-position:center top;
   background-size:100% auto;
