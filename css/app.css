@@ -426,3 +426,16 @@
 .score-field small{min-height:2.8em;line-height:1.45}
 .scoring-total .secondary{width:100%;min-height:48px;margin-top:12px;color:var(--paper-ink);border-color:#77634a}
 @media(max-width:520px){.score-input-grid{grid-template-columns:minmax(0,1fr);gap:16px}.score-field>span{min-height:0}.score-field small{min-height:0}.score-field .search-field,.score-field select{min-height:54px;font-size:16px}.scoring-section{padding:16px}.scoring-total{padding:16px}}
+
+
+/* Compact Dummy Player opponent chooser · v0.5.203 */
+.dummy-round-panel .hero-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:8px 0 5px}
+.dummy-round-panel .hero-tile{display:flex;align-items:center;justify-content:space-between;gap:7px;min-height:46px;padding:7px 9px}
+.dummy-round-panel .hero-tile-name{font:700 12px Cinzel,serif;line-height:1.15}
+.hero-crystal-list{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex:0 0 auto}
+.hero-crystal-list .hero-crystal{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid currentColor;border-radius:50%;font:800 11px Inter,sans-serif;line-height:1}
+.hero-crystal-list .hero-crystal-red{background:#a94f45;border-color:#8f3e36;color:#fff8ef}
+.hero-crystal-list .hero-crystal-green{background:#56815c;border-color:#426b49;color:#fff}
+.hero-crystal-list .hero-crystal-blue{background:#54849a;border-color:#3d6d83;color:#fff}
+.hero-crystal-list .hero-crystal-white{background:#f4f0e6;border-color:#c9c0ae;color:#30271e}
+@media(max-width:360px){.dummy-round-panel .hero-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.dummy-round-panel .hero-tile{padding:7px 6px}.dummy-round-panel .hero-tile-name{font-size:10px}.hero-crystal-list{gap:3px}.hero-crystal-list .hero-crystal{width:20px;height:20px}}
