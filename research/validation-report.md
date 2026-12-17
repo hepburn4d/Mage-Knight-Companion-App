@@ -104,3 +104,8 @@ Official Lost Legion printed pp.6 and 9 audited. Added Cooperative Skill ownersh
 ## Checkpoint 90 — Lost Legion scenario-specific overrides
 
 Official Lost Legion printed pp.14–19 reviewed. Added Return Epic city-defense outcomes, Blitz inheritance and four-Round override, and Quest portal, assault, wound and slow-down exceptions. Added searchable rules and regression coverage. Validation passed in GitHub Actions run 949 on commit `ff54da982a2381b690e21c4df166c43686a0d7e7`. JavaScript syntax, Dummy Player, Volkare transitions and city outcomes, scenario-guide inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured game data all passed.
+
+
+## Checkpoint 91 — Lost Legion optional variants
+
+Official Lost Legion printed pp.11–12 audited. Added structured references and regression tests for Volkare's Camp in Place of a City, More Players, and competitive Slowing Down the Leader variants. Community Q&A used only for camp token reveal, occupancy and extra component clarifications. Validation pending.
