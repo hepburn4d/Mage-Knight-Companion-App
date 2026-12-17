@@ -188,4 +188,4 @@ No content correction was warranted in these three records during this pass. Add
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
-Source build advanced to v0.5.233 for this audit/test increment. Automated validation and GitHub Pages deployment are pending verification.
+Source build advanced to v0.5.233 for this audit/test increment. Automated validation passed in GitHub Actions run 997 (run ID 50066011271) on commit `a9742b5220b7e3fbf0ac9ec3b220e9d01f39482b`. All syntax, Map Icons, new core-rule depth assertions, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured-data checks passed. GitHub Pages deployment run 1395 (run ID 50066008561) completed successfully on the same commit; build, deploy and report-build-status jobs all succeeded. This verifies the GitHub Pages workflow, not manual browser/device behaviour.
