@@ -766,3 +766,37 @@ assert(soloConquestSelector.optional_variants.some(v=>v.id==="volkare-camp-in-pl
 assert(soloConquestSelector.optional_variants[0].compatibility.includes("does not already include Volkare"));
 assert(soloConquestSelector.optional_variants[0].printed_pages.includes(11));
 assert(!firstReconSelector.optional_variants?.some(v=>v.id==="volkare-camp-in-place-of-city"));
+
+
+// Rules Reference completion checkpoint v0.5.341.
+// The only intentionally unindexed rule record is PvP combat, outside this solo-only product.
+const allRuleRecords=[...coreRules,...lostLegionRules,...shadesRules,...apocalypseRules];
+const ruleRecordIds=new Set(allRuleRecords.map(record=>record.id));
+const soloUnindexed=["forced-withdrawal","greatest-quester","apocalypse-dragon-in-place-of-city","randomized-apocalypse-dragon-head-levels","alternative-random-mana-crystal-rewards","mage-knight-in-a-city","apocalypse-dragon-quest-card-faq","apocalypse-dragon-general-faq"];
+for(const id of soloUnindexed){
+  const record=allRuleRecords.find(item=>item.id===id);
+  assert(record, `Missing solo-scope rule record: ${id}`);
+  assert(rulesCatalog.some(topic=>(topic.record_ids||[]).includes(id)), `Solo-scope rule record is not indexed: ${id}`);
+}
+for(const record of allRuleRecords){
+  for(const relatedId of record.related_rule_ids||[]){
+    assert(ruleRecordIds.has(relatedId)||rulesCatalog.some(topic=>topic.id===relatedId), `Broken related-rule link: ${record.id} -> ${relatedId}`);
+  }
+}
+const pvpRecord=allRuleRecords.find(record=>record.id==="player-versus-player-combat");
+assert(pvpRecord && !rulesCatalog.some(topic=>(topic.record_ids||[]).includes("player-versus-player-combat")), "PvP remains intentionally outside the solo-only searchable reference");
+for(const topic of rulesCatalog){
+  if(topic.record_ids?.length)for(const id of topic.record_ids)assert(ruleRecordIds.has(id), `Catalogue references missing rule record: ${topic.id} -> ${id}`);
+}
+const shadesAbilities=shadesRules.find(record=>record.id==="shades-enemy-token-abilities");
+const shadesFactionTokens=shadesRules.find(record=>record.id==="shades-faction-tokens");
+const shadesSites=shadesRules.find(record=>record.id==="shades-location-tiles");
+const shadesLeaders=shadesRules.find(record=>record.id==="shades-faction-leaders");
+assert(shadesAbilities.procedure.some(step=>step.startsWith("Defend:")));
+assert(shadesAbilities.procedure.some(step=>step.startsWith("Pursuit:")));
+assert(shadesAbilities.procedure.some(step=>step.includes("Optional Ambush variant")));
+assert(shadesFactionTokens.procedure.some(step=>step.includes("1 Fame or 3 Influence")));
+assert(shadesFactionTokens.exceptions.some(step=>step.includes("Just Fame")));
+assert(shadesSites.procedure.some(step=>step.includes("Graveyard's movement cost")));
+assert(shadesLeaders.procedure.some(step=>step.includes("level marker only after all participants finish")));
+console.log("Rules Reference catalogue, solo-scope indexing, related links and Shades of Tezla source coverage assertions passed.");
