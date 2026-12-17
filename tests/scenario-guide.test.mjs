@@ -133,3 +133,23 @@ for (const [group, expectedLabel] of [[baseSolo, "shared"], [volkare, "common"],
 }
 assert.equal(scenarioGuideSections({ rounds: 4 })[0][1], "4 Rounds");
 assert.equal(baseShared.opponent, "standard_dummy");
+
+
+const guideSectionsFor = (id, group) => {
+  const record = group.scenarios.find(item => item.id === id);
+  return scenarioGuideSections({ ...resolveScenarioInheritance(record, group.scenarios), shared_rules: group.common_solo || group.shared || group.common });
+};
+const lostRelicSections = guideSectionsFor("lost_relic_solo", shades).map(([name]) => name);
+assert(lostRelicSections.includes("Higher-level character preparation"), "Lost Relic guide must show the full higher-level preparation procedure");
+assert(lostRelicSections.includes("Elite Unit exclusions"), "Lost Relic guide must show its Elite Unit exclusion");
+const volkareEpicSections = guideSectionsFor("volkares_return_epic", volkare).map(([name]) => name);
+for (const section of ["Volkare deck setup", "Volkare deck exhaustion", "Scenario overrides", "Final turn after victory", "Scoring scope"]) {
+  assert(volkareEpicSections.includes(section), `Volkare guide must show ${section}`);
+}
+const soloChallengeSections = guideSectionsFor("solo_conquest_challenge", apocalypse).map(([name]) => name);
+assert(soloChallengeSections.includes("Hero objectives"), "Solo Conquest Challenge guide must show Hero objectives");
+assert(soloChallengeSections.includes("Hero-specific scoring adjustments"), "Solo Conquest Challenge guide must show Hero scoring adjustments");
+const apocalypseSections = guideSectionsFor("against_the_apocalypse_solo", apocalypse).map(([name]) => name);
+assert(apocalypseSections.includes("End-condition timing"), "Against the Apocalypse guide must show end-condition timing");
+const horsemenSections = guideSectionsFor("against_the_horsemen_solo", apocalypse).map(([name]) => name);
+assert(horsemenSections.includes("Campaign variant reference"), "Against the Horsemen guide must show its campaign variant reference");
