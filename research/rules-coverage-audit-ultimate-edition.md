@@ -1694,3 +1694,27 @@ The official rulebook remains primary: use its explicitly listed Solo Conquest b
 ### Validation
 
 Pending for v0.5.217.
+
+
+## 82. Shades of Tezla solo scenario end conditions and scoring — v0.5.218
+
+**Primary source:** *Mage Knight Board Game: Shades of Tezla Expansion Rulebook*, printed pp.6–7, 9–11 and 12–13. No community Q&A material was used to establish this checkpoint.
+
+### Finding
+
+A direct check of all four Shades of Tezla solo scenarios confirms the structured end conditions, victory objectives and scenario-specific scoring values against the official rulebook. The audit preserves the distinction between the trigger for the final turn, the success condition and the score awarded after play. The Lost Relic rule's immediate end if the Round ends during its final-turn sequence is explicitly retained.
+
+### Changes made
+
+- Added official-source audit metadata to all four scenario records in `data/scenarios/shades-of-tezla-solo.json`, including authority, printed pages and the dimensions verified.
+- Added a scenario-by-scenario end/scoring comparison to `research/sources/shades-of-tezla-solo-detailed.md`.
+- Added regression assertions for source status/pages, Fame/Achievements/no-titles baselines, each scenario-specific bonus, and the Lost Relic final-turn exception.
+- No scoring-calculator behaviour or gameplay flow was changed.
+
+### Authority note
+
+All findings in this checkpoint are transcribed from the official Shades of Tezla rulebook. Community references remain secondary and were not needed here. The audit verifies end/scoring dimensions; it does not claim that every setup and site procedure in the four scenarios has completed a full audit.
+
+### Validation
+
+Pending for v0.5.218.
