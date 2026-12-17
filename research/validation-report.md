@@ -44,7 +44,7 @@ The Proxy Player guide presents the official objective categories and action-spe
 
 ## Deployment and device testing
 
-The v0.5.214 GitHub Pages deployment workflow was last observed in progress; the v0.5.215 deployment is pending. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
+The v0.5.215 repository-data validation passed in **run 50047875176 (run number 877)** on commit `1dd6ad56f7e398457f944f73203ffbf46adf21f9`. The v0.5.215 GitHub Pages build-and-deployment workflow is **run 50047879577 (run number 1200)** and remains in progress. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
 
 ## Next audit priorities
 
@@ -58,4 +58,4 @@ The v0.5.214 GitHub Pages deployment workflow was last observed in progress; the
 
 ## Latest source audit update (v0.5.215)
 
-Section 79 cross-checks solo scenario map setup against Ultimate Edition p.19, Apocalypse Dragon p.23 and the Q&A compendium Setup S1–S5. It records that initially placed Wedge tiles count toward scenario totals, the Solo Conquest Wedge starts with two Countryside tiles already revealed (five remain to explore), tile counts are random draws from the full pool, and First Reconnaissance is the ascending-number exception. Validation and Pages deployment for v0.5.215 are pending.
+Section 79 cross-checks solo scenario map setup against Ultimate Edition p.19, Apocalypse Dragon p.23 and the Q&A compendium Setup S1–S5. It records that initially placed Wedge tiles count toward scenario totals, the Solo Conquest Wedge starts with two Countryside tiles already revealed (five remain to explore), tile counts are random draws from the full pool, and First Reconnaissance is the ascending-number exception. Automated validation passed (run 877); GitHub Pages deployment (run 1200) remains in progress.
