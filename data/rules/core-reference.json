@@ -61,7 +61,7 @@
         "Each player flips face up all Banner Artifacts and Skill tokens in their play area. At this time they may choose to discard a Banner assigned to one of their Units.",
         "Each player Readies all Units, including Wounded Units (this does not heal them), shuffles all their Deed cards to form a new Deed deck, and draws up to their Hand limit.",
         "Apply Hand limit bonuses from a Keep or City the player is on or adjacent to. If both would apply, use only the higher bonus. Apply any 'next time you draw cards' Hand limit effect that carries over from the player's last turn of the previous Round.",
-        "Choose Tactics in ascending Fame order, lowest Fame first. For a tie, the player whose Round Order token is currently higher chooses first. Follow any 'when you take this Tactic' instruction immediately.",
+        "Choose Tactics in ascending Fame order, lowest Fame first. For a tie, the player whose Round Order token is in the lower position in the Round Order column chooses first. Follow any 'when you take this Tactic' instruction immediately.",
         "Rearrange Round Order tokens by Tactic number, lowest number first. Set aside any unclaimed Tactics.",
         "Players take turns in the new Round Order, from top to bottom, then repeat from the top.",
         "If a player's Deed deck is empty at the start of their turn, they may announce End of Round instead of taking that turn. If they do, each other player takes one final turn and then the Round ends. The separate Player Turn rules determine when an empty deck makes the announcement mandatory.",
@@ -111,7 +111,8 @@
         "Wounded Units become Ready at Round start but remain Wounded.",
         "A player with an empty Deed deck and no cards in hand must announce End of Round if it has not already been announced; with cards remaining in hand, the player may announce or continue. See A Player's Turn.",
         "Scenario end conditions and final-turn instructions take precedence over the generic Round ending; if both Round end and scenario end occur, the earlier event determines the final-turn procedure.",
-        "No effects may be played after a player's last turn of the Round, even effects normally usable during another player's turn."
+        "No effects may be played after a player's last turn of the Round, even effects normally usable during another player's turn.",
+        "For a Fame tie when choosing Tactics, the lower-positioned Round Order token chooses first; in the first Round this means the player who selected their Hero last."
       ],
       "related_rule_ids": [
         "game-flow",
@@ -124,7 +125,7 @@
         "dummy-player"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "deed-cards",
@@ -828,6 +829,7 @@
         "Shuffle the Artifact deck and place it face down; Artifacts are not displayed in an offer. Stack the Wound cards face up.",
         "Shuffle the Spell deck and reveal three cards for the Spell offer. Prepare the Advanced Action deck and reveal three cards for its offer.",
         "Leave an empty area for the Common Skill offer. Separate the Regular and Elite Unit decks. Reveal the initial Unit offer with Regular Units equal to the number of actual players plus two.",
+        "For each monastery already on the map, add one Advanced Action card to the Unit offer; this is in addition to the initial Regular Unit cards.",
         "Place the Day/Night board Day side up. Roll Source dice equal to the number of actual players plus two. At least half must show basic colours (red, blue, white or green); if not, reroll all gold and black dice together until the condition is met.",
         "Display the Day Tactics and set the Night Tactics aside. Prepare the Round Order spaces; the player who selected their Hero first starts at the top.",
         "Build the tile deck as directed by the scenario: select the required Countryside tiles randomly, choose the specified number of city and non-city Core tiles, shuffle the Core tiles together and place the shuffled Countryside tiles on top.",
@@ -877,7 +879,8 @@
         "Initial Source dice and Unit offer size use the number of actual players, not a standard Dummy Player; follow any explicit scenario-specific adjustments.",
         "The initial Source must have at least half its dice showing basic colours; reroll all gold and black dice together if necessary.",
         "Site Description cards own the rules for individual sites; consult them when each site is revealed.",
-        "Solo scenarios may specify card removals, opponent setup and other changes. Apply these before play rather than assuming the multiplayer component list is unchanged."
+        "Solo scenarios may specify card removals, opponent setup and other changes. Apply these before play rather than assuming the multiplayer component list is unchanged.",
+        "The Unit offer may contain Advanced Action cards for monasteries already on the map; these are not part of the Advanced Action offer."
       ],
       "related_rule_ids": [
         "game-flow",
@@ -887,7 +890,7 @@
         "dummy-player"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "fame-level-progression",
