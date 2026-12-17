@@ -1239,3 +1239,16 @@ The v0.5.174 workflow passed JavaScript syntax and all six domain/session test g
 ### Outcome and limits
 
 This is a test wording correction only. The rule remains a maximum of one token of a given name in a turn, subject to the token's own text specifying an exception. Card-specific effects remain unaudited until the actual reference cards are available. Validation of v0.5.175 is pending.
+
+
+## 58. Shades of Tezla Ambush route clarification — v0.5.176
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.2.
+
+### Rule-data refinement
+
+The existing Ambush summary captured the two-space trigger and rampaging-enemy adjacency restriction, but compressed the route conditions into a generic reference. Expanded the procedure to state the printed conditions explicitly: the Hero moves directly between two spaces each within two spaces of the enemy; the destination is adjacent or has a revealed space between it and the enemy; that revealed space cannot contain mountains or lakes; and, when using The Lost Legion, the route cannot cross a wall. The existing distinction that rampaging Ambush enemies can only be challenged from an adjacent space is retained.
+
+### Validation and scope
+
+Added a regression assertion for the terrain, wall and rampaging-enemy restrictions. This is a precision improvement to the existing official rule record, not a change to the rule. No optional Ambush/Pursuit variants were promoted to default rules. Validation of v0.5.176 is pending.
