@@ -343,7 +343,7 @@ Audited the integrated Ultimate Edition Deed Cards rules against the supplied Se
 - **Printed rulebook (p.4):** confirmed the four Deed-card families; Basic/Advanced Action powering; Spell basic/strong effects and Night-only black-mana requirement; Artifact basic effect versus throw-away strong effect; Wound restrictions; sideways Move/Influence/Attack/Block values; cumulative effects; end-of-turn disposition; and additional mana/card costs.
 - **Official Walkthrough (p.4):** made explicit that sideways cards cannot be powered by mana, that Spell and Artifact cards may also be played sideways, that “Action card” means Basic or Advanced Action, and that “any/a card” excludes Wounds unless stated.
 - **Compendium (p.31, Minimum Turn S1–S3):** recorded as secondary clarification, not printed rulebook text: every turn must include at least one Deed card played from hand or, failing that, one unplayed card must be discarded. Unit, Skill or site use alone does not satisfy this requirement; qualifying examples include playing an Artifact for its strong effect, placing a Banner from hand, and an explicitly permitted Wound sideways play.
-- No expansion modification was identified that changes the general Deed-card taxonomy or these core play modes in the integrated Ultimate Edition. Expansion card text and special abilities remain subject to their own authoritative wording.
+- **Lost Legion:** adds new Advanced Action, Spell and Artifact cards and new card-specific effects; it does not replace the general Deed-card play framework audited here. **Shades of Tezla:** no general Deed-card framework replacement was identified in its supplied rules. **Apocalypse Dragon:** includes later expansion-specific card material, including dual-colour Action-card references in Proxy-player guidance; these are not retroactively treated as integrated Ultimate Edition core rules. Individual expansion card text remains governed by its own source.
 
 ### Existing implementation cross-check
 
@@ -361,4 +361,4 @@ Extended tests/core-rules.test.mjs to assert the official source and printed pag
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
-Source build advanced to v0.5.261. Automated validation and GitHub Pages deployment pending verification.
+Source build v0.5.261. GitHub Actions validation run 1108 (workflow run ID 50079552213) completed successfully: syntax checks, all rule-depth suites, opponent/campaign/session tests and structured-data validation passed. The last independently confirmed GitHub Pages deployment remains run 1539 for v0.5.260; a new Pages deployment for v0.5.261 could not be triggered or verified through the available GitHub connection in this session.
