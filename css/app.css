@@ -439,3 +439,26 @@
 .hero-crystal-list .hero-crystal-blue{background:#54849a;border-color:#3d6d83;color:#fff}
 .hero-crystal-list .hero-crystal-white{background:#f4f0e6;border-color:#c9c0ae;color:#30271e}
 @media(max-width:360px){.dummy-round-panel .hero-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.dummy-round-panel .hero-tile{padding:7px 6px}.dummy-round-panel .hero-tile-name{font-size:10px}.hero-crystal-list{gap:3px}.hero-crystal-list .hero-crystal{width:20px;height:20px}}
+
+
+/* Collapsible Reference categories and entry indicators · v0.5.204 */
+.reference-category{margin-top:10px;border:1px solid #bda987;border-radius:6px;background:rgba(239,226,200,.42);overflow:hidden}
+.reference-category-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:10px 13px;cursor:pointer;list-style:none;color:var(--paper-ink);font:700 15px Cinzel,serif}
+.reference-category-heading::-webkit-details-marker{display:none}
+.reference-category-heading::marker{content:""}
+.reference-category-icon,.reference-expand-icon{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:0 0 26px;width:26px;height:26px}
+.reference-category-icon::before,.reference-category-icon::after,.reference-expand-icon::before,.reference-expand-icon::after{content:"";position:absolute;width:15px;height:2px;border-radius:2px;background:currentColor;transition:transform .2s ease,opacity .2s ease}
+.reference-category-icon::after,.reference-expand-icon::after{transform:rotate(90deg)}
+.reference-category[open]>.reference-category-heading .reference-category-icon::after{transform:rotate(135deg)}
+.reference-category[open]>.reference-category-heading .reference-category-icon::before{transform:rotate(45deg)}
+.reference-category-content{padding:0 10px 9px;border-top:1px solid rgba(141,116,77,.28)}
+.reference-category-content>.reference-card:first-child{border-top:0}
+.reference-card>summary{position:relative;gap:9px;min-height:56px;padding:5px 3px;list-style:none}
+.reference-card>summary::-webkit-details-marker{display:none}
+.reference-card>summary::marker{content:""}
+.reference-card>summary>.reference-expand-icon{margin-left:auto;color:#806b4c}
+.reference-card[open]>summary>.reference-expand-icon::after{opacity:0;transform:rotate(0)}
+.reference-card-body{padding-top:2px}
+.reference-card.ability-card>summary{min-height:48px;padding-left:4px}
+.reference-group-contiguous{margin-top:12px}
+@media(max-width:520px){.reference-category{margin-top:8px}.reference-category-heading{min-height:48px;padding:9px 11px;font-size:14px}.reference-category-content{padding-inline:8px}}
