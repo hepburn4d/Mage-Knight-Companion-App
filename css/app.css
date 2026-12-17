@@ -598,7 +598,7 @@ summary,
 .dummy-draw-pile-overlay{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:24px;background:rgba(20,16,12,.62)}
 .dummy-draw-pile-overlay[hidden]{display:none}
 .dummy-draw-pile-dialog{width:min(340px,calc(100vw - 40px));max-height:min(70vh,520px);overflow-y:auto;padding:14px;border:1px solid #a89068;border-radius:7px;background:#f3ebd9;box-shadow:0 12px 36px #0006}
-.dummy-remaining-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+.dummy-remaining-cards{display:flex;flex-direction:column;align-items:center;gap:9px}.dummy-remaining-colour-row{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:100%}
 .dummy-remaining-cards .dummy-card-pull{flex:0 0 30px;width:30px;height:42px;box-shadow:none}
 
 
