@@ -3,855 +3,6 @@
   "status": "partial_records",
   "rules": [
     {
-      "id": "player-turn",
-      "title": "A Player's Turn",
-      "category": "turn_sequence",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        6
-      ],
-      "keywords": [
-        "movement",
-        "action",
-        "rest",
-        "End of Round"
-      ],
-      "record_file": "data/rules/core-reference.json"
-    },
-    {
-      "id": "adjusting-volkares-level",
-      "title": "Adjusting Volkare's Level",
-      "category": "solo_variants",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        12
-      ],
-      "keywords": [
-        "Volkare",
-        "difficulty",
-        "Combat Level",
-        "army size",
-        "solo",
-        "cooperative"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "adjusting-volkares-level"
-      ]
-    },
-    {
-      "id": "alternative-random-mana-crystal-rewards",
-      "title": "Alternatives When Gaining a Random Mana Crystal",
-      "category": "official_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        45
-      ],
-      "keywords": [
-        "random mana crystal",
-        "alternative rewards",
-        "variant",
-        "Faction token",
-        "Quest"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "alternative-random-mana-crystal-rewards"
-      ]
-    },
-    {
-      "id": "apocalypse-dragon-campaigns",
-      "title": "Apocalypse Dragon Campaigns",
-      "category": "campaigns",
-      "source_id": "apocalypse_dragon_campaign_book",
-      "printed_pages": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
-      ],
-      "keywords": [
-        "Short Campaign",
-        "Long Campaign",
-        "stars",
-        "carry-over",
-        "Reputation",
-        "branches"
-      ],
-      "data_file": "data/campaigns/apocalypse-dragon-campaigns-solo.json"
-    },
-    {
-      "id": "apocalypse-dragon-quest-card-faq",
-      "title": "Apocalypse Dragon FAQ: Individual Quest Cards",
-      "category": "official_faq",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        47
-      ],
-      "keywords": [
-        "Quest card FAQ",
-        "Magic Familiars",
-        "Knock Out",
-        "multiple enemies",
-        "destroyed monasteries",
-        "Volkare"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "apocalypse-dragon-quest-card-faq"
-      ]
-    },
-    {
-      "id": "apocalypse-dragon-publisher-faq",
-      "title": "Apocalypse Dragon Rulebook FAQ",
-      "category": "official_faq",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        46,
-        47
-      ],
-      "keywords": [
-        "FAQ",
-        "Tempered Steel",
-        "Coordinated Attack",
-        "Combat Healer",
-        "Commandeer Vessel",
-        "Elusive",
-        "Psychic Attack",
-        "Scroll of Seeking",
-        "Quests",
-        "The Fractured Lands",
-        "teleport"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "apocalypse-dragon-publisher-faq"
-      ]
-    },
-    {
-      "id": "apocalypse-dragon-general-faq",
-      "title": "Apocalypse Dragon Rulebook FAQ: General Card, Quest and Scenario Clarifications",
-      "category": "official_faq",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        46,
-        47
-      ],
-      "keywords": [
-        "publisher FAQ",
-        "Combat Healer",
-        "Coordinated Attack",
-        "Commandeer Vessel",
-        "Fate cards",
-        "inhabited sites",
-        "The Fractured Lands"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "apocalypse-dragon-general-faq"
-      ]
-    },
-    {
-      "id": "apocalypse-dragon-solo-scenarios",
-      "title": "Apocalypse Dragon Solo Scenarios",
-      "category": "solo_scenarios",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        23,
-        24,
-        25,
-        26,
-        28,
-        30,
-        31,
-        32,
-        34,
-        35,
-        36,
-        38,
-        40,
-        41,
-        42
-      ],
-      "keywords": [
-        "solo",
-        "Dummy Player",
-        "Horsemen",
-        "Dragon",
-        "campaign"
-      ],
-      "data_file": "data/scenarios/apocalypse-dragon-solo.json"
-    },
-    {
-      "id": "randomized-apocalypse-dragon-head-levels",
-      "title": "Apocalypse Dragon: Randomized Levels of Heads",
-      "category": "official_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        43
-      ],
-      "keywords": [
-        "Apocalypse Dragon",
-        "randomized head levels",
-        "variant",
-        "head level"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "randomized-apocalypse-dragon-head-levels"
-      ]
-    },
-    {
-      "id": "arcane-immunity",
-      "title": "Arcane Immunity",
-      "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        6
-      ],
-      "keywords": [
-        "Arcane Immunity",
-        "enemy ability",
-        "Attack",
-        "Block"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "arcane-immunity"
-      ]
-    },
-    {
-      "id": "assassination-enemies",
-      "title": "Assassination",
-      "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Assassination",
-        "assign damage",
-        "Hero",
-        "Units",
-        "Block"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "assassination-enemies"
-      ]
-    },
-    {
-      "id": "basic-game-concepts",
-      "title": "Basic Game Concepts",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        4,
-        5
-      ],
-      "keywords": [
-        "Deed cards",
-        "Units",
-        "Skills",
-        "mana",
-        "crystals",
-        "discarding",
-        "throwing away"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "deed-cards",
-        "using-units",
-        "using-skills",
-        "using-mana"
-      ]
-    },
-    {
-      "id": "combat-versus-volkare",
-      "title": "Combat and Cooperative Fights Versus Volkare",
-      "record_ids": [
-        "combat-versus-volkare"
-      ],
-      "keywords": [
-        "Volkare",
-        "combat",
-        "Arcane Immunity",
-        "Assassination",
-        "Brutal",
-        "forced withdrawal",
-        "cooperative assault",
-        "cooperative defense",
-        "simultaneous planning",
-        "enemy distribution",
-        "Round Order",
-        "Source dice"
-      ],
-      "category": "combat",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        6,
-        7,
-        8
-      ],
-      "record_file": "data/rules/lost-legion-reference.json"
-    },
-    {
-      "id": "apocalypse-dragon-heads",
-      "title": "Combat Versus the Apocalypse Dragon",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        10,
-        11
-      ],
-      "keywords": [
-        "Apocalypse Dragon",
-        "Death",
-        "Famine",
-        "Pestilence",
-        "War",
-        "Control",
-        "head level",
-        "Arcane Immunity",
-        "Shield token"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "apocalypse-dragon-heads"
-      ]
-    },
-    {
-      "id": "combat",
-      "title": "Combat with Enemies",
-      "category": "combat",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        8,
-        9,
-        10
-      ],
-      "keywords": [
-        "Ranged Attack",
-        "Siege Attack",
-        "Block",
-        "Assign Damage",
-        "Attack",
-        "resistances",
-        "fortification"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "combat"
-      ]
-    },
-    {
-      "id": "composite-effects",
-      "title": "Composite Effects",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "composite effect",
-        "Maximal Effect",
-        "Concentration",
-        "Magic Talent",
-        "colour",
-        "resistance",
-        "limitations"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "composite-effects"
-      ]
-    },
-    {
-      "id": "control-over-offers-solo",
-      "title": "Control Over the Offers (Solo)",
-      "category": "solo_variants",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        12
-      ],
-      "keywords": [
-        "solo",
-        "Spell offer",
-        "Advanced Action offer",
-        "offer refresh",
-        "middle card"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "control-over-offers-solo"
-      ]
-    },
-    {
-      "id": "cooperative-skills",
-      "title": "Cooperative Skills",
-      "category": "cooperative_play",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        6
-      ],
-      "keywords": [
-        "Cooperative Skill",
-        "interactive Skill",
-        "solo",
-        "secondary effect",
-        "cooperative game",
-        "secondary effect",
-        "skill owner",
-        "expiry"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "cooperative-skills"
-      ]
-    },
-    {
-      "id": "coral-set-aside",
-      "title": "Coral's Set Aside Effect",
-      "category": "card_effects",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        7
-      ],
-      "keywords": [
-        "Coral",
-        "Quick-Witted",
-        "Set Aside",
-        "Deed deck",
-        "draw",
-        "opening hand"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "coral-set-aside"
-      ]
-    },
-    {
-      "id": "cumbersome-enemies",
-      "title": "Cumbersome",
-      "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Cumbersome",
-        "Move points",
-        "Block phase",
-        "Assign Damage",
-        "attack reduction"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "cumbersome-enemies"
-      ]
-    },
-    {
-      "id": "deed-cards",
-      "title": "Deed Cards",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Deed",
-        "Action",
-        "Spell",
-        "Artifact",
-        "Wound",
-        "sideways"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "deed-cards"
-      ]
-    },
-    {
-      "id": "deep-mines",
-      "title": "Deep Mines",
-      "category": "map_sites",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        4
-      ],
-      "keywords": [
-        "Deep Mine",
-        "mine",
-        "crystal",
-        "End of Turn",
-        "mana"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "deep-mines"
-      ]
-    },
-    {
-      "id": "destroyed-sites",
-      "title": "Destroyed Sites",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        11
-      ],
-      "keywords": [
-        "Destroyed Site",
-        "Shield token",
-        "terrain",
-        "movement",
-        "achievements"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "destroyed-sites"
-      ]
-    },
-    {
-      "id": "discarding-throwing-away",
-      "title": "Discarding and Throwing Away",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "discard",
-        "discard pile",
-        "throw away",
-        "remove from game",
-        "Wound",
-        "Wound pile"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "discarding-throwing-away"
-      ]
-    },
-    {
-      "id": "dummy-player",
-      "title": "Dummy Player",
-      "category": "solo_play",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        15
-      ],
-      "keywords": [
-        "solo",
-        "Deed deck",
-        "Tactics",
-        "End of Round",
-        "crystals"
-      ],
-      "data_file": "data/opponents/standard-dummy.json"
-    },
-    {
-      "id": "effects",
-      "title": "Effects",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "effect",
-        "Move X",
-        "Heal X",
-        "effect timing",
-        "duration",
-        "card effect",
-        "Unit ability",
-        "Skill"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "effects"
-      ]
-    },
-    {
-      "id": "elusive-enemies",
-      "title": "Elusive Enemies",
-      "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Elusive",
-        "Armor",
-        "Ranged Attack",
-        "Siege Attack",
-        "Block phase",
-        "multiple attacks"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "elusive-enemies"
-      ]
-    },
-    {
-      "id": "end-of-round",
-      "title": "End of the Round",
-      "category": "round_flow",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        4,
-        5,
-        6
-      ],
-      "supporting_source_ids": [
-        "ultimate_edition_walkthrough_2018",
-        "community_qa_2026_12_09"
-      ],
-      "keywords": [
-        "End of Round",
-        "final turn",
-        "Round limit",
-        "Day/Night",
-        "Wounds",
-        "Tactics"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "end-of-round"
-      ]
-    },
-    {
-      "id": "end-of-turn",
-      "title": "End of the Turn",
-      "category": "turn_sequence",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        11
-      ],
-      "keywords": [
-        "rewards",
-        "Fame",
-        "level up",
-        "healing",
-        "draw"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "end-of-turn"
-      ]
-    },
-    {
-      "id": "multiple-enemy-attacks",
-      "title": "Enemies with Multiple Attacks",
-      "category": "expansion_rules",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        4
-      ],
-      "keywords": [
-        "multiple attacks",
-        "enemy attack",
-        "Block",
-        "Assign Damage"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "multiple-enemy-attacks"
-      ]
-    },
-    {
-      "id": "enemy-token-abilities",
-      "title": "Enemy Token Abilities",
-      "category": "combat",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        10,
-        24
-      ],
-      "keywords": [
-        "enemy ability",
-        "Brutal",
-        "Swift",
-        "Summon",
-        "Poison",
-        "Paralyze",
-        "Assassination",
-        "Resistance",
-        "Fortified",
-        "Defend",
-        "Vampiric"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "enemy-token-abilities"
-      ]
-    },
-    {
-      "id": "shades-faction-enemy-tokens",
-      "title": "Faction Enemy Tokens",
-      "category": "expansion_rules",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        2
-      ],
-      "keywords": [
-        "Elementalist",
-        "Dark Crusader",
-        "faction enemy tokens",
-        "Summon",
-        "random faction",
-        "mana die"
-      ],
-      "record_file": "data/rules/shades-reference.json",
-      "record_ids": [
-        "shades-faction-enemy-tokens"
-      ]
-    },
-    {
-      "id": "shades-faction-leaders",
-      "title": "Faction Leaders",
-      "category": "expansion_rules",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Elementalist",
-        "Dark Crusader",
-        "leader level",
-        "Armor",
-        "Attack",
-        "Avatar"
-      ],
-      "record_file": "data/rules/shades-reference.json",
-      "record_ids": [
-        "shades-faction-leaders"
-      ]
-    },
-    {
-      "id": "faction-tokens",
-      "title": "Faction Tokens",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        6
-      ],
-      "keywords": [
-        "Faction token",
-        "Apocalypse Cult",
-        "Council of the Void",
-        "one-use",
-        "interaction",
-        "Fame",
-        "Influence"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "faction-tokens"
-      ]
-    },
-    {
-      "id": "shades-faction-tokens",
-      "title": "Faction Tokens",
-      "category": "expansion_rules",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        3
-      ],
-      "keywords": [
-        "faction token",
-        "one-use ability",
-        "interaction",
-        "Fame",
-        "Influence",
-        "discard pile",
-        "knocked out"
-      ],
-      "record_file": "data/rules/shades-reference.json",
-      "record_ids": [
-        "shades-faction-tokens"
-      ]
-    },
-    {
-      "id": "fame-level-progression",
-      "title": "Fame and Level Up",
-      "category": "progression",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5,
-        11
-      ],
-      "supporting_source_ids": [
-        "ultimate_edition_walkthrough_2018",
-        "community_qa_2026_12_09"
-      ],
-      "keywords": [
-        "Fame",
-        "level",
-        "Command token",
-        "Skill",
-        "Advanced Action",
-        "Armor",
-        "Hand limit"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "fame-level-progression"
-      ]
-    },
-    {
-      "id": "forced-withdrawal",
-      "title": "Forced Withdrawal",
-      "category": "turn_sequence",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        7,
-        11
-      ],
-      "keywords": [
-        "forced withdrawal",
-        "unsafe space",
-        "backtrack",
-        "movement route",
-        "Wound",
-        "safe space",
-        "end of turn"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "forced-withdrawal"
-      ]
-    },
-    {
-      "id": "gain-effects",
-      "title": "Gain Effects",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "gain",
-        "mana token",
-        "crystal",
-        "three crystals",
-        "Deed card",
-        "Advanced Action",
-        "Spell",
-        "Artifact",
-        "offer replenishment",
-        "Unit offer"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "gain-effects"
-      ]
-    },
-    {
       "id": "game-flow",
       "title": "Game Flow",
       "category": "game_structure",
@@ -890,6 +41,241 @@
       ]
     },
     {
+      "id": "round-sequence",
+      "title": "One Round of the Game (Day or Night)",
+      "category": "round_flow",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Day",
+        "Night",
+        "Source",
+        "Unit offer",
+        "offers",
+        "Tactics",
+        "End of Round"
+      ],
+      "record_file": "data/rules/core-reference.json"
+    },
+    {
+      "id": "basic-game-concepts",
+      "title": "Basic Game Concepts",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4,
+        5
+      ],
+      "keywords": [
+        "Deed cards",
+        "Units",
+        "Skills",
+        "mana",
+        "crystals",
+        "discarding",
+        "throwing away"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "deed-cards",
+        "using-units",
+        "using-skills",
+        "using-mana"
+      ]
+    },
+    {
+      "id": "fame-level-progression",
+      "title": "Fame and Level Up",
+      "category": "progression",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5,
+        11
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ],
+      "keywords": [
+        "Fame",
+        "level",
+        "Command token",
+        "Skill",
+        "Advanced Action",
+        "Armor",
+        "Hand limit"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "fame-level-progression"
+      ]
+    },
+    {
+      "id": "reputation-influence",
+      "title": "Reputation and Influence",
+      "category": "interaction",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09",
+        "apocalypse_dragon_campaign_book"
+      ],
+      "keywords": [
+        "Reputation",
+        "Influence",
+        "X space",
+        "L",
+        "H"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "reputation-influence"
+      ]
+    },
+    {
+      "id": "player-turn",
+      "title": "A Player's Turn",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "movement",
+        "action",
+        "rest",
+        "End of Round"
+      ],
+      "record_file": "data/rules/core-reference.json"
+    },
+    {
+      "id": "movement",
+      "title": "Movement",
+      "category": "movement",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        7
+      ],
+      "keywords": [
+        "Move",
+        "terrain",
+        "exploration",
+        "map tiles",
+        "walls",
+        "teleport"
+      ],
+      "record_file": "data/rules/core-reference.json"
+    },
+    {
+      "id": "interaction",
+      "title": "Interacting with Locals",
+      "category": "interaction",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8
+      ],
+      "keywords": [
+        "Influence",
+        "Reputation",
+        "villages",
+        "monasteries",
+        "keeps",
+        "mage towers",
+        "cities"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "supporting_source_ids": [
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09"
+      ]
+    },
+    {
+      "id": "combat",
+      "title": "Combat with Enemies",
+      "category": "combat",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        8,
+        9,
+        10
+      ],
+      "keywords": [
+        "Ranged Attack",
+        "Siege Attack",
+        "Block",
+        "Assign Damage",
+        "Attack",
+        "resistances",
+        "fortification"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "combat"
+      ]
+    },
+    {
+      "id": "end-of-turn",
+      "title": "End of the Turn",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "rewards",
+        "Fame",
+        "level up",
+        "healing",
+        "draw"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "end-of-turn"
+      ]
+    },
+    {
+      "id": "wounds-healing",
+      "title": "Wounds and Healing",
+      "category": "health",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Wound",
+        "Healing",
+        "Units",
+        "deck"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "wounds-healing"
+      ]
+    },
+    {
+      "id": "dummy-player",
+      "title": "Dummy Player",
+      "category": "solo_play",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        15
+      ],
+      "keywords": [
+        "solo",
+        "Deed deck",
+        "Tactics",
+        "End of Round",
+        "crystals"
+      ],
+      "data_file": "data/opponents/standard-dummy.json"
+    },
+    {
       "id": "volkare",
       "title": "General Volkare",
       "category": "solo_opponent",
@@ -908,22 +294,640 @@
       "data_file": "data/scenarios/volkare-solo.json"
     },
     {
-      "id": "greatest-quester",
-      "title": "Greatest Quester Variant",
-      "category": "official_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
+      "id": "volkare-solo-scenarios",
+      "title": "Volkare Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
-        43
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
       ],
       "keywords": [
-        "Greatest Quester",
-        "Quest points",
-        "variant",
-        "final scoring"
+        "Volkare's Return",
+        "Volkare's Quest",
+        "Combat Level",
+        "Race Level"
+      ],
+      "data_file": "data/scenarios/volkare-solo.json"
+    },
+    {
+      "id": "shades-faction-leaders",
+      "title": "Faction Leaders",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Elementalist",
+        "Dark Crusader",
+        "leader level",
+        "Armor",
+        "Attack",
+        "Avatar"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-leaders"
+      ]
+    },
+    {
+      "id": "shades-solo-scenarios",
+      "title": "Shades of Tezla Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "keywords": [
+        "Life and Death",
+        "Realm of the Dead",
+        "Hidden Valley",
+        "Lost Relic"
+      ],
+      "data_file": "data/scenarios/shades-of-tezla-solo.json"
+    },
+    {
+      "id": "proxy-player",
+      "title": "Proxy Player",
+      "category": "solo_opponent_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "keywords": [
+        "Proxy Player",
+        "objective card",
+        "movement",
+        "interaction",
+        "solo variant"
+      ],
+      "data_file": "data/opponents/proxy-player.json"
+    },
+    {
+      "id": "apocalypse-dragon-solo-scenarios",
+      "title": "Apocalypse Dragon Solo Scenarios",
+      "category": "solo_scenarios",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        23,
+        24,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        38,
+        40,
+        41,
+        42
+      ],
+      "keywords": [
+        "solo",
+        "Dummy Player",
+        "Horsemen",
+        "Dragon",
+        "campaign"
+      ],
+      "data_file": "data/scenarios/apocalypse-dragon-solo.json"
+    },
+    {
+      "id": "apocalypse-dragon-campaigns",
+      "title": "Apocalypse Dragon Campaigns",
+      "category": "campaigns",
+      "source_id": "apocalypse_dragon_campaign_book",
+      "printed_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "keywords": [
+        "Short Campaign",
+        "Long Campaign",
+        "stars",
+        "carry-over",
+        "Reputation",
+        "branches"
+      ],
+      "data_file": "data/campaigns/apocalypse-dragon-campaigns-solo.json"
+    },
+    {
+      "id": "deed-cards",
+      "title": "Deed Cards",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Deed",
+        "Action",
+        "Spell",
+        "Artifact",
+        "Wound",
+        "sideways"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "deed-cards"
+      ]
+    },
+    {
+      "id": "using-units",
+      "title": "Using Units",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Unit",
+        "Command token",
+        "Ready",
+        "Spent",
+        "Wounded",
+        "recruit"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-units"
+      ]
+    },
+    {
+      "id": "using-skills",
+      "title": "Using Skills",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Skill",
+        "even-numbered Fame level",
+        "once per Round"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-skills"
+      ]
+    },
+    {
+      "id": "using-mana",
+      "title": "Using Mana",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "mana",
+        "crystal",
+        "Source",
+        "gold",
+        "black",
+        "Day",
+        "Night"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "using-mana"
+      ]
+    },
+    {
+      "id": "apocalypse-possessed-enemies",
+      "title": "Possessed Enemy Tokens",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        7
+      ],
+      "keywords": [
+        "possessed enemy",
+        "enemy token",
+        "Armor",
+        "Attack",
+        "Fame",
+        "Faction token",
+        "Apocalypse Cult",
+        "Council of the Void"
       ],
       "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "greatest-quester"
+        "apocalypse-possessed-enemies"
+      ]
+    },
+    {
+      "id": "psychic-attacks",
+      "title": "Psychic Attack and Block",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        8
+      ],
+      "keywords": [
+        "Psychic Attack",
+        "Psychic Block",
+        "Influence",
+        "Unit Armor",
+        "damage"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "psychic-attacks"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-heads",
+      "title": "Combat Versus the Apocalypse Dragon",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        10,
+        11
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "War",
+        "Control",
+        "head level",
+        "Arcane Immunity",
+        "Shield token"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-heads"
+      ]
+    },
+    {
+      "id": "four-horsemen",
+      "title": "The Four Horsemen",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Horsemen",
+        "War",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "Horseman level",
+        "Faction token"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "four-horsemen"
+      ]
+    },
+    {
+      "id": "quest-rules",
+      "title": "Quest Cards",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "keywords": [
+        "Quest",
+        "Simple",
+        "Personal",
+        "Independent",
+        "Collective",
+        "quest point",
+        "Quest marker",
+        "Greatest Quester"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "quest-rules"
+      ]
+    },
+    {
+      "id": "destroyed-sites",
+      "title": "Destroyed Sites",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Destroyed Site",
+        "Shield token",
+        "terrain",
+        "movement",
+        "achievements"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "destroyed-sites"
+      ]
+    },
+    {
+      "id": "faction-tokens",
+      "title": "Faction Tokens",
+      "category": "expansion_rules",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Faction token",
+        "Apocalypse Cult",
+        "Council of the Void",
+        "one-use",
+        "interaction",
+        "Fame",
+        "Influence"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "faction-tokens"
+      ]
+    },
+    {
+      "id": "walls",
+      "title": "Walls",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "wall",
+        "movement",
+        "Move point",
+        "fortified",
+        "rampaging enemy"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "walls"
+      ]
+    },
+    {
+      "id": "maze-labyrinth",
+      "title": "Mazes and Labyrinths",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "Maze",
+        "Labyrinth",
+        "adventure site",
+        "Move points",
+        "reward"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "maze-labyrinth"
+      ]
+    },
+    {
+      "id": "refugee-camp",
+      "title": "Refugee Camp",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Refugee Camp",
+        "recruit",
+        "Unit offer",
+        "Influence"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "refugee-camp"
+      ]
+    },
+    {
+      "id": "thugs-heroes-recruitment",
+      "title": "Recruiting Thugs and Heroes",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Thugs",
+        "Heroes",
+        "Reputation",
+        "recruitment",
+        "interaction"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "thugs-heroes-recruitment"
+      ],
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ]
+    },
+    {
+      "id": "multiple-enemy-attacks",
+      "title": "Enemies with Multiple Attacks",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        4
+      ],
+      "keywords": [
+        "multiple attacks",
+        "enemy attack",
+        "Block",
+        "Assign Damage"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "multiple-enemy-attacks"
+      ]
+    },
+    {
+      "id": "arcane-immunity",
+      "title": "Arcane Immunity",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Arcane Immunity",
+        "enemy ability",
+        "Attack",
+        "Block"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "arcane-immunity"
+      ]
+    },
+    {
+      "id": "reputation-as-reward",
+      "title": "Reputation as a Reward",
+      "category": "expansion_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Reputation",
+        "enemy reward",
+        "Fame",
+        "fortified site"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "reputation-as-reward"
+      ]
+    },
+    {
+      "id": "cooperative-skills",
+      "title": "Cooperative Skills",
+      "category": "cooperative_play",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6
+      ],
+      "keywords": [
+        "Cooperative Skill",
+        "interactive Skill",
+        "solo",
+        "secondary effect",
+        "cooperative game",
+        "secondary effect",
+        "skill owner",
+        "expiry"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "cooperative-skills"
+      ]
+    },
+    {
+      "id": "starting-at-higher-level",
+      "title": "Starting at a Higher Level",
+      "category": "setup_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "keywords": [
+        "starting level",
+        "higher level",
+        "Skills",
+        "Command tokens",
+        "crystals",
+        "Advanced Actions",
+        "Units",
+        "Spells",
+        "Artifacts",
+        "Faction tokens",
+        "Influence",
+        "Blitz rules"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "starting-at-higher-level"
+      ]
+    },
+    {
+      "id": "shades-faction-enemy-tokens",
+      "title": "Faction Enemy Tokens",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2
+      ],
+      "keywords": [
+        "Elementalist",
+        "Dark Crusader",
+        "faction enemy tokens",
+        "Summon",
+        "random faction",
+        "mana die"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-enemy-tokens"
+      ]
+    },
+    {
+      "id": "shades-enemy-token-abilities",
+      "title": "New Enemy Token Abilities",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        2,
+        3
+      ],
+      "keywords": [
+        "Defend",
+        "Vampiric",
+        "Ambush",
+        "Pursuit",
+        "Armor",
+        "rampaging enemy",
+        "movement",
+        "wall"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-enemy-token-abilities"
+      ]
+    },
+    {
+      "id": "shades-faction-tokens",
+      "title": "Faction Tokens",
+      "category": "expansion_rules",
+      "source_id": "shades_of_tezla_rulebook_2015",
+      "printed_pages": [
+        3
+      ],
+      "keywords": [
+        "faction token",
+        "one-use ability",
+        "interaction",
+        "Fame",
+        "Influence",
+        "discard pile",
+        "knocked out"
+      ],
+      "record_file": "data/rules/shades-reference.json",
+      "record_ids": [
+        "shades-faction-tokens"
       ]
     },
     {
@@ -950,127 +954,125 @@
       ]
     },
     {
-      "id": "interaction",
-      "title": "Interacting with Locals",
-      "category": "interaction",
-      "source_id": "ultimate_edition_rulebook_2018",
+      "id": "elusive-enemies",
+      "title": "Elusive Enemies",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
-        8
+        5
       ],
       "keywords": [
-        "Influence",
-        "Reputation",
-        "villages",
-        "monasteries",
-        "keeps",
-        "mage towers",
-        "cities"
+        "Elusive",
+        "Armor",
+        "Ranged Attack",
+        "Siege Attack",
+        "Block phase",
+        "multiple attacks"
       ],
-      "record_file": "data/rules/core-reference.json",
-      "supporting_source_ids": [
-        "lost_legion_rulebook_2013",
-        "community_qa_2026_12_09"
-      ]
-    },
-    {
-      "id": "mage-knight-in-a-city",
-      "title": "Mage Knight in a City",
-      "category": "official_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        43,
-        44
-      ],
-      "keywords": [
-        "Mage Knight in a City",
-        "city",
-        "Hero card",
-        "garrison",
-        "variant"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "mage-knight-in-a-city"
+        "elusive-enemies"
       ]
     },
     {
-      "id": "maze-labyrinth",
-      "title": "Mazes and Labyrinths",
-      "category": "expansion_rules",
+      "id": "assassination-enemies",
+      "title": "Assassination",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Assassination",
+        "assign damage",
+        "Hero",
+        "Units",
+        "Block"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "assassination-enemies"
+      ]
+    },
+    {
+      "id": "cumbersome-enemies",
+      "title": "Cumbersome",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Cumbersome",
+        "Move points",
+        "Block phase",
+        "Assign Damage",
+        "attack reduction"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "cumbersome-enemies"
+      ]
+    },
+    {
+      "id": "unfortified-enemies",
+      "title": "Unfortified",
+      "category": "enemy_abilities",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "Unfortified",
+        "fortification",
+        "wall",
+        "fortified site"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "unfortified-enemies"
+      ]
+    },
+    {
+      "id": "deep-mines",
+      "title": "Deep Mines",
+      "category": "map_sites",
       "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         4
       ],
       "keywords": [
-        "Maze",
-        "Labyrinth",
-        "adventure site",
-        "Move points",
-        "reward"
+        "Deep Mine",
+        "mine",
+        "crystal",
+        "End of Turn",
+        "mana"
       ],
       "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "maze-labyrinth"
+        "deep-mines"
       ]
     },
     {
-      "id": "more-players-lost-legion",
-      "title": "More Players: Five-Player Competitive and Four-Player Cooperative",
-      "category": "scenario_variants",
+      "id": "new-unit-rules",
+      "title": "New Unit Rules",
+      "category": "units",
       "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
-        12
+        5
       ],
       "keywords": [
-        "five players",
-        "four-player cooperative",
-        "additional Source die",
-        "Unit offer",
-        "map tiles",
-        "Tactics"
+        "Thugs",
+        "Heroes",
+        "Delphana Masters",
+        "Magic Familiars",
+        "Influence",
+        "Recruitment",
+        "Reputation"
       ],
       "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "more-players-lost-legion"
-      ]
-    },
-    {
-      "id": "movement",
-      "title": "Movement",
-      "category": "movement",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        7
-      ],
-      "keywords": [
-        "Move",
-        "terrain",
-        "exploration",
-        "map tiles",
-        "walls",
-        "teleport"
-      ],
-      "record_file": "data/rules/core-reference.json"
-    },
-    {
-      "id": "multiple-dummy-players",
-      "title": "Multiple Dummy Players",
-      "category": "solo_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        45
-      ],
-      "keywords": [
-        "multiple Dummy Players",
-        "solo",
-        "cooperative",
-        "Dummy Player",
-        "Proxy Player",
-        "Tactic cards"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "multiple-dummy-players"
+        "new-unit-rules"
       ]
     },
     {
@@ -1117,49 +1119,51 @@
       ]
     },
     {
-      "id": "shades-enemy-token-abilities",
-      "title": "New Enemy Token Abilities",
-      "category": "expansion_rules",
+      "id": "shades-publisher-faq",
+      "title": "Shades of Tezla Rulebook FAQ",
+      "category": "official_faq",
       "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
-        2,
-        3
+        15
       ],
       "keywords": [
+        "FAQ",
+        "Mystical Map",
+        "Tome of Relearning",
+        "Vial of Toxin",
+        "Ice Shard",
+        "Fire Gem",
+        "Magic Familiars",
+        "Avatars",
+        "Faction Leaders",
         "Defend",
-        "Vampiric",
-        "Ambush",
-        "Pursuit",
-        "Armor",
-        "rampaging enemy",
-        "movement",
-        "wall"
+        "Arcane Immunity",
+        "Vampiric Chalice"
       ],
       "record_file": "data/rules/shades-reference.json",
       "record_ids": [
-        "shades-enemy-token-abilities"
+        "shades-publisher-faq"
       ]
     },
     {
-      "id": "new-unit-rules",
-      "title": "New Unit Rules",
-      "category": "units",
-      "source_id": "lost_legion_rulebook_2013",
+      "id": "coral-set-aside",
+      "title": "Coral's Set Aside Effect",
+      "category": "card_effects",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        5
+        7
       ],
       "keywords": [
-        "Thugs",
-        "Heroes",
-        "Delphana Masters",
-        "Magic Familiars",
-        "Influence",
-        "Recruitment",
-        "Reputation"
+        "Coral",
+        "Quick-Witted",
+        "Set Aside",
+        "Deed deck",
+        "draw",
+        "opening hand"
       ],
-      "record_file": "data/rules/lost-legion-reference.json",
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "new-unit-rules"
+        "coral-set-aside"
       ]
     },
     {
@@ -1186,23 +1190,285 @@
       ]
     },
     {
-      "id": "round-sequence",
-      "title": "One Round of the Game (Day or Night)",
-      "category": "round_flow",
-      "source_id": "ultimate_edition_rulebook_2018",
+      "id": "campaign-higher-level-setup",
+      "title": "Starting at a Higher Level During a Campaign",
+      "category": "campaign_setup",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        4
+        21
       ],
       "keywords": [
-        "Day",
-        "Night",
-        "Source",
-        "Unit offer",
-        "offers",
-        "Tactics",
-        "End of Round"
+        "campaign",
+        "starting level",
+        "retained cards",
+        "Wounds",
+        "Banner Artifacts",
+        "Reputation",
+        "carry-over"
       ],
-      "record_file": "data/rules/core-reference.json"
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "campaign-higher-level-setup"
+      ]
+    },
+    {
+      "id": "multiple-dummy-players",
+      "title": "Multiple Dummy Players",
+      "category": "solo_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        45
+      ],
+      "keywords": [
+        "multiple Dummy Players",
+        "solo",
+        "cooperative",
+        "Dummy Player",
+        "Proxy Player",
+        "Tactic cards"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "multiple-dummy-players"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-publisher-faq",
+      "title": "Apocalypse Dragon Rulebook FAQ",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        46,
+        47
+      ],
+      "keywords": [
+        "FAQ",
+        "Tempered Steel",
+        "Coordinated Attack",
+        "Combat Healer",
+        "Commandeer Vessel",
+        "Elusive",
+        "Psychic Attack",
+        "Scroll of Seeking",
+        "Quests",
+        "The Fractured Lands",
+        "teleport"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-publisher-faq"
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "effect",
+        "Move X",
+        "Heal X",
+        "effect timing",
+        "duration",
+        "card effect",
+        "Unit ability",
+        "Skill"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "effects"
+      ]
+    },
+    {
+      "id": "composite-effects",
+      "title": "Composite Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "composite effect",
+        "Maximal Effect",
+        "Concentration",
+        "Magic Talent",
+        "colour",
+        "resistance",
+        "limitations"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "composite-effects"
+      ]
+    },
+    {
+      "id": "gain-effects",
+      "title": "Gain Effects",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "gain",
+        "mana token",
+        "crystal",
+        "three crystals",
+        "Deed card",
+        "Advanced Action",
+        "Spell",
+        "Artifact",
+        "offer replenishment",
+        "Unit offer"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "gain-effects"
+      ]
+    },
+    {
+      "id": "discarding-throwing-away",
+      "title": "Discarding and Throwing Away",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "discard",
+        "discard pile",
+        "throw away",
+        "remove from game",
+        "Wound",
+        "Wound pile"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "discarding-throwing-away"
+      ]
+    },
+    {
+      "id": "reverting",
+      "title": "Reverting Actions and Decisions",
+      "category": "core_mechanics",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        5
+      ],
+      "keywords": [
+        "revert",
+        "take back",
+        "undo",
+        "new information",
+        "map tile",
+        "enemy token",
+        "die roll",
+        "decision"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "reverting"
+      ]
+    },
+    {
+      "id": "enemy-token-abilities",
+      "title": "Enemy Token Abilities",
+      "category": "combat",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        10,
+        24
+      ],
+      "keywords": [
+        "enemy ability",
+        "Brutal",
+        "Swift",
+        "Summon",
+        "Poison",
+        "Paralyze",
+        "Assassination",
+        "Resistance",
+        "Fortified",
+        "Defend",
+        "Vampiric"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "enemy-token-abilities"
+      ]
+    },
+    {
+      "id": "control-over-offers-solo",
+      "title": "Control Over the Offers (Solo)",
+      "category": "solo_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "solo",
+        "Spell offer",
+        "Advanced Action offer",
+        "offer refresh",
+        "middle card"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "control-over-offers-solo"
+      ]
+    },
+    {
+      "id": "adjusting-volkares-level",
+      "title": "Adjusting Volkare's Level",
+      "category": "solo_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "Volkare",
+        "difficulty",
+        "Combat Level",
+        "army size",
+        "solo",
+        "cooperative"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "adjusting-volkares-level"
+      ]
+    },
+    {
+      "id": "combat-versus-volkare",
+      "title": "Combat and Cooperative Fights Versus Volkare",
+      "record_ids": [
+        "combat-versus-volkare"
+      ],
+      "keywords": [
+        "Volkare",
+        "combat",
+        "Arcane Immunity",
+        "Assassination",
+        "Brutal",
+        "forced withdrawal",
+        "cooperative assault",
+        "cooperative defense",
+        "simultaneous planning",
+        "enemy distribution",
+        "Round Order",
+        "Source dice"
+      ],
+      "category": "combat",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6,
+        7,
+        8
+      ],
+      "record_file": "data/rules/lost-legion-reference.json"
     },
     {
       "id": "out-of-turn-effects-and-combat-attendance",
@@ -1227,202 +1493,168 @@
       ]
     },
     {
-      "id": "apocalypse-possessed-enemies",
-      "title": "Possessed Enemy Tokens",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
+      "id": "volkare-return-city-defense",
+      "title": "Volkare's Return: City Defense",
+      "category": "scenario_rules",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
-        7
+        15
       ],
       "keywords": [
-        "possessed enemy",
-        "enemy token",
-        "Armor",
-        "Attack",
-        "Fame",
-        "Faction token",
-        "Apocalypse Cult",
-        "Council of the Void"
+        "Volkare's Return",
+        "city defense",
+        "cooperative defense",
+        "plunder",
+        "troop-loss threshold"
       ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "apocalypse-possessed-enemies"
+        "volkare-return-city-defense"
       ]
     },
     {
-      "id": "proxy-player",
-      "title": "Proxy Player",
-      "category": "solo_opponent_variant",
-      "source_id": "apocalypse_dragon_rulebook_2026",
+      "id": "volkare-quest-special-rules",
+      "title": "Volkare's Quest: Scenario Overrides",
+      "category": "scenario_rules",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
-        16,
-        17,
         18,
         19
       ],
       "keywords": [
-        "Proxy Player",
-        "objective card",
-        "movement",
-        "interaction",
-        "solo variant"
+        "Volkare's Quest",
+        "portal closure",
+        "cooperative assault",
+        "fearful Units",
+        "slow down",
+        "partial kills"
       ],
-      "data_file": "data/opponents/proxy-player.json"
-    },
-    {
-      "id": "psychic-attacks",
-      "title": "Psychic Attack and Block",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        8
-      ],
-      "keywords": [
-        "Psychic Attack",
-        "Psychic Block",
-        "Influence",
-        "Unit Armor",
-        "damage"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "psychic-attacks"
+        "volkare-quest-special-rules"
       ]
     },
     {
-      "id": "quest-rules",
-      "title": "Quest Cards",
-      "category": "expansion_rules",
-      "source_id": "apocalypse_dragon_rulebook_2026",
+      "id": "volkare-camp-in-place-of-city",
+      "title": "Volkare's Camp in Place of a City",
+      "category": "scenario_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Volkare's Camp in Place of a City",
+        "competitive Volkare",
+        "city replacement",
+        "stationary Volkare",
+        "camp assault",
+        "camp leader",
+        "pursuing"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "volkare-camp-in-place-of-city"
+      ]
+    },
+    {
+      "id": "more-players-lost-legion",
+      "title": "More Players: Five-Player Competitive and Four-Player Cooperative",
+      "category": "scenario_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "five players",
+        "four-player cooperative",
+        "additional Source die",
+        "Unit offer",
+        "map tiles",
+        "Tactics"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "more-players-lost-legion"
+      ]
+    },
+    {
+      "id": "slowing-down-the-leader-competitive",
+      "title": "Slowing Down the Leader (Competitive Variants)",
+      "category": "competitive_variants",
+      "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         12,
-        13,
-        14,
-        15
+        13
       ],
       "keywords": [
-        "Quest",
-        "Simple",
-        "Personal",
-        "Independent",
-        "Collective",
-        "quest point",
-        "Quest marker",
-        "Greatest Quester"
-      ],
-      "record_file": "data/rules/apocalypse-dragon-reference.json",
-      "record_ids": [
-        "quest-rules"
-      ]
-    },
-    {
-      "id": "thugs-heroes-recruitment",
-      "title": "Recruiting Thugs and Heroes",
-      "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Thugs",
-        "Heroes",
-        "Reputation",
-        "recruitment",
-        "interaction"
+        "Magic Seals",
+        "Mild Seals",
+        "Heavy Seals",
+        "Envy and Pity",
+        "Ghostly Attacks",
+        "Fame leader",
+        "competitive balancing",
+        "Level Up Check",
+        "tan monster",
+        "red Draconum",
+        "unrewarded combat"
       ],
       "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
-        "thugs-heroes-recruitment"
-      ],
-      "supporting_source_ids": [
-        "community_qa_2026_12_09"
+        "slowing-down-the-leader-competitive"
       ]
     },
     {
-      "id": "refugee-camp",
-      "title": "Refugee Camp",
-      "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "Refugee Camp",
-        "recruit",
-        "Unit offer",
-        "Influence"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "refugee-camp"
-      ]
-    },
-    {
-      "id": "reputation-influence",
-      "title": "Reputation and Influence",
-      "category": "interaction",
+      "id": "end-of-round",
+      "title": "End of the Round",
+      "category": "round_flow",
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
-        8
+        4,
+        5,
+        6
       ],
       "supporting_source_ids": [
         "ultimate_edition_walkthrough_2018",
-        "lost_legion_rulebook_2013",
-        "community_qa_2026_12_09",
-        "apocalypse_dragon_campaign_book"
+        "community_qa_2026_12_09"
       ],
       "keywords": [
-        "Reputation",
-        "Influence",
-        "X space",
-        "L",
-        "H"
+        "End of Round",
+        "final turn",
+        "Round limit",
+        "Day/Night",
+        "Wounds",
+        "Tactics"
       ],
       "record_file": "data/rules/core-reference.json",
       "record_ids": [
-        "reputation-influence"
+        "end-of-round"
       ]
     },
     {
-      "id": "reputation-as-reward",
-      "title": "Reputation as a Reward",
-      "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
+      "id": "final-scoring",
+      "title": "Standard Achievement Scoring",
+      "category": "scoring",
+      "source_id": "ultimate_edition_walkthrough_2018",
       "printed_pages": [
-        6
+        19
+      ],
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
       ],
       "keywords": [
-        "Reputation",
-        "enemy reward",
-        "Fame",
-        "fortified site"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "reputation-as-reward"
-      ]
-    },
-    {
-      "id": "reverting",
-      "title": "Reverting Actions and Decisions",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        5
-      ],
-      "keywords": [
-        "revert",
-        "take back",
-        "undo",
-        "new information",
-        "map tile",
-        "enemy token",
-        "die roll",
-        "decision"
+        "Final Scoring",
+        "Achievements",
+        "Greatest Knowledge",
+        "Greatest Leader",
+        "Greatest Adventurer",
+        "Greatest Loot",
+        "Greatest Conqueror",
+        "Greatest Beating"
       ],
       "record_file": "data/rules/core-reference.json",
       "record_ids": [
-        "reverting"
+        "final-scoring"
       ]
     },
     {
@@ -1454,155 +1686,45 @@
       ]
     },
     {
-      "id": "shades-publisher-faq",
-      "title": "Shades of Tezla Rulebook FAQ",
-      "category": "official_faq",
-      "source_id": "shades_of_tezla_rulebook_2015",
+      "id": "forced-withdrawal",
+      "title": "Forced Withdrawal",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
-        15
-      ],
-      "keywords": [
-        "FAQ",
-        "Mystical Map",
-        "Tome of Relearning",
-        "Vial of Toxin",
-        "Ice Shard",
-        "Fire Gem",
-        "Magic Familiars",
-        "Avatars",
-        "Faction Leaders",
-        "Defend",
-        "Arcane Immunity",
-        "Vampiric Chalice"
-      ],
-      "record_file": "data/rules/shades-reference.json",
-      "record_ids": [
-        "shades-publisher-faq"
-      ]
-    },
-    {
-      "id": "shades-solo-scenarios",
-      "title": "Shades of Tezla Solo Scenarios",
-      "category": "solo_scenarios",
-      "source_id": "shades_of_tezla_rulebook_2015",
-      "printed_pages": [
-        6,
         7,
-        9,
-        10,
-        11,
-        12,
-        13
+        11
       ],
       "keywords": [
-        "Life and Death",
-        "Realm of the Dead",
-        "Hidden Valley",
-        "Lost Relic"
-      ],
-      "data_file": "data/scenarios/shades-of-tezla-solo.json"
-    },
-    {
-      "id": "slowing-down-the-leader-competitive",
-      "title": "Slowing Down the Leader (Competitive Variants)",
-      "category": "competitive_variants",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        12,
-        13
-      ],
-      "keywords": [
-        "Magic Seals",
-        "Mild Seals",
-        "Heavy Seals",
-        "Envy and Pity",
-        "Ghostly Attacks",
-        "Fame leader",
-        "competitive balancing",
-        "Level Up Check",
-        "tan monster",
-        "red Draconum",
-        "unrewarded combat"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "slowing-down-the-leader-competitive"
-      ]
-    },
-    {
-      "id": "final-scoring",
-      "title": "Standard Achievement Scoring",
-      "category": "scoring",
-      "source_id": "ultimate_edition_walkthrough_2018",
-      "printed_pages": [
-        19
-      ],
-      "supporting_source_ids": [
-        "community_qa_2026_12_09"
-      ],
-      "keywords": [
-        "Final Scoring",
-        "Achievements",
-        "Greatest Knowledge",
-        "Greatest Leader",
-        "Greatest Adventurer",
-        "Greatest Loot",
-        "Greatest Conqueror",
-        "Greatest Beating"
+        "forced withdrawal",
+        "unsafe space",
+        "backtrack",
+        "movement route",
+        "Wound",
+        "safe space",
+        "end of turn"
       ],
       "record_file": "data/rules/core-reference.json",
       "record_ids": [
-        "final-scoring"
+        "forced-withdrawal"
       ]
     },
     {
-      "id": "starting-at-higher-level",
-      "title": "Starting at a Higher Level",
-      "category": "setup_variant",
+      "id": "greatest-quester",
+      "title": "Greatest Quester Variant",
+      "category": "official_variant",
       "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        19,
-        20
+        43
       ],
       "keywords": [
-        "starting level",
-        "higher level",
-        "Skills",
-        "Command tokens",
-        "crystals",
-        "Advanced Actions",
-        "Units",
-        "Spells",
-        "Artifacts",
-        "Faction tokens",
-        "Influence",
-        "Blitz rules"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "starting-at-higher-level"
-      ]
-    },
-    {
-      "id": "campaign-higher-level-setup",
-      "title": "Starting at a Higher Level During a Campaign",
-      "category": "campaign_setup",
-      "source_id": "apocalypse_dragon_rulebook_2026",
-      "printed_pages": [
-        21
-      ],
-      "keywords": [
-        "campaign",
-        "starting level",
-        "retained cards",
-        "Wounds",
-        "Banner Artifacts",
-        "Reputation",
-        "carry-over"
+        "Greatest Quester",
+        "Quest points",
+        "variant",
+        "final scoring"
       ],
       "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "campaign-higher-level-setup"
+        "greatest-quester"
       ]
     },
     {
@@ -1625,229 +1747,107 @@
       ]
     },
     {
-      "id": "four-horsemen",
-      "title": "The Four Horsemen",
-      "category": "expansion_rules",
+      "id": "randomized-apocalypse-dragon-head-levels",
+      "title": "Apocalypse Dragon: Randomized Levels of Heads",
+      "category": "official_variant",
       "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        11
+        43
       ],
       "keywords": [
-        "Horsemen",
-        "War",
-        "Death",
-        "Famine",
-        "Pestilence",
-        "Horseman level",
-        "Faction token"
+        "Apocalypse Dragon",
+        "randomized head levels",
+        "variant",
+        "head level"
       ],
       "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "four-horsemen"
+        "randomized-apocalypse-dragon-head-levels"
       ]
     },
     {
-      "id": "unfortified-enemies",
-      "title": "Unfortified",
-      "category": "enemy_abilities",
-      "source_id": "lost_legion_rulebook_2013",
+      "id": "alternative-random-mana-crystal-rewards",
+      "title": "Alternatives When Gaining a Random Mana Crystal",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        5
+        45
       ],
       "keywords": [
-        "Unfortified",
-        "fortification",
-        "wall",
-        "fortified site"
+        "random mana crystal",
+        "alternative rewards",
+        "variant",
+        "Faction token",
+        "Quest"
       ],
-      "record_file": "data/rules/lost-legion-reference.json",
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "unfortified-enemies"
+        "alternative-random-mana-crystal-rewards"
       ]
     },
     {
-      "id": "using-mana",
-      "title": "Using Mana",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
+      "id": "mage-knight-in-a-city",
+      "title": "Mage Knight in a City",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        5
+        43,
+        44
       ],
       "keywords": [
-        "mana",
-        "crystal",
-        "Source",
-        "gold",
-        "black",
-        "Day",
-        "Night"
+        "Mage Knight in a City",
+        "city",
+        "Hero card",
+        "garrison",
+        "variant"
       ],
-      "record_file": "data/rules/core-reference.json",
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "using-mana"
+        "mage-knight-in-a-city"
       ]
     },
     {
-      "id": "using-skills",
-      "title": "Using Skills",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
+      "id": "apocalypse-dragon-quest-card-faq",
+      "title": "Apocalypse Dragon FAQ: Individual Quest Cards",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        5
+        47
       ],
       "keywords": [
-        "Skill",
-        "even-numbered Fame level",
-        "once per Round"
+        "Quest card FAQ",
+        "Magic Familiars",
+        "Knock Out",
+        "multiple enemies",
+        "destroyed monasteries",
+        "Volkare"
       ],
-      "record_file": "data/rules/core-reference.json",
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "using-skills"
+        "apocalypse-dragon-quest-card-faq"
       ]
     },
     {
-      "id": "using-units",
-      "title": "Using Units",
-      "category": "core_mechanics",
-      "source_id": "ultimate_edition_rulebook_2018",
+      "id": "apocalypse-dragon-general-faq",
+      "title": "Apocalypse Dragon Rulebook FAQ: General Card, Quest and Scenario Clarifications",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
       "printed_pages": [
-        5
+        46,
+        47
       ],
       "keywords": [
-        "Unit",
-        "Command token",
-        "Ready",
-        "Spent",
-        "Wounded",
-        "recruit"
+        "publisher FAQ",
+        "Combat Healer",
+        "Coordinated Attack",
+        "Commandeer Vessel",
+        "Fate cards",
+        "inhabited sites",
+        "The Fractured Lands"
       ],
-      "record_file": "data/rules/core-reference.json",
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
       "record_ids": [
-        "using-units"
-      ]
-    },
-    {
-      "id": "volkare-solo-scenarios",
-      "title": "Volkare Solo Scenarios",
-      "category": "solo_scenarios",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        14,
-        15,
-        16,
-        17,
-        18,
-        19
-      ],
-      "keywords": [
-        "Volkare's Return",
-        "Volkare's Quest",
-        "Combat Level",
-        "Race Level"
-      ],
-      "data_file": "data/scenarios/volkare-solo.json"
-    },
-    {
-      "id": "volkare-camp-in-place-of-city",
-      "title": "Volkare's Camp in Place of a City",
-      "category": "scenario_variants",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        11
-      ],
-      "keywords": [
-        "Volkare's Camp in Place of a City",
-        "competitive Volkare",
-        "city replacement",
-        "stationary Volkare",
-        "camp assault",
-        "camp leader",
-        "pursuing"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "volkare-camp-in-place-of-city"
-      ]
-    },
-    {
-      "id": "volkare-quest-special-rules",
-      "title": "Volkare's Quest: Scenario Overrides",
-      "category": "scenario_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        18,
-        19
-      ],
-      "keywords": [
-        "Volkare's Quest",
-        "portal closure",
-        "cooperative assault",
-        "fearful Units",
-        "slow down",
-        "partial kills"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "volkare-quest-special-rules"
-      ]
-    },
-    {
-      "id": "volkare-return-city-defense",
-      "title": "Volkare's Return: City Defense",
-      "category": "scenario_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        15
-      ],
-      "keywords": [
-        "Volkare's Return",
-        "city defense",
-        "cooperative defense",
-        "plunder",
-        "troop-loss threshold"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "volkare-return-city-defense"
-      ]
-    },
-    {
-      "id": "walls",
-      "title": "Walls",
-      "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
-      "printed_pages": [
-        4
-      ],
-      "keywords": [
-        "wall",
-        "movement",
-        "Move point",
-        "fortified",
-        "rampaging enemy"
-      ],
-      "record_file": "data/rules/lost-legion-reference.json",
-      "record_ids": [
-        "walls"
-      ]
-    },
-    {
-      "id": "wounds-healing",
-      "title": "Wounds and Healing",
-      "category": "health",
-      "source_id": "ultimate_edition_rulebook_2018",
-      "printed_pages": [
-        11
-      ],
-      "keywords": [
-        "Wound",
-        "Healing",
-        "Units",
-        "deck"
-      ],
-      "record_file": "data/rules/core-reference.json",
-      "record_ids": [
-        "wounds-healing"
+        "apocalypse-dragon-general-faq"
       ]
     }
   ]
