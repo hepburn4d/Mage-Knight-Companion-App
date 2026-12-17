@@ -61,3 +61,45 @@ assert.deepEqual(soloConquest.setup.city_levels_in_reveal_order, [5, 8]);
 assert(soloConquest.special_rules.some((rule) => rule.includes("109–112")), "Solo Conquest removes the four competitive Spells");
 assert(soloConquest.special_rules.some((rule) => rule.includes("interactive Skill")), "Solo Conquest removes the marked interactive Skill");
 assert.equal(soloConquest.scoring.city_leader_points.status, "unresolved_open_question", "City Leader scoring ambiguity remains visible");
+
+
+const shades = JSON.parse(await readFile(new URL("../data/scenarios/shades-of-tezla-solo.json", import.meta.url), "utf8"));
+assert.equal(shades.scenarios.length, 4, "All four dedicated Shades of Tezla solo scenarios must be catalogued");
+assert.deepEqual(shades.common_solo.remove_competitive_spells, [17, 18, 19, 20]);
+assert(shades.common_solo.skill_handling.includes("cooperative interactive Skill tokens"));
+assert(shades.common_solo.tactic_selection.includes("Human player chooses first"));
+assert(shades.common_solo.tactic_removal.includes("each Tactic is picked exactly once"));
+for (const scenario of shades.scenarios) {
+  assert.equal(scenario.audit.status, "full_targeted_audit_complete", `${scenario.id} must carry full targeted audit status`);
+  for (const dimension of ["round_limit", "map_and_tile_setup", "leader_setup", "dummy_player_and_friendly_city", "card_and_skill_setup", "tactic_procedure", "faction_enemy_setup", "scenario_specific_rules", "end_condition", "last_turn_timing", "victory_condition", "scoring"]) {
+    assert(scenario.audit.dimensions.includes(dimension), `${scenario.id} audit must cover ${dimension}`);
+  }
+  assert.equal(scenario.setup.dummy_player, "standard");
+  assert.equal(scenario.scoring.base, "Fame");
+  assert.equal(scenario.scoring.titles, false);
+}
+const lifeDeath = shades.scenarios.find((scenario) => scenario.id === "life_and_death_solo");
+assert.equal(lifeDeath.rounds, 6);
+assert.deepEqual(lifeDeath.setup.faction_leaders.map((leader) => leader.level), [6, 6]);
+assert.equal(lifeDeath.scoring.per_avatar_defeated, 10);
+assert.equal(lifeDeath.scoring.both_defeated_bonus, 15);
+const realmDead = shades.scenarios.find((scenario) => scenario.id === "realm_of_the_dead_solo");
+assert.equal(realmDead.rounds, 4);
+assert.equal(realmDead.setup.faction_leader.level, 4);
+assert.equal(realmDead.starting_modifiers.fame, 1);
+assert.equal(realmDead.starting_modifiers.reputation, 2);
+assert.equal(realmDead.scoring.per_graveyard_sealed, 5);
+assert.equal(realmDead.scoring.necromancer_defeated, 10);
+const hiddenValley = shades.scenarios.find((scenario) => scenario.id === "hidden_valley_solo");
+assert.equal(hiddenValley.rounds, 4);
+assert.equal(hiddenValley.setup.faction_leader.level, 4);
+assert(hiddenValley.special_rules.some((rule) => rule.includes("triple normal Move")));
+assert(hiddenValley.special_rules.some((rule) => rule.includes("Ambush")));
+assert.equal(hiddenValley.scoring.high_priestess_defeated, 20);
+const lostRelic = shades.scenarios.find((scenario) => scenario.id === "lost_relic_solo");
+assert.equal(lostRelic.rounds, 2);
+assert.equal(lostRelic.setup.starting_level, 3);
+assert.equal(lostRelic.setup.starting_fame, 9);
+assert.equal(lostRelic.scoring.per_relic_piece_found, 5);
+assert.equal(lostRelic.scoring.all_relic_pieces_bonus, 10);
+assert(lostRelic.higher_level_setup_summary.length >= 8, "Lost Relic must retain the official higher-level character preparation procedure");
