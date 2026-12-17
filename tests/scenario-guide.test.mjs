@@ -170,3 +170,16 @@ for (const scenario of volkare.scenarios) {
   assert(guideSections.some(([name]) => name === "Scoring"), `${scenario.id} guide exposes scoring`);
   assert.deepEqual(scenarioGuideSourcePages(scenario), [...new Set([...(scenario.audit.printed_pages || []), ...(scenario.setup_audit?.printed_pages || [])])].sort((a,b)=>a-b), `${scenario.id} guide provenance includes scenario and setup audit pages`);
 }
+
+
+// Shades of Tezla source-to-guide audit: Lost Relic's higher-level setup continues onto printed page 14.
+const lostRelicRecord = shades.scenarios.find((scenario) => scenario.id === "lost_relic_solo");
+assert.equal(lostRelicRecord.audit.audit_depth, "full_targeted_audit_complete");
+assert.equal(lostRelicRecord.setup_audit.source_id, "shades_of_tezla_rulebook_2015");
+assert.deepEqual(lostRelicRecord.setup_audit.printed_pages, [13, 14]);
+assert(lostRelicRecord.setup_audit.dimensions.includes("higher_level_character_creation"));
+assert(lostRelicRecord.higher_level_setup_source.includes("13–14"));
+const lostRelicGuideRecord = { ...lostRelicRecord, shared_rules: shades.common_solo };
+const lostRelicGuideSections = scenarioGuideSections(lostRelicGuideRecord);
+assert(lostRelicGuideSections.some(([name]) => name === "Higher-level character preparation"));
+assert.deepEqual(scenarioGuideSourcePages(lostRelicGuideRecord), [12, 13, 14], "Lost Relic guide provenance must include scenario and higher-level setup pages");
