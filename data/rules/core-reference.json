@@ -300,14 +300,17 @@
       "category": "core_mechanics",
       "summary": "Skill tokens are gained through Fame progression and used according to their printed timing symbols. Some are once per Round, some persist through other players' turns until your next turn, and those without a special symbol may be used once each turn.",
       "procedure": [
-        "Each character has its own set of Skill tokens. At the start of the game, players have no Skill tokens available.",
-        "Each time a Hero reaches an even-numbered Fame level, that player gains a Skill token and places it face up in front of them.",
-        "Players may gain Skill tokens belonging to their own character or to other characters in the game. Once a Skill token is in the game, it may be used in the same way regardless of which character set it came from.",
-        "The icons on a Skill token show its use and timing. Consult the corresponding character's Skill Description card for the full effect.",
-        "A Skill token with the once-per-Round symbol may be used only once per Round, on your turn. After use, flip it face down; it becomes available again at the start of the next Round.",
+        "Skills are represented by Skill tokens. Each character has its own set of Skill tokens; consult that character's Skill Description card for the detailed effect of each token.",
+        "Players begin with no Skill tokens available. Each time a Hero reaches an even-numbered Fame level, they gain one Skill token and place it face up in front of them.",
+        "Players may gain Skill tokens from their own character set or from another character's set. Once a Skill is in play, its use is not restricted by which character set it came from.",
+        "The icons on a Skill token indicate how and when it may be used. The Skill Description card supplies the full ability text.",
+        "A Skill token with the once-per-Round symbol may be used only once per Round, normally on your turn. After use, flip it face down; it becomes available again at the start of the next Round.",
         "Motivation is the stated exception to the own-turn restriction: it may also be used during another player's turn. It cannot be used after your last turn of the Round.",
-        "A Skill token with the persistent-until-next-turn symbol may be used once per Round. When used, announce it and place the token in the centre of the table. Its effect remains active through other players' turns until the start of your next turn, or until the Round ends if that happens first. Then take it back and flip it face down; it becomes available again at the start of the next Round.",
-        "Skill tokens without a special timing symbol may be used once each turn."
+        "A Skill token with the persistent/interactive symbol may be used once per Round. When used, announce it and place the token in the centre of the table. Its effect remains active through other players' turns until the start of your next turn, or until the Round ends if that happens first. Then take it back and flip it face down.",
+        "Skill tokens without a special timing symbol may be used once each turn. The Walkthrough describes placing used Skills in the Play area to mark them as used, alongside the relevant cards or Units.",
+        "Cooperative Skills replace Competitive Skills in cooperative and solo scenarios. The owner initiates the Skill and uses its primary benefit on their turn. In solo play, the Skill's secondary benefit may be used by that same player during their ensuing turn only; if not used by then, or if the Round ends first, it is wasted.",
+        "Each Mage Knight has eleven Skill tokens. Two are interactive: one competitive and one cooperative. Use only the appropriate one for the scenario; the cooperative version is used in solo and cooperative scenarios, and the competitive version in competitive scenarios.",
+        "Use Skills during the timing permitted by their token and description. A Skill does not itself count as the Action phase unless its text explicitly says so."
       ],
       "keywords": [
         "Skill",
@@ -332,10 +335,14 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "Motivation may be used during another player's turn, unlike the normal own-turn restriction for its once-per-Round symbol; it cannot be used after your last turn of the Round.",
-        "Persistent Skills affect other players while active and expire at the start of your next turn, or at Round end if that comes first.",
-        "Skills without a special timing symbol are once per turn, not once per Round.",
-        "The token icon indicates timing, but the character's Skill Description card supplies the detailed ability text."
+        "Motivation may be used during another player's turn, unlike the normal own-turn restriction; it cannot be used after your last turn of the Round.",
+        "Interactive Skills expire according to normal turn order at the start of their owner's next turn, even if the owner's Round Order token is face down; all Skills also expire when the Round ends.",
+        "Cooperative Skills replace Competitive Skills in solo and cooperative scenarios. In solo play, the secondary benefit is available to the owner during their ensuing turn only.",
+        "Compendium clarification (p.93, Skill Tokens S1–S2): Skills may be used only during your own turn unless their description explicitly permits otherwise; using a Skill does not count as the Action phase unless stated; flipping/using a Skill token grants its ability only once per activation.",
+        "Compendium clarification (p.93, Skill Tokens S3): in general, a player may not take one of their own Skills from the Common Skill offer.",
+        "Compendium clarification (p.93, Skill Tokens S4–S6): interactive Skills expire on the owner's normal turn-order position regardless of face-up/face-down Round Order token; their effects on other players depend on the exact Skill wording and whether those players are taking a turn or only partially attending combat.",
+        "Krang expansion exception (Compendium p.93, Skill Tokens S7): Arcane Disguise, Battle Frenzy and Shamanic Ritual have explicit Flip-Back abilities. These are named expansion Skills and do not change the general once-per-Round/once-per-turn rules for other Skills.",
+        "Walkthrough guidance (p.16): Skill icons describe three timing types; Skills do not need to be drawn into the Deed hand, and Skill Description cards explain each Hero's abilities."
       ],
       "related_rule_ids": [
         "fame-level-progression",
@@ -343,7 +350,11 @@
         "player-turn"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "using-mana",
