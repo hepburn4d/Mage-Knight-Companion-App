@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.288
+**Application version:** v0.5.289
 
 ## Automated validation
 
@@ -596,3 +596,6 @@ Compared the first two Apocalypse Dragon solo scenario records with the supplied
 Both records previously had official-source status but only three coarse audit dimensions. Expanded them with full targeted-audit depth and scenario-specific dimensions. Regression tests now verify the source page, key setup and scoring values, and the presence of the relevant guide sections and source provenance. No scenario rules were changed; this checkpoint improves explicit audit coverage and protects the current transcription. The remaining Apocalypse Dragon solo records still require the same detailed pass. Site Description cards remain untouched.
 
 Source build advanced to v0.5.288. v0.5.287 validation passed in run 1204; Pages deployment run 1702 is pending. v0.5.288 validation and deployment are pending verification.
+
+
+Checkpoint 114 provenance-test correction: For the Council's solo section is on printed page 25, but the scenario overview and shared Quest context begins on page 24. The structured record correctly cites [24,25], so the guide assertion now expects both pages rather than only the solo-variant page. The first test attempt (run 1206) caught the too-narrow expectation; no scenario data correction was needed. Source build advanced to v0.5.289; final validation and Pages deployment are pending.
