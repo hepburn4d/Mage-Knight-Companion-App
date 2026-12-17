@@ -119,7 +119,8 @@ for (const item of catalog.dedicated_solo_scenarios) {
 const guideFor = (record, group) => {
   const shared = group.common_solo || group.shared || group.common;
   const sharedRules = shared?.shared_solo_setup || shared;
-  const resolvedRecord = resolveScenarioInheritance(record, group.scenarios);\n  return scenarioGuideSections({ ...resolvedRecord, shared_rules: sharedRules });
+  const resolvedRecord = resolveScenarioInheritance(record, group.scenarios);
+  return scenarioGuideSections({ ...resolvedRecord, shared_rules: sharedRules });
 };
 for (const [group, expectedLabel] of [[baseSolo, "shared"], [volkare, "common"], [shades, "common_solo"], [apocalypse, "common_solo"]]) {
   for (const record of group.scenarios) {
