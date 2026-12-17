@@ -100,6 +100,14 @@ const wallsReferenceLine = referenceCardsSource.split("\n").find((line) => line.
 assert(wallsReferenceLine?.includes("rampaging enemies never attack you across a wall"), "Walls quick reference must preserve the no-assault-across-walls rule");
 const mazeLabyrinthRule = data["data/rules/lost-legion-reference.json"].records.find((record) => record.id === "maze-labyrinth");
 assert(mazeLabyrinthRule.exceptions.some((note) => note.includes("solo scenarios do not award titles")), "Maze/Labyrinth Greatest Adventurer scoring must be identified as non-solo title scoring");
+assert(mazeLabyrinthRule.procedure.some((step) => step.includes("standing on the site") && step.includes("one of your Shield tokens")), "Maze/Labyrinth entry must require standing on the site and prohibit re-entry after a player's Shield is placed");
+assert(mazeLabyrinthRule.procedure.some((step) => step.includes("Action-phase Move") && step.includes("excess may carry into combat")), "Maze/Labyrinth must distinguish lost Movement-phase Move from excess Action-phase Move");
+assert(mazeLabyrinthRule.procedure.some((step) => step.includes("Heal points generated during the Movement phase") && step.includes("lost when combat begins")), "Maze/Labyrinth must preserve the pre-combat Heal timing clarification");
+assert(mazeLabyrinthRule.supporting_source_ids?.includes("community_qa_2026_12_09"), "Maze/Labyrinth community clarifications must cite the Q&A compendium as a secondary source");
+const mazeCardLine = referenceCardsSource.split("\n").find((line) => line.startsWith('["Maze"'));
+const labyrinthCardLine = referenceCardsSource.split("\n").find((line) => line.startsWith('["Labyrinth"'));
+assert(mazeCardLine?.includes("Community Q&A clarification (secondary source)") && labyrinthCardLine?.includes("Community Q&A clarification (secondary source)"), "Maze and Labyrinth cards must label Q&A material as secondary clarification");
+
 
 
 const setupRule=records.find((record)=>record.id==="game-setup");
