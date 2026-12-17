@@ -993,14 +993,20 @@
       "id": "slowing-down-the-leader-competitive",
       "title": "Slowing Down the Leader (Competitive Variants)",
       "category": "scenario_variant",
-      "summary": "Optional competitive catch-up variants penalize the Fame leader or help the least-famous player; agree the variant before Hero selection.",
+      "summary": "Optional competitive catch-up variants penalize the Fame leader or help the least-famous player; Ghostly Attacks triggers conditional, unrewarded monster attacks when a Hero levels too far ahead.",
       "procedure": [
         "These are optional competitive balancing variants, not default rules. Agree before players select Heroes because Heroes differ in their ability to cope with the disadvantages.",
         "Magic Seals — Mild: randomly place one mana token of each basic colour on the first space of Fame rows 3, 5, 7 and 9. No player may enter a blocked row while its seal remains; they stop on the previous row. Any player may remove the lowest blocking seal at any time by paying one mana of its colour.",
         "Magic Seals — Heavy: use two tokens of each basic colour on the first spaces of Fame rows 3 through 10, plus one gold mana token on the first space of row 2. The gold seal can be removed by paying mana of any colour. The rulebook notes this works well with Hero auctioning.",
         "Envy and Pity — Mild: at the end of each Day Round, the player with most Fame adds one Wound to their deck (none on a tie); at the end of each Night Round, the player(s) with least Fame may remove one Wound (all tied for least).",
         "Envy and Pity — Intense: at the end of each Round, the player with most Fame adds one Wound (none on a tie), and the player(s) with least Fame may remove one Wound (all tied for least).",
-        "Ghostly Attacks: a conditional variant whose detailed Level Up Check and combat procedure continues onto printed p.13; do not reduce it to a simple end-of-round penalty."
+        "Ghostly Attacks — Preparation: place one tan monster token and one red Draconum token face down on the Fame track. They may be placed on the first Fame row no player has reached yet as a reminder to check whenever a player levels up.",
+        "Ghostly Attacks — Level Up Check: whenever a player gains a level, compare their level with every other player and with the last player. They are safe only if they are no more than 1 level above any other player and no more than 2 levels above the last player. Otherwise choose the highest applicable attack: tan monster if 2 levels above any other player or 3 above the last player; red Draconum if 3 above any other player or 4 above the last player; both if 4 or more above any other player or 5 or more above the last player.",
+        "Ghostly Attacks — Level-up progression: a player cannot be attacked on their first level-up (all players are considered level 1 even if Fame is negative). On the second level-up, the tan monster attacks if no other player has gained a level. On the third level-up, an attack is triggered if no other player has gained two levels or if any player has not gained a level; if no other player has gained a level, the Draconum attacks. Apply the highest applicable option from the comparison table.",
+        "Ghostly Attacks — Timing and replenishment: check when a player is about to gain a level. After that player completes their End of Turn sequence, including the level-up, reveal the monster token(s) due to attack and place them in front of the player. Immediately replace each revealed token with a new face-down token on the Fame track.",
+        "Ghostly Attacks — Combat timing: before the attacked player's next turn in Round Order, resolve the ghostly attack. The player may attend fully or not under the same conditions and limitations as when attacked by Volkare. A player whose Round Order token is face down cannot attend fully.",
+        "Ghostly Attacks — Combat resolution: resolve only Ranged and Siege Attack, Block, and Assign Damage. Enemies killed in Ranged/Siege disappear; enemies successfully blocked disappear; all others deal their damage, including special abilities, then disappear. There is no Attack phase.",
+        "Ghostly Attacks — No reward: no Fame or other reward is awarded, even if the player defeats an enemy or destroys it by an effect. These monsters are temporary attacks and vanish after the three specified phases."
       ],
       "keywords": [
         "Slowing Down the Leader",
@@ -1011,7 +1017,12 @@
         "Envy and Pity",
         "Ghostly Attacks",
         "Fame leader",
-        "catch-up variant"
+        "catch-up variant",
+        "Level Up Check",
+        "tan monster",
+        "red Draconum",
+        "level-up attack",
+        "unrewarded combat"
       ],
       "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
@@ -1019,7 +1030,71 @@
         13
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1",
+      "ghostly_attacks": {
+        "preparation": [
+          "Place one tan monster token and one red Draconum token face down on the Fame track.",
+          "Tokens may be kept on the first Fame row no player has achieved yet as a reminder to check on level-ups."
+        ],
+        "level_up_check": {
+          "safe_if": [
+            "No more than 1 level higher than any other player.",
+            "No more than 2 levels higher than the last player."
+          ],
+          "attack_thresholds": [
+            {
+              "attack": "tan_monster",
+              "trigger": [
+                "2 levels higher than any other player",
+                "3 levels higher than the last player"
+              ]
+            },
+            {
+              "attack": "red_draconum",
+              "trigger": [
+                "3 levels higher than any other player",
+                "4 levels higher than the last player"
+              ]
+            },
+            {
+              "attack": "both",
+              "trigger": [
+                "4 or more levels higher than any other player",
+                "5 or more levels higher than the last player"
+              ]
+            }
+          ],
+          "selection": "Choose the highest option that applies.",
+          "hints": [
+            "Check Fame-track rows: an empty row between this player and another, or the last player three rows behind, signals a check threshold."
+          ],
+          "first_level_up": "No attack can occur on a player's first level-up; every player is considered level 1 even if their Fame is negative.",
+          "progression_notes": [
+            "Second level-up: tan monster attacks if no other player has gained a level.",
+            "Third level-up: attack if no other player has gained two levels, or if any player has gained no level; if no other player has gained a level, the Draconum attacks.",
+            "The rulebook continues with 'Etc.'; use the general level comparison thresholds rather than inventing further fixed ordinal rules."
+          ],
+          "multiplayer_note": "In a two-player game the first comparison condition is sufficient. With more players, only a player too far ahead of all others is attacked; the last-player condition can cause multiple leading players to be attacked if someone remains far behind."
+        },
+        "attack": {
+          "check_timing": "When a player is about to gain a level.",
+          "reveal_timing": "After the player's End of Turn sequence, including level-up, reveal the due token(s) in front of that player and immediately replenish them face down on the Fame track.",
+          "resolution_timing": "Before that player's next turn according to Round Order.",
+          "attendance": "The player may attend fully or not under the same conditions, limitations and benefits as when attacked by Volkare. A face-down Round Order token prevents full attendance.",
+          "phases": [
+            "Ranged and Siege Attack",
+            "Block",
+            "Assign Damage"
+          ],
+          "enemy_disposition": [
+            "Enemies killed during Ranged/Siege Attack disappear.",
+            "Enemies successfully blocked during Block disappear.",
+            "All other enemies deal their damage, including special abilities, and then disappear."
+          ],
+          "omitted_phase": "There is no Attack phase.",
+          "rewards": "No Fame or other reward, even if the enemy is defeated or destroyed by an effect."
+        }
+      }
     }
   ]
 }
