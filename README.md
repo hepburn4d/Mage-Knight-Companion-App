@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.318 · Test transparent button texture on opponent choices
+**Version:** v0.5.319 · Preserve opponent button texture proportions
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
