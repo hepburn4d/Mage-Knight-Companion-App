@@ -392,3 +392,35 @@ Extended tests/core-rules.test.mjs to assert the official source/page, Regular a
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
 Source build advanced to v0.5.262. Automated validation and GitHub Pages deployment pending verification.
+## Checkpoint 105 — Validation close-out
+
+Checkpoint 105 regression validation initially exposed two wording mismatches in test assertions, not a rules-data or application defect. The assertion patterns were corrected and the subsequent full GitHub Actions run **1120** (`50080457751`) completed successfully on commit `108d337def109082de09f2994538341c419de261`. All steps passed: JavaScript syntax, Map Icons, core rules, movement/interaction, combat, turn-end and Wounds/Healing, end-round/scoring, Fame/Level/achievement, Reputation/Influence, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo scoring, session persistence/recovery and structured data validation.
+
+## Checkpoint 106 — Using Skills
+
+Audited Using Skills against the supplied September 2018 Ultimate Edition Rulebook (printed p.5), the official Ultimate Edition Walkthrough (printed p.16), and the Compendium of Q&A (9 December 2026; printed p.93).
+
+### Source distinctions
+
+- **Printed Ultimate Edition rulebook (p.5):** Skills are represented by Skill tokens; each character has its own set; none are available at game start; a Hero gains one at each even-numbered Fame level; Skills from another character set may be used in the same way; the token icons indicate use/timing and the Skill Description card provides the detailed ability.
+- **Official Walkthrough (p.16):** explains the three timing classes: once-per-Round Skills (with Motivation's special off-turn permission), persistent interactive Skills placed in the centre until the owner's next turn, and Skills without a special timing icon that may be used once each turn. It describes cooperative Skills replacing competitive Skills in solo/cooperative play and their solo secondary effect being available on the owner's ensuing turn only.
+- **Compendium (p.93, Skill Tokens S1–S7):** clarifies own-turn timing unless the Skill text says otherwise; Skill use does not count as the Action phase unless stated; each use is a single activation; general restrictions on taking one's own Skill from the Common Skill offer; interactive Skill expiry by normal turn order even if the Round Order token is face down; scenario selection between competitive and cooperative interactive Skills; and the special Krang Flip-Back Skills. These are labelled as Compendium clarifications, not rewritten as printed core rules.
+- **Expansion qualification:** Flip-Back behaviour belongs to named Krang Skills (Arcane Disguise, Battle Frenzy and Shamanic Ritual); it is not generalized to all Skills. The Compendium's detailed interactive Skill examples depend on each Skill's wording and combat participation status.
+
+### Existing implementation cross-check
+
+The app has a searchable Using Skills rule record but does not implement a Skill-token selection, usage, or expiry tracker. Fame progression already records even-level Skill rewards and the Round sequence records the reset of Skill tokens. No new interactive Skill tracker or gameplay automation was introduced.
+
+### Regression coverage
+
+Extended tests/core-rules.test.mjs to assert the official source/page, even-level acquisition, cross-character Skills, three timing classes, Motivation, interactive Skills, solo cooperative replacement and expiry, Compendium action-phase and single-use clarifications, Skill Offer restriction and Krang Flip-Back exception.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 17/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Deed Cards, Units, Skills, Fame and Level Advancement, Reputation and Influence, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). One area remains: Mana.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
+
+Source build advanced from v0.5.263 (Field Guide visual foundation) to v0.5.264. Validation and Pages deployment for this build pending verification.
