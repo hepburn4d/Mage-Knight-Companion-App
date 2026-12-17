@@ -71,7 +71,7 @@ assert.match(scenarioText, /Full Cooperation: take the lowest Fame among the pla
 assert.match(scenarioText, /only the player with the highest category score/);
 assert.match(scenarioText, /every player is leader of at least one conquered City/);
 assert.match(scenarioText, /Blitz Cooperation inherits the Full Cooperation scoring framework/);
-assert.match(scenarioExceptions, /count only Cities that were meant to be in play/);
+assert.match(scenarioExceptions, /count only Cities that were intended to be in play/);
 assert.match(scenarioExceptions, /underlying Achievement category points/);
 
 console.log("Ultimate Edition End of Round and Final Scoring depth assertions passed.");
