@@ -1718,3 +1718,31 @@ All findings in this checkpoint are transcribed from the official Shades of Tezl
 ### Validation
 
 Pending for v0.5.218.
+
+
+## 83. Apocalypse Dragon solo scenario end conditions and scoring — v0.5.219
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.23–25, 28, 30–32, 34, 38 and 40–42. No community Q&A was used to establish this checkpoint.
+
+### Findings
+
+The eight dedicated solo scenario records and the First Reconnaissance solo source override were checked for scenario-end triggers, victory tests and scoring. The audit confirms that an end trigger and a victory condition are not interchangeable: For the Council ends on a fixed Day boundary but success depends on Reputation; Against the Apocalypse requires two simultaneous objectives; and The Fractured Lands intentionally has no definitive goal.
+
+The Solo Conquest Challenge uses the base Solo Conquest rules except where the expansion specifies otherwise. It therefore inherits the base scenario's two-city end trigger and ordinary Solo Conquest scoring schedule, then adds its Hero-specific victory objectives and scoring substitutions. The earlier research note incorrectly described its end as the end of the second Day; that has been corrected. The inherited City Leader bonus question remains unresolved under the base-game checkpoint 81 treatment.
+
+### Changes made
+
+- Added official-source audit metadata and printed page references to all eight dedicated solo scenarios and the First Reconnaissance override in `data/scenarios/apocalypse-dragon-solo.json`.
+- Made The Fractured Lands' lack of a separate victory condition explicit in structured data, consistent with the official overview's “without the pressure of a definitive goal” description.
+- Corrected Solo Conquest Challenge's end trigger to inherit the base Solo Conquest end condition, and marked its standard score schedule as inherited rather than duplicating or silently omitting it.
+- Expanded `research/sources/apocalypse-dragon-solo-scenarios.md` with the source-checked distinctions and corrected the Solo Conquest Challenge summary.
+- Added regression assertions for official source/page metadata, key scenario bonuses, the For the Council Reputation test, both Against the Apocalypse objectives, open-ended Fractured Lands, and inherited Solo Conquest Challenge rules.
+- No gameplay calculator behaviour was changed.
+
+### Authority note
+
+The official Apocalypse Dragon rulebook is primary for this checkpoint. The Apocalypse Dragon Campaign Book may impose campaign-specific star thresholds and carry-over conditions; those remain separate from ordinary scenario scoring. The community Q&A compendium does not override the rulebook and was not needed for these findings. The City Leader question remains a secondary-source open question inherited from Solo Conquest, not a new ruling.
+
+### Validation
+
+Pending for v0.5.219.
