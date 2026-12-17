@@ -332,4 +332,4 @@ Added a dedicated regression suite for source coverage, X-space restriction, fix
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
-Source build advanced to v0.5.253. Automated validation and GitHub Pages deployment pending verification.
+Source build advanced to v0.5.255 after aligning the Movement/Interaction regression wording with the established 'unspent Influence disappears' phrasing. The first validation attempt exposed this wording mismatch; corrected validation and final deployment pending verification.
