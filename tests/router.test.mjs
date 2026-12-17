@@ -11,15 +11,6 @@ function eventTarget(){
   };
 }
 
-function navButton(view){
-  return Object.assign(eventTarget(),{
-    dataset:{view},
-    active:false,
-    classList:{toggle(name,enabled){if(name==="active")thisButton.active=enabled;}}
-  });
-  function unused(){}
-}
-
 const root=eventTarget();
 const nav=["play","reference","flow","rules"].map(view=>{
   const button=eventTarget();
