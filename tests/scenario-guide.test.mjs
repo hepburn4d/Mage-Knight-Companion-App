@@ -50,7 +50,7 @@ assert.equal(firstRecon.rounds, 4, "Ultimate Edition First Reconnaissance Solo l
 assert.equal(firstRecon.setup.countryside_tiles, 8);
 assert.equal(firstRecon.setup.countryside_tile_order, "ascending_tile_number");
 assert(firstRecon.special_rules.some((rule) => rule.includes("1 Fame") && rule.includes("new tile")), "First Reconnaissance awards Fame for each newly revealed tile");
-assert(firstRecon.special_rules.some((rule) => rule.includes("Elite Units are not used")), "First Reconnaissance excludes Elite Units");
+assert(firstRecon.special_rules.some((rule) => rule.includes("No Elite Units are used")), "First Reconnaissance excludes Elite Units");
 assert(firstRecon.special_rules.some((rule) => rule.includes("Do not reveal Spells and Advanced Action cards")), "First Reconnaissance delays revealing Spells and Advanced Actions");
 assert(!("remove_competitive_spells" in baseSolo.shared), "Competitive Spell removal must not be shared with First Reconnaissance");
 assert(!("remove_competitive_interactive_skill" in baseSolo.shared), "Interactive Skill removal must not be shared with First Reconnaissance");
