@@ -643,3 +643,18 @@ Checkpoint 116 wording correction: the campaign regression suite checks the expl
 
 
 Checkpoint 116 campaign-contract correction: the campaign regression assertion also requires the exact phrase "all Horsemen are defeated". The scenario wording had inserted "four" between "all" and "Horsemen", which was semantically equivalent but failed the existing text contract. Restored the established phrase without changing the rule. Run 1255 caught this mismatch. Source build advanced to v0.5.301; final validation and Pages deployment are pending.
+
+
+## Checkpoint 117 — Against the Dragon solo (v0.5.303)
+
+Completed a targeted source-to-data-to-guide audit of **Against the Dragon — Solo** against the official Apocalypse Dragon rulebook, printed pages 31–37. Corrected the scenario provenance from [31, 32, 34] to [31–37], covering the shared Dragon overview/air-attack rules, solo turn sequence and solo scenario setup, special rules, lair procedure and scoring.
+
+Expanded the scenario setup to record the four-round Wedge map, five Countryside tiles, one City tile, two Core non-city tiles including *3*, friendly-city Shields, four level-4 Horsemen, level-5 Dragon heads, and standard Dummy/card/Skill preparation. Expanded the rules audit to cover the solo Dragon turn schedule, site destruction eligibility and targeting before/after lair reveal, target tie-breaks and Destroyed Site token exhaustion, player targeting and portal exception, the attacked player's response options, head attack levels and site-protection effects, Magical Glade mana, site destruction exceptions, lair placement and Dragon turn suspension.
+
+Corrected the scoring record to include 3 points per defeated Horseman, in addition to 5 per defeated non-Control head, 15 for defeating all heads, 30 per Round finished early, one point per unflipped Dummy Deed card and the 5-point unannounced-End-of-Round bonus. Added regression coverage for setup, rules exceptions, end timing, victory, scoring, guide sections and exact source-page provenance.
+
+Site Description cards remain untouched. This is a source/data/guide audit, not physical playtesting. The next Apocalypse Dragon solo sections still requiring targeted audit are **Apocalypse is Here**, **The Fractured Lands** and **Solo Conquest Challenge**.
+
+The previous Pages run 1786 was cancelled, so v0.5.301 is not confirmed as published. The latest verified published build remains v0.5.297. The repository's latest known full validation failure remains the separate core-rules inheritance assertion in `tests/validate-data.mjs`; this checkpoint does not weaken or bypass it.
+
+Source build advanced to v0.5.303. Validation and GitHub Pages deployment are pending verification.
