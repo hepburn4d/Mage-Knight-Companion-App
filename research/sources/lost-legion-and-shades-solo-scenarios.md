@@ -144,3 +144,63 @@ Volkare **replaces** the Dummy Player in these scenarios. He is not the standard
 - Shades scenarios share a repeated solo setup/tactic pattern, but each has unique site/faction/leader conditions and scoring. Store common solo setup as reusable references and scenario-specific exceptions separately.
 - The Lost Relic's special higher-level starting procedure and The Hidden Valley's explore/Influence interaction rule are not global rules.
 - Campaign Book references Life and Death, The Realm of the Dead, and The Hidden Valley solo variants by their official names. Its own campaign score-to-star table takes precedence for campaign star awards; scenario scoring still applies where the Campaign Book instructs it.
+
+
+## Checkpoint 109 — Shades of Tezla dedicated solo scenarios
+
+**Primary source:** supplied official *Shades of Tezla Expansion* rulebook, printed pp.6–7, 9–11 and 12–13. The four dedicated solo scenarios were checked end-to-end: setup, map, tile counts, leaders, Dummy Player, friendly city, cards/Skills, Tactics, faction enemies, scenario effects, starting modifiers, end timing, victory and scoring. The shared solo rules on the relevant scenario pages were cross-checked against the scenario records.
+
+### Shared solo procedure
+
+- All four scenarios use one standard Dummy Player.
+- Remove competitive Spells 17–20.
+- If Lost Legion is owned, use cooperative interactive Skill tokens instead of competitive ones; otherwise remove the interactive Skills as specified (including the Dummy Player where the scenario says so).
+- The human player chooses Tactics first; the Dummy Player takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactics so each is selected exactly once.
+- At the scenario objective, the human takes one last turn and the Dummy Player does not. If the Round ends during that final-turn sequence, the game ends immediately.
+- The friendly Green City in Life and Death, Realm of the Dead and Hidden Valley receives one Shield from the human and one from the Dummy Player; nobody is leader.
+
+### Life and Death — Solo (printed pp.6–7)
+
+- Six Rounds; Wedge; six Countryside tiles, exactly three with Magical Glades; three Core city tiles (Green, Red and one other); two Core non-city tiles; Dark Crusader and Elementalist leaders each start at level 6.
+- Sort green, brown and red enemy tokens by faction. Rampaging enemies use Dark Crusader tokens in northern areas, Elementalist in southern areas and a random faction in intermediate areas. Magical Glades receive the corresponding face-up faction enemies; a northern Glade is covered by a Graveyard.
+- Green City cannot be placed north and Red City cannot be placed south; an illegal draw is replaced by the next Core tile and the city is shuffled back into the remaining Core tiles. Green City is covered by Hidden Valley; Red City by Necropolis. Their faction leader and followers are placed face up at the leader's starting level.
+- Both locations must be entered to attack their leaders and followers; they are not safe spaces. Night rules apply in Graveyard and Necropolis, but other location effects are unavailable until liberation.
+- Liberating a Magical Glade or Graveyard is an Action and requires fighting both enemies. Defeating the last enemy grants an Artifact (Glade) or Spell (Graveyard), a Shield and +1 Reputation.
+- Defeat both faction leaders. Score Fame plus standard Achievements without titles; +10 per avatar defeated, +15 for defeating both, +30 per Round finished early, +1 per unflipped Dummy Deed card, and +5 if End of Round was not announced in the final Round.
+
+### The Realm of the Dead — Solo (printed pp.9–10)
+
+- Four Rounds; Wedge; five Countryside tiles, exactly two with Magical Glades; Blue and Green City; one Core non-city tile; Dark Crusader Necromancer at level 4.
+- Sort Dark Crusader enemies by type. Rampaging enemies use that faction pile; when an enemy is placed due to exploration, mark it with the exploring player's Shield. From the following turn it gains Pursuit against that player only while remaining rampaging against everyone.
+- Each Countryside Magical Glade becomes a Graveyard. Place face-down Dark Crusader enemies in order: first Graveyard two green; second one green and one brown; third one red; fourth one green and one red. Graveyards follow Night rules; their other effects wait until liberation.
+- Liberating a Graveyard is an Action to fight all enemies; survivors remain. Rewards by placement order are Advanced Action, Spell, Unit (using Ruins-token Unit reward rules), then Artifact. A player on a liberated Graveyard may seal it by paying one mana (not an Action), gain +1 Reputation and place a Shield. Only one player may seal each; sealing is unavailable if another Hero is there.
+- Blue City is covered by Necropolis with the Necromancer and relevant face-up enemies; entering Necropolis is required to attack and it is not safe.
+- Start with 1 Fame and gain +1 Fame whenever crossing a Fame-track line; +2 Reputation (a +1 interaction modifier); add one Source die and one Unit to the offer.
+- Seal both Graveyards and defeat the Necromancer. Score Fame plus standard Achievements without titles; +5 per Graveyard sealed, +10 for the Necromancer, +10 for both objectives, +30 per Round finished early, +1 per unflipped Dummy Deed card, and +5 if End of Round was not announced in the final Round.
+
+### The Hidden Valley — Solo (printed pp.10–11)
+
+- Four Rounds; Wedge; five Countryside tiles; White and Green City; one Core non-city tile; Elementalist high priestess at level 4.
+- Sort Elementalist enemies by type. Rampaging enemies use the Elementalist pile; those not placed during setup gain Ambush.
+- Exploring costs triple normal Move. Apply abilities that modify exploration cost before tripling; Influence may be used as Move for exploring. When a rampaging Elementalist enemy is defeated, its victor may add a map tile as if exploring; the tile need not be adjacent to the Hero.
+- White City is covered by Hidden Valley with the high priestess and followers face up at the starting leader level. Entering Hidden Valley is required to attack; it is not safe. The White City keep is defended by two green Elementalist enemies instead of the normal grey enemy; if attacked after another player has conquered it, use a random grey enemy as usual. Hidden Valley effects are unavailable until liberated.
+- Start with 1 Fame and gain +1 Fame whenever crossing a Fame-track line; +2 Reputation (a +1 interaction modifier); add one Source die and one Unit to the offer.
+- Defeat the high priestess. Score Fame plus standard Achievements without titles; +20 for the high priestess, +30 per Round finished early, +1 per unflipped Dummy Deed card, and +5 if End of Round was not announced in the final Round.
+
+### The Lost Relic — Solo (printed pp.12–13)
+
+- Two Rounds; Open limited to three columns; six Countryside tiles; two Core city tiles and one Core non-city tile; standard Dummy Player. Start at level 3 with 9 Fame.
+- Use the official Starting at a Higher Level procedure before map setup and offer dealing. Start with appropriate Command tokens; for each odd-numbered level after the first draw two Skills and choose one; draw Advanced Actions, Regular Units, Spells and Artifacts according to the printed table; take one free Advanced Action per odd level after first; spend 6 Influence per starting level on purchases; if any Influence remains, gain 1 Fame; return unselected cards and prepare the Deed deck; take two crystals matching the Hero card.
+- Gain 1 Fame for each newly revealed map tile and an additional 1 if it is a ruined city. Replace rampaging Draconum on Core tiles with rampaging green enemies. Cities are destroyed: no city figures or City cards; each destroyed-city space costs 2 Move, holds one character and contains one relic piece.
+- On revealing a destroyed city, put a Draconum face down there. Reveal it when a player is adjacent (Day or Night); it is not rampaging. Entering starts combat; on success take the relic and mark the space with a Shield.
+- Add one Source die and one Unit to the offer. Remove all Elite Units that can only be recruited in cities.
+- Collect all relic pieces. The human takes one last turn, not the Dummy Player; if the Round ends during that sequence, the game ends immediately.
+- Score Fame plus standard Achievements without titles; +5 per relic piece, +10 for all pieces, +1 per unflipped Dummy Deed card, and +5 if End of Round was not announced in the final Round.
+
+### Audit conclusions and scope notes
+
+The structured records already contained the principal scenario setup, objective and scoring data. The audit metadata previously marked only end condition, victory and scoring as verified; it now records full targeted coverage across setup, map, leader, Dummy/friendly city, cards/Skills, Tactics, faction enemies, special rules, starting modifiers, end timing and scoring. The Realm of the Dead's Graveyard enemy sequence has also been clarified so the first and second Graveyard placements cannot be misread.
+
+The official shared solo rules are kept separate from scenario-specific rules. The Lost Relic's higher-level character preparation is part of its required setup and remains transcribed; it is not a general requirement for the other three scenarios. No gameplay automation was added.
+
+Regression coverage now checks all four scenario audit statuses and dimensions, common solo procedure, each scenario's round/map/leader/starting modifiers and scoring, and the Lost Relic higher-level preparation data.
