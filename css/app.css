@@ -1764,7 +1764,7 @@ body{
   color:#f0e4f6;
   background:
     radial-gradient(ellipse at 18% 12%,rgba(229,207,244,.12),transparent 58%),
-    repeating-linear-gradient(0deg,rgba(236,218,248,.025) 0 1px,transparent 0 3px),
+    repeating-linear-gradient(0deg,rgba(236,218,248,.025) 0 1px,transparent 1px 3px),
     linear-gradient(110deg,#61466d,#46334f 55%,#382840);
   border-bottom-color:rgba(12,8,16,.65);
   text-shadow:0 1px 2px rgba(0,0,0,.75);
@@ -1772,7 +1772,7 @@ body{
 .reference-category-quest[open]>.reference-category-heading{
   background:
     radial-gradient(ellipse at 50% 0%,rgba(225,200,241,.15),transparent 70%),
-    repeating-linear-gradient(0deg,rgba(236,218,248,.025) 0 1px,transparent 0 3px),
+    repeating-linear-gradient(0deg,rgba(236,218,248,.025) 0 1px,transparent 1px 3px),
     linear-gradient(110deg,#563d62,#34243e 58%,#291d31);
 }
 .reference-category-quest .reference-category-count{
