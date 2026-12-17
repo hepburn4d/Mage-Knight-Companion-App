@@ -41,4 +41,42 @@ assert.match(oasis.sections.get("Healing"), /3 Influence/);
 assert.match(oasis.sections.get("Crystal Trading"), /2 Influence for each/);
 assert.match(oasis.sections.get("Crystal Trading"), /4 Influence each/);
 
-console.log("Apocalypse Dragon Map Icons audit assertions passed.");
+
+const walls = sites.get("Walls");
+assert.ok(walls, "Walls reference must exist");
+assert.match(walls.description, /1 extra Move point/);
+assert.match(walls.description, /Terrain discounts cannot negate/);
+assert.match(walls.description, /movement invoked directly by an effect/);
+assert.match(walls.description, /fortified/);
+assert.match(walls.description, /double fortified/);
+assert.match(walls.description, /does not provoke rampaging enemies/);
+
+const deepMines = sites.get("Deep Mines");
+assert.ok(deepMines, "Deep Mines reference must exist");
+assert.match(deepMines.description, /end your turn on a mine/);
+assert.match(deepMines.description, /choose and gain one mana crystal/);
+
+const refugeeCamp = sites.get("Refugee Camp");
+assert.ok(refugeeCamp, "Refugee Camp reference must exist");
+assert.match(refugeeCamp.description, /counts as any of the site types depicted/);
+assert.match(refugeeCamp.description, /costs 1 more Influence/);
+assert.match(refugeeCamp.description, /costs 3 more Influence/);
+assert.match(refugeeCamp.description, /cheapest applicable option/);
+assert.match(refugeeCamp.description, /Reputation modifiers count/);
+assert.match(refugeeCamp.description, /recruit more than one Unit/);
+
+for (const siteName of ["Maze", "Labyrinth"]) {
+  const site = sites.get(siteName);
+  assert.ok(site, siteName + " reference must exist");
+  assert.match(site.description, /one ready unwounded Unit/);
+  assert.match(site.description, /cannot use any Unit other than the chosen one/);
+  assert.match(site.description, /Pay 2, 4, or 6 Move/);
+  assert.match(site.description, /Move points left from the Move phase cannot be used/);
+  assert.match(site.description, /drawn.*afterwards|discard it afterwards/);
+  assert.match(site.description, /Partially Conquered/);
+}
+assert.match(sites.get("Maze").description, /tan enemy token/);
+assert.match(sites.get("Labyrinth").description, /red Draconum enemy token/);
+assert.match(sites.get("Labyrinth").description, /also gain an Advanced Action/);
+
+console.log("Map Icons audit assertions passed.");
