@@ -1,5 +1,3 @@
-[object Object]
-
 ## 48. Apocalypse Dragon solo scenario audit — Against the Horsemen and Against the Dragon
 
 **Build:** v0.5.166  
@@ -113,3 +111,30 @@ The page 44 continuation includes a Wolfhawk-specific token transfer omitted fro
 ### Outcome and limits
 
 Added a separate official FAQ record for individual Quest clarifications and a regression check for each named Quest. Corrected the Wolfhawk city-variant omission. The Quest 7 spatial example remains intentionally diagram-referenced because its exact geometry is communicated visually on p.47.
+
+
+## 52. Apocalypse Dragon general FAQ audit — printed pp.46–47
+
+**Build:** v0.5.170  
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.46–47.  
+**Scope:** Remaining general FAQ entries not covered by the prior Quest-specific increment.
+
+### Clarifications added
+
+- **Coral — Tempered Steel:** basic Attack effect timing and the PvP Block/Attack alternatives.
+- **Coordinated Attack:** compare original Attack values before bonuses; the Skill's own Attack 1 counts, so a sideways Attack 1 does not receive +1.
+- **Combat Healer:** a Unit can be wounded to provide Block, healed by the Skill, and later assigned damage in that combat; it still cannot be assigned damage twice.
+- **Commandeer Vessel:** coastline-space definition and the differences/similarities to Wings of Wind, including repeat movement and exploration between movements.
+- **Improve Fate / Change Fate:** the discarded card cannot be a Wound.
+- **Possessed Enemies and Psychic Attack:** retained the FAQ's Elusive Armor, Puppet Master, damage-ignore and Unit-resistance clarifications.
+- **Faction tokens / Scroll of Seeking:** “player” on a Quest means a real player, not a Dummy Player; inhabited sites include villages, monasteries, keeps, Mage Towers, cities, Oases and Refugee Camps.
+- **Quest cards:** individual card clarifications from p.47 are retained in the comprehensive FAQ record as well as the narrower Quest-specific record.
+- **The Fractured Lands:** Teleporting is not moving and does not trigger Savage Harvesting.
+
+### Validation issue discovered and corrected
+
+The v0.5.169 GitHub Actions run failed in tests/campaigns.test.mjs because the Greatest Quester assertion expected the sole-winner and tie bonuses to appear in the same procedure sentence. The structured source correctly stores them as separate steps. Corrected the test to assert each bonus independently; no game-rule data was changed for this fix.
+
+### Outcome and limits
+
+Added apocalypse-dragon-general-faq with printed-page provenance and explicit card/scenario terminology. Regression checks cover the distinct FAQ topics. Diagram-dependent coastline and Quest 7 examples remain explicitly linked to their printed illustrations rather than being reconstructed from text alone.
