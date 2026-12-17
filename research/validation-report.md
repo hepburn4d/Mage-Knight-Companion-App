@@ -424,3 +424,8 @@ Extended tests/core-rules.test.mjs to assert the official source/page, even-leve
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
 Source build advanced from v0.5.263 (Field Guide visual foundation) to v0.5.264. Validation and Pages deployment for this build pending verification.
+### Checkpoint 106 validation and deployment
+
+GitHub Actions validation **run 1130** (`50080818441`) passed on commit `b6b9e0ac2cb1e2bcaa1e4c2b8c7c3fc15602cab8`. All steps completed successfully, including JavaScript syntax, Map Icons, the complete core-rules suite, movement/interaction, combat, End of Turn/Wounds, End of Round/scoring, Fame/Level/achievement, Reputation/Influence, all opponent and scenario tests, campaign scoring, solo scoring, session persistence/recovery and structured-data validation.
+
+GitHub Pages workflow **run 1577** (`50080816535`) checked out the same commit; its Jekyll build and artifact upload completed successfully. At the time of this report update, the separate deploy job remains queued, so publication of v0.5.264 is not yet confirmed. The last confirmed published build remains v0.5.260.
