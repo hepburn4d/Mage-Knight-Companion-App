@@ -201,7 +201,20 @@
         "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
       },
       "final_turn_after_victory": "Each player may take one more turn to count score; optional.",
-      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends."
+      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends.",
+      "deck_exhaustion": {
+        "status": "official_rule",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          15
+        ],
+        "rule": "Frenzy (out of Cards): do not shuffle Volkare's discards back into his deck. On each subsequent Volkare turn, play as if a Spell were revealed: move or attack twice, treat the card as blue for direction, and reroll no die.",
+        "applies_to": [
+          "volkares_return_epic",
+          "volkares_return_blitz"
+        ],
+        "inherited_by_blitz": true
+      }
     },
     {
       "id": "volkares_return_blitz",
@@ -300,7 +313,8 @@
           "condition": "Round 4 ends before entire army is defeated",
           "result": "defeat"
         }
-      ]
+      ],
+      "deck_exhaustion_inherits_from": "volkares_return_epic"
     },
     {
       "id": "volkares_quest",
@@ -433,7 +447,17 @@
         "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
       },
       "final_turn_after_victory": "Each player may take one more turn to count score; optional.",
-      "victory_condition": "Destroy Volkare's entire army before he enters the portal and performs another move."
+      "victory_condition": "Destroy Volkare's entire army before he enters the portal and performs another move.",
+      "deck_exhaustion": {
+        "status": "official_rule_no_frenzy_substitute_specified",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          19
+        ],
+        "rule": "Never reshuffle Volkare's deck. Continue revealing one card on each of his turns across Rounds. The Quest rules do not specify a Frenzy/Spell substitute when the deck is empty.",
+        "source_expectation": "The rulebook states Volkare should always have enough cards in his deck to reach the portal and perform his final move; an early exhaustion indicates a setup or play error.",
+        "fallback": "none_specified_by_source"
+      }
     }
   ],
   "source_id": "lost_legion_rulebook_2013"
