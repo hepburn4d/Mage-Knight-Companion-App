@@ -56,3 +56,16 @@ assert(againstDragon.end_condition.includes("Dragon is defeated")&&againstDragon
 assert.equal(againstDragon.victory_condition,"Defeat the Apocalypse Dragon.");
 assert.equal(againstDragon.scoring.per_head_defeated_except_control,5);
 assert.equal(againstDragon.scoring.all_heads_defeated_bonus,15);
+
+
+const apocalypseReference = JSON.parse(await readFile(new URL("../data/rules/apocalypse-dragon-reference.json",import.meta.url),"utf8"));
+const variantById = new Map(apocalypseReference.records.map(record=>[record.id,record]));
+for (const id of ["greatest-quester","apocalypse-dragon-in-place-of-city","randomized-apocalypse-dragon-head-levels","alternative-random-mana-crystal-rewards"]) {
+  const record=variantById.get(id);
+  assert(record,`Missing official Apocalypse Dragon variant record: ${id}`);
+  assert.equal(record.status,"official_variant",`${id} must remain identified as an optional official variant`);
+  assert(record.printed_pages.length>0,`${id} must retain printed-page provenance`);
+}
+assert(variantById.get("greatest-quester").procedure.some(step=>step.includes("3 extra Fame")&&step.includes("1 extra Fame")),"Greatest Quester must distinguish sole winner and tie scoring");
+assert(variantById.get("randomized-apocalypse-dragon-head-levels").procedure.some(step=>step.includes("Reroll")&&step.includes("black or gold")),"Randomized Dragon head levels must reroll black and gold dice");
+assert(variantById.get("alternative-random-mana-crystal-rewards").procedure.some(step=>step.includes("cannot reverse that decision")),"Quest sharing from an alternative crystal reward must be irreversible");
