@@ -45,7 +45,7 @@ assert.match(thugsText, /double the Reputation bonus or penalty for the entire i
 assert.match(thugsText, /cannot recruit both Thugs and Heroes/);
 assert.match(thugs.exceptions.join(" "), /two interpretations/);
 assert.ok(thugs.supporting_source_ids.includes("community_qa_2026_12_09"));
-assert.match(reward.procedure.join(" "), /in addition to changes caused by the normal rules/);
+assert.match(reward.procedure.join(" "), /in addition to Reputation changes caused by the normal rules/);
 assert.match(reward.exceptions.join(" "), /assaulting a keep loses 1 Reputation first/);
 assert.match(campaign.procedure.join(" "), /Move the Reputation marker 3 spaces towards the central 0 space/);
 assert.match(campaign.procedure.join(" "), /Then apply any starting Reputation bonus/);
