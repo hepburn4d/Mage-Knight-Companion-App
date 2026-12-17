@@ -630,7 +630,11 @@
         "When assigning damage to a Unit resistant to that attack, first reduce the damage by the Unit's Armor without taking a Wound. If damage remains, the Unit takes a Wound and reduces the remaining damage by its Armor again. Apply special abilities such as Brutal, Poison, Paralyze and Assassination as written.",
         "Attack phase: use any remaining Attacks, including unused Ranged and Siege Attacks, and combine attack types as permitted. Fortification restrictions no longer apply in this phase. Resolve enemy resistance and Armor; discard defeated enemies and gain their Fame.",
         "Resolve remaining combat consequences. A failed assault on a fortified site returns the Hero to the space from which the assault began; this is not the same as Forced Withdrawal. Apply the Reputation loss for the assault regardless of its outcome, and follow the relevant Site Description, City card or scenario for ownership, Shield placement and rewards.",
-        "Combat uses the player's Action for the turn; after combat, the player cannot take a second Action. Continue only with effects and procedures permitted by the turn and End of Turn rules."
+        "Combat uses the player's Action for the turn; after combat, the player cannot take a second Action. Continue only with effects and procedures permitted by the turn and End of Turn rules.",
+        "At the start of the Block phase, resolve each enemy with Summon by drawing a brown enemy token. The summoned monster replaces its summoner for the Block and Assign Damage phases; the summoner returns for the Attack phase. If the summoned monster is blocked, discard it without Fame.",
+        "During Assign Damage, assign every point from each unblocked enemy attack. You may assign damage to any Unwounded Unit, including a Spent Unit; a Unit becomes Wounded when assigned damage regardless of the amount, then its Armor reduces the remaining damage. A resistant Unit first absorbs damage up to its Armor without a Wound; if damage remains, it is Wounded and its Armor reduces the remainder again. A Unit that was assigned damage cannot be assigned damage again in that combat, even if resistance prevented a Wound.",
+        "Assign remaining damage to your Hero by taking Wound cards into your hand, reducing the remaining damage by your Hero's Armor for each Wound. The Hero takes a Wound even when the remaining damage is less than Armor. If Wounds added to the hand during this combat reach the unmodified Hand limit, the Hero is Knocked Out and immediately discards all non-Wound cards from hand. Wounds sent to the discard pile by Poison do not count as Wounds added to the hand for this check.",
+        "Apply damage abilities distinctly: Brutal doubles the enemy's damage; Poison gives a Unit two Wounds when it would be Wounded and makes a Hero discard one Wound for each Wound added to hand; Paralyze destroys a Unit that would be Wounded and makes a Hero immediately discard all non-Wound cards from hand. Apply any other enemy-specific damage abilities as written."
       ],
       "keywords": [
         "combat",
@@ -687,7 +691,11 @@
         "Swift doubles an enemy's Attack value for the Block check; it does not reduce damage if the Block fails.",
         "If an attack total is below the combined Armor of its targets, it has no effect and excess/unused points do not carry to another phase or turn.",
         "At the end of combat, defeated rampaging Orc Marauders and Draconum are removed and grant Reputation; defeated defenders determine whether the site is conquered. Unconquered adventure-site enemies follow site-specific persistence rules.",
-        "If the defenders of a fortified site are not all defeated, return to the space from which the assault began. This retreat is not Forced Withdrawal, though End of Turn Forced Withdrawal may still apply if that space is unsafe."
+        "If the defenders of a fortified site are not all defeated, return to the space from which the assault began. This retreat is not Forced Withdrawal, though End of Turn Forced Withdrawal may still apply if that space is unsafe.",
+        "A successfully blocked enemy is set aside and can still be defeated in the final Attack phase; a successfully blocked summoned monster is discarded without Fame.",
+        "A Unit assigned damage is not eligible to receive damage again during the same combat, even if resistance prevents it from becoming Wounded.",
+        "A resistant Unit absorbs damage up to its Armor without a Wound; if damage remains, it is Wounded and its Armor reduces the remaining damage again.",
+        "A Hero's Knock Out check counts Wounds added to hand during this combat only. Wounds already in hand and Poison Wounds sent to the discard pile do not count toward that threshold."
       ],
       "related_rule_ids": [
         "player-turn",
@@ -699,7 +707,7 @@
         "using-units"
       ],
       "status": "official_rule",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "supporting_source_ids": [
         "community_qa_2026_12_09"
       ]
@@ -1382,6 +1390,86 @@
         "wounds-healing",
         "using-units",
         "deed-cards"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "player-versus-player-combat",
+      "title": "Player versus Player Combat",
+      "category": "combat",
+      "summary": "Player versus Player combat is an Action initiated by the aggressor under specific occupancy and timing conditions. It has Ranged and Siege Attacks followed by Melee Attacks, with distinct attendance, blocking, damage assignment, retreat and Fame rules.",
+      "procedure": [
+        "A player may invoke Player versus Player combat as their Action after entering a space containing another player and choosing or being unable to continue moving. Combat is not allowed on a Portal or City space.",
+        "Player versus Player combat cannot be initiated after End of Round has been announced or after the end-game condition has been triggered. The other player's Round Order token must be face up; a token already flipped face down by Player versus Player combat or a cooperative assault prevents another attack.",
+        "A move that provokes a rampaging enemy to attack cannot be used to enter a space occupied by another player.",
+        "The attacking player is the aggressor and the other player is the defender. The defender cannot move or perform an Action during this combat, but may use effects normally usable before their turn or during another player's turn. The defender cannot announce End of Round.",
+        "When attacked, the defender chooses whether to Fully Attend or Partially Attend the combat. A defender cannot Fully Attend if they have no non-Wound cards in hand.",
+        "If the defender Fully Attends, flip their Round Order token face down. They cannot be attacked again while it is face down. When their next turn would occur, flip it face up and skip that turn entirely, including the ability to announce End of Round. They may use start-of-turn effects and one Source die, may use Skills valid in the situation, and after combat may play special and healing effects before following the normal end-of-turn procedure.",
+        "If the defender Partially Attends, their Round Order token remains face up and they remain vulnerable to attacks from other players. They take their next turn normally, but cannot use a Source die or Skill tokens except Skills usable during another player's turn. Their part of the turn ends immediately after combat; they cannot heal, play other special effects, draw cards or perform normal end-of-turn steps. Any unused mana crystals remain until the end of their regular turn.",
+        "Player versus Player combat has two phases: Ranged and Siege Attacks, then Melee Attacks. It ends when a player is forced to retreat or when neither player wants to attack further. If both pass in succession, the aggressor must withdraw.",
+        "In the Ranged and Siege Attacks phase, players take turns performing attacks, starting with the defender. The attacker may play any amount of Ranged and Siege Attacks and special effects as in regular combat. Sideways cards cannot contribute. If the blocker is also the defender and combat is at a fortified site, the aggressor may use only Siege Attacks.",
+        "After each attack, the blocker may play any amount of Blocks and special effects. Apply the normal efficient and inefficient Block rules. Partial blocking is allowed: reduce the attack by 1 for every 2 points of total Block. If an effect makes the attacking figure lose Swiftness, Block reduces the attack by 1 per point instead. Any remaining attack becomes damage assigned to the blocker.",
+        "Unlike regular enemy combat, the attacker assigns Player versus Player damage. The attacker must assign damage equal to the target's Armor to Wound an Unwounded Unit or the Hero. If the Unit is resistant to any element used in the attack, its Armor is doubled for this assignment. The attacker may leave damage unassigned when no eligible target has Armor equal to or lower than the remaining damage.",
+        "Players alternate attacker and blocker roles in the Ranged and Siege Attacks phase. If both pass in succession, that phase ends.",
+        "In the Melee Attacks phase, the aggressor starts as attacker. Any combination of Attack effects may be used, including Ranged and Siege Attacks; Fortifications are ignored. A non-Wound card may be played sideways as physical Attack 1. This makes the attack physical if it was not already, affecting Block efficiency and Unit Physical Resistance.",
+        "In the Melee Attacks phase, Blocks reduce the attack by 1 for each point of total Block. Damage can Wound Units or the Hero using the same Armor thresholds as the Ranged and Siege Attacks phase.",
+        "During Melee Attacks, the attacker may spend 5 damage to steal an Artifact from the blocker's discard pile, Play area or one assigned to a Wounded Unit, including a Unit Wounded during this attack. Artifacts in the blocker's hand, Deed deck or assigned to an Unwounded Unit cannot be stolen.",
+        "During Melee Attacks, the attacker may convert damage into Move points to force the blocker to retreat. Choose an accessible safe space adjacent to the combat space; it must not force the blocker to assault a Fortification or enter combat with another player. The attacker must spend damage equal to that space's unmodified Move cost. Move the blocker there; this ends combat and does not provoke rampaging enemies.",
+        "Players alternate attacker and blocker roles in Melee Attacks until one is forced to retreat or both pass in succession.",
+        "If a player is forced to retreat, the other player is victorious. The victor gains 1 Fame plus 2 Fame for each Level they are below the player forced to retreat; if they are the same Level but have less Fame, they gain 1 Fame; otherwise they gain no Fame.",
+        "If combat ends because both players pass, it is a draw, no Fame is gained, and the aggressor withdraws to the space they were attacking from. This is not Forced Withdrawal, although End of Turn Forced Withdrawal applies if that space is unsafe.",
+        "Apply special combat effects only as allowed by the rules: effects targeting enemies may target an opponent's Unwounded Units but never the Hero; red and blue effects respect Fire and Ice Resistance; an effect that would destroy an enemy Wounds a Unit instead; Unit Armor cannot be reduced below 1; and effects modifying values or rules last for the entire combat."
+      ],
+      "keywords": [
+        "Player versus Player",
+        "PvP",
+        "aggressor",
+        "defender",
+        "Fully Attend",
+        "Partially Attend",
+        "Ranged and Siege Attacks",
+        "Melee Attacks",
+        "partial Block",
+        "retreat",
+        "Artifact theft",
+        "Fame"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Player versus Player combat is prohibited on Portal and City spaces.",
+        "Player versus Player combat cannot be initiated after End of Round is announced, after the end-game condition is triggered, or against a player whose Round Order token is already face down.",
+        "A move that provokes a rampaging enemy cannot be used to enter another player's space.",
+        "The defender cannot move or take an Action during the combat and cannot announce End of Round.",
+        "Fully Attending consumes the defender's next turn and prevents another Player versus Player attack while their Round Order token is face down.",
+        "Partially Attending leaves the defender vulnerable to other players and ends their turn immediately after combat without healing, special effects, card draw or normal end-of-turn steps.",
+        "Ranged and Siege Attacks begin with the defender; Melee Attacks begin with the aggressor.",
+        "Ranged and Siege Attack Blocks reduce the attack by 1 per 2 Block, while Melee Blocks reduce it by 1 per 1 Block. A rule effect that removes Swiftness makes the Ranged and Siege Block fully efficient.",
+        "Player versus Player damage is assigned by the attacker and must meet the target's Armor; resistant Units double their Armor against any element used in the attack.",
+        "Five Melee damage can steal an eligible Artifact; ten? No: damage is spent at five per Artifact. Artifact location restrictions apply.",
+        "Retreat requires an accessible adjacent safe space and damage equal to its unmodified Move cost; it does not provoke rampaging enemies.",
+        "If both players pass in succession, the aggressor withdraws and the combat is a draw with no Fame.",
+        "Victory Fame depends on relative Level and Fame; a lower-Level victor gains 1 Fame plus 2 per Level difference, while an equal-Level victor gains 1 Fame only when they have less Fame."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "movement",
+        "player-turn",
+        "end-of-turn",
+        "wounds-healing",
+        "using-skills",
+        "using-mana",
+        "cooperative-city-assault"
       ],
       "status": "official_rule",
       "version": "1.0.0"
