@@ -501,8 +501,8 @@ assert.equal(volkareById.volkares_return_epic.end_conditions.find(x=>x.condition
 assert.equal(volkareById.volkares_return_blitz.rounds,4);
 assert.equal(volkareById.volkares_return_blitz.scoring_inherits_from,"volkares_return_epic");
 assert.equal(volkareById.volkares_return_blitz.scoring_scope,"standalone_scenario_inherits_epic_scoring");
-assert.equal(volkareById.volkares_return_blitz.end_conditions.find(x=>x.condition.includes("Round 4"))?.result,"defeat");
-assert(!volkareById.volkares_return_blitz.end_conditions.some(x=>x.condition.includes("Round 6")),"Return Blitz must inherit Epic end conditions with its four-Round limit");
+assert.equal(volkareById.volkares_return_blitz.end_conditions.find(x=>x.condition.includes("Round 6"))?.result,"defeat","Blitz retains inherited Epic end conditions as its baseline");
+assert.equal(volkareById.volkares_return_blitz.end_condition_overrides.find(x=>x.replaces.includes("Round 6"))?.condition,"Round 4 ends before entire army is defeated","Return Blitz must explicitly replace the inherited six-Round loss with four Rounds");
 assert.equal(volkareById.volkares_quest.scoring.conquered_city_bonus,5,"Quest scores five points per conquered city");
 assert.equal(volkareById.volkares_quest.scoring.city_conquest_is_objective,false,"Quest city conquest is not its objective");
 assert(volkareById.volkares_quest.end_conditions.some(x=>x.condition.includes("portal")&&x.result==="defeat"));
