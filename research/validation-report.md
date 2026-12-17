@@ -688,3 +688,13 @@ Source build advanced to v0.5.309. Validation and Pages deployment require CI co
 - Kept the Lost Legion-specific category class and left the Rules content and other expansion palettes unchanged.
 - Updated application, stylesheet and reference cache versions and build documentation.
 - Validation note: repository validation run 1296 for v0.5.310 failed at the existing core-rule inheritance assertion in tests/validate-data.mjs:205. The v0.5.310 Pages deployment completed successfully.
+
+
+## Checkpoint 121 — Campaign and achievement provenance integration (v0.5.312)
+
+- Corrected Rules source badges to derive expansion labels from source provenance: the official Apocalypse Dragon Campaign Book maps to The Apocalypse Dragon; the official Ultimate Edition Walkthrough maps to Base Game, matching the source of Standard Achievement Scoring.
+- Integrated the existing structured Apocalypse Dragon solo campaign data into the Rules entry rather than leaving its data_file topic as a title-only shell. The generated searchable record covers both campaigns, scenario branches, starting levels, score bands, variants, carry-over and campaign endings.
+- Preserved source hierarchy: Campaign Book is primary for campaign paths; Ultimate Edition Walkthrough is primary for standard achievement formulas; Ultimate Edition rulebook supports scenario scoring; community Q&A remains secondary for solo title exclusion and level-cap clarification.
+- Added regression checks for source classification, non-empty campaign procedure, both campaigns, the Solo Conquest Challenge branch and non-victory star handling. Existing core-rules inheritance assertion remains unchanged.
+
+Source build advanced to v0.5.312. Validation and Pages deployment require CI confirmation.
