@@ -42,7 +42,7 @@ assert.match(interactionNotes, /purchased Artifacts are gained during End of Tur
 const thugsText = thugs.procedure.join(" ");
 assert.match(thugsText, /reverse the Reputation bonus or penalty for the entire interaction/);
 assert.match(thugsText, /double the Reputation bonus or penalty for the entire interaction/);
-assert.match(thugsText, /cannot recruit both Heroes and Thugs/);
+assert.match(thugsText, /cannot recruit both Thugs and Heroes/);
 assert.match(thugs.exceptions.join(" "), /two interpretations/);
 assert.ok(thugs.supporting_source_ids.includes("community_qa_2026_12_09"));
 assert.match(reward.procedure.join(" "), /in addition to changes caused by the normal rules/);

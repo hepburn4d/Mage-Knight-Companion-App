@@ -561,7 +561,7 @@
         "Spend Influence on any number and combination of the purchases offered at the site, provided you can afford them. Site-specific costs, eligibility and delivery timing are defined by the relevant Site Description or City card.",
         "You may recruit a Unit from the Unit offer only if one of its recruitment icons matches the site. A newly recruited Unit may be used immediately, but its own Influence ability cannot be used to pay for its recruitment.",
         "Recruiting does not immediately replenish the Unit offer. A newly gained Unit stays in your Unit area; follow Using Units if you have no free Command token.",
-        "Any unspent Influence disappears when you move from the Movement phase to the Action phase; Influence points generated in later phases may be spent for permitted purposes, but all unspent Influence is lost at the end of the turn."
+        "Any unspent Influence from the Movement phase disappears when you move to the Action phase; points generated in later phases may be spent for permitted purposes, but all unspent Influence is lost at the end of the turn."
       ],
       "keywords": [
         "Influence",
