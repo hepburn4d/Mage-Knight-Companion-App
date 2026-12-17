@@ -10,7 +10,11 @@ const applicabilityAliases={
   coral:"apocalypse_dragon"
 };
 export function effectiveGameIds(selectedGames){
-  return new Set(selectedGames||[]);
+  const selected=new Set(selectedGames||[]);
+  // Every expansion is played on top of the core game. Keep core rules
+  // available when an expansion is selected on its own.
+  if([...selected].some(gameId=>gameId!=="base_game"))selected.add("base_game");
+  return selected;
 }
 export function isRuleApplicable(record,selectedGames){
   const selected=effectiveGameIds(selectedGames);
