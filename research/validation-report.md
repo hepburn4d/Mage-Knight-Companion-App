@@ -233,3 +233,24 @@ Added regression tests for both records, printed-page provenance, core combat ti
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.236. Automated validation and GitHub Pages deployment are pending verification.
+
+
+## Checkpoint 100 — End of Turn, Forced Withdrawal, Wounds and Healing
+
+Compared the integrated Ultimate Edition rules against the supplied September 2018 Ultimate Edition rulebook.
+
+- End of the Turn (printed page 11): checked the sequence from returning Source dice through Forced Withdrawal, Play-area cleanup, space benefits, combat rewards, Level Ups, hand management and drawing. Retained the supplied FAQ/errata correction that Play-area cleanup returns mana tokens to the bank, not Inventory mana crystals. Added the timing boundary that effects cannot be played after End of Turn is announced.
+- Forced Withdrawal (printed pages 7 and 11): added a dedicated reference record for the definition of a safe space, mandatory end-of-turn backtracking, one Wound per space, prohibited Player-versus-Player occupancy, and the distinction between retreat after a failed fortified-site assault and Forced Withdrawal. The FAQ clarification about paths spanning previous turns and magical movement hops is labelled as FAQ clarification, not as additional printed rulebook text.
+- Wounds and Healing (printed page 11): strengthened coverage of Hero Wounds in hand, Wounds discarded to the discard pile by Rest, Unit Wound/readiness state, Healing point costs, Healing during versus after combat, Combat Healer as an official expansion exception, and the distinct Magical Glade effect.
+
+Added regression tests for source provenance, printed-page mapping, the complete End of Turn sequence, safe-space and retreat boundaries, Wounds and Healing, and the stated FAQ/expansion exceptions. Wired the new test into the repository validation workflow.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 10/18 solo-relevant topic areas have now received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing); 8 remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.238. Automated validation and GitHub Pages deployment are pending verification.
