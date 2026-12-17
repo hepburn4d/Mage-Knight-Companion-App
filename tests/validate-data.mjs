@@ -234,6 +234,14 @@ const soloConquest = baseSoloScenarios.find((scenario) => scenario.id === "solo_
 assert.equal(firstReconSolo.setup.countryside_tile_order, "ascending_tile_number", "First Reconnaissance Countryside tiles must be sorted by number");
 assert.equal(soloConquest.setup.initial_revealed_countryside_tiles, 2, "Solo Conquest Wedge setup begins with two Countryside tiles already revealed");
 assert.equal(soloConquest.setup.countryside_tiles_remaining_to_explore, 5, "Solo Conquest has five Countryside tiles left to explore after initial placement");
+const soloConquestLeaderScoring = soloConquest.scoring.city_leader_points;
+assert.equal(soloConquestLeaderScoring.status, "unresolved_open_question", "Solo Conquest City Leader scoring must remain explicitly unresolved");
+assert.equal(soloConquestLeaderScoring.source_entry, "O31", "Solo Conquest City Leader scoring ambiguity must cite Q&A O31");
+assert(soloConquestLeaderScoring.note.includes("do not hard-code either choice"), "Solo Conquest City Leader scoring must not silently choose a community interpretation");
+const achievementScoring = data["data/scoring/standard-achievements.json"];
+assert.equal(achievementScoring.solo_conquest_bonus.solo_conquest_city_leader_interpretation.status, "unresolved_open_question", "Scoring reference must not claim a definitive Solo Conquest City Leader ruling");
+assert.equal(achievementScoring.solo_conquest_bonus.solo_conquest_city_leader_interpretation.secondary_community_entry, "O31", "Scoring reference must identify the secondary O31 source");
+assert.equal(Object.hasOwn(achievementScoring.solo_conquest_bonus, "cooperative_city_leader_bonus_solo"), false, "Remove the unsupported definitive Solo Conquest City Leader exclusion");
 
 
 const progression = data["data/progression/core-progression.json"];
