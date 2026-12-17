@@ -302,4 +302,4 @@ Added a regression suite covering immediate Fame-marker movement, deferred End o
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
-Source build advanced to v0.5.247. Automated validation and GitHub Pages deployment pending verification.
+Source build advanced to v0.5.247. Validation run 1076 (workflow run ID 50073476946) passed all checks, including Fame, Level Advancement and Achievement timing, and GitHub Pages deployment run 1495 (workflow run ID 50073472702) completed successfully for commit ac6bed8fa819b55aab438dbb9a3c294e71c390de. The Jekyll build, artifact upload, status report and Deploy to GitHub Pages steps all passed.
