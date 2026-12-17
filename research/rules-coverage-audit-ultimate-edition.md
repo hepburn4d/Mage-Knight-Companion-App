@@ -937,3 +937,24 @@ Also captured the restriction against challenging rampaging enemies during a Que
 Added assertions for the solo offer size/refill rule, Round 2 refresh timing, Personal Quest abandonment, distinct progress ownership, the Quest-combat/rampaging-enemy restriction and discard-pile recycling.
 
 This increment audits the general Quest lifecycle from printed pp.12–15. Individual Quest card text, Quest-specific rewards and scenario overrides still need separate card-by-card verification.
+
+
+## 43. Apocalypse Dragon Faction token rules audit (v0.5.161)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.6. The rulebook identifies two separate sets of 12 Faction tokens and says each token's effect is described on its corresponding Faction token reference card.
+
+### General Faction token rules
+
+Cross-checked the existing Faction Tokens record against printed p.6. It already covered separate faction piles, taking the top token from the specified pile, normal turn timing, the same-name-per-turn limit, discarding used tokens, reshuffling each faction's own discard pile, exchanging a token during interaction for 1 Fame or 3 Influence, and the 1 Fame final-scoring value for each unused token.
+
+Added two omitted rules from the printed page:
+- Faction tokens may be used while the player is Knocked Out, in the same way as Skill tokens.
+- The optional **Just Fame** variant removes Faction tokens and awards 1 Fame instead whenever a token would otherwise be gained.
+
+### Reference-card limitation and authority boundary
+
+The supplied rulebook explicitly directs players to the two Faction token reference cards for each token's individual effect. Those individual effect texts are not reproduced on printed p.6, and the available repository search did not locate a transcription of the reference cards. I have therefore not invented or inferred any of the 24 individual effects. A complete effect-by-effect audit remains open until the two official reference cards are available in readable form.
+
+### Regression protection
+
+Added assertions for Knocked Out use, the Just Fame variant, same-name-per-turn restriction and faction-specific discard-pile recycling. This is a general token-system audit, not a verification of each individual token ability.
