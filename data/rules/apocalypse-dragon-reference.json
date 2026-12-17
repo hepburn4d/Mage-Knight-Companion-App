@@ -803,6 +803,85 @@
       ],
       "status": "official_faq",
       "version": "1.0.0"
+    },
+    {
+      "id": "apocalypse-dragon-general-faq",
+      "title": "Apocalypse Dragon Rulebook FAQ: General Card, Quest and Scenario Clarifications",
+      "category": "official_faq",
+      "summary": "Official FAQ clarifications for Coral, Combat Healer, Coordinated Attack, Commandeer Vessel, Fate cards, inhabited sites, Quest wording, and The Fractured Lands.",
+      "procedure": [
+        "Coral — Tempered Steel: If you play the basic effect in your Attack Phase, you get only the Attack value. For example, an Ambush bonus previously played that turn can apply to this Attack.",
+        "Coral — Tempered Steel in PvP: Treat the basic effect as either Block 2 in the Melee Attacks phase followed by Attack 1 on your next Attack, or Block 1 in the Melee Attacks phase followed by Attack 2 on your next Attack.",
+        "Coordinated Attack: Compare the original value of an Attack before adding +1 to determine whether it differs from other Attacks. Compare against the original values of Attacks already played, also before their +1 bonuses.",
+        "Coordinated Attack: The Attack 1 from the Skill itself counts for this comparison. A card played sideways for Attack 1 therefore does not receive a +1 bonus.",
+        "Combat Healer: You still cannot assign damage to the same Unit twice in one combat. You may wound a Unit to obtain its Block value, prevent that Wound with Combat Healer, and later assign damage to that Unit in the same combat.",
+        "Commandeer Vessel: A coastline space is a space on the edge of the map extending from the coastline on the portal tile.",
+        "Commandeer Vessel: Movement along revealed coastline spaces works like Wings of Wind: decide the Move points to spend and the ending space, and do not count as having been in intermediate spaces.",
+        "Commandeer Vessel: Unlike Wings of Wind, this coastline movement may be performed several times, and you may explore between movements as with normal movement. Moving one coastline space at a time may therefore be useful.",
+        "Improve Fate and Change Fate: The card discarded for these effects may not be a Wound.",
+        "Possessed Enemies: When modifying an Elusive enemy, apply the possessed enemy's Armor modifier to both Armor values.",
+        "Possessed Enemies: With Krang's Puppet Master Skill, gain only the circular enemy token; possession ends when the enemy is defeated.",
+        "Psychic Attack: Battle Hardened and Elemental Resistance each allow 1 point of Psychic Attack damage to be ignored.",
+        "Psychic Attack: A Unit may resist Psychic Attack damage. Resolve its resistance normally, using the Unit's level as its Armor value.",
+        "Faction tokens / Quest terminology: Whenever a Quest says “player”, it means a real player, not a Dummy Player.",
+        "Faction tokens / Scroll of Seeking: An inhabited site includes any village, monastery, keep, Mage Tower, city, Oasis or Refugee Camp.",
+        "Quest 5 — Prove Yourself: Magic Familiars cannot be recruited through this Quest. Continue revealing from the Regular Units deck until a different Level II Unit is revealed to place underneath the Quest card.",
+        "Quest 5 — Prove Yourself: Steps 2 and 3 may be completed in the same turn if fighting multiple enemies and at least one is worth 4 or more Fame.",
+        "Quest 7 — Random Objects: The FAQ illustrates the straight line containing all spaces with a 7.X Quest marker; consult the printed page 47 diagram for the exact illustrated spaces.",
+        "Quest 10 — Free Wine: The Wound added to your hand in step 1a does not count towards Knock Out.",
+        "Quest 12 — A Very Personal Quest: Magic Familiars cannot be recruited through this Quest.",
+        "Quest 13 — The Burned Monastery: A Monastery bearing a Destroyed Site token may be restored through this Quest.",
+        "Quest 15 — Under Siege: Volkare may still attack the player; the mob lets him through and hopes he will do their job for them.",
+        "Scenario — The Fractured Lands: Teleporting is not moving and therefore does not trigger effects such as Savage Harvesting."
+      ],
+      "keywords": [
+        "Coral",
+        "Tempered Steel",
+        "Coordinated Attack",
+        "Combat Healer",
+        "Commandeer Vessel",
+        "coastline",
+        "Wings of Wind",
+        "Improve Fate",
+        "Change Fate",
+        "Wound",
+        "inhabited site",
+        "Dummy Player",
+        "Scroll of Seeking",
+        "Quest card 5",
+        "Quest card 7",
+        "Quest card 10",
+        "Quest card 12",
+        "Quest card 13",
+        "Quest card 15",
+        "The Fractured Lands",
+        "Teleporting",
+        "Savage Harvesting"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        46,
+        47
+      ],
+      "applies_to": [
+        "apocalypse_dragon",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The Commandeer Vessel coastline clarification includes an illustrated example on printed page 46; consult the original diagram where spatial interpretation is important.",
+        "The Quest 7 Random Objects clarification is diagram-dependent; this text record does not reproduce the illustrated straight-line spaces.",
+        "These are FAQ clarifications and do not replace the complete text of the named cards or scenario."
+      ],
+      "related_rule_ids": [
+        "quest-rules",
+        "apocalypse-possessed-enemies",
+        "psychic-attacks",
+        "destroyed-sites"
+      ],
+      "status": "official_faq",
+      "version": "1.0.0"
     }
   ],
   "version": "1.0.1"
