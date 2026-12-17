@@ -1776,3 +1776,29 @@ The official Lost Legion rulebook is primary. The optional Adjusting Volkare's L
 ### Validation
 
 Pending for v0.5.220.
+
+
+## 85. Lost Legion solo variants and Volkare deck exhaustion — v0.5.221
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed p.12 (Control Over the Offers (Solo); Adjusting Volkare's Level), p.15 (Volkare's Return Frenzy / out of Cards) and p.19 (Volkare's Quest deck handling). Community Q&A was not used to establish this checkpoint.
+
+### Findings
+
+**Control Over the Offers (Solo)** is a recommended optional variant, not a default solo rule. At each Round end, remove the bottom-most card from each offer as usual; optionally also remove the middle card from one or both offers. Decide before revealing replacement cards. If the additional removal is forgotten, remove only the bottom-most cards. This produces two to four replaced cards total.
+
+**Adjusting Volkare's Level** is another optional variant for solo and cooperative games against Volkare. At the end of each Round, the players may unanimously adjust his level up or down by up to the number of real players, then adjust his army to match. The adjustment is allowed only before the first real fight, before Volkare's troops are revealed. In solo play the limit is one level per Round. Without opting into the variant, use the scenario's chosen level unchanged.
+
+**Deck exhaustion is scenario-specific.** In Volkare's Return — Epic, once the deck is empty, do not reshuffle; each subsequent turn behaves as a Spell, moving/attacking twice, using blue for direction and rerolling no die. Blitz inherits this rule. In Volkare's Quest, the deck is also never reshuffled and cards continue to be revealed across Rounds, but the Quest text does not define a Frenzy substitute for an empty deck. Its note expects the deck to contain enough cards for Volkare to reach the portal and make his final move. The app must not apply Return's Frenzy rule to Quest by assumption.
+
+### Changes made
+
+- Added searchable optional_variant rule records for Control Over the Offers (Solo) and Adjusting Volkare's Level, both sourced to printed p.12.
+- Added both records to the rules catalogue.
+- Added structured deck-exhaustion data to Return Epic (Frenzy), Return Blitz (inheritance), and Quest (no source-specified fallback; sufficient-deck expectation).
+- Added regression tests for the optional nature and exact limits/timing of both variants, plus the three scenario deck-exhaustion distinctions.
+- Expanded research/sources/volkare-solo-engine.md with the source findings and implementation boundary.
+- No gameplay automation or Volkare engine behaviour changed.
+
+### Authority note
+
+All rules above are taken from the official Lost Legion rulebook. Community Q&A remains secondary and was not used. Optional variants are not silently applied as defaults.
