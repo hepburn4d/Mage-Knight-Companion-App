@@ -92,7 +92,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "verified_against_official_source",
+        "status": "full_targeted_audit_complete",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -100,7 +100,17 @@
           7
         ],
         "dimensions": [
+          "round_limit",
+          "map_and_tile_setup",
+          "leader_setup",
+          "dummy_player_and_friendly_city",
+          "card_and_skill_setup",
+          "tactic_procedure",
+          "faction_enemy_setup",
+          "scenario_specific_rules",
+          "starting_modifiers",
           "end_condition",
+          "last_turn_timing",
           "victory_condition",
           "scoring"
         ]
@@ -148,7 +158,7 @@
       "special_rules": [
         "Sort all Dark Crusader enemy tokens into separate piles.",
         "Rampaging enemies are drawn from the Dark Crusader pile. If placed because a player explored (not during setup), put that player's Shield on the enemy; from the following turn it gains Pursuit against that player only while remaining rampaging against all players.",
-        "Each revealed Magical Glade on a Countryside tile is covered with a Graveyard tile. Place face-down Dark Crusader enemies by Graveyard order: first two green; second one green and one brown; third one red; fourth one green and one red.",
+        "Each revealed Magical Glade on a Countryside tile is covered with a Graveyard tile. Place face-down Dark Crusader enemies by Graveyard order: first Graveyard, two green; second, one green and one brown; third, one red; fourth, one green and one red.",
         "Night rules apply in a Graveyard, but other effects cannot be used until liberated.",
         "Liberate a Graveyard by entering as an Action and fighting all enemies. Any survivors remain.",
         "After liberation, reward by placement order: first Advanced Action; second Spell; third Unit (use Ruins-token Unit reward rules); fourth Artifact.",
@@ -172,7 +182,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "verified_against_official_source",
+        "status": "full_targeted_audit_complete",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -180,7 +190,17 @@
           10
         ],
         "dimensions": [
+          "round_limit",
+          "map_and_tile_setup",
+          "leader_setup",
+          "dummy_player_and_friendly_city",
+          "card_and_skill_setup",
+          "tactic_procedure",
+          "faction_enemy_setup",
+          "scenario_specific_rules",
+          "starting_modifiers",
           "end_condition",
+          "last_turn_timing",
           "victory_condition",
           "scoring"
         ]
@@ -248,7 +268,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "verified_against_official_source",
+        "status": "full_targeted_audit_complete",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -256,7 +276,17 @@
           11
         ],
         "dimensions": [
+          "round_limit",
+          "map_and_tile_setup",
+          "leader_setup",
+          "dummy_player_and_friendly_city",
+          "card_and_skill_setup",
+          "tactic_procedure",
+          "faction_enemy_setup",
+          "scenario_specific_rules",
+          "starting_modifiers",
           "end_condition",
+          "last_turn_timing",
           "victory_condition",
           "scoring"
         ]
@@ -321,7 +351,7 @@
         "Each player also receives two crystals of the colours shown at the bottom of their Hero card."
       ],
       "audit": {
-        "status": "verified_against_official_source",
+        "status": "full_targeted_audit_complete",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -329,7 +359,17 @@
           13
         ],
         "dimensions": [
+          "round_limit",
+          "map_and_tile_setup",
+          "leader_setup",
+          "dummy_player_and_friendly_city",
+          "card_and_skill_setup",
+          "tactic_procedure",
+          "faction_enemy_setup",
+          "scenario_specific_rules",
+          "starting_modifiers",
           "end_condition",
+          "last_turn_timing",
           "victory_condition",
           "scoring"
         ]
