@@ -722,7 +722,7 @@ assert(leaderVariants91.ghostly_attacks.level_up_check.progression_notes[0].incl
 assert(leaderVariants91.ghostly_attacks.attack.phases.join("|")==="Ranged and Siege Attack|Block|Assign Damage");
 assert(leaderVariants91.ghostly_attacks.attack.omitted_phase.includes("no Attack phase"));
 assert(leaderVariants91.ghostly_attacks.attack.rewards.includes("No Fame"));
-assert(leaderVariants91.procedure.some(x=>x.includes("replenish each revealed token")));
+assert(leaderVariants91.procedure.some(x=>x.includes("replace each revealed token")));
 assert(lostLegionCatalog.find(rule=>rule.id==="slowing-down-the-leader-competitive").printed_pages.includes(13));
 assert(lostLegionCatalog.some(rule=>rule.id==="volkare-camp-in-place-of-city"));
 assert(lostLegionCatalog.some(rule=>rule.id==="more-players-lost-legion"));
