@@ -40,7 +40,45 @@
       "army": "Deal enemy tokens according to Volkare's scenario level; if too many for map supply, hold some back until before first encounter.",
       "tactic_selection": "Human chooses first; Volkare takes a random remaining Tactic.",
       "tactic_removal": "At end of each Day or Night, remove the human player's Tactic; do not remove Volkare's.",
-      "deck_exhaustion": "Never reshuffle Volkare's deck; scenario-specific exhausted-deck behaviour applies."
+      "deck_exhaustion": "Never reshuffle Volkare's deck; scenario-specific exhausted-deck behaviour applies.",
+      "volkare_deck_definition": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          14,
+          18
+        ],
+        "components": {
+          "basic_action_cards": 16,
+          "interactive_spell_cards": 4,
+          "wound_cards": "scenario_and_race_level_specific"
+        },
+        "card_source": "16 Basic Action cards belonging to a Hero not in play, plus the four interactive Spells removed from the Spell deck, plus the scenario/Race Level Wound count.",
+        "shuffle_requirement": "Shuffle thoroughly so Wound cards and Spells do not group together.",
+        "never_reshuffle": true
+      },
+      "marked_unit_offer_slots": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          15,
+          19
+        ],
+        "marker_crystals": "Use a different basic-colour crystal for each marked slot; the actual colours chosen do not matter.",
+        "slot_assignment": "Mark the first N Unit-offer slots for the scenario/Race Level. The first Units dealt at the start of each Round occupy marked slots; remaining dealt Units occupy unmarked slots.",
+        "refill": "A Unit removed by Volkare leaves its marked slot empty until the next Round's Unit offer is dealt.",
+        "mid_round_units": "Units added during a Round, including through Bond of Loyalty or White City interaction, are not placed in marked slots and receive no colour assignment.",
+        "camp_tile": "Volkare's Camp is not a Core tile for Unit dealing; Elite Units do not enter the offer until another Core tile is revealed."
+      },
+      "wound_resolution": {
+        "common": "On a Wound card, Volkare makes camp and his army rests; roll his mana die. If the rolled colour matches a marked offer slot containing a Unit, remove that Unit from the game until the next Round's offer refresh. The marked slot remains empty until then.",
+        "no_matching_unit": "If the rolled colour has no marked slot, or the matching slot is already empty, remove no Unit.",
+        "return": "If and only if a Unit is removed, add one grey enemy token to Volkare's army. The grey token is added regardless of the removed Unit's type.",
+        "quest": "Remove the matching Unit if present, but do not add any enemy token to Volkare's army.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          15,
+          19
+        ]
+      }
     },
     "combat": {
       "target": "Volkare's troops, not Volkare himself",
@@ -103,7 +141,21 @@
       },
       "unit_offer": {
         "marked_slots": "first N slots, each marked with a different basic-colour crystal; Units added mid-Round do not enter marked slots",
-        "wound_removal_adds_gray_enemy": true
+        "wound_removal_adds_gray_enemy": "only_if_a_unit_is_removed",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          15
+        ],
+        "slot_count_by_race_level": {
+          "Fair": 1,
+          "Tight": 2,
+          "Thrilling": 3
+        },
+        "slot_type": "indecisive",
+        "marker_crystals": "Different basic colours; actual colours do not matter.",
+        "placement": "First Units dealt at the start of each Round fill marked slots; mid-Round Units are never placed in marked slots.",
+        "refill": "An emptied marked slot remains empty until the next Round's Unit offer is dealt.",
+        "no_matching_or_empty_slot": "no Unit removed and no grey enemy token added"
       },
       "phases": [
         "explore_for_city",
@@ -111,7 +163,7 @@
         "battle_for_city"
       ],
       "turn_algorithm": {
-        "wound": "Rest; roll Volkare mana die; remove a Unit from matching marked slot if present; add one gray enemy token to Volkare's army.",
+        "wound": "Volkare rests/makes camp and his army rests; roll his mana die. If the rolled colour matches a marked slot that currently contains a Unit, remove that Unit from the game until the next Round and add one grey enemy token. If no matching occupied slot exists, remove no Unit and add no grey enemy token.",
         "non_wound": "Reroll one Source die matching card colour; during Day, if none, reroll gold; then resolve colour/action movement for current phase.",
         "phase_1": {
           "green_blue_white_action": "Move one space in scenario-card direction; reveal tile first if entering unexplored area; ignore terrain/contents; if direction leaves map, choose closest direction still on map; entering Hero space triggers attack.",
@@ -214,6 +266,43 @@
           "volkares_return_blitz"
         ],
         "inherited_by_blitz": true
+      },
+      "deck_setup": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "cards": {
+          "basic_action_cards": 16,
+          "interactive_spell_cards": 4,
+          "wound_cards_by_race_level": {
+            "Fair": 18,
+            "Tight": 15,
+            "Thrilling": 12
+          }
+        },
+        "total_cards_by_race_level": {
+          "Fair": 38,
+          "Tight": 35,
+          "Thrilling": 32
+        },
+        "basic_action_hero": "Choose a Hero not in play.",
+        "shuffle": "Shuffle well so Wounds and Spells do not group together."
+      },
+      "setup_audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "dimensions": [
+          "deck_construction",
+          "unit_offer_marking",
+          "wound_resolution"
+        ]
       }
     },
     {
@@ -314,7 +403,23 @@
           "result": "defeat"
         }
       ],
-      "deck_exhaustion_inherits_from": "volkares_return_epic"
+      "deck_exhaustion_inherits_from": "volkares_return_epic",
+      "deck_setup_inherits_from": "volkares_return_epic",
+      "unit_offer_inherits_from": "volkares_return_epic",
+      "wound_resolution_inherits_from": "volkares_return_epic",
+      "setup_audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          16
+        ],
+        "dimensions": [
+          "deck_construction_inheritance",
+          "unit_offer_marking_inheritance",
+          "wound_resolution_inheritance"
+        ]
+      }
     },
     {
       "id": "volkares_quest",
@@ -367,10 +472,24 @@
       },
       "unit_offer": {
         "marked_slots": "first N slots, each marked with a different basic-colour crystal; Units added mid-Round do not enter marked slots",
-        "wound_removal_adds_gray_enemy": false
+        "wound_removal_adds_gray_enemy": false,
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          19
+        ],
+        "slot_count_by_race_level": {
+          "Fair": 1,
+          "Tight": 2,
+          "Thrilling": 3
+        },
+        "slot_type": "fearful",
+        "marker_crystals": "Different basic colours; actual colours do not matter.",
+        "placement": "First Units dealt at the start of each Round fill marked slots; mid-Round Units are never placed in marked slots.",
+        "refill": "An emptied marked slot remains empty until the next Round's Unit offer is dealt.",
+        "no_matching_or_empty_slot": "No Unit is removed and no enemy token is added."
       },
       "turn_algorithm": {
-        "wound": "Rest; roll Volkare mana die; remove a Unit from matching marked fearful slot if present; do not add enemy token.",
+        "wound": "Volkare rests/makes camp and his army rests; roll his mana die. If the rolled colour matches a marked fearful slot that currently contains a Unit, remove that Unit from the game until the next Round. Do not add an enemy token to Volkare's army. If no matching occupied slot exists, remove no Unit.",
         "non_wound": "Reroll matching Source die; during Day, if none, reroll gold.",
         "green_white_blue_action": "Move one space in direction on scenario card; ignore terrain and other things; walk over unexplored spaces without revealing; if direction leaves map, move one space closer to portal; if next to portal, move onto portal; if already on portal, next such move causes defeat. Entering Hero space triggers attack.",
         "green_white_blue_spell": "Resolve two consecutive moves of that colour; only one die reroll; can cause two combats or enter portal and then win.",
@@ -457,6 +576,43 @@
         "rule": "Never reshuffle Volkare's deck. Continue revealing one card on each of his turns across Rounds. The Quest rules do not specify a Frenzy/Spell substitute when the deck is empty.",
         "source_expectation": "The rulebook states Volkare should always have enough cards in his deck to reach the portal and perform his final move; an early exhaustion indicates a setup or play error.",
         "fallback": "none_specified_by_source"
+      },
+      "deck_setup": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          18,
+          19
+        ],
+        "cards": {
+          "basic_action_cards": 16,
+          "interactive_spell_cards": 4,
+          "wound_cards_by_race_level": {
+            "Fair": 20,
+            "Tight": 16,
+            "Thrilling": 12
+          }
+        },
+        "total_cards_by_race_level": {
+          "Fair": 40,
+          "Tight": 36,
+          "Thrilling": 32
+        },
+        "basic_action_hero": "Choose a Hero not in play.",
+        "shuffle": "Shuffle well so Wounds and Spells do not group together."
+      },
+      "setup_audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          18,
+          19
+        ],
+        "dimensions": [
+          "deck_construction",
+          "unit_offer_marking",
+          "wound_resolution"
+        ]
       }
     }
   ],
