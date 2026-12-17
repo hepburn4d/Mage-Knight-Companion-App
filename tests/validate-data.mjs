@@ -409,3 +409,29 @@ const dragonSites = data["data/rules/apocalypse-dragon-reference.json"].records.
 assert(dragonSites.procedure.some((step) => step.includes("cannot use Units for any purpose") && step.includes("assign damage")), "Ziggurat and Pyramid actions must prohibit all Unit use, including damage assignment");
 assert(dragonSites.procedure.some((step) => step.includes("cannot be prevented from attacking") && step.includes("reduce the value")), "Traps must attack but remain subject to attack-value reduction effects");
 assert(dragonSites.procedure.some((step) => step.includes("3 mana dice") && step.includes("2 on floor 2") && step.includes("1 on floor 3")), "Site trap dice count must decrease by floor");
+
+
+
+const shadesSolo=data["data/scenarios/shades-of-tezla-solo.json"].scenarios;
+const shadesById=Object.fromEntries(shadesSolo.map((scenario)=>[scenario.id,scenario]));
+for(const [id,pages] of Object.entries({life_and_death_solo:[6,7],realm_of_the_dead_solo:[9,10],hidden_valley_solo:[10,11],lost_relic_solo:[12,13]})){
+  const scenario=shadesById[id];
+  assert(scenario,`Missing Shades solo scenario: ${id}`);
+  assert.equal(scenario.audit?.status,"verified_against_official_source",`${id} end/scoring audit must be marked verified`);
+  assert.equal(scenario.audit?.authority,"official",`${id} audit must retain official authority`);
+  assert.deepEqual(scenario.audit?.printed_pages,pages,`${id} audit must cite its printed rulebook pages`);
+  for(const dimension of ["end_condition","victory_condition","scoring"]){assert(scenario.audit.dimensions.includes(dimension),`${id} audit must cover ${dimension}`);}
+  assert(scenario.end_condition&&scenario.victory_condition&&scenario.scoring,`${id} must retain end, victory and scoring data`);
+  assert.equal(scenario.scoring.base,"Fame",`${id} scoring base must remain Fame`);
+  assert.equal(scenario.scoring.achievements,"standard",`${id} must use standard Achievements scoring`);
+  assert.equal(scenario.scoring.titles,false,`${id} solo scoring must not award titles`);
+}
+assert.equal(shadesById.life_and_death_solo.scoring.per_avatar_defeated,10);
+assert.equal(shadesById.life_and_death_solo.scoring.both_defeated_bonus,15);
+assert.equal(shadesById.realm_of_the_dead_solo.scoring.per_graveyard_sealed,5);
+assert.equal(shadesById.realm_of_the_dead_solo.scoring.necromancer_defeated,10);
+assert.equal(shadesById.realm_of_the_dead_solo.scoring.both_graveyards_and_necromancer_bonus,10);
+assert.equal(shadesById.hidden_valley_solo.scoring.high_priestess_defeated,20);
+assert.equal(shadesById.lost_relic_solo.scoring.per_relic_piece_found,5);
+assert.equal(shadesById.lost_relic_solo.scoring.all_relic_pieces_bonus,10);
+assert(shadesById.lost_relic_solo.end_condition.includes("If Round ends during this last-turn sequence, game ends immediately"),"Lost Relic must preserve the immediate end if the Round ends during its last turn");
