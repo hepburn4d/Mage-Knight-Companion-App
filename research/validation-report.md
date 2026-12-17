@@ -619,3 +619,18 @@ Added a full targeted-audit dimension register and regression coverage for the s
 Site Description cards remain untouched. Broader Apocalypse Dragon solo scenarios remain to be audited to the same depth; this checkpoint does not constitute physical playtesting or a complete expansion-wide sign-off.
 
 Source build advanced to v0.5.295. Validation and GitHub Pages deployment are pending verification.
+
+
+## Checkpoint 116 — Against the Horsemen solo (v0.5.298)
+
+Completed a targeted source-to-data-to-guide audit of **Against the Horsemen — Solo** against the official Apocalypse Dragon rulebook, printed pages 28–30. Corrected the scenario's page provenance from [28,30,31] to [28,29,30]; page 31 begins the next scenario and is not part of this Horsemen solo procedure.
+
+Expanded the structured setup to make the predefined map layout, all 11 Countryside tiles, four City and four Core non-city tiles, four level-2 Horsemen, their face-down starting placement and solo Dummy/card/Skill preparation explicit. Expanded the special rules to cover the central magical glade/portal effects, Coral's coastline exception, Horsemen movement and terrain/Hero exceptions, Tactic tie-break, third-Round ritual transition, fortification and Forced Withdrawal, reveal timing, combat reference and the official Horsemen's Horses variant. Clarified final-turn timing, including immediate game end if the Round ends during the last-turn sequence.
+
+Added a full targeted-audit dimension register and regression coverage for setup, movement, ritual timing, variant treatment, victory, scoring, guide sections and printed-page provenance. The source confirms four rounds, four level-2 Horsemen, a predefined 11-Countryside/4-Core non-city/4-City map, and victory only by defeating all four before the ritual is completed.
+
+No new gameplay automation or UI was introduced. Site Description cards remain untouched. This is a source/data/guide audit, not physical playtesting.
+
+Repository validation history note: the latest completed full validation before this checkpoint (run 1239) failed in the structured-data validator at the existing assertion that core rules remain inherited when an expansion is selected. Its scenario-guide, scoring, persistence and other preceding test steps passed. This is a separate repository issue and has not been weakened or bypassed here; the new targeted scenario-guide test and subsequent full validation remain to be confirmed.
+
+Source build advanced to v0.5.298. Validation and GitHub Pages deployment are pending verification.
