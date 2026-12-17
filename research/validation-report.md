@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.228
+**Application version:** v0.5.229
 
 ## Automated validation
 
@@ -116,3 +116,8 @@ Official Lost Legion printed pp.11–12 audited. Added structured references and
 Official Lost Legion printed pp.12–13 audited. Ghostly Attacks structured data now captures the Level Up Check (safe comparison and all three attack thresholds), first-level-up immunity, second/third level-up examples, token reveal and replenishment timing, attack timing before the next Round Order turn, Volkare-equivalent attendance constraints, the three permitted combat phases, enemy disappearance and no-reward outcome. The source's “Etc.” is retained as an explicit boundary rather than extrapolated. Community Q&A was searched; no dedicated Ghostly Attacks clarification was located, so none was used.
 
 Volkare's Camp in Place of a City needs contextual guidance, not a new scenario. Proposed future UX: show a compact optional-variant note in compatible base-scenario selector details, linking to the rule reference and warning that the variant is only for scenarios without Volkare and with an unconquered enemy city. No UX change made. Site Description cards remain closed and verified.
+
+
+## Checkpoint 93 — Optional Volkare camp selector guidance
+
+Implemented the approved contextual guidance in the Solo Conquest setup selector. The guidance remains collapsed by default and identifies the optional camp replacement, compatibility restriction and source page. It is not a new scenario and does not modify the game state or default setup. Regression coverage added. Site Description cards remain closed and verified.
