@@ -107,7 +107,7 @@ export const referenceCardGroups=[
 ["Ambush","An Ambusher can attack your Hero from up to two spaces away when your movement meets the Ambush conditions: move directly from a space within two spaces of the enemy to another space within two spaces of it, ending adjacent or with a clear revealed space between you (no mountains or lakes). With Lost Legion, the route may not cross a Wall. Challenging an Ambusher as your Action still requires adjacency. Movement effects that do not provoke Rampaging Enemies also do not trigger Ambush.",null],
 ["Pursuit","A pursuing enemy follows the Hero assigned by the scenario. When that Hero ends their Movement phase, move each pursuing token one space toward the closest eligible revealed space, following the expansion's movement restrictions. If a pursuing enemy was already adjacent and can attack, it does not move; the Hero fights it as their Action. Multiple pursuing enemies that can attack join the same combat. Pursuing enemies are Rampaging Enemies: they cannot be entered, can be challenged from an adjacent space, and may join an assault as provoked enemies. They cannot attack a Hero in a fortified location they are not assaulting or a location where Interaction is possible. Unresolved pursuit movement and attack timing is scenario-dependent; follow the scenario instructions.",null]
 ]},
-{title:"Apocalypse Dragon · Faction tokens",items:[
+{title:"Faction Tokens",items:[
 ["Aura Gauntlet","Choose a basic mana color shown on a die in the Source and gain the benefit: Blue: Block 2, Green: Heal 1, Red: Attack 2, White: Influence 2."],
 ["Binding Contract","Get a discount of 2 towards the cost of recruiting one Unit. You may discard one card or mana crystal to increase the discount to 4."],
 ["Mask of Impersonation","When you are about to lose Reputation, reduce the Reputation loss by 1 and you may give another player Reputation -1."],
@@ -121,7 +121,7 @@ export const referenceCardGroups=[
 ["Mask of Fear","Reduce one enemy attack by 2. You may not use regular (silver) Units for the remainder of this combat."],
 ["Blade of Dominance","Spend an amount of Attack. One enemy with total attack(s) equal to or less than this amount does not attack this turn."]
 ]}
-,{title:"Apocalypse Dragon · Against the Apocalypse",items:[
+,{title:"Against the Apocalypse",items:[
 ["Against the Apocalypse","Whenever you restore a destroyed site, place the Destroyed Site token into your Inventory.",null,[
 ["House site","Pay 2 Influence from the same or an adjacent map space. Reward: Reputation +1."],
 ["Island site","Pay 2 Influence from the same or an adjacent map space. Reward: Reputation +1."],
@@ -134,7 +134,7 @@ export const referenceCardGroups=[
 ["Final site (tower-shaped icon)","Pay 2 Block and 2 Influence. Add an Advanced Action to the Unit offer, then gain an Advanced Action from the Unit offer."]
 ]]]
 }
-,{title:"Apocalypse Dragon · Four Horsemen",items:[
+,{title:"Four Horsemen",items:[
 ["Horseman — War","Sites: A — Rampaging Enemies (Marauding Orcs, Draconum); B — Keep, Mage Tower, Crystal Mine; C — Village, Monastery, Oasis, Refugee Camp (Lost Legion).",null,[
 ["Level 1","Attack 4 (flaming skull symbol); Armor 4; Fame 4+."],
 ["Level 2","Attack 5 (flaming skull symbol); Armor 5; Fame 5+."],
