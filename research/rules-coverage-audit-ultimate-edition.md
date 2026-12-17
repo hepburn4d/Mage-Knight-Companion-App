@@ -1469,3 +1469,20 @@ Added Elusive keywords and a regression assertion for each important condition. 
 ### Validation
 
 v0.5.187 has no associated workflow run visible yet. Validation of v0.5.188 is pending.
+
+## 71. Shades of Tezla / Lost Legion Multiple Attacks and Cumbersome coverage — v0.5.189
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.4 and enemy reference p.14. Reopened the exact supplied PDF and checked the full “Rules from Mage Knight: The Lost Legion Expansion” section.
+
+### Finding and correction
+
+The printed page explicitly says that it reproduces Lost Legion rules for players who do not own that expansion. The existing enemy-ability record included Elusive and Assassination but omitted two adjacent rules:
+
+- **Multiple Attacks:** resolve each attack separately in Block and Assign Damage, in any order; attacks cannot be combined into one block. Preventing the enemy from attacking stops all its attacks, while effects affecting an attack apply to only one attack of the player's choice. All attacks must be blocked for the enemy to count as successfully blocked. City/garrison attack bonuses are handled per attack.
+- **Cumbersome:** during Block, spend Move points to reduce one Cumbersome enemy attack by 1 per Move point for the rest of the turn, affecting both Block and Assign Damage. An attack reduced to zero counts as successfully blocked.
+
+Added both procedures, keywords and dedicated regression assertions. Expanded the record's source page list and applicability to Lost Legion because the rulebook explicitly identifies this section as Lost Legion material. Existing Shades abilities remain intact.
+
+### Validation
+
+v0.5.189 validation is pending. The preceding v0.5.188 workflow lookup did not return an associated run.
