@@ -567,3 +567,6 @@ The source-to-guide pass found that Volkare records retained their official prin
 No gameplay rules or scenario setup values were changed. Site Description cards remain closed and untouched. This is a source/data/guide consistency check, not a physical table playthrough.
 
 Source build advanced to **v0.5.280**. Validation and GitHub Pages deployment are pending verification.
+
+
+Checkpoint 112 validation correction: the Blitz scenario inherits its scoring model from Epic, so its audit dimension is explicitly recorded as `inherited_scoring` rather than implying a separate scoring transcription. The first test attempt (run 1183) correctly caught this mismatch in the new assertion. Source build advanced to v0.5.281; validation and Pages deployment are pending.
