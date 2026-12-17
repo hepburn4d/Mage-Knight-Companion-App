@@ -2,15 +2,15 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.212
+**Application version:** v0.5.214
 
 ## Automated validation
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-Version v0.5.212 passed repository-data validation in **run 50046778016 (run number 862)** on commit `dc6b80e6d9a02ffdf817d39c37d5949a38f2bc89`. All workflow steps completed successfully, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, solo end-game scoring, session persistence/recovery and structured data validation. The new Walls and Maze/Labyrinth applicability assertions passed. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+Version v0.5.214 passed repository-data validation in **run 50047373045 (run number 872)** on commit `544d860793d1af92969748f3d3e15314812641bb`. All workflow steps completed successfully, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, solo end-game scoring, session persistence/recovery and structured data validation. The Lost Legion Walls assertions and Maze/Labyrinth Q&A clarification assertions passed. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
 
-The GitHub Pages build-and-deployment workflow completed successfully for v0.5.212 in **run 50046776701 (run number 1176)** on commit `dc6b80e6d9a02ffdf817d39c37d5949a38f2bc89`. This verifies the Pages deployment workflow, not a manual browser or device test.
+The GitHub Pages build-and-deployment workflow for v0.5.214 is **run 50047371503 (run number 1190)** on commit `544d860793d1af92969748f3d3e15314812641bb`; its build job is still running at the time of this report update. The prior v0.5.212 Pages deployment completed successfully in run 1176. This verifies the Pages workflow, not a manual browser or device test.
 
 ## Structured data baseline
 
@@ -44,7 +44,7 @@ The Proxy Player guide presents the official objective categories and action-spe
 
 ## Deployment and device testing
 
-The v0.5.212 GitHub Pages deployment workflow completed successfully. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
+The v0.5.212 GitHub Pages deployment workflow completed successfully; the v0.5.214 Pages build is in progress. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
 
 ## Next audit priorities
 
@@ -56,6 +56,6 @@ The v0.5.212 GitHub Pages deployment workflow completed successfully. No manual 
 6. Perform guided table tests of Standard Dummy, Volkare, Proxy Player and campaign flows, then verify deployment and real-device behaviour.
 
 
-## Latest source audit update (v0.5.212)
+## Latest source audit update (v0.5.214)
 
-The Lost Legion map-feature audit (printed pp.4–5) clarified that rampaging enemies never assault a Hero across a wall and marked Maze/Labyrinth Greatest Adventurer scoring as non-solo title scoring. The searchable Walls record and regression checks were updated. See section 77 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Automated validation (run 862) and GitHub Pages deployment (run 1176) both completed successfully. Manual browser, mobile-device and table-side gameplay checks remain outstanding.
+The Lost Legion audit now includes section 78, which adds clearly labelled secondary Q&A clarifications for Maze/Labyrinth entry restrictions, Move carry-over and pre-combat Heal timing. Section 77 also records the Walls no-assault-across-walls correction and the solo scoring boundary. See the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Automated validation (run 872) passed; the v0.5.214 GitHub Pages build is in progress. Manual browser, mobile-device and table-side gameplay checks remain outstanding.
