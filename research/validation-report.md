@@ -658,3 +658,16 @@ Site Description cards remain untouched. This is a source/data/guide audit, not 
 The previous Pages run 1786 was cancelled, so v0.5.301 is not confirmed as published. The latest verified published build remains v0.5.297. The repository's latest known full validation failure remains the separate core-rules inheritance assertion in `tests/validate-data.mjs`; this checkpoint does not weaken or bypass it.
 
 Source build advanced to v0.5.303. Validation and GitHub Pages deployment are pending verification.
+
+
+## Checkpoint 118 — Dummy Player and Proxy Player Rules integration (v0.5.309)
+
+Responded to the Rules-section gap: the catalogue already referenced `data/opponents/standard-dummy.json` and `data/opponents/proxy-player.json`, but `js/rules.js` treated `data_file` topics as title/summary-only entries. The detailed opponent data was therefore present in the repository but never converted into the `procedure` and `exceptions` fields that the Rules renderer displays. This produced the empty entries observed by the project owner.
+
+Updated the Rules index loader to load the two opponent data files and normalize them into searchable rule records. The Dummy Player entry now exposes setup, Tactic handling, turn/card-flip procedure, new-Round preparation, solo Skill handling, state and automation boundaries. The Proxy Player entry now exposes setup, turn/objective-card algorithm, green/red/white/blue objectives, movement allowance and pathing, movement interruptions, action outcomes, interaction priorities, decision rules, new-Round handling, compatibility and automation boundaries. Both entries show their official printed source pages.
+
+Source cross-check: Standard Dummy Player, Ultimate Edition rulebook printed pages 14–15; Proxy Player, The Apocalypse Dragon rulebook printed pages 16–19. Added structured regression assertions to ensure the two catalogue entries render substantive procedure and exception content, key mechanics remain searchable, and page provenance is correct.
+
+This is a presentation integration and targeted source cross-check, not a claim that every possible Proxy Player/map-state decision has been automated. The physical map remains authoritative; the app must not invent map distances or paths.
+
+Source build advanced to v0.5.309. Validation and Pages deployment require CI confirmation.
