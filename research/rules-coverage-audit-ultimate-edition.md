@@ -1486,3 +1486,20 @@ Added both procedures, keywords and dedicated regression assertions. Expanded th
 ### Validation
 
 v0.5.189 validation is pending. The preceding v0.5.188 workflow lookup did not return an associated run.
+
+## 72. Shades of Tezla Unfortified and Arcane Immunity coverage — v0.5.190
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.4, Enemy Token Abilities. Reopened the supplied PDF and checked the full descriptions.
+
+### Finding and correction
+
+The rulebook's page 4 includes two additional abilities not represented in the enemy-ability record:
+
+- **Unfortified:** ignore all site fortifications for that enemy.
+- **Arcane Immunity:** the enemy is unaffected by non-Attack/non-Block effects regardless of source, including direct destruction, attack prevention and Armor reduction. Attacks and Blocks of any element work normally. If an effect combines Attack/Block with another effect, only the Attack/Block portion applies. Importantly, immunity protects the enemy itself, not its attacks; effects that affect an enemy attack may still affect an attack from an Arcane Immune enemy.
+
+Added both procedures, keywords and regression assertions for the exclusions and the distinction between immunity of the enemy and effects on its attacks.
+
+### Validation
+
+The v0.5.189 and v0.5.188 workflow lookups returned no associated runs. Validation of v0.5.190 is pending.
