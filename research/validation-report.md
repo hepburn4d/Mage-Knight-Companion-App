@@ -525,3 +525,8 @@ No new gameplay automation or UI was introduced. Scenario procedures remain play
 - Physical Site Description card inventory: closed and untouched.
 
 Source build advanced from v0.5.271 to **v0.5.272**. Validation and GitHub Pages deployment are pending verification.
+
+
+### Checkpoint 109 validation correction and build alignment
+
+The first validation attempt found a compatibility issue in the audit metadata label: an existing repository-wide assertion expects the established status value `verified_against_official_source`. The source audit itself was not disputed. The four records now preserve that stable status and carry the additional `audit_depth: full_targeted_audit_complete` field to express the expanded scope. Regression assertions were aligned with the established schema. Build advanced to **v0.5.273** after this correction; validation and Pages deployment are pending.
