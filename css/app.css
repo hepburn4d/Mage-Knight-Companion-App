@@ -1780,3 +1780,11 @@ body{
   background:rgba(16,10,21,.48);
   color:#eadcf2;
 }
+
+
+/* Increase visible Choose an Opponent plaque height and crop transparent image padding · v0.5.333 */
+.dummy-round-panel .hero-tile{
+  min-height:56px;
+  background-size:100% 160%;
+  background-position:center;
+}
