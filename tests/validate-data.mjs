@@ -297,6 +297,12 @@ assert(factionLeaders.procedure.some((step) => step.includes("initial scenario l
 assert(factionLeaders.procedure.some((step) => step.includes("Fame shown for the levels defeated") && step.includes("does not award a faction token")), "Faction Leader rewards must award Fame for defeated levels but no faction token");
 assert(factionLeaders.procedure.some((step) => step.includes("move into the leader's space in turn order") && step.includes("level marker moves only after all participants finish")), "Cooperative Faction Leader assaults must preserve entry order and defer level-marker movement");
 assert(factionLeaders.procedure.some((step) => step.includes("player who initiated the assault moves to its space")), "When a cooperative assault defeats the leader, only the initiating player moves into its space");
+const factionEnemies = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-faction-enemy-tokens");
+assert(factionEnemies.procedure.some((step) => step.includes("separate the relevant enemy tokens into piles by faction") && step.includes("Use regular enemy tokens")), "Faction sorting must be scenario-directed and use regular enemies unless instructed otherwise");
+assert(factionEnemies.procedure.some((step) => step.includes("summons tokens from its own faction")), "Summoned enemies must come from the summoning enemy's faction");
+assert(factionEnemies.procedure.some((step) => step.includes("Gold, Green or White") && step.includes("Elementalist") && step.includes("Black, Red or Blue") && step.includes("Dark Crusader")), "Random faction selection must preserve the printed mana-die colour mapping");
+assert(factionEnemies.procedure.some((step) => step.includes("all tokens of a faction and colour are already in use") && step.includes("regular tokens of the same colour") && step.includes("do not award a faction token")), "Exhausted faction and colour piles must use regular same-colour tokens without a faction-token reward");
+assert(factionEnemies.procedure.some((step) => step.includes("mixed in with the regular enemy tokens") && step.includes("used instead of them") && step.includes("left out")), "Optional faction-token use in other scenarios must retain all three printed approaches");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
