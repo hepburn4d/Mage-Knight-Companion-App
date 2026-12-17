@@ -1480,6 +1480,48 @@
       "record_ids": [
         "out-of-turn-effects-and-combat-attendance"
       ]
+    },
+    {
+      "id": "volkare-return-city-defense",
+      "title": "Volkare's Return: City Defense",
+      "category": "scenario_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        15
+      ],
+      "keywords": [
+        "Volkare's Return",
+        "city defense",
+        "cooperative defense",
+        "plunder",
+        "troop-loss threshold"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "volkare-return-city-defense"
+      ]
+    },
+    {
+      "id": "volkare-quest-special-rules",
+      "title": "Volkare's Quest: Scenario Overrides",
+      "category": "scenario_rules",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        18,
+        19
+      ],
+      "keywords": [
+        "Volkare's Quest",
+        "portal closure",
+        "cooperative assault",
+        "fearful Units",
+        "slow down",
+        "partial kills"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "volkare-quest-special-rules"
+      ]
     }
   ]
 }
