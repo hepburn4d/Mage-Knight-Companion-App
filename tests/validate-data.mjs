@@ -802,5 +802,5 @@ assert(shadesAbilities.procedure.some(step=>step.includes("Optional Ambush varia
 assert(shadesFactionTokens.procedure.some(step=>step.includes("1 Fame or 3 Influence")));
 assert(shadesFactionTokens.exceptions.some(step=>step.includes("Just Fame")));
 assert(shadesSites.procedure.some(step=>step.includes("Graveyard's movement cost")));
-assert(shadesLeaders.procedure.some(step=>step.includes("level marker only after all participants finish")));
+assert(shadesLeaders.procedure.some(step=>step.includes("leader's level marker moves only after all participants finish")));
 console.log("Rules Reference catalogue, solo-scope indexing, related links and Shades of Tezla source coverage assertions passed.");
