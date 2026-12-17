@@ -27,13 +27,15 @@ async function findScenario(id){
   if (!record) return null;
   const resolved = resolveScenarioInheritance(record, records);
   const sourceGroup = groups.find(group => (group.scenarios || []).some(item => item.id === id));
-  const shared = sourceGroup?.common_solo || sourceGroup?.shared || sourceGroup?.common;\n  if (shared) resolved.shared_rules = shared.shared_solo_setup || shared;
+  const shared = sourceGroup?.common_solo || sourceGroup?.shared || sourceGroup?.common;
+  if (shared) resolved.shared_rules = shared.shared_solo_setup || shared;
   return resolved;
 }
 function rows(value){if(!value)return "";if(Array.isArray(value))return value.map(item=>`<li>${esc(typeof item==="string"?item:JSON.stringify(item))}</li>`).join("");if(typeof value==="object")return Object.entries(value).map(([key,val])=>`<li><strong>${esc(key.replaceAll("_"," "))}:</strong> ${esc(typeof val==="string"?val:JSON.stringify(val))}</li>`).join("");return `<li>${esc(value)}</li>`;}
 export function scenarioGuideSections(record){
   return [
-    ["Scenario length",record.rounds == null ? null : `${record.rounds} Rounds`],\n    ["Setup",record.setup],
+    ["Scenario length",record.rounds == null ? null : `${record.rounds} Rounds`],
+    ["Setup",record.setup],
     ["Map",record.map],
     ["Difficulty",record.difficulty],
     ["Starting modifiers",record.starting_modifiers],
