@@ -625,3 +625,152 @@ summary,
 .setup-option:has(input:checked){background:#e6d6b5;border-color:#9a753c}
 .setup-option:focus-within{outline:3px solid #b58a43;outline-offset:2px}
 .setup-option input{flex:0 0 24px;width:24px;height:24px;margin:0;accent-color:#8a632e;cursor:pointer}
+
+
+/* Mage Knight Field Guide visual treatment · 0.5.263
+   Presentation-only layer: preserves all existing markup, labels, controls and behaviour. */
+:root{
+  --field-obsidian:#211e1c;
+  --field-charcoal:#292522;
+  --field-umber:#302923;
+  --field-gold:#c5a36a;
+  --field-paper:#eadcc0;
+  --field-paper-light:#f2e7d0;
+  --field-paper-edge:#b79c70;
+  --exp-core:#b96a2c;
+  --exp-tezla:#347f9d;
+  --exp-legion:#b65c79;
+  --exp-krang:#56834b;
+  --exp-apocalypse:#79518e;
+}
+body{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(197,163,106,.09),transparent 55%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px),
+    var(--field-obsidian);
+}
+.app-shell{padding-top:12px}
+.panel{
+  background:
+    radial-gradient(ellipse at 18% 12%,rgba(255,255,255,.24),transparent 42%),
+    radial-gradient(ellipse at 88% 82%,rgba(130,91,48,.08),transparent 48%),
+    repeating-linear-gradient(90deg,rgba(100,72,38,.018) 0 1px,transparent 1px 4px),
+    linear-gradient(135deg,var(--field-paper-light),var(--field-paper) 58%,#e4d1ae);
+  border:1px solid var(--field-paper-edge);
+  border-radius:7px;
+  box-shadow:inset 0 0 0 1px rgba(255,250,230,.35),0 5px 18px rgba(0,0,0,.16);
+}
+.home-brand{
+  position:relative;
+  overflow:hidden;
+  min-height:112px;
+  margin:4px auto 18px;
+  padding:14px 16px;
+  border:1px solid #8d7048;
+  border-radius:8px;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(212,173,104,.13),transparent 65%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),
+    linear-gradient(135deg,#302923,#1d1a18 55%,#302923);
+  box-shadow:inset 0 0 0 2px rgba(212,173,104,.16),0 5px 15px rgba(0,0,0,.22);
+}
+.home-brand:after{
+  content:"";
+  position:absolute;
+  inset:5px;
+  border:1px solid rgba(197,163,106,.38);
+  border-radius:5px;
+  pointer-events:none;
+}
+.home-brand img{position:relative;z-index:1;max-height:58px;object-fit:contain}
+.home-brand-title{position:relative;z-index:1;color:#f3ebd9;text-shadow:0 1px 2px #000}
+.page-head{
+  margin:0 0 16px;
+  padding:13px 16px 15px;
+  border:1px solid #8d7048;
+  border-radius:7px;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(212,173,104,.13),transparent 65%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px),
+    linear-gradient(135deg,#302923,#1d1a18 55%,#302923);
+  box-shadow:inset 0 0 0 2px rgba(212,173,104,.14);
+}
+.page-head .eyebrow{color:#d4b77f}
+.page-title{color:#f3ebd9;text-shadow:0 1px 2px #000}
+.panel h2,.panel h3,.reference-group h2{
+  color:#35291f;
+  text-shadow:0 1px rgba(255,255,255,.35);
+}
+.search-field{
+  border-color:#aa9065;
+  background:linear-gradient(145deg,#f5ecd9,#e8d8b8);
+  box-shadow:inset 0 1px 3px rgba(80,54,25,.12);
+}
+#scenario{
+  border:2px solid #a87942;
+  border-radius:7px;
+  min-height:54px;
+  padding-inline:14px 42px;
+  font-family:Cinzel,Georgia,serif;
+  font-weight:700;
+  font-size:16px;
+}
+#scenario:has(option[value="life_and_death_solo"]:checked),
+#scenario:has(option[value="realm_of_the_dead_solo"]:checked),
+#scenario:has(option[value="hidden_valley_solo"]:checked),
+#scenario:has(option[value="lost_relic_solo"]:checked){border-color:var(--exp-tezla);box-shadow:inset 4px 0 var(--exp-tezla)}
+#scenario:has(option[value="volkares_return_epic"]:checked),
+#scenario:has(option[value="volkares_return_blitz"]:checked),
+#scenario:has(option[value="volkares_quest"]:checked){border-color:var(--exp-legion);box-shadow:inset 4px 0 var(--exp-legion)}
+#scenario:has(option[value="solo_blitz"]:checked),
+#scenario:has(option[value^="for_the_council"]:checked),
+#scenario:has(option[value^="against_the_"]:checked),
+#scenario:has(option[value^="apocalypse_is_here"]:checked),
+#scenario:has(option[value^="fractured_lands"]:checked),
+#scenario:has(option[value^="solo_conquest_challenge"]:checked){border-color:var(--exp-apocalypse);box-shadow:inset 4px 0 var(--exp-apocalypse)}
+.reference-tabs button{
+  border-color:#806747;
+  background:linear-gradient(145deg,#39302a,#211e1c);
+  color:#f1e5cf;
+}
+.reference-tabs button.active{
+  border-color:#c5a36a;
+  background:linear-gradient(145deg,#e7d3a9,#c9aa73);
+  color:#30271e;
+}
+.reference-category{
+  overflow:hidden;
+  border:1px solid #b79c70;
+  border-radius:6px;
+  background:rgba(255,249,233,.22);
+}
+.reference-category-heading{
+  padding:12px 13px;
+  background:linear-gradient(110deg,rgba(197,163,106,.19),rgba(255,255,255,.08));
+}
+.reference-category-content{padding:0 12px 10px}
+.reference-card{border-bottom-color:rgba(137,108,69,.38)}
+.reference-card summary{color:#34291f}
+.reference-card[open]{background:rgba(255,249,233,.25)}
+.reference-card-body p{color:#403326}
+.reference-source{color:#776143}
+.bottom-nav{
+  background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 1px,transparent 1px 3px),
+    linear-gradient(180deg,#302923,#1d1a18);
+  border-top:1px solid #8d7048;
+  box-shadow:0 -4px 16px rgba(0,0,0,.22);
+}
+.bottom-nav button.active{
+  color:#f0d49b;
+  background:linear-gradient(145deg,rgba(197,163,106,.2),rgba(197,163,106,.07));
+  box-shadow:inset 0 0 0 1px rgba(197,163,106,.22);
+}
+@media(max-width:440px){
+  .home-brand{min-height:96px;margin-bottom:14px;padding:12px}
+  .home-brand img{max-height:48px}
+  .panel{box-shadow:inset 0 0 0 1px rgba(255,250,230,.3)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
+}
