@@ -75,7 +75,7 @@ for (const topic of topics) {
 }
 
 const referenceCardsSource=await readFile(new URL("../js/reference-cards.js",import.meta.url),"utf8");
-const multipleAttackEntries=referenceCardsSource.match(/^\["Multiple Attacks"/gm)??[];
+const multipleAttackEntries=referenceCardsSource.match(/^\["Multiple Attacks"/gm)??[];\nconst cityEntries=referenceCardsSource.split("\\n").filter((line)=>/^\\["(Blue|White|Green|Red) City"/.test(line));\nassert.equal(cityEntries.length,4,"Reference must contain all four city colours");\nfor(const city of ["Blue","White","Green","Red"]){const line=cityEntries.find((entry)=>entry.startsWith(`[\\"${city} City\\"`));assert(line?.includes("interactionShort")&&line.includes("defender"),`${city} City must include defender and interaction reference data`);}
 const villagePosition=referenceCardsSource.indexOf('["Village"');
 const monasteryPosition=referenceCardsSource.indexOf('["Monastery"');
 assert(villagePosition>=0&&monasteryPosition>villagePosition,"Village must appear before Monastery in the reference list");

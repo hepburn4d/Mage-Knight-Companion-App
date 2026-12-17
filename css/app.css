@@ -382,3 +382,21 @@
 .rule-entry[open]>summary .rule-entry-chevron::before{transform:translate(-50%,-50%) rotate(45deg)}
 .rule-entry[open]>summary .rule-entry-chevron::after{transform:translate(-50%,-50%) rotate(135deg)}
 @media(prefers-reduced-motion:reduce){.rule-entry-chevron::before,.rule-entry-chevron::after{transition:none}}
+
+/* City reference cards: defender rules, interaction options and level garrisons · v0.5.194 */
+.city-reference{display:grid;gap:12px;padding:2px 0 4px}
+.city-reference-section{padding:11px 12px;border:1px solid #d0bd9b;border-radius:4px;background:#f4ead7}
+.city-reference-section h3{margin:0 0 6px;color:#6c5332;font:700 11px Inter,sans-serif;letter-spacing:.065em;text-transform:uppercase}
+.city-reference-section p{margin:0;color:#403629;font-size:13px;line-height:1.55}
+.city-reference-section small{display:block;margin-top:7px;color:#79674e;font-size:11px;line-height:1.45}
+.city-defender-effect{border-left:3px solid #8b7655}
+.city-interaction{border-left:3px solid #a17a3e;background:#efe1c5}
+.city-levels{display:grid;gap:0}
+.city-level-row{display:flex;align-items:center;gap:12px;min-height:37px;padding:5px 0;border-top:1px solid #dfd0b5}
+.city-level-row:first-child{border-top:0}
+.city-level-number{flex:0 0 38px;color:#735a37;font-size:11px;font-weight:800}
+.city-level-tokens{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-width:0}
+.city-token{display:inline-grid;place-items:center;width:24px;height:24px}
+.city-token img{display:block;width:100%;height:100%;object-fit:contain}
+.city-level-empty{color:#8b7a60;font-size:11px;font-style:italic}
+@media(max-width:380px){.city-reference-section{padding:10px}.city-level-row{gap:8px}.city-level-number{flex-basis:34px}.city-token{width:22px;height:22px}}
