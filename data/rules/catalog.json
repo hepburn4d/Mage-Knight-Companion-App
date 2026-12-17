@@ -121,6 +121,9 @@
         8
       ],
       "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09",
         "apocalypse_dragon_campaign_book"
       ],
       "keywords": [
@@ -186,7 +189,11 @@
         "mage towers",
         "cities"
       ],
-      "record_file": "data/rules/core-reference.json"
+      "record_file": "data/rules/core-reference.json",
+      "supporting_source_ids": [
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "combat",
@@ -743,6 +750,9 @@
       "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
         "thugs-heroes-recruitment"
+      ],
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
       ]
     },
     {

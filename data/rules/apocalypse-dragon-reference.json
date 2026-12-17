@@ -451,14 +451,18 @@
       ],
       "exceptions": [
         "The campaign determines the starting level and any Faction token selection; do not replace those campaign instructions with a universal carry-over rule.",
-        "When replenishing missing Advanced Actions, do not return cards left unchosen by other players to the deck at this stage."
+        "When replenishing missing Advanced Actions, do not return cards left unchosen by other players to the deck at this stage.",
+        "Reputation carry-over is campaign-specific: start from the previous scenario's track space, move 3 spaces toward central 0 and stop if it is reached, then apply the next scenario's starting Reputation bonus. This is not a general between-scenario rule for ordinary standalone games."
       ],
       "related_rule_ids": [
         "starting-at-higher-level",
         "reputation-influence"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "supporting_source_ids": [
+        "apocalypse_dragon_campaign_book"
+      ]
     },
     {
       "id": "multiple-dummy-players",

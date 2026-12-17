@@ -160,7 +160,8 @@
       "exceptions": [
         "These special Reputation rules do not apply when the Unit is gained by means other than interaction, such as a card effect or combat reward.",
         "Thugs will not take damage for the player unless persuaded by paying 2 Influence during combat.",
-        "Heroes will not use their abilities in an assault on a fortified site unless persuaded by paying 2 Influence during combat; they may still be assigned damage."
+        "Heroes will not use their abilities in an assault on a fortified site unless persuaded by paying 2 Influence during combat; they may still be assigned damage.",
+        "Compendium Influence O3 records two interpretations about whether the intention to recruit Thugs/Heroes must be declared at the start of Interaction or can be decided later by a retroactive affordability test. It favours View 2, but this is not presented as settled official rule text; preserve the disagreement."
       ],
       "related_rule_ids": [
         "interaction",
@@ -169,7 +170,10 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "multiple-enemy-attacks",
@@ -277,7 +281,8 @@
         "lost_legion"
       ],
       "exceptions": [
-        "The rulebook's example shows assault Reputation loss applied before the enemy's Reputation reward; defeating Thugs can therefore offset the assault loss."
+        "The rulebook's example shows assault Reputation loss applied before the enemy's Reputation reward; defeating Thugs can therefore offset the assault loss.",
+        "Lost Legion p.6 example: assaulting a keep loses 1 Reputation first; defeating Heroes then loses another 1, while defeating Thugs gains 1 and offsets the assault loss. Apply each change as its own immediate event."
       ],
       "related_rule_ids": [
         "reputation-influence",

@@ -303,3 +303,33 @@ Added a regression suite covering immediate Fame-marker movement, deferred End o
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.247. Validation run 1076 (workflow run ID 50073476946) passed all checks, including Fame, Level Advancement and Achievement timing, and GitHub Pages deployment run 1495 (workflow run ID 50073472702) completed successfully for commit ac6bed8fa819b55aab438dbb9a3c294e71c390de. The Jekyll build, artifact upload, status report and Deploy to GitHub Pages steps all passed.
+
+
+## Checkpoint 103 — Reputation and Influence
+
+Verified the repository before work: source build v0.5.251, latest commit 610fd17bdd353a3d367014607a258ccba538369f, and GitHub Pages run 1516 completed successfully while the audit was underway. Concurrent UI refinements advanced the repository to v0.5.252 during this audit; the audit source build is therefore v0.5.253.
+
+### Source distinctions
+
+- Ultimate Edition Rulebook (printed pp.3 and 8): central 0 starting Reputation position; Interaction as the turn's Action; immediate application of the Reputation modifier; red X blocks Interaction; conquered-City Shield bonus; site purchase rules; assault and monastery Reputation losses.
+- Ultimate Edition Walkthrough (printed pp.5 and 9): Reputation rises and falls independently of Fame; positive and negative track values modify Influence; red X prevents local interaction; one Reputation adjustment applies per turn; alternation between generating and spending Influence; Village plundering is after the turn and costs Reputation.
+- Lost Legion Rulebook (printed pp.5, 6 and 9): Thugs reverse and Heroes double the Reputation modifier for the whole Interaction; only one of those Unit types may be recruited in an Interaction; enemy Reputation rewards are applied in addition to normal situation changes; Move and Influence effects may be played any time during the turn when permitted; unspent points from previous phases expire at the start of the Action phase and all remaining points expire at turn end.
+- Compendium of Q&A (printed pp.28–29, Influence S1–S11): confirms Reputation applies only to Interaction and only once, immediate modifier timing, X-space actions, action exclusivity, purchase timing, alternative recruitment effects, City Shield bonus order and Level Up timing. Open question O3 retains two competing views on when the player must commit to recruiting Heroes/Thugs; the Compendium favours View 2 but this is not settled official rule text.
+- Apocalypse Dragon Rulebook (printed p.21): campaign-only Reputation carry-over starts from the previous track position, moves three spaces toward central 0 (stopping at 0), then applies the next scenario's starting Reputation bonus.
+- Shades of Tezla: no general Reputation/Influence modification was identified in the expansion reference sections examined for this checkpoint. No claim is made that every scenario-specific effect has been exhaustively checked.
+
+### Existing implementation cross-check
+
+The solo app currently provides a manual Reputation track. The user moves the Shield marker among the 15 displayed spaces; the session stores both the track index and displayed value. It does not calculate Influence totals, apply Reputation to purchases, or automatically apply Reputation changes from actions/rewards. I therefore retained this scope and did not add an unrequested interaction calculator.
+
+Added a dedicated regression suite for source coverage, X-space restriction, fixed modifier timing, one-time City bonuses, Influence timing, Thugs/Heroes modifiers, additive enemy Reputation rewards, the unresolved Compendium interpretation, Apocalypse Dragon campaign carry-over, and the existing manual tracker. Wired it into CI.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 14/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Fame and Level Advancement, Reputation and Influence, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Four areas remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
+
+Source build advanced to v0.5.253. Automated validation and GitHub Pages deployment pending verification.

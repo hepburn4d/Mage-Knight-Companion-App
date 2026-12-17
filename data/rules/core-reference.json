@@ -549,7 +549,7 @@
       "summary": "Interacting with Locals is an Action at an eligible inhabited site. Generate and spend Influence using that site's options; only this Action receives the Reputation modifier and conquered-City Shield bonus.",
       "procedure": [
         "Choose Interacting with Locals as your Action while at an eligible inhabited site. Check its Site Description card or City card for the options available there.",
-        "Influence effects may be played at any time when their timing permits, including outside an Interaction. However, the Reputation modifier and conquered-City Shield bonus apply only when Interacting with Locals is the chosen Action for the turn.",
+        "Influence effects may be played at any time during your turn when their timing permits, including outside an Interaction and during Combat. However, the Reputation modifier and conquered-City Shield bonus apply only when Interacting with Locals is the chosen Action for the turn.",
         "When you declare the Interaction, immediately apply the Reputation modifier shown at your current track position. If your marker is on the red X space, you cannot interact at all.",
         "If interacting in a conquered City, add one Influence for each of your Shield tokens on that City card. Apply the Reputation modifier and this City Shield bonus only once per turn, regardless of how many things you buy.",
         "Generate Influence using Deed cards, Skills, Units and other effects. Any non-Wound Deed card may be played sideways to provide Influence 1. Once you have calculated your Influence total, spend it on the options offered by the site. A Unit can be recruited only when one of its recruitment icons matches the site, and you must pay the Influence cost printed on that Unit card.",
@@ -561,7 +561,7 @@
         "Spend Influence on any number and combination of the purchases offered at the site, provided you can afford them. Site-specific costs, eligibility and delivery timing are defined by the relevant Site Description or City card.",
         "You may recruit a Unit from the Unit offer only if one of its recruitment icons matches the site. A newly recruited Unit may be used immediately, but its own Influence ability cannot be used to pay for its recruitment.",
         "Recruiting does not immediately replenish the Unit offer. A newly gained Unit stays in your Unit area; follow Using Units if you have no free Command token.",
-        "Any unspent Influence disappears when you move from the Movement phase to the Action phase; it does not carry into the Action phase."
+        "Influence points generated in Movement and left unspent are lost when you move to the Action phase. Influence points generated in later phases may be spent for permitted purposes, but all unspent Influence is lost at the end of the turn."
       ],
       "keywords": [
         "Influence",
@@ -601,7 +601,14 @@
         "The monastery Advanced Action is taken from the Unit offer, not the Advanced Action offer, and that Unit offer is not replenished until the next Round.",
         "A mage-tower Spell costs 7 Influence plus one mana matching its colour; the Spell offer is replenished after the gain.",
         "A Red-city Artifact costs 12 Influence and is drawn at End of Turn as a combat reward.",
-        "A Blue city uses the mage-tower Spell purchase; a White city allows all Unit types and adds an Elite Unit to the Unit offer for 2 Influence; a Green city allows an Advanced Action purchase from the offer or a random card from the top of its deck."
+        "A Blue city uses the mage-tower Spell purchase; a White city allows all Unit types and adds an Elite Unit to the Unit offer for 2 Influence; a Green city allows an Advanced Action purchase from the offer or a random card from the top of its deck.",
+        "Lost Legion p.9 broadens when Move and Influence effects may be played: they may be played at any time during your turn when special effects are allowed. Influence can be spent for permitted purposes during Combat; it is not restricted to the Interaction action.",
+        "Unspent Move and Influence points from earlier phases are lost when the Action phase begins; unspent points from any phase are lost at the end of the turn.",
+        "Compendium Influence S2: the Reputation modifier is applied immediately when Interaction is declared, even if the player ultimately buys nothing.",
+        "Compendium Influence S4: multiple Units may be recruited in one Interaction, and the first recruited Unit may be used to help recruit another.",
+        "Compendium Influence S7: a player may choose only one Action; Interaction and Combat cannot both be performed in the same turn.",
+        "Compendium Influence S8: purchased Units may be used immediately and purchased Healing may be applied immediately; Spells and Advanced Actions go facedown on the Deed deck; purchased Artifacts are gained during End of Turn.",
+        "Compendium Influence S9: effects that recruit from any tile space generally are not Interaction and may be used while Resting or alongside another chosen Action."
       ],
       "related_rule_ids": [
         "reputation-influence",
@@ -613,7 +620,11 @@
         "deed-cards"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2",
+      "supporting_source_ids": [
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "combat",
@@ -1004,16 +1015,18 @@
       "id": "reputation-influence",
       "title": "Reputation and Influence",
       "category": "interaction",
-      "summary": "Reputation tracks how local people regard the Hero and modifies Influence during an interaction. It is separate from Fame: it can rise or fall, and reaching the X space prevents interaction.",
+      "summary": "Reputation is separate from Fame and tracks how local people regard the Hero. It rises or falls immediately as rules and rewards direct, and its current track modifier changes Influence only when Interacting with Locals is chosen as the Action. The red X prevents that Interaction.",
       "procedure": [
-        "At setup, place the Reputation Shield token on the central 0 space of the Reputation track.",
-        "Move the token when a rule or reward changes Reputation. Defeating rampaging Orc Marauders increases Reputation by 1 each; defeating rampaging Draconum increases it by 2 each.",
-        "Assaulting a fortified site costs 1 Reputation. Burning a monastery costs 3 Reputation immediately when you announce the attempt.",
-        "At the start of an interaction, read the modifier shown at the token's current Reputation space and add that positive or negative amount to your Influence total.",
-        "If the token is on the X space when the interaction would begin, you cannot interact at all.",
-        "After the interaction begins, later Reputation changes during the same turn do not change the modifier already applied.",
-        "Add Influence from cards, Skills and Units. When interacting in a conquered City, also add 1 Influence for each of your Shield tokens on that City card.",
-        "Spend the resulting Influence on options listed by the relevant Site Description or City card. The Reputation modifier and conquered-City Shield bonus each apply only once for the interaction, no matter how many purchases you make."
+        "At setup, place one Shield token on the central 0 space of the Reputation track. Reputation can rise or fall during play; it is separate from Fame and does not itself trigger Level Ups.",
+        "Move the Reputation marker immediately when a rule or reward changes Reputation. Reputation gained or lost from an enemy reward is applied in addition to changes caused by the situation, such as the loss for assaulting a fortified site.",
+        "Defeating a rampaging Orc Marauder increases Reputation by 1; defeating a rampaging Draconum increases it by 2. Apply these rewards only where the enemy is encountered as a rampaging enemy under the core rules.",
+        "Assaulting a fortified site costs 1 Reputation whether or not the assault succeeds. Burning a monastery costs 3 Reputation immediately when you announce the attempt.",
+        "At the moment you declare Interacting with the Locals as your Action, apply the modifier shown at your current Reputation space to your Influence total. If your marker is on the red X space, you cannot interact.",
+        "Reputation modifies Influence only for an Interaction. It does not modify Influence generated for other purposes, including Movement or Combat. Under the Ultimate Edition/Lost Legion timing, Influence effects may be played whenever their timing permits during your turn, including outside an Interaction.",
+        "Once Interaction begins, the Reputation modifier is fixed for the entire Interaction. Later Reputation changes during the turn do not change the modifier already applied.",
+        "When interacting in a conquered City, add 1 Influence for each of your Shield tokens on that City card. The Reputation modifier and City Shield bonus each apply only once for the Interaction, regardless of how many purchases you make.",
+        "Spend Influence on the options offered by the relevant site. Site-specific purchase costs and eligibility are determined by the applicable Site Description or City card; do not infer a universal menu.",
+        "Any unspent Influence from the Movement phase is lost when you move to the Action phase. Influence points generated in other phases may be spent for permitted purposes during the turn; unspent Influence is lost at the end of the turn."
       ],
       "keywords": [
         "Reputation",
@@ -1043,13 +1056,20 @@
       ],
       "exceptions": [
         "Reputation is separate from Fame and does not trigger Level Ups.",
-        "Reputation gained for defeating Orc Marauders and Draconum applies to rampaging enemies; the rulebook notes that these enemies encountered elsewhere are not generally worth Reputation.",
-        "Assaulting a fortified site costs 1 Reputation whether or not the assault succeeds.",
+        "Reputation gained for defeating Orc Marauders and Draconum applies to rampaging enemies; do not generalize it to every encounter with those enemy types.",
+        "Assaulting a fortified site costs 1 Reputation whether or not the assault succeeds; the Lost Legion example shows that this loss is applied before a separate enemy Reputation reward.",
         "Burning a monastery costs 3 Reputation immediately when the attempt is announced.",
-        "The Reputation modifier is fixed when the interaction begins. Reputation changes later in the turn do not retroactively change it.",
-        "The X space prevents interaction entirely; it is not merely a negative Influence modifier.",
-        "The rulebook states that the starting position is the central 0 space and refers to the modifier shown on the track, but does not enumerate every printed track-space value in text. Exact numeric track labels remain a visual component transcription pending physical-board confirmation.",
-        "Site-specific rewards and costs remain governed by the relevant Site Description and City cards."
+        "The Reputation modifier is fixed when Interaction begins. Later Reputation changes during the turn do not retroactively change it.",
+        "The X space prevents Interaction entirely; it is not merely a negative Influence modifier. A player on X may still take actions that reduce Reputation, such as pillaging a Village, burning a Monastery or assaulting a fortified site (Compendium, Influence S5).",
+        "Influence may be generated outside an Interaction when the effect's timing permits, but Reputation and conquered-City Shield bonuses do not apply outside Interaction (Compendium, Influence S1).",
+        "Influence generated in Movement and left unspent is lost when the Action phase begins; unspent points from any phase are lost at the end of the turn (Lost Legion p.9).",
+        "Recruiting Thugs or Heroes during an Interaction modifies the Reputation modifier for the entire Interaction under Lost Legion p.5; see the separate Recruiting Thugs and Heroes rule.",
+        "Compendium open question O3: whether the intention to recruit Thugs/Heroes must be declared immediately, or may be decided later using a retroactive affordability check, has two competing interpretations. The Compendium favours View 2 but does not present this as settled official rule text; retain it as an unresolved interpretation.",
+        "Compendium Influence S7: Interaction and Combat are mutually exclusive choices for the turn's single Action, including mandatory combat; success in combat does not permit a later Interaction.",
+        "Compendium Influence S8: purchased Units, Spells, Advanced Actions and Healing generally take effect immediately, while purchased Artifacts are gained during End of Turn. Purchased Units cannot be delayed until after a Level Up.",
+        "Compendium Influence S9: effects that recruit from any tile space, such as Banner of Command's strong effect, generally are not Interaction and do not consume the Action.",
+        "Compendium Influence S10: when recruiting Heroes or Thugs in a City, calculate the Reputation adjustment first, then add the unaltered City Shield Influence bonus.",
+        "Campaign carry-over is a separate Apocalypse Dragon rule: carry the previous Reputation position forward, move 3 spaces toward central 0 (stopping there), then apply any starting Reputation bonus in the next scenario."
       ],
       "related_rule_ids": [
         "game-setup",
@@ -1059,7 +1079,13 @@
         "end-of-turn"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09",
+        "apocalypse_dragon_campaign_book"
+      ]
     },
     {
       "id": "starting-at-higher-level",
