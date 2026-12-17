@@ -285,6 +285,18 @@ assert(shadesLocations.procedure.some((step) => step.includes("During the day") 
 assert(shadesLocations.procedure.some((step) => step.includes("Graveyard") && step.includes("terrain it covers") && step.includes("does not change that terrain movement cost")), "Graveyard movement cost must follow covered terrain rather than use a flat cost");
 assert(shadesLocations.procedure.some((step) => step.includes("Necropolis space costs 2 Move")), "Necropolis must retain its fixed 2 Move entry cost");
 assert(shadesLocations.procedure.some((step) => step.includes("cannot be used until it is liberated") && step.includes("acts as normal")), "Scenario-gated location effects must remain unavailable until liberation");
+const factionLeaders = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-faction-leaders");
+assert(factionLeaders.procedure.some((step) => step.includes("initial level") && step.includes("mana crystal") && step.includes("Armor and Attack")), "Faction Leader setup must use the scenario initial level to set its Armor and Attack values");
+assert(factionLeaders.procedure.some((step) => step.includes("Arcane Immunity") && step.includes("matching-faction enemy tokens")), "Both Faction Leaders must retain Arcane Immunity and matching-faction guards");
+assert(factionLeaders.procedure.some((step) => step.includes("count as enemy tokens") && step.includes("Flame Wave")), "Faction Leaders must count as enemy tokens for effects such as Flame Wave");
+assert(factionLeaders.procedure.some((step) => step.includes("total Attack at least equal to its current Armor") && step.includes("do not move the level marker during combat")), "Successful attacks must mark levels without moving the level marker during combat");
+assert(factionLeaders.procedure.some((step) => step.includes("multiple of the leader's Armor") && step.includes("same attack during that combat phase")), "One attack may mark multiple levels and all Attack abilities targeting the leader must be played together");
+assert(factionLeaders.procedure.some((step) => step.includes("If level 1 is marked") && step.includes("does not attack")), "A Faction Leader with level 1 marked by a player shield must not attack");
+assert(factionLeaders.procedure.some((step) => step.includes("After combat") && step.includes("next level not marked")), "The level marker must advance only after combat to the next unmarked level");
+assert(factionLeaders.procedure.some((step) => step.includes("initial scenario level") && step.includes("do not add new enemies")), "Guard count must remain based on the leader's initial scenario level");
+assert(factionLeaders.procedure.some((step) => step.includes("Fame shown for the levels defeated") && step.includes("does not award a faction token")), "Faction Leader rewards must award Fame for defeated levels but no faction token");
+assert(factionLeaders.procedure.some((step) => step.includes("move into the leader's space in turn order") && step.includes("level marker moves only after all participants finish")), "Cooperative Faction Leader assaults must preserve entry order and defer level-marker movement");
+assert(factionLeaders.procedure.some((step) => step.includes("player who initiated the assault moves to its space")), "When a cooperative assault defeats the leader, only the initiating player moves into its space");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
