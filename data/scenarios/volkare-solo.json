@@ -284,7 +284,7 @@
           "result": "defeat"
         },
         {
-          "condition": "Round 4 ends before entire army is defeated",
+          "condition": "Round 6 ends before entire army is defeated",
           "result": "defeat"
         },
         {
@@ -293,7 +293,14 @@
         }
       ],
       "final_turn_after_victory": "Inherits Epic: optional one final turn per player for scoring.",
-      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the fourth Round ends."
+      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the fourth Round ends.",
+      "end_condition_overrides": [
+        {
+          "replaces": "Round 6 ends before entire army is defeated",
+          "condition": "Round 4 ends before entire army is defeated",
+          "result": "defeat"
+        }
+      ]
     },
     {
       "id": "volkares_quest",
