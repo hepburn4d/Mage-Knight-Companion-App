@@ -311,7 +311,7 @@
         "Human player chooses Tactic first; the Dummy takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactic cards from the game.",
         "Optional official variant — The Horsemen's Horses: place one face-down brown enemy token with each Horseman as its horse. The horse moves with its Horseman and is revealed when the Horseman is revealed. Defeating the horse awards its normal Fame; if the Horseman is defeated but its horse is not, discard the horse without Fame."
       ],
-      "end_condition": "When all four Horsemen are defeated, the human player has one last turn; the Dummy Player does not. If the Round ends during this last-turn sequence, the game ends immediately.",
+      "end_condition": "When all four Horsemen are defeated, the human player has one last turn; Dummy does not. If the Round ends during this last-turn sequence, the game ends immediately.",
       "victory_condition": "Defeat all four Horsemen before the ritual is completed.",
       "scoring": {
         "base": "Fame",
