@@ -680,7 +680,7 @@
         "Enemy abilities can alter damage assignment and Wound consequences. Poison, Paralyze, Assassination and Brutal have distinct effects; consult the enemy ability reference rather than treating them as ordinary damage.",
         "Assaulting a fortified site costs 1 Reputation regardless of the combat outcome. The relevant Site Description card governs site-specific defenders and rewards.",
         "Combat ends the player's Action for the turn; the player cannot perform a second Action afterwards.",
-        "If, during a single combat, the Hero receives Wound cards into their hand equal to or greater than the Hero's unmodified Hand limit, the Hero is Knocked Out: immediately discard all non-Wound cards from hand. This threshold counts Wounds taken into hand during that combat, not Wounds already in hand before it.",
+        "If, during a single combat, the Hero receives Wound cards into their hand equal to or greater than the Hero's unmodified Hand limit, the Hero is Knocked Out: immediately discard all non-Wound cards from hand. Count only Wounds taken into the hand during that combat, not Wounds already held; Poison damage that sends Wounds to the discard pile does not count. A Hero can be Knocked Out only once per turn.",
         "Against enemy Resistance, total all attacks of the matching type and halve that subtotal, rounding down. Cold Fire is inefficient only against an enemy with both Ice and Fire Resistance.",
         "During the first phase, sideways cards cannot provide Ranged or Siege Attack. During the final Attack phase, sideways non-Wound cards provide physical Attack 1.",
         "A successfully blocked enemy is set aside and may still be defeated in the final Attack phase. A successfully blocked summoned monster is discarded without Fame.",
@@ -699,7 +699,10 @@
         "using-units"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2",
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "end-of-turn",
@@ -774,15 +777,16 @@
       "category": "health",
       "summary": "Hero Wounds are added to the hand; Unit Wounds are placed on the Unit card. Healing removes Wounds, while Rest and certain effects merely discard Hero Wounds to the discard pile.",
       "procedure": [
-        "When the Hero is wounded, take the required Wound cards from the Wound pile and add them to the hand. Wound cards are unusable: they cannot be played, including sideways, and cannot normally be discarded.",
-        "When the Hero discards Wound cards through Standard Rest, Slow Recovery or an effect that permits discarding them, put them in the discard pile. This does not remove them from the game; they may be drawn again.",
+        "When the Hero is wounded, take the required Wound cards from the Wound pile and add them to the hand. Wound cards cannot be played, including sideways, and cannot normally be discarded.",
+        "When the Hero discards Wound cards through Standard Rest, Slow Recovery or an effect that explicitly permits discarding them, put them in the discard pile. This does not remove them from the game; they may be drawn again.",
         "At the end of a Round, Wound cards remaining in the Hero's hand are shuffled into the Deed deck with the other Deed cards.",
         "When a Unit is wounded, place the Wound card across the face of that Unit. A Wounded Unit cannot be activated or assigned damage in combat.",
-        "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated until all its Wounds have been healed.",
-        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Healing is allowed during the player's turn, including while Resting, but not during combat.",
-        "Add together Healing points generated and purchased. Spend one Healing point to throw away one Wound from the Hero's hand, returning it to the Wound pile.",
-        "To heal a Unit, spend Healing points equal to that Unit's level for each Wound removed. Remove one Wound card from the Unit and return it to the Wound pile. A Unit with two Wounds requires two separate healing applications.",
-        "Damage taken during combat may be healed later in the same turn, after combat has ended. Any unspent Healing points are lost when combat begins."
+        "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated while it remains Wounded.",
+        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Healing effects may be used during your turn, including while Resting, but not during combat.",
+        "Spend one Healing point to throw away one Wound card from your hand, returning it to the Wound pile. Healing does not remove Wounds from your discard pile, Deed deck or cards currently in the Play area.",
+        "To heal a Unit, spend Healing points equal to that Unit's level for each Wound removed. Each Healing effect normally removes only one Wound from a Unit; a Unit with two Wounds needs two separate healing applications unless an effect explicitly says it fully heals the Unit.",
+        "Damage taken during combat may be healed later in the same turn, after combat has ended. Any unspent Healing points are lost when combat begins.",
+        "A Magical Glade is not a Healing effect: at End of Turn it lets you throw away one Wound from your hand or discard pile, cannot heal Units and cannot be combined with Healing effects."
       ],
       "keywords": [
         "Wound cards",
@@ -810,11 +814,11 @@
       ],
       "exceptions": [
         "Wound cards cannot be played sideways, played for their printed effects, or discarded normally. An effect must explicitly permit a Wound to be discarded or thrown away.",
-        "Resting or discarding a Wound by an effect sends it to the discard pile; Healing throws it away to the Wound pile. These are different operations.",
-        "Each Healing point removes one Wound from the Hero's hand. Healing a Unit costs Healing points equal to the Unit's level for each Wound removed.",
-        "A Unit with two Wounds, such as after a Poison attack, needs two healing applications to be fully healed.",
-        "Effects that heal a Unit remove one Wound from that Unit unless the effect specifies otherwise.",
-        "Units cannot be healed during combat. A Unit wounded during the Assign Damage phase cannot be healed in order to participate in the same combat's Attack phase.",
+        "Resting or discarding a Wound by an effect sends it to the discard pile; Healing throws a Wound from the Hero's hand back to the Wound pile. These are different operations.",
+        "Healing effects remove Wounds from the Hero's hand only; they do not heal Wounds in the discard pile, Deed deck or Play area. A Magical Glade can throw away a Wound from the hand or discard pile, but that is not Healing.",
+        "Each Healing point removes one Wound from the Hero's hand. Healing a Unit costs Healing points equal to its level for each Wound removed.",
+        "An effect that heals a Unit normally removes one Wound, even if the Unit has two Wounds; only text explicitly stating that it fully heals the Unit removes all of them.",
+        "Units cannot be healed during combat. A Unit wounded during the Assign Damage phase cannot be healed to participate in the same combat's Attack phase.",
         "Magical Glade Wound removal is not Healing: it cannot heal Units and cannot be combined with other Healing effects.",
         "Unspent Healing points disappear when combat begins."
       ],
@@ -826,7 +830,10 @@
         "discarding-throwing-away"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "game-setup",
