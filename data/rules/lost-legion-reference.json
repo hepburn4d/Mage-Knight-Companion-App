@@ -322,7 +322,7 @@
       "category": "enemy_abilities",
       "summary": "Elusive enemies use their higher Armor during Ranged and Siege Attacks unless all of their attacks are successfully blocked. If fully blocked, use their lower Armor during the Attack phase.",
       "procedure": [
-        "An Elusive enemy has two Armor values. Use the higher value in the Ranged and Siege Attack phase.",
+        "An Elusive enemy has two Armor values. Use the higher Armor value during the Ranged and Siege Attack phase.",
         "If all attacks from that enemy are successfully blocked, use the lower Armor value in the Attack phase.",
         "If any attack is not blocked, or the enemy is prevented from attacking, retain the higher Armor for the rest of combat. No damage needs to have been dealt for an attack to count as unblocked.",
         "If an attack value is reduced to 0 during the Block phase, it counts as successfully blocked.",
