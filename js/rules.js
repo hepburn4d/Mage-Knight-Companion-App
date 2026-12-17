@@ -2,12 +2,52 @@ import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=
 const files=["core-reference.json","lost-legion-reference.json","shades-reference.json","apocalypse-dragon-reference.json"];
 
 const opponentDataFiles=["standard-dummy.json","proxy-player.json"];
+const campaignDataFiles=["../campaigns/apocalypse-dragon-campaigns-solo.json"];
 const sectionLabels={setup:"Setup",tactics:"Tactics",turn:"Turn procedure",new_round:"Preparing a new Round",solo_skills:"Solo Skills",objectives:"Objectives",movement:"Movement",actions:"Actions",decisions:"Player choices",scenario_compatibility:"Scenario compatibility"};
 function flattenOpponentSection(value,prefix=""){
  if(Array.isArray(value))return value.flatMap(item=>flattenOpponentSection(item,prefix));
  if(value&&typeof value==="object")return Object.entries(value).flatMap(([key,item])=>flattenOpponentSection(item,prefix?prefix+" — "+key.replaceAll("_"," "):key.replaceAll("_"," ")));
  return value==null?[]:[(prefix?prefix+": ":"")+String(value)];
 }
+export function campaignDataToRuleRecord(topic,campaignData){
+ const procedure=[];
+ procedure.push("Campaign format: official solo campaigns from the Apocalypse Dragon Campaign Book.");
+ procedure.push(...(campaignData.rules?.higher_level_procedure||[]).map((step,index)=>`Between scenarios ${index+1}: ${step}`));
+ for(const campaign of campaignData.campaigns||[]){
+  procedure.push(`— ${campaign.name}`);
+  procedure.push(`Start at section ${campaign.start}.`);
+  for(const section of campaign.sections||[]){
+   procedure.push(`${section.id} — ${section.title}${section.terminal?" (campaign ending)":""}.`);
+   const choices=section.choices||[];
+   for(const choice of choices){
+    const scenarioName=choice.label||choice.scenario||choice.scenario_id||choice.id;
+    const expansion=choice.expansion?` [${choice.expansion}]`:"";
+    const level=choice.starting_level||choice.level?`; starting level ${choice.starting_level||choice.level}`:"";
+    const bands=choice.score_bands?`; solo score bands ${choice.score_bands.map(([min,max,stars])=>`${min??"below"}–${max??"above"}: ${stars} star${stars===1?"":"s"}`).join("; ")}`:"";
+    procedure.push(`Choice ${choice.id}: ${scenarioName}${expansion}${level}${bands}.`);
+    if(choice.scenario_id)procedure.push(`Scenario link: ${choice.scenario_id}.`);
+    if(choice.variants?.length)procedure.push(`Variant: ${choice.variants.join(", ")}.`);
+    if(choice.faction_tokens)procedure.push(`Faction token allowance: up to ${choice.faction_tokens.max} ${choice.faction_tokens.faction} token(s).`);
+    if(choice.rounds)procedure.push(`Round limit: ${choice.rounds}.`);
+   }
+   if(section.scenario)procedure.push(`Scenario: ${section.scenario}${section.expansion?` [${section.expansion}]`:""}.`);
+   if(section.scenario_id)procedure.push(`Scenario link: ${section.scenario_id}.`);
+   if(section.starting_level||section.level)procedure.push(`Starting level: ${section.starting_level||section.level}.`);
+   if(section.score_bands)procedure.push(`Solo score bands: ${section.score_bands.map(([min,max,stars])=>`${min??"below"}–${max??"above"}: ${stars} star${stars===1?"":"s"}`).join("; ")}.`);
+   if(section.next)procedure.push(`Next section: ${section.next}.`);
+   if(section.next_if)procedure.push(`Branch: Dragon defeated → ${section.next_if.dragon_defeated}; Dragon not defeated → ${section.next_if.dragon_not_defeated}.`);
+   if(section.action)procedure.push(`Campaign action: ${section.action}.`);
+  }
+ }
+ const exceptions=[
+  `Non-victory does not end the campaign; it awards one campaign star regardless of score.`,
+  `Record the exact Reputation track space after each scenario, including L/H when a modifier appears twice.`,
+  `Campaign star thresholds are inclusive score bands and are overridden by the one-star non-victory rule.`,
+  `Source transcription covers printed Campaign Book pages ${(campaignData.source?.pages||[]).join("–")}.`
+ ];
+ return {...topic,summary:"Two official solo campaigns: Short Campaign — Apocalypse and Long Campaign — The Council of the Void. Includes scenario branches, starting levels, variants, score-to-star bands, carry-over and campaign endings.",procedure,exceptions,source_pages:campaignData.source?.pages||[],topic_id:topic.id};
+}
+
 export function opponentDataToRuleRecord(topic,opponent){
  const sectionKeys=opponent.id==="standard_dummy"
   ?["setup","tactics","turn","new_round","solo_skills"]
@@ -40,16 +80,18 @@ const gameOptions=[
 ];
 let activeGameFilters=new Set(["base_game"]);
 function filterSummary(){const selected=gameOptions.filter(option=>activeGameFilters.has(option.id));if(!selected.length)return "No games selected";if(selected.length===1)return selected[0].label;return `${selected.length} games/expansions selected`;}
-async function loadIndex(){if(indexPromise)return indexPromise;indexPromise=(async()=>{const [catalog,...loaded]=await Promise.all([fetch("./data/rules/catalog.json").then(r=>{if(!r.ok)throw Error("Rules index unavailable");return r.json()}),...files.map(file=>fetch("./data/rules/"+file).then(r=>{if(!r.ok)throw Error("Rule records unavailable");return r.json()})),...opponentDataFiles.map(file=>fetch("./data/opponents/"+file).then(r=>{if(!r.ok)throw Error("Opponent reference unavailable");return r.json()}))]);const groups=loaded.slice(0,files.length),opponents=new Map(loaded.slice(files.length).map(record=>[record.id,record]));const records=new Map(groups.flatMap(group=>group.records).map(record=>[record.id,record]));const topics=[];for(const topic of catalog.rules){if(topic.record_ids?.length){for(const id of topic.record_ids){const record=records.get(id);if(record)topics.push({...topic,...record,topic_id:topic.id});}}else if(topic.record_file){const group=groups.find(item=>item.records.some(record=>record.id===topic.id));const record=group?.records.find(item=>item.id===topic.id);if(record)topics.push({...topic,...record,topic_id:topic.id});}else if(topic.data_file){const opponent=topic.data_file.startsWith("data/opponents/")?opponents.get(topic.id==="dummy-player"?"standard_dummy":topic.id==="proxy-player"?"proxy_player":""):null;if(opponent)topics.push(opponentDataToRuleRecord(topic,opponent));else topics.push({...topic,topic_id:topic.id,summary:topic.summary||topic.title,keywords:topic.keywords||[],applies_to:topic.applies_to||defaultApplicability[topic.source_id]||[]});}}return [...new Map(topics.map(item=>[item.id,item])).values()];})();return indexPromise;}
+async function loadIndex(){if(indexPromise)return indexPromise;indexPromise=(async()=>{const [catalog,...loaded]=await Promise.all([fetch("./data/rules/catalog.json").then(r=>{if(!r.ok)throw Error("Rules index unavailable");return r.json()}),...files.map(file=>fetch("./data/rules/"+file).then(r=>{if(!r.ok)throw Error("Rule records unavailable");return r.json()})),...opponentDataFiles.map(file=>fetch("./data/opponents/"+file).then(r=>{if(!r.ok)throw Error("Opponent reference unavailable");return r.json()})),...campaignDataFiles.map(file=>fetch("./data/"+file).then(r=>{if(!r.ok)throw Error("Campaign reference unavailable");return r.json()}))]);const groups=loaded.slice(0,files.length),opponents=new Map(loaded.slice(files.length,files.length+opponentDataFiles.length).map(record=>[record.id,record])),campaigns=new Map(loaded.slice(files.length+opponentDataFiles.length).map((record,index)=>[campaignDataFiles[index],record]));const records=new Map(groups.flatMap(group=>group.records).map(record=>[record.id,record]));const topics=[];for(const topic of catalog.rules){if(topic.record_ids?.length){for(const id of topic.record_ids){const record=records.get(id);if(record)topics.push({...topic,...record,topic_id:topic.id});}}else if(topic.record_file){const group=groups.find(item=>item.records.some(record=>record.id===topic.id));const record=group?.records.find(item=>item.id===topic.id);if(record)topics.push({...topic,...record,topic_id:topic.id});}else if(topic.data_file){const opponent=topic.data_file.startsWith("data/opponents/")?opponents.get(topic.id==="dummy-player"?"standard_dummy":topic.id==="proxy-player"?"proxy_player":""):null;const campaignData=topic.data_file.startsWith("data/campaigns/")?campaigns.get("../campaigns/"+topic.data_file.split("/").pop()):null;if(opponent)topics.push(opponentDataToRuleRecord(topic,opponent));else if(campaignData)topics.push(campaignDataToRuleRecord(topic,campaignData));else topics.push({...topic,topic_id:topic.id,summary:topic.summary||topic.title,keywords:topic.keywords||[],applies_to:topic.applies_to||defaultApplicability[topic.source_id]||[]});}}return [...new Map(topics.map(item=>[item.id,item])).values()];})();return indexPromise;}
 const esc=value=>String(value??"").replace(/[&<>"]/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[char]));
 const sourceLabels={
- ultimate_edition_rulebook_2018:{label:"Base Game",tone:"base"},
+ ultimate_edition_rulebook_2018:{label:"Base Game",tone:"base",note:"Ultimate Edition rulebook."},
+ ultimate_edition_walkthrough_2018:{label:"Base Game",tone:"base",note:"Official Ultimate Edition walkthrough."},
  lost_legion_rulebook_2013:{label:"The Lost Legion",tone:"lost-legion"},
  shades_of_tezla_rulebook_2015:{label:"Shades of Tezla",tone:"shades"},
- apocalypse_dragon_rulebook_2026:{label:"The Apocalypse Dragon",tone:"apocalypse"}
+ apocalypse_dragon_rulebook_2026:{label:"The Apocalypse Dragon",tone:"apocalypse",note:"Apocalypse Dragon rulebook."},
+ apocalypse_dragon_campaign_book:{label:"The Apocalypse Dragon",tone:"apocalypse",note:"Apocalypse Dragon Campaign Book."}
 };
 function sourceMarkup(record){const source=sourceLabels[record.source_id]||{label:"Source unclassified",tone:"unknown"};return `<span class="rule-source-badge rule-source-${source.tone}">${esc(source.label)}</span>`;}
-function sourceNote(record){const source=sourceLabels[record.source_id];const pages=record.source_pages?.length?`Official rulebook, printed pp. ${record.source_pages.join(", ")}.`:"";return [source?.note||"",pages].filter(Boolean).join(" ");}
+function sourceNote(record){const source=sourceLabels[record.source_id];const pages=record.source_pages?.length?`${source?.note||"Official source"}, printed pp. ${record.source_pages.join(", ")}.`:"";return [source?.note||"",pages].filter(Boolean).join(" ");}
 const expandedRuleIds=new Set();
 function ruleSearchText(record){return [record.title,record.summary,...(record.keywords||[]),...(record.procedure||[]),...(record.exceptions||[])].join(" ").toLowerCase();}
 function renderResults(root,records){const list=root.querySelector("#rule-results");root.querySelector("#result-count").textContent=`${records.length} ${records.length===1?"result":"results"}`;if(!records.length){list.innerHTML='<div class="empty-state">No matching rules.</div>';return;}list.innerHTML=records.map(record=>'<details class="rule-entry" data-rule-entry="'+esc(record.id)+'" '+(expandedRuleIds.has(record.id)?"open":"")+'><summary><span class="rule-entry-heading"><span class="result-title-row"><strong>'+esc(record.title)+'</strong>'+sourceMarkup(record)+'</span><span class="rule-entry-summary">'+esc(record.summary)+'</span></span><span class="rule-entry-chevron" aria-hidden="true"></span></summary><div class="rule-entry-body">'+(sourceNote(record)?'<p class="rule-source-note">'+esc(sourceNote(record))+'</p>':"")+(record.procedure?.length?'<h3>Procedure</h3><ol class="detail-list">'+record.procedure.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ol>':"")+(record.exceptions?.length?'<h3>Exceptions and clarifications</h3><ul class="detail-list">'+record.exceptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>':"")+((record.procedure?.length||record.exceptions?.length)?"":'<p class="rule-entry-no-detail">No further detail is available in this entry yet.</p>')+'</div></details>').join("");list.querySelectorAll("[data-rule-entry]").forEach(entry=>entry.addEventListener("toggle",()=>{if(entry.open)expandedRuleIds.add(entry.dataset.ruleEntry);else expandedRuleIds.delete(entry.dataset.ruleEntry);}));}
