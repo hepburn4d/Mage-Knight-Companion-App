@@ -1425,6 +1425,21 @@
       "record_ids": [
         "adjusting-volkares-level"
       ]
+    },
+    {
+      "id": "combat-versus-volkare",
+      "title": "Combat Versus Volkare",
+      "record_ids": [
+        "combat-versus-volkare"
+      ],
+      "keywords": [
+        "Volkare",
+        "combat",
+        "Arcane Immunity",
+        "Assassination",
+        "Brutal",
+        "forced withdrawal"
+      ]
     }
   ]
 }
