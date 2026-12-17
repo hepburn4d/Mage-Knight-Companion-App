@@ -279,6 +279,12 @@ assert(pursuitRule.some((step) => step.includes("mountains and lakes") && step.i
 assert(pursuitRule.some((step) => step.includes("already adjacent") && step.includes("fights it as their action")), "An adjacent pursuing enemy that can attack must trigger combat rather than move");
 assert(pursuitRule.some((step) => step.includes("Burned monasteries and Magical Glades are allowed")), "Pursuit must preserve legal attack location exceptions");
 assert(pursuitRule.some((step) => step.includes("flip it") && step.includes("pursuit continues")), "Undefeated Pursuit tokens must flip before resuming pursuit");
+const shadesLocations = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-location-tiles");
+assert(shadesLocations.procedure.some((step) => step.includes("Hidden Valley acts like a Magical Glade") && step.includes("costs 2 Move")), "Hidden Valley must retain its Magical Glade behaviour and 2 Move entry cost");
+assert(shadesLocations.procedure.some((step) => step.includes("During the day") && step.includes("Night rules apply") && step.includes("black mana token")), "Graveyard and Necropolis must apply Night rules by day and grant black mana at night when starting there");
+assert(shadesLocations.procedure.some((step) => step.includes("Graveyard") && step.includes("terrain it covers") && step.includes("does not change that terrain movement cost")), "Graveyard movement cost must follow covered terrain rather than use a flat cost");
+assert(shadesLocations.procedure.some((step) => step.includes("Necropolis space costs 2 Move")), "Necropolis must retain its fixed 2 Move entry cost");
+assert(shadesLocations.procedure.some((step) => step.includes("cannot be used until it is liberated") && step.includes("acts as normal")), "Scenario-gated location effects must remain unavailable until liberation");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
