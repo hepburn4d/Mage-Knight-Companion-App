@@ -55,3 +55,39 @@ The official Solo Conquest scoring paragraph lists the scenario-specific bonuses
 The compendium labels O31 as an open question. It notes that some players include the City Leader points on the basis that Solo Conquest is a Conquest scenario, while others omit them because the Solo Conquest scoring paragraph does not mention them. The compendium advises awareness of the difference when comparing scores; it does not resolve the rule authoritatively.
 
 **Audit treatment:** preserve the explicit Solo Conquest scoring list as printed, but do not encode the absence of City Leader points as a definitive exclusion. Keep the question visible as an unresolved, secondary-source interpretation. The companion should not automatically award or suppress the points; a player/table choice may be recorded if scoring comparison is desired.
+
+
+## Checkpoint 108 — Ultimate Edition base-game solo scenario audit
+
+**Primary source:** supplied September 2018 *Mage Knight Board Game: Ultimate Edition Rulebook*, printed pp.18–19. The walkthrough and Apocalypse Dragon rulebook were used only as cross-checks; later expansion-specific procedures are not silently substituted for the Ultimate Edition text.
+
+### First Reconnaissance — Solo (Ultimate Edition p.18)
+
+- The base scenario is a training mission; its solo variant uses the two-player setup with 8 Countryside tiles and extends the length to four Rounds (two Days and two Nights).
+- Use one standard Dummy Player and the Solo Conquest Tactic-selection procedure: the human chooses first, the Dummy Player takes one random remaining Tactic, and both used Tactics are removed at the end of each Day or Night. Each Tactic is therefore selected once.
+- The underlying First Reconnaissance setup remains a Wedge with no limitations, 8 Countryside tiles sorted by number, one Core city tile and two Core non-city tiles. Cities cannot be conquered or entered.
+- Award 1 Fame whenever a new tile is revealed, regardless of tile type. Elite Units are not used. Spells and Advanced Action cards are not revealed until first needed.
+- The solo variant awards standard Achievements but no titles. The player wins by revealing the city; when it is revealed, the solo end procedure gives the human one last turn and the Dummy Player none.
+- The rulebook allows the Dummy Player to be ignored for a pressure-free first learning game. This is explicitly optional and is not the standard solo procedure.
+
+**Correction to prior structured data:** the Ultimate Edition p.18 solo variant does not direct the player to remove competitive Spells or the interactive Skill. Those removals belong to the Solo Conquest setup on p.19 (and appear in the later Apocalypse Dragon First Reconnaissance solo variant on p.23). The previous shared data incorrectly applied those removals to First Reconnaissance; they have been removed from shared rules and retained only on Solo Conquest.
+
+### Solo Conquest (Ultimate Edition p.19)
+
+- One player; six Rounds (three Days and three Nights); Wedge map; seven Countryside tiles; two Core city tiles; two Core non-city tiles; first revealed city level 5 and second level 8; one standard Dummy Player.
+- Remove competitive Spells 109–112 and the one interactive Skill identified by the rulebook icon.
+- Use the solo Tactic selection/removal procedure described above.
+- When all cities are conquered, the human takes one last turn; the Dummy Player does not. Victory requires defeating all cities.
+- Score Fame as the base, apply standard Achievements without titles, then add 10 per city conquered, 15 for conquering all cities, 30 per Round finished before the limit, 1 per card in the Dummy Player Deed deck not yet flipped this Round, and 5 if End of Round was not announced in the final Round.
+- City-level adjustment and Megapolis are optional variants, not default setup.
+
+### Source qualifications retained
+
+- The Compendium Setup S1–S5 (printed p.3) clarifies that initial Wedge Countryside tiles count toward the scenario total; for Solo Conquest, two are already revealed and five remain to explore. This remains labelled as secondary clarification, not printed rulebook text.
+- Compendium O31 (printed p.40) leaves City Leader scoring open. The Ultimate Edition Solo Conquest scoring list does not expressly include those points, while the scoring card's broader Conquest heading can be read to include them. The companion must not silently choose either interpretation.
+- Apocalypse Dragon p.23 is a later, separate First Reconnaissance Solo variant. Its competitive Spell/Skill removals, Gold Unit exclusion and goal/time scoring must not be conflated with the Ultimate Edition p.18 variant.
+- The official permission to play other missions solo is a general conversion permission; it does not create a dedicated scenario write-up for every mission.
+
+### Regression and implementation boundary
+
+Structured scenario data now scopes Spell/Skill removal to Solo Conquest and records the First Reconnaissance Fame-per-tile, no-Elite-Unit, delayed Spell/Advanced Action reveal and optional Dummy Player rules. No new automation or interface was introduced. Scenario-specific scoring remains player-administered; City Leader scoring remains unresolved.
