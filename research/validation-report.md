@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.222
+**Application version:** v0.5.223
 
 ## Automated validation
 
@@ -84,3 +84,8 @@ Checkpoint 86 records official Lost Legion Volkare setup: shared 16 Basic Action
 
 
 Checkpoint 86 validation: [run 917](https://github.com/hepburn4d/Mage-Knight-Companion-App/actions/runs/50054433554) completed successfully. All syntax, opponent, scenario inheritance, campaign, scoring, session persistence and structured-data checks passed. The run includes the corrected Return Blitz-specific Wound-card counts.
+
+
+## Checkpoint 87 — General Volkare combat
+
+Official Lost Legion printed pp.6–8 audited. Added target restrictions, four combat phases, Brutal/Assassination, Arcane Immunity, fortification rules, separate player-assault and Volkare-attack procedures, advance-turn choice and forced-return handling. Searchable reference and regression tests added. No combat engine behaviour changed. Validation pending.
