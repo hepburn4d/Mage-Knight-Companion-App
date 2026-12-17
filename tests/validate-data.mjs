@@ -302,7 +302,7 @@ assert(factionEnemies.procedure.some((step) => step.includes("separate the relev
 assert(factionEnemies.procedure.some((step) => step.includes("summons tokens from its own faction")), "Summoned enemies must come from the summoning enemy's faction");
 assert(factionEnemies.procedure.some((step) => step.includes("Gold, Green or White") && step.includes("Elementalist") && step.includes("Black, Red or Blue") && step.includes("Dark Crusader")), "Random faction selection must preserve the printed mana-die colour mapping");
 assert(factionEnemies.procedure.some((step) => step.includes("all tokens of a faction and colour are already in use") && step.includes("regular tokens of the same colour") && step.includes("do not award a faction token")), "Exhausted faction and colour piles must use regular same-colour tokens without a faction-token reward");
-assert(factionEnemies.procedure.some((step) => step.includes("mixed with regular tokens") && step.includes("used instead of regular tokens") && step.includes("leave them out")), "Optional faction-token use in other scenarios must retain all three printed approaches");
+assert(factionEnemies.procedure.some((step) => step.includes("may mix faction tokens with regular tokens") && step.includes("use them instead of regular tokens") && step.includes("leave them out")), "Optional faction-token use in other scenarios must retain all three printed approaches");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
