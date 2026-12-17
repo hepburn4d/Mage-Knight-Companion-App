@@ -803,8 +803,8 @@
     },
     {
       "id": "cooperative-skills",
-      "title": "Cooperative Skills in Solo Play",
-      "category": "expansion_rules",
+      "title": "Cooperative Skills",
+      "category": "cooperative_play",
       "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
         6
@@ -813,7 +813,11 @@
         "Cooperative Skill",
         "interactive Skill",
         "solo",
-        "secondary effect"
+        "secondary effect",
+        "cooperative game",
+        "secondary effect",
+        "skill owner",
+        "expiry"
       ],
       "record_file": "data/rules/lost-legion-reference.json",
       "record_ids": [
@@ -1454,6 +1458,28 @@
         8
       ],
       "record_file": "data/rules/lost-legion-reference.json"
+    },
+    {
+      "id": "out-of-turn-effects-and-combat-attendance",
+      "title": "Out-of-Turn Effects and Combat Attendance",
+      "category": "cooperative_play",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        9
+      ],
+      "keywords": [
+        "out of turn",
+        "combat attendance",
+        "cooperative assault",
+        "cooperative defense",
+        "Round Order",
+        "Source die",
+        "End of Turn"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "out-of-turn-effects-and-combat-attendance"
+      ]
     }
   ]
 }
