@@ -914,3 +914,26 @@ The existing Horsemen record covered level-based stats, fighting from the same s
 Added regression assertions for cooperative agreement/forfeiture, Control-head allocation and attack behaviour, Round Order and movement restrictions, delayed head-marker movement, and adjacent rampaging enemies in Horseman combat. These changes remain specific to *The Apocalypse Dragon* expansion; the generic cooperative city-attack rules remain the referenced framework.
 
 This increment audits the Dragon's cooperative combat and the missing Horsemen adjacency option. It does not complete the wider Apocalypse Dragon expansion audit, including every scenario, Quest, Faction token, map site, or individual card interaction.
+
+
+## 42. Apocalypse Dragon Quest lifecycle audit (v0.5.160)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.12–15.
+
+### Quest setup, offer and progress
+
+Expanded the Quest Cards record against the full printed rules. The record now distinguishes the initial two-card offer from the eventual player-count-plus-two offer (four in solo play), including the start-of-turn refill and leftward offer rotation. It also covers Quest Score marker setup only when the scenario scores Quest points, and the separate progress rules for Simple, Personal, Independent and Collective Quests.
+
+Added the operational details for Quest steps: ascending step order, lettered alternatives, site and terrain requirements, inhabited-site definition, green-tick Quest points, and the ability to complete multiple steps or Quests in a turn using the same combat or interaction where applicable.
+
+### Quest markers and lifecycle
+
+Added the restrictions and lifecycle rules for map Quest markers, Personal Quest abandonment and continuation, failed Quests, completed Quests, and the retained-card reminder exception. The record now includes the Round 2 onwards Quest-offer refresh immediately after the Spell offer, including the Reputation penalty for a player whose Personal Quest is removed.
+
+Also captured the restriction against challenging rampaging enemies during a Quest-card combat action, Quest-deck recycling and the scenario-specific option to replace unsuitable Quest cards.
+
+### Regression protection and scope
+
+Added assertions for the solo offer size/refill rule, Round 2 refresh timing, Personal Quest abandonment, distinct progress ownership, the Quest-combat/rampaging-enemy restriction and discard-pile recycling.
+
+This increment audits the general Quest lifecycle from printed pp.12–15. Individual Quest card text, Quest-specific rewards and scenario overrides still need separate card-by-card verification.
