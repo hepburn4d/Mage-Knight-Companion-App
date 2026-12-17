@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.170 · Apocalypse Dragon general FAQ audit
+**Version:** v0.5.171 · FAQ audit and rules-data validation repair
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
