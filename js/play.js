@@ -1,7 +1,8 @@
 import {beginDummyTurn,createDummyState,addDummyCrystal,startNewDummyRound} from "./domain/dummy-player.js?v=0.5.32";
 import {loadSession,saveSession,clearSession,getSessionRecoveryNotice} from "./domain/session-store.js";
 import {renderScenarioGuide} from "./scenario-guide.js";
-import {createVolkareState,revealVolkareDeed,resolveVolkareWound,confirmVolkareStep,applyVolkareCombatResult,resolveVolkareCityOutcome,advanceVolkareRound} from "./domain/volkare.js";\nimport {calculateScenarioScore,getScenarioBonusFields,scoringInputDefaults} from "./domain/scoring.js?v=0.5.195";
+import {createVolkareState,revealVolkareDeed,resolveVolkareWound,confirmVolkareStep,applyVolkareCombatResult,resolveVolkareCityOutcome,advanceVolkareRound} from "./domain/volkare.js";
+import {calculateScenarioScore,getScenarioBonusFields,scoringInputDefaults} from "./domain/scoring.js?v=0.5.195";
 let session=loadSession();const storageRecoveryNotice=getSessionRecoveryNotice();let scenarios=[];let volkareDefinitions=null;let scenarioDetails={};
 const heroes=["Arythea","Tovak","Goldyx","Norowas","Wolfhawk","Krang","Braevalar","Coral"];
 const reputation=["X","-5","-3","-2","-1","-1","0","0","0","1","1","2","2","3","5"];
