@@ -31,16 +31,16 @@ async function findScenario(id){
   if (shared) resolved.shared_rules = shared.shared_solo_setup || shared;
   return resolved;
 }
-function rows(value){if(!value)return "";if(Array.isArray(value))return value.map(item=>`<li>${esc(typeof item==="string"?item:JSON.stringify(item))}</li>`).join("");if(typeof value==="object")return Object.entries(value).map(([key,val])=>`<li><strong>${esc(key.replaceAll("_"," "))}:</strong> ${esc(typeof val==="string"?val:JSON.stringify(val))}</li>`).join("");return `<li>${esc(value)}</li>`;}
+function valueMarkup(value){if(Array.isArray(value))return `<ul>${value.map(item=>`<li>${valueMarkup(item)}</li>`).join("")}</ul>`;if(value&&typeof value==="object")return `<ul>${Object.entries(value).map(([key,val])=>`<li><strong>${esc(key.replaceAll("_"," "))}:</strong> ${valueMarkup(val)}</li>`).join("")}</ul>`;return esc(value);}\nfunction rows(value){if(value===undefined||value===null)return "";if(Array.isArray(value))return value.map(item=>`<li>${valueMarkup(item)}</li>`).join("");if(typeof value==="object")return Object.entries(value).map(([key,val])=>`<li><strong>${esc(key.replaceAll("_"," "))}:</strong> ${valueMarkup(val)}</li>`).join("");return `<li>${esc(value)}</li>`;}
 export function scenarioGuideSections(record){
   return [
     ["Scenario length",record.rounds == null ? null : `${record.rounds} Rounds`],
     ["Setup",record.setup],
     ["Map",record.map],
-    ["Difficulty",record.difficulty],
+    ["Difficulty",record.difficulty],\n    ["Friendly city",record.friendly_city],\n    ["Higher-level character preparation",record.higher_level_setup_summary],\n    ["Elite Unit exclusions",record.remove_elite_units],\n    ["Official solo-conversion permission",record.official_conversion_permission],
     ["Starting modifiers",record.starting_modifiers],
     ["Blitz rules",record.blitz_rules],
-    ["Unit offer",record.unit_offer],
+    ["Unit offer",record.unit_offer],\n    ["Volkare deck setup",record.deck_setup],\n    ["Volkare deck exhaustion",record.deck_exhaustion],
     ["Phases",record.phases],
     ["Turn algorithm",record.turn_algorithm],
     ["Portal",record.portal],
@@ -52,7 +52,7 @@ export function scenarioGuideSections(record){
     ["End conditions",record.end_conditions||record.end_condition||record.scenario_end],
     ["Scenario-specific end-condition overrides",record.end_condition_overrides],
     ["Victory condition",record.victory_condition],
-    ["Scoring",record.scoring],
+    ["Scoring",record.scoring],\n    ["Scoring scope",record.scoring_scope],\n    ["Campaign scoring modifiers",record.campaign_modifiers],\n    ["Final turn after victory",record.final_turn_after_victory],\n    ["Scenario overrides",record.scenario_overrides],\n    ["End-condition timing",record.end_condition_timing],\n    ["Campaign variant reference",record.campaign_variant_reference],\n    ["Hero objectives",record.hero_objectives],\n    ["Hero-specific scoring adjustments",record.hero_scoring_modifiers],
     ["Notes",record.notes]
   ].filter(([,value])=>value!==undefined&&value!==null);
 }
