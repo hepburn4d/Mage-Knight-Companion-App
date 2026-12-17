@@ -103,7 +103,7 @@ export const referenceCardGroups=[
 ["Apocalypse-possessed rampaging enemy","Defeat the enemy. Place 1 or 2 Destroyed Site tokens into your Inventory."],
 ["Mine","Pay 2 Attack and 2 Influence. Gain a crystal of the color that the mine produces."],
 ["Final site (tower-shaped icon)","Pay 2 Block and 2 Influence. Add an Advanced Action to the Unit offer, then gain an Advanced Action from the Unit offer."]
-]]
+]]]
 }
 ,{title:"Apocalypse Dragon · Sites",items:[
 ["Volkare’s Camp","When revealed: Put Volkare’s figure on the camp space, Volkare’s token next to the map, and the corresponding enemy tokens face down next to that token. They are revealed when a player is adjacent to the camp.",null,[
