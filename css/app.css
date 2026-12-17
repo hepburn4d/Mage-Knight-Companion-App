@@ -370,3 +370,15 @@
 .rule-entry-no-detail{margin:7px 0;color:#776348;font-size:12px;font-style:italic}
 @media(max-width:420px){.rule-entry>summary{padding:12px 9px;gap:9px}.rule-entry-heading .result-title-row strong{font-size:13px}.rule-entry-body{padding:2px 11px 14px;font-size:13px;line-height:1.7}}
 @media(prefers-reduced-motion:reduce){.rule-entry-chevron{transition:none}}
+
+
+/* Footer spacing and rules accordion plus-to-close control · v0.5.188 */
+.app-shell{padding-bottom:4px}
+.app-footer{margin:4px auto 0;padding:0;text-align:center}
+.rule-entry-chevron{position:relative;width:18px;height:18px;border:0;transform:none;display:inline-block}
+.rule-entry-chevron::before,.rule-entry-chevron::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2px;border-radius:2px;background:#8a7657;transform:translate(-50%,-50%);transition:transform .2s ease}
+.rule-entry-chevron::after{transform:translate(-50%,-50%) rotate(90deg)}
+.rule-entry[open]>summary .rule-entry-chevron{transform:none}
+.rule-entry[open]>summary .rule-entry-chevron::before{transform:translate(-50%,-50%) rotate(45deg)}
+.rule-entry[open]>summary .rule-entry-chevron::after{transform:translate(-50%,-50%) rotate(135deg)}
+@media(prefers-reduced-motion:reduce){.rule-entry-chevron::before,.rule-entry-chevron::after{transition:none}}
