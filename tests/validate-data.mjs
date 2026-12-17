@@ -223,6 +223,18 @@ for (const scenario of scenarioCatalogue) {
 }
 const firstRecon = scenarioCatalogue.find((scenario) => scenario.id === "first_reconnaissance_solo");
 assert(firstRecon.setup_options?.some((option) => option.id === "introductory_no_dummy"), "First Reconnaissance must expose its official introductory no-Dummy option");
+const scenarioSetupClarifications = data["data/scenarios/official-solo-catalog.json"].shared_setup_clarifications;
+assert.equal(scenarioSetupClarifications.source_id, "community_qa_2026_12_09", "General scenario map setup clarifications must cite the Q&A compendium");
+assert(scenarioSetupClarifications.map_tile_counting.includes("already revealed"), "Initial revealed map tiles must count toward scenario Countryside totals");
+assert(scenarioSetupClarifications.countryside_tile_selection.includes("does not mean tiles numbered 1–7"), "Scenario tile counts must not be interpreted as tile numbers");
+assert(scenarioSetupClarifications.countryside_tile_order.includes("Only First Reconnaissance"), "First Reconnaissance must be identified as the tile-order exception");
+const baseSoloScenarios = data["data/scenarios/base-game-solo.json"].scenarios;
+const firstReconSolo = baseSoloScenarios.find((scenario) => scenario.id === "first_reconnaissance_solo");
+const soloConquest = baseSoloScenarios.find((scenario) => scenario.id === "solo_conquest");
+assert.equal(firstReconSolo.setup.countryside_tile_order, "ascending_tile_number", "First Reconnaissance Countryside tiles must be sorted by number");
+assert.equal(soloConquest.setup.initial_revealed_countryside_tiles, 2, "Solo Conquest Wedge setup begins with two Countryside tiles already revealed");
+assert.equal(soloConquest.setup.countryside_tiles_remaining_to_explore, 5, "Solo Conquest has five Countryside tiles left to explore after initial placement");
+
 
 const progression = data["data/progression/core-progression.json"];
 const thresholds = progression.fame.transcribed_level_thresholds;
