@@ -35,7 +35,8 @@
       "Return basic Action cards thrown away or stolen to deck.",
       "Return other discarded cards (including disbanded Units, strong-effect Artifacts, and thrown-away Deed cards) to their decks.",
       "Banner Artifacts start in deck, not attached to a Unit.",
-      "Move Reputation Shield three spaces towards 0, stopping at 0; then apply any next-scenario starting bonus."
+      "Move Reputation Shield three spaces towards 0, stopping at 0; then apply any next-scenario starting bonus.",
+      "If Advanced Actions are missing for the basic requirement (one for each even-numbered level), shuffle the Advanced Actions offer, Advanced Actions in the Units offer, and thrown-away Advanced Actions back into the Advanced Actions deck. Do not return Advanced Actions that other players did not choose for the next scenario at this stage. Draw and keep one random Advanced Action for each one still missing."
     ],
     "reputation_capture": {
       "type": "track_position_and_modifier",
