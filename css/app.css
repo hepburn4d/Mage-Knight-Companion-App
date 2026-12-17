@@ -462,3 +462,14 @@
 .reference-card.ability-card>summary{min-height:48px;padding-left:4px}
 .reference-group-contiguous{margin-top:12px}
 @media(max-width:520px){.reference-category{margin-top:8px}.reference-category-heading{min-height:48px;padding:9px 11px;font-size:14px}.reference-category-content{padding-inline:8px}}
+
+
+/* Optional scenario-variant guidance · v0.5.229 */
+.optional-variant-guidance{margin-top:14px;padding:0 12px;border:1px solid #bda987;border-radius:6px;background:rgba(239,226,200,.38);color:var(--paper-ink)}
+.optional-variant-guidance>summary{min-height:46px;display:flex;align-items:center;cursor:pointer;list-style:none;font:700 13px Cinzel,serif}
+.optional-variant-guidance>summary::-webkit-details-marker{display:none}
+.optional-variant-guidance>summary::marker{content:""}
+.optional-variant-guidance>summary::after{content:"+";margin-left:auto;font:700 18px Inter,sans-serif}
+.optional-variant-guidance[open]>summary::after{content:"−"}
+.optional-variant-guidance p{margin:0 0 10px;font-size:13px;line-height:1.5}
+.optional-variant-guidance p:last-child{padding-top:4px;border-top:1px solid rgba(141,116,77,.25)}
