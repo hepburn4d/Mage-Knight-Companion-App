@@ -65,7 +65,7 @@ function renderFinalScoring(root){
  const fields=getScenarioBonusFields(scoring);
  const unsupported=!(scoring.base==="Fame"||questMode)||scoring.hero_specific_achievement_modifiers||scoring.hero_specific_scoring;
  const manualGreatestQuester=String(scoring.achievements||"").includes("Greatest Quester");
- const achievementFields=achievementEnabled?`<section class="panel scoring-section"><h2>Standard achievements</h2><p class="muted">Enter what remains at the end of the game. Count Wounded Unit levels separately: each Unit is halved and rounded down individually.</p><div class="score-input-grid">
+ const achievementFields=achievementEnabled?`<section class="panel scoring-section"><h2>Standard achievements</h2><div class="score-input-grid">
  ${scoreField("spells","Spells in your deck",inputs.spells??0)}
  ${scoreField("advancedActions","Advanced Actions in your deck",inputs.advancedActions??0)}
  ${scoreField("artifacts","Artifacts in your deck or on Units",inputs.artifacts??0)}
@@ -81,7 +81,7 @@ function renderFinalScoring(root){
  const scenarioSection=questMode?`<section class="panel scoring-section"><h2>Quest scoring</h2>${scoreField("questPoints","Quest points earned",inputs.questPoints??0)}<p class="muted">The current Reputation modifier is applied automatically. Reputation X scores −10 quest points.</p></section>`:scenarioFields||cityFields||manualGreatestQuester?`<section class="panel scoring-section"><h2>Scenario bonuses</h2>${cityFields?`<p class="muted">The all-cities bonus applies only when every city that was in play for this scenario has been conquered.</p>`:""}<div class="score-input-grid">${scenarioFields}${cityFields}${manualGreatestQuester?scoreField("manualAdjustment","Greatest Quester / other scenario adjustment",stored.manualAdjustment??0):""}</div></section>`:"";
  const note=unsupported?`<p class="scoring-warning">This scenario has additional Hero-specific or expansion scoring that the calculator does not automate yet. Use the manual final score field and verify against the scenario rulebook.</p>`:"";
  root.innerHTML=`${note}
- ${!questMode&&!unsupported?`<section class="panel scoring-section"><h2>Base score</h2><p class="muted">Fame currently recorded on your tracker.</p><strong class="scoring-base-value">${Number(session.fame)||0} Fame</strong></section>`:""}
+ ${!questMode&&!unsupported?`<section class="panel scoring-section"><h2>Base score</h2><strong class="scoring-base-value">${Number(session.fame)||0} Fame</strong></section>`:""}
  ${achievementFields}${scenarioSection}
  ${unsupported?scoreField("manualTotal","Final score from the rulebook",stored.manualTotal??session.fame):""}
  <section class="panel scoring-total"><h2>Calculated final score</h2><div id="final-score-breakdown" aria-live="polite"></div><div class="final-score-number"><span>Total</span><strong id="final-score-total">0</strong></div>${session.campaign?button("Continue to campaign result","campaign-complete","primary"):""}</section><section class="dashboard-footer">${button("End session","end-session","secondary")}</section>`;
