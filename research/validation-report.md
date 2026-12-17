@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.214
+**Application version:** v0.5.215
 
 ## Automated validation
 
@@ -44,7 +44,7 @@ The Proxy Player guide presents the official objective categories and action-spe
 
 ## Deployment and device testing
 
-The v0.5.212 GitHub Pages deployment workflow completed successfully; the v0.5.214 Pages build is in progress. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
+The v0.5.214 GitHub Pages deployment workflow was last observed in progress; the v0.5.215 deployment is pending. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
 
 ## Next audit priorities
 
@@ -56,6 +56,6 @@ The v0.5.212 GitHub Pages deployment workflow completed successfully; the v0.5.2
 6. Perform guided table tests of Standard Dummy, Volkare, Proxy Player and campaign flows, then verify deployment and real-device behaviour.
 
 
-## Latest source audit update (v0.5.214)
+## Latest source audit update (v0.5.215)
 
-The Lost Legion audit now includes section 78, which adds clearly labelled secondary Q&A clarifications for Maze/Labyrinth entry restrictions, Move carry-over and pre-combat Heal timing. Section 77 also records the Walls no-assault-across-walls correction and the solo scoring boundary. See the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Automated validation (run 872) passed; the v0.5.214 GitHub Pages build is in progress. Manual browser, mobile-device and table-side gameplay checks remain outstanding.
+Section 79 cross-checks solo scenario map setup against Ultimate Edition p.19, Apocalypse Dragon p.23 and the Q&A compendium Setup S1–S5. It records that initially placed Wedge tiles count toward scenario totals, the Solo Conquest Wedge starts with two Countryside tiles already revealed (five remain to explore), tile counts are random draws from the full pool, and First Reconnaissance is the ascending-number exception. Validation and Pages deployment for v0.5.215 are pending.
