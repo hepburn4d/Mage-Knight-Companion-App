@@ -93,5 +93,4 @@ export const referenceCardGroups=[
 ["Mask of Fear","Reduce one enemy attack by 2. You may not use regular (silver) Units for the remainder of this combat."],
 ["Blade of Dominance","Spend an amount of Attack. One enemy with total attack(s) equal to or less than this amount does not attack this turn."]
 ]}
-]}
 ];
