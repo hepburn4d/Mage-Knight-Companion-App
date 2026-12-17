@@ -134,4 +134,34 @@ export const referenceCardGroups=[
 ["Revitalized","If you start your turn on an oasis, gain Move 2."]
 ]]
 ]}
+,{title:"Apocalypse Dragon · Four Horsemen",items:[
+["Horseman — War","Sites: A — Rampaging Enemies (Marauding Orcs, Draconum); B — Keep, Mage Tower, Crystal Mine; C — Village, Monastery, Oasis, Refugee Camp (Lost Legion).",null,[
+["Level 1","Attack 4 (flaming skull symbol); Armor 4; Fame 4+."],
+["Level 2","Attack 5 (flaming skull symbol); Armor 5; Fame 5+."],
+["Level 3","Attack 6 (flaming skull symbol); Armor 6; Fame 6+."],
+["Level 4","Attack 7 (flaming skull symbol); Armor 7; Fame 7+."],
+["Level 5","Attack 8 (flaming skull symbol); Armor 8; Fame 8+."],
+["Level 6","Attack 9 (flaming skull symbol); Armor 9; Fame 9+."]]],
+["Horseman — Death","Sites: A — Keep, Mage Tower, Crystal Mine; B — Rampaging Enemies (Marauding Orcs, Draconum); C — Village, Monastery, Oasis, Refugee Camp (Lost Legion).",null,[
+["Level 1","Attack 4 (blue attack symbol); Armor 4; Fame 4+."],
+["Level 2","Attack 4 (blue attack symbol); Armor 6; Fame 5+."],
+["Level 3","Attack 5 (blue attack symbol); Armor 7; Fame 6+."],
+["Level 4","Attack 6 (blue attack symbol); Armor 8; Fame 7+."],
+["Level 5","Attack 6 (blue attack symbol); Armor 10; Fame 8+."],
+["Level 6","Attack 7 (blue attack symbol); Armor 11; Fame 9+."]]],
+["Horseman — Famine","Sites: A — Village, Monastery, Oasis, Refugee Camp (Lost Legion); B — Keep, Mage Tower, Crystal Mine; C — Rampaging Enemies (Marauding Orcs, Draconum).",null,[
+["Level 1","Attack 6 (ranged attack symbol); Armor 6; Fame 4+."],
+["Level 2","Attack 7 (ranged attack symbol); Armor 7; Fame 5+."],
+["Level 3","Attack 8 (ranged attack symbol); Armor 8; Fame 6+."],
+["Level 4","Attack 9 (ranged attack symbol); Armor 9; Fame 7+."],
+["Level 5","Attack 10 (ranged attack symbol); Armor 10; Fame 8+."],
+["Level 6","Attack 11 (ranged attack symbol); Armor 11; Fame 9+."]]],
+["Horseman — Pestilence","Sites: A — Keep, Mage Tower, Crystal Mine; B — Village, Monastery, Oasis, Refugee Camp (Lost Legion); C — Rampaging Enemies (Marauding Orcs, Draconum).",null,[
+["Level 1","Attack 5 (green droplet symbol); Armor 5; Fame 4+."],
+["Level 2","Attack 5 (green droplet symbol); Armor 7; Fame 5+."],
+["Level 3","Attack 6 (green droplet symbol); Armor 8; Fame 6+."],
+["Level 4","Attack 7 (green droplet symbol); Armor 9; Fame 7+."],
+["Level 5","Attack 8 (green droplet symbol); Armor 10; Fame 8+."],
+["Level 6","Attack 9 (green droplet symbol); Armor 11; Fame 9+."]]]
+]}
 ];
