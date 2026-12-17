@@ -184,7 +184,8 @@
           "first_day_tactic_removal",
           "scenario_end_timing",
           "reputation_victory_condition",
-          "quest_scoring"
+          "quest_scoring",
+          "scenario_end"
         ],
         "audit_depth": "full_targeted_audit_complete"
       }
