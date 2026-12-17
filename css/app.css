@@ -73,7 +73,7 @@
 .dummy-card-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .dummy-card-pull{display:grid;place-items:center;width:30px;height:42px;border:1px solid rgba(255,255,255,.28);border-radius:5px;color:#fff;font-size:.8rem;font-weight:800;box-shadow:0 2px 5px rgba(0,0,0,.22)}
 .dummy-card-red{background:#a83b35}.dummy-card-green{background:#39734b}.dummy-card-blue{background:#376b9b}.dummy-card-white{background:#e7e3d8;color:#292721;border-color:#b9b2a3}
-.dummy-card-trigger{outline:2px solid var(--accent,#d4ad62);outline-offset:2px;position:relative}
+.dummy-card-trigger{position:relative}
 .dummy-card-trigger:after{content:"3";position:absolute;right:-4px;top:-7px;display:grid;place-items:center;width:14px;height:14px;border-radius:50%;background:var(--accent,#d4ad62);color:#211b12;font-size:.62rem}
 
 /* Compact Dummy Player heading · v0.5.27 */
@@ -610,3 +610,7 @@ summary,
 /* Allow the draw-pile backdrop itself to dismiss the preview · v0.5.250 */
 .dummy-draw-pile-overlay{cursor:pointer}
 .dummy-draw-pile-dialog{cursor:default}
+
+
+/* Centre a more compact Next unlock preview and remove the third-card outline · v0.5.251 */
+.fame-reward-actions .level-reward-next{width:calc(100% - 50px);margin-inline:auto}
