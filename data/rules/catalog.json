@@ -748,9 +748,9 @@
       "id": "multiple-enemy-attacks",
       "title": "Enemies with Multiple Attacks",
       "category": "expansion_rules",
-      "source_id": "lost_legion_rulebook_2013",
+      "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
-        5
+        4
       ],
       "keywords": [
         "multiple attacks",
@@ -1356,6 +1356,33 @@
       "record_file": "data/rules/core-reference.json",
       "record_ids": [
         "reverting"
+      ]
+    },
+    {
+      "id": "enemy-token-abilities",
+      "title": "Enemy Token Abilities",
+      "category": "combat",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        10,
+        24
+      ],
+      "keywords": [
+        "enemy ability",
+        "Brutal",
+        "Swift",
+        "Summon",
+        "Poison",
+        "Paralyze",
+        "Assassination",
+        "Resistance",
+        "Fortified",
+        "Defend",
+        "Vampiric"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "enemy-token-abilities"
       ]
     }
   ]
