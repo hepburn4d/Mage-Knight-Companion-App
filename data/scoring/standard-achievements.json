@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "primary": {
+      "id": "ultimate_edition_rulebook_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Rulebook",
+      "printed_pages": [
+        15,
+        19
+      ]
+    },
+    "solo_title_exception": {
+      "id": "community_qa_2026_12_09",
+      "title": "Mage Knight Compendium of Q&A — 9 December 2026",
+      "printed_pages": [
+        34
+      ],
+      "section": "Final Scoring S4"
+    }
+  },
+  "scope": "official_solo_scoring",
+  "achievements": [
+    {
+      "id": "greatest_knowledge",
+      "label": "The Greatest Knowledge",
+      "formula": "2 Fame per Spell + 1 Fame per Advanced Action in the player's deck."
+    },
+    {
+      "id": "greatest_loot",
+      "label": "The Greatest Loot",
+      "formula": "2 Fame per Artifact in the player's deck or on Units + 1 Fame for every 2 crystals in Inventory."
+    },
+    {
+      "id": "greatest_leader",
+      "label": "The Greatest Leader",
+      "formula": "Fame equal to total Unit levels; each wounded Unit contributes half its level, rounded down individually."
+    },
+    {
+      "id": "greatest_conqueror",
+      "label": "The Greatest Conqueror",
+      "formula": "2 Fame per Shield token on a keep, Mage Tower or monastery."
+    },
+    {
+      "id": "greatest_adventurer",
+      "label": "The Greatest Adventurer",
+      "formula": "2 Fame per Shield token on an adventure site."
+    },
+    {
+      "id": "greatest_beating",
+      "label": "The Greatest Beating",
+      "formula": "Lose 2 Fame per Wound card in the player's deck; Wounds on Units are excluded."
+    }
+  ],
+  "solo_title_rules": {
+    "award_titles": false,
+    "exclude_trophy_awards": true,
+    "exclude_greatest_beating_title_penalty": true,
+    "explanation": "Solo variants that say award no titles exclude the +3 Fame title awards (+1 when tied) and the additional −3 Fame Greatest Beating title penalty. Individual achievement category Fame is still scored."
+  },
+  "solo_conquest_bonus": {
+    "per_city_conquered": 10,
+    "all_cities_conquered_bonus": 15,
+    "per_round_finished_early": 30,
+    "dummy_unflipped_cards": 1,
+    "last_round_end_not_announced": 5,
+    "cooperative_city_leader_bonus": 10,
+    "cooperative_city_leader_bonus_solo": false
+  }
+}

@@ -1,0 +1,18 @@
+import assert from "node:assert/strict";
+import {calculateStandardAchievements,calculateScenarioScore,parseWoundedUnitLevels,scoringInputDefaults} from "../js/domain/scoring.js";
+const a=calculateStandardAchievements({spells:2,advancedActions:3,artifacts:1,crystals:5,unwoundedUnitLevels:4,woundedUnitLevels:"1, 3, 4",conquerorShields:2,adventurerShields:3,woundCards:2});
+assert.deepEqual(a.map(x=>x.value),[7,4,7,4,6,-4]);
+assert.deepEqual(parseWoundedUnitLevels("1,3;4"),[1,3,4]);
+const solo={base:"Fame",achievements:"standard",titles:false,per_city_conquered:10,all_cities_conquered_bonus:15,per_round_finished_early:30,dummy_unflipped_cards:1,last_round_end_not_announced:5};
+const result=calculateScenarioScore({fame:42,scoring:solo,achievements:{spells:1,advancedActions:2},bonusInputs:{citiesConquered:2,citiesInPlay:2,roundsUnplayed:1,dummyCardsRemaining:3,lastRoundEndNotAnnounced:true}});
+assert.equal(result.total,42+4+20+15+30+3+5);
+const partial=calculateScenarioScore({fame:10,scoring:solo,bonusInputs:{citiesConquered:1,citiesInPlay:2}});
+assert.equal(partial.bonuses.some(x=>x.label==="All cities in play conquered"),false);
+const quest=calculateScenarioScore({scoring:{base:"Quest points",add_reputation_modifier:true,reputation_x_space_penalty:-10},bonusInputs:{questPoints:12},reputationModifier:2});
+assert.equal(quest.total,14);
+const x=calculateScenarioScore({scoring:{base:"Quest points",add_reputation_modifier:true,reputation_x_space_penalty:-10},bonusInputs:{questPoints:12},reputationOnX:true});
+assert.equal(x.total,2);
+const challenge=calculateScenarioScore({fame:30,scoring:{base:"Fame",achievements:"standard",hero_specific_achievement_modifiers:true}});
+assert.equal(challenge.supported,false);
+assert.equal(scoringInputDefaults({scenarioId:"solo_conquest",detail:{setup:{core_city_tiles:2}},dummyCardsRemaining:4}).dummyCardsRemaining,4);
+console.log("Solo end-game scoring tests passed.");
