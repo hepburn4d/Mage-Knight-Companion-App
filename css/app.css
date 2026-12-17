@@ -1900,3 +1900,20 @@ body::before{
   content:none !important;
   display:none !important;
 }
+
+/* Rules reference authority and cross-link affordances — v0.5.341 */
+.rule-authority-badge{display:inline-flex;align-items:center;flex:0 0 auto;padding:4px 7px;border:1px solid #b6a78d;border-radius:3px;background:#eee6d6;color:#574936;font:700 9px/1.2 Inter,sans-serif;letter-spacing:.025em}
+.rule-authority-official{border-color:#8ca28b;background:#e2eadf;color:#405d43}
+.rule-authority-publisher{border-color:#9b8bb3;background:#eae3f0;color:#57436c}
+.rule-authority-variant{border-color:#c4a16b;background:#f2e7d2;color:#745322}
+.rule-authority-community{border-color:#b59b85;background:#eee5dc;color:#71513d}
+.rule-authority-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#817b69}
+.rule-authority-dot.rule-authority-official{background:#607e5e}
+.rule-authority-dot.rule-authority-publisher{background:#80639c}
+.rule-authority-dot.rule-authority-variant{background:#b0833c}
+.rule-authority-dot.rule-authority-community{background:#98745b}
+.rule-related{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:15px;padding-top:11px;border-top:1px solid #d8c8aa;font-size:11px;color:#76644c}
+.rule-related>span{font-weight:700;margin-right:2px}
+.rule-related button{border:1px solid #bca783;border-radius:3px;background:#f1e7d5;color:#59452d;padding:5px 7px;font:600 11px Inter,sans-serif;cursor:pointer}
+.rule-related button:focus-visible{outline:3px solid #9a7544;outline-offset:2px}
+@media(max-width:420px){.rule-authority-badge{font-size:8px;padding:4px 5px}}
