@@ -734,3 +734,26 @@ The existing sequence still records Forced Withdrawal, Play-area cleanup, space 
 ### Audit result and remaining limits
 
 These three generic-rule records now contain materially more of the printed procedure and have focused regression assertions. This is a page-level source comparison, not a full physical playthrough. The audit is **not complete overall**: the 14 Site Description cards and complete City cards remain unavailable in readable form; the remaining Rulebook sections still need equivalent depth verification; and the Lost Legion, Shades of Tezla and Apocalypse Dragon expansion audits remain separate workstreams.
+
+
+## 36. Ultimate Edition Game Setup and Round Sequence audit (v0.5.154)
+
+**Source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed pp.3–4.
+
+### Game Setup for the Full Game — printed p.3
+
+Compared the structured setup record against the shared game-area and player-area setup instructions. The record already represented the shared decks and piles, initial Spell and Advanced Action offers, actual-player-based Unit offer and Source counts, Source colour condition, Day-side start, Tactics, Round Order, scenario-defined tile deck and starting map, Hero Level/Command setup, 16-card Basic Action deck and five-card opening hand, and the requirement to apply scenario-specific solo modifications.
+
+One setup detail was not explicit: the rulebook's game-area diagram notes that the Unit offer may also contain one Advanced Action for each monastery already on the map. Added this to the setup procedure and clarified that these cards belong in the Unit offer, not the Advanced Action offer. This aligns initial setup with the ongoing monastery replenishment rule in the Round Sequence.
+
+### One Round of the Game (Day or Night) — printed p.4
+
+The round procedure was checked against the printed sequence: Day/Night flip, Source reset, Unit offer replacement and Regular/Elite alternation, monastery Advanced Actions, Advanced Action and Spell offer refresh, Tactic collection and display, Banner/Skill reset, Unit readiness, deck rebuild and hand draw, Tactic selection, Round Order rearrangement, player turns, End of Round announcement, scenario-end timing and last-turn restrictions.
+
+The review found a material tie-break error in the structured Tactic selection step. It stated that the player whose Round Order token was “higher” chose first when Fame was tied. The rulebook says the player whose token is in the “lower position” chooses first. Corrected the procedure to say lower position in the Round Order column and added the first-Round implication: the player who selected their Hero last is at the bottom and therefore chooses first among tied players.
+
+### Regression protection and boundary
+
+Added validation assertions for the monastery Advanced Action in the initial Unit offer and the lower-position Tactic tie-break, including a check that the incorrect higher-position wording does not return. The changes are source-grounded paraphrases; no multiplayer-only setup procedure was added to the solo companion.
+
+This increment audits the setup and round-sequence records at page level. It does not complete the remaining Rulebook depth checks, the 14 Site Description cards, City card interaction text, or the separate expansion audits.
