@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.341 · Complete Rules Reference indexing and authority navigation
+**Version:** v0.5.342 · Complete Rules Reference indexing and authority navigation
 **Current stage:** Core solo flows and reference implementation; Rules Reference completion pass continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
