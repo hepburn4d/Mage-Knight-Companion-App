@@ -1670,3 +1670,27 @@ The project owner has checked the physical Site Description cards and confirmed 
 ### Status
 
 **Closed — no missing Site Description card data identified.** This closes the source-collection item; it does not imply that every site rule has completed its full rules-accuracy audit.
+
+
+## 81. Solo Conquest City Leader scoring ambiguity — v0.5.217
+
+**Primary source:** Mage Knight Ultimate Edition Rulebook, printed p.19 (Solo Conquest scoring). **Secondary source:** Mage Knight Compendium of Q&A — 9 December 2026, O31, printed p.40. O31 is explicitly an open question, not an official ruling or erratum.
+
+### Finding
+
+The official Solo Conquest scoring paragraph enumerates the scenario-specific score bonuses but does not explicitly mention City Leader victory points. The scoring card places City Leader points under the broader heading “Conquest Scenarios”. The Q&A compendium's O31 records both resulting interpretations: some players include the points because Solo Conquest is a Conquest scenario; others omit them because the Solo Conquest scoring paragraph does not say to award them. The entry does not settle the question.
+
+### Changes made
+
+- Removed the definitive `cooperative_city_leader_bonus_solo: false` flag from the shared scoring reference because the primary text does not establish that exclusion conclusively.
+- Added a structured `unresolved_open_question` record to the scoring reference and Solo Conquest scenario data, retaining the two interpretations and citing O31 as secondary material.
+- Added regression assertions that prevent the ambiguity being represented as a settled exclusion or silently hard-coded into Solo Conquest scoring.
+- No scoring-calculator behaviour was changed; the current calculator does not automatically apply a City Leader bonus to Solo Conquest. This remains an explicit table-level choice pending authoritative clarification.
+
+### Authority note
+
+The official rulebook remains primary: use its explicitly listed Solo Conquest bonuses as the certain baseline. O31 is a useful record of a community disagreement, not a new official rule. Do not present either interpretation as an official correction.
+
+### Validation
+
+Pending for v0.5.217.
