@@ -31,3 +31,16 @@ This distinction is important for the checklist spreadsheet. Scenario names on i
 
 ## Source hierarchy and edition caveat
 The supplied base-game rulebook is the original 2011 English rulebook. The Lost Legion expansion and Ultimate Edition update or replace some base-game components/rules. The companion must prefer the later official integrated rules where applicable and preserve scenario-specific solo procedures. Do not treat the original base PDF as the final wording where later official rules supersede it.
+
+
+## Q&A cross-check — solo scenario map setup
+
+**Secondary source:** Mage Knight Compendium of Q&A — 9 December 2026, Setup S1–S5, printed p.3. These are clarifications, not official errata.
+
+- Tiles placed during initial map layout count toward the scenario's stated Countryside tile total and are already revealed.
+- In Solo Conquest's Wedge setup, the Portal plus two Countryside tiles are initially placed; the two Countryside tiles count toward the seven specified, leaving five to explore.
+- A stated Countryside count is a random draw from the full available tile pool (1–11 without Lost Legion; 1–14 with Lost Legion), not a direction to use tile numbers 1 through the stated count.
+- Only First Reconnaissance uses ascending numbered Countryside tiles; other scenarios shuffle the Countryside stack above separately shuffled Core tiles.
+- Initial revealed tile positions are chosen before revealing the tiles.
+
+The Apocalypse Dragon rulebook p.23 independently confirms the ascending tile-number instruction for First Reconnaissance Solo.
