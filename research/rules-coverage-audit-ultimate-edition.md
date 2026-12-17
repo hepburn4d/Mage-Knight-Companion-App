@@ -1336,3 +1336,9 @@ Added regression assertions for these details. No gameplay data change was requi
 ### Scope and validation
 
 The rulebook leaves sorting, placement and use to scenario instructions; this record does not make faction sorting universal. The Life and Death scenario's north/south placement rules are scenario-specific and remain separate from this general rule. Validation of v0.5.180 is pending.
+
+## 63. v0.5.180 validation repair — faction-token wording assertion
+
+The v0.5.180 GitHub Actions run failed only in the new structured-data assertion for optional faction-token use. All application syntax, Dummy Player, Volkare, scenario guide, Proxy Player, campaign scoring, and session persistence checks passed. The structured-data validator also passed its JSON, source, Hero, topic, rule-record and scenario checks before reaching the new assertion.
+
+The assertion expected the wording "mixed in with the regular enemy tokens" and "used instead of them". The authoritative Shades rule record instead says "mixed with regular tokens" and "used instead of regular tokens". Updated the test to match the actual rule-record wording while retaining the three distinct permitted approaches. This is a test correction only; no rule data was changed.
