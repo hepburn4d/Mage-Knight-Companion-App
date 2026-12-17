@@ -50,3 +50,23 @@ assert.match(turn.procedure.join(" "), /Reroll and return any Source dice/);
 assert.match(turn.exceptions.join(" "), /Forfeiting the turn.*does not grant the occupied space's benefit/);
 
 console.log("Ultimate Edition core setup, round sequence and player-turn depth assertions passed.");
+
+// Checkpoint 104 — Deed Cards: printed rules, walkthrough guidance and Compendium clarification.
+const deed=byId.get("deed-cards");
+assert.ok(deed,"Missing Deed Cards rule record");
+assert.equal(deed.source_id,"ultimate_edition_rulebook_2018");
+assert.deepEqual(deed.printed_pages,[4]);
+assert.ok(deed.procedure.some(x=>/Action card.*basic effect.*strong effect/i.test(x)));
+assert.ok(deed.procedure.some(x=>/Spell.*Night.*black mana/i.test(x)));
+assert.ok(deed.procedure.some(x=>/Artifact.*thrown away/i.test(x)));
+assert.ok(deed.procedure.some(x=>/Wound card cannot be played/i.test(x)));
+assert.ok(deed.procedure.some(x=>/sideways.*Move 1.*Influence 1.*Attack 1.*Block 1/i.test(x)));
+assert.ok(deed.procedure.some(x=>/sideways.*cannot be powered by mana/i.test(x)));
+assert.ok(deed.procedure.some(x=>/Action card.*Basic Action.*Advanced Action/i.test(x)));
+assert.ok(deed.exceptions.some(x=>/Ranged Attack, Siege Attack.*elemental/i.test(x)));
+assert.ok(deed.exceptions.some(x=>/Wound cards cannot be played, discarded or thrown away/i.test(x)));
+assert.ok(deed.exceptions.some(x=>/Walkthrough clarification.*cannot be powered by mana/i.test(x)));
+assert.ok(deed.exceptions.some(x=>/Compendium clarification.*at least one Deed card/i.test(x)));
+assert.ok(deed.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
+assert.ok(deed.supporting_source_ids.includes("community_qa_2026_12_09"));
+assert.equal(deed.status,"official_rule","Compendium material must remain labelled as clarification, not printed rule text");
