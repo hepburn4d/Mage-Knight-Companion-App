@@ -6,7 +6,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { isRuleApplicable } from "../js/rule-applicability.mjs";
-import { opponentDataToRuleRecord } from "../js/rules.js";
+import { opponentDataToRuleRecord, campaignDataToRuleRecord } from "../js/rules.js";
 
 const jsonFiles = [
   "data/references/sources.json",
@@ -49,6 +49,14 @@ assert(proxyRule.procedure.some(step => step.toLowerCase().includes("closest unc
 assert(proxyRule.procedure.some(step => step.toLowerCase().includes("rampaging enemy")), "Proxy Player Rules entry must expose movement interruption by rampaging enemies");
 assert(proxyRule.procedure.some(step => step.toLowerCase().includes("influence-cost")), "Proxy Player Rules entry must expose interaction priorities");
 assert.deepEqual(proxyRule.source_pages, [16, 17, 18, 19], "Proxy Player Rules entry must cite Apocalypse Dragon printed pages 16–19");
+const campaignTopic=rulesCatalog.find(topic=>topic.id==="apocalypse-dragon-campaigns");
+const campaignRule=campaignDataToRuleRecord(campaignTopic,data["data/campaigns/apocalypse-dragon-campaigns-solo.json"]);
+assert.equal(campaignTopic.source_id,"apocalypse_dragon_campaign_book","Apocalypse Dragon campaigns must be tagged from their official Campaign Book source");
+assert(campaignRule.procedure.length>20,"Apocalypse Dragon Campaigns Rules entry must contain substantive campaign procedures");
+assert(campaignRule.procedure.some(step=>step.includes("Short Campaign: Apocalypse")),"Campaign reference must expose the Short Apocalypse campaign");
+assert(campaignRule.procedure.some(step=>step.includes("Long Campaign: The Council of the Void")),"Campaign reference must expose the Long Council of the Void campaign");
+assert(campaignRule.procedure.some(step=>step.includes("Solo Conquest Challenge")),"Campaign reference must expose the final campaign branch");
+assert(campaignRule.exceptions.some(step=>step.includes("Non-victory does not end the campaign")),"Campaign reference must preserve the one-star non-victory rule");
 
 
 const unique = (items, label) => {
@@ -59,6 +67,8 @@ const unique = (items, label) => {
 const sources = data["data/references/sources.json"].sources;
 const scoringReference=data["data/scoring/standard-achievements.json"];
 assert.equal(scoringReference.achievements.length,6,"Scoring reference must define all six standard achievements");
+const standardScoringTopic=rulesCatalog.find(topic=>topic.id==="final-scoring");
+assert.equal(standardScoringTopic.source_id,"ultimate_edition_walkthrough_2018","Standard achievements must inherit their Base Game / Ultimate Edition provenance from the official walkthrough");
 assert.equal(scoringReference.solo_title_rules.award_titles,false,"Solo scoring must not award achievement titles");
 const sourceIds = new Set(sources.map((source) => source.id));
 const heroes = data["data/heroes/catalog.json"].heroes;
