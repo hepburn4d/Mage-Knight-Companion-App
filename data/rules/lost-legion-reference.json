@@ -13,7 +13,8 @@
         "Ignore the wall cost when an effect moves the figure directly, or while Space Bending is active.",
         "When challenging a rampaging enemy or attacking a player or Volkare across a wall, treat the target as fortified.",
         "When assaulting a fortified site across a wall, its defenders are fortified twice; an enemy with Fortified may therefore be fortified three times.",
-        "A move that ends on the other side of a wall does not provoke rampaging enemies separated from that destination by the wall."
+        "Rampaging enemies never assault a Hero across a wall.
+      A move that ends on the other side of a wall does not provoke rampaging enemies separated from that destination by the wall."
       ],
       "keywords": [
         "wall",
@@ -76,7 +77,7 @@
       "exceptions": [
         "Paying less than 2 Move points fails to enter the site; nothing happens.",
         "If the enemy is not defeated, discard it and receive no reward.",
-        "At final scoring, each Maze or Labyrinth contributes 2 Fame toward Greatest Adventurer for each player with a Shield token on it."
+        "The 2 Fame contribution toward Greatest Adventurer is a title-scoring rule for non-solo play; solo scenarios do not award titles."
       ],
       "related_rule_ids": [
         "movement",
