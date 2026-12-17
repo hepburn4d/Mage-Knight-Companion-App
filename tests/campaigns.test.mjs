@@ -69,3 +69,14 @@ for (const id of ["greatest-quester","apocalypse-dragon-in-place-of-city","rando
 assert(variantById.get("greatest-quester").procedure.some(step=>step.includes("3 extra Fame")&&step.includes("1 extra Fame")),"Greatest Quester must distinguish sole winner and tie scoring");
 assert(variantById.get("randomized-apocalypse-dragon-head-levels").procedure.some(step=>step.includes("Reroll")&&step.includes("black or gold")),"Randomized Dragon head levels must reroll black and gold dice");
 assert(variantById.get("alternative-random-mana-crystal-rewards").procedure.some(step=>step.includes("cannot reverse that decision")),"Quest sharing from an alternative crystal reward must be irreversible");
+
+
+const mageKnightCity = variantById.get("mage-knight-in-a-city");
+assert(mageKnightCity, "Mage Knight in a City variant must be catalogued");
+assert.deepEqual(mageKnightCity.printed_pages,[43,44]);
+for (const hero of ["Arythea","Goldyx","Norowas","Tovak","Wolfhawk","Krang","Braevalar","Coral"]) {
+  assert(mageKnightCity.procedure.some(step=>step.startsWith(hero+":")),`Mage Knight in a City must include ${hero}'s effect`);
+}
+assert(mageKnightCity.procedure.some(step=>step.includes("reshuffle the Hero cards")),"Mage Knight in a City must explain reuse when there are too few Hero cards");
+assert(mageKnightCity.procedure.some(step=>step.includes("Dummy Player as the ruler")),"Mage Knight in a City must include the specified Dummy Player fallback");
+assert(mageKnightCity.exceptions.some(step=>step.includes("Brutal or Poison")),"Mage Knight in a City must preserve the attack-type city bonus clarification");
