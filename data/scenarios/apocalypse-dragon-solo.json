@@ -167,7 +167,7 @@
         "At least one floor of the Ziggurat and one floor of the Pyramid have been conquered."
       ],
       "end_condition_timing": "When both conditions are met; human player has one last turn, Dummy does not.",
-      "victory_condition": "Both end conditions met.",
+      "victory_condition": "Both scenario end conditions are met.",
       "scoring": {
         "base": "Fame",
         "achievements": "standard",
@@ -178,7 +178,8 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
-      }
+      },
+      "end_condition": "When both conditions are met: at least 2 Destroyed Site tokens in the player's Inventory, and at least one floor each of the Ziggurat and Pyramid conquered. The human player then has one last turn; the Dummy does not."
     },
     {
       "id": "against_the_horsemen_solo",
