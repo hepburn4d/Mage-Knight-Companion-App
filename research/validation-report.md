@@ -570,3 +570,6 @@ Source build advanced to **v0.5.280**. Validation and GitHub Pages deployment ar
 
 
 Checkpoint 112 validation correction: the Blitz scenario inherits its scoring model from Epic, so its audit dimension is explicitly recorded as `inherited_scoring` rather than implying a separate scoring transcription. The first test attempt (run 1183) correctly caught this mismatch in the new assertion. Source build advanced to v0.5.281; validation and Pages deployment are pending.
+
+
+Checkpoint 112 test correction: the first audit assertion still expected a separately transcribed `scoring` dimension on Blitz, although Blitz inherits Epic scoring. Updated the regression assertion to require `inherited_scoring` for Blitz and `scoring` for the two independently specified scenarios. Source build advanced to v0.5.282; validation and Pages deployment are pending.
