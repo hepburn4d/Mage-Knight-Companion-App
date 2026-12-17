@@ -430,3 +430,39 @@ Volkare's personal attack is always **Brutal** and has **Assassination**. Damage
 - The special early-finish rule is narrower: clearing one's own portion during Ranged and Siege lets that participant skip Volkare's attack, even if the group as a whole has not yet defeated him.
 - Cooperative defense has no movement and no fortification effects; do not reuse the assault movement/fortification procedure unchanged.
 - Added structured cooperative assault, cooperative defense and simultaneous-planning records, searchable reference details and regression tests. No combat engine behaviour changed.
+
+
+## 13. Cooperative Skills, coordination and competitive boundaries — checkpoint 89
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.6 and 9. Community Q&A was not required to establish these general rules.
+
+### Cooperative Skills (printed p.6)
+
+- Cooperative Skills replace competitive interactive Skills in cooperative and solo games. Both are interactive Skills.
+- The Skill owner initiates use and applies its primary benefit on their own turn.
+- In cooperative games, one other player (not the owner) may use the secondary effect. Some secondary effects are automatic triggers; others are voluntary.
+- If the secondary effect is not used before the Skill owner's next turn or before the end of the Round, it is lost.
+- In solo play, the owner uses the secondary effect on their next turn only. If the Skill is played on the player's final turn of a Round, the secondary effect is lost.
+- The rulebook allows retaining all 11 Skills and replacing an inappropriate interactive Skill when drawn; alternatively, remove the competitive Skill and replace it during setup.
+
+### Effects used in other players' turns and combat attendance (printed p.9)
+
+- Effects usable in turns of other players may be played between any two of your turns, including before your first turn after Tactic selection.
+- They may be played independently or in reaction to another player's action, but not during the resolution of an effect.
+- They cannot be played during End of Turn, before Tactic selection is complete, or after your last turn of the Round.
+- Outside your own turn, you cannot take other actions or turn crystals into mana.
+- In defence or cooperative defence, full attendance is optional. In cooperative assault, full attendance is mandatory.
+- Full attendance is unavailable if the Round Order token is face down or the player has no non-Wound card in hand.
+- Full attendance permits situation-valid Skills, one Source die, special/healing effects after combat and a complete End of Turn step. Partial attendance still permits situation-valid cards and Unit activations, and turning crystals into mana.
+- Even with full attendance, players cannot move, reveal a new map tile or take an action except movement/actions dictated by the situation.
+
+### Competitive boundaries during End of Round/Game (printed p.9)
+
+- Player-versus-player combat is prohibited during End of Round/Game; forced withdrawal applies instead.
+- Cooperative assaults on cities or Volkare cannot be initiated during End of Round/Game.
+- Competitive Skills and interactive Spells cannot affect other players during End of Round/Game. Only the part benefiting the owner applies; Mind Read cannot steal a card at that time.
+- These are timing-specific restrictions. They do not mean every cooperative rule applies to competitive scenarios.
+
+### Implementation
+
+Added structured cooperative-play rules, expanded the searchable Cooperative Skills record, introduced a searchable Out-of-Turn Effects and Combat Attendance topic, and added regression tests. No game engine behaviour changed.
