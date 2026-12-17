@@ -124,6 +124,15 @@ const multipleAttackRule=records.find((record)=>record.id==="multiple-enemy-atta
 assert.equal(multipleAttackRule.source_id,"shades_of_tezla_rulebook_2015","Detailed multiple-attack procedure must cite the supplied Shades rulebook");
 assert(enemyAbilities && topics.some((topic)=>topic.id==="enemy-token-abilities"), "Enemy abilities must be searchable through the rule catalogue");
 
+const possessedRule=records.find((record)=>record.id==="apocalypse-possessed-enemies");
+assert(possessedRule.exceptions.some((step)=>step.includes("both of its Armor values")), "Possessed Armor modifier must modify both Elusive Armor values");
+assert(possessedRule.exceptions.some((step)=>step.includes("only the circular enemy token")), "Puppet Master must gain only the circular enemy token from a possessed enemy");
+const psychicRule=records.find((record)=>record.id==="psychic-attacks");
+assert(psychicRule.procedure.some((step)=>step.includes("each allow 1 point of Psychic Attack damage to be ignored")), "Battle Hardened and Elemental Resistance must each ignore one Psychic Attack damage");
+const faqRule=records.find((record)=>record.id==="apocalypse-dragon-publisher-faq");
+assert(faqRule.procedure.some((step)=>step.includes("Combat Healer")&&step.includes("later in that same combat")), "Official FAQ must preserve the Combat Healer in-combat exception");
+assert(woundsRule.exceptions.some((step)=>step.includes("Combat Healer Skill is an exception")), "Wounds reference must distinguish Combat Healer from normal Healing timing");
+
 const interactionRule=records.find((record)=>record.id==="interaction");
 const combatRule=records.find((record)=>record.id==="combat");
 const endTurnRule=records.find((record)=>record.id==="end-of-turn");
