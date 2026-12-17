@@ -429,7 +429,7 @@
         "Return other cards that were thrown away, including disbanded Units, Artifacts used for their strong effect and thrown-away Deed cards, to their respective decks.",
         "Place Banner Artifacts in the Deed deck at the start of the next scenario; they may not begin attached to a Unit.",
         "Move the Reputation marker 3 spaces towards the central 0 space from its previous position, stopping at 0. Then apply any starting Reputation bonus specified by the next scenario.",
-        "If the player lacks enough Advanced Actions for the basic requirement at their starting level, reshuffle the specified available Advanced Actions and draw a random card for each missing one; each drawn card must be kept."
+        "If the player lacks enough Advanced Actions for the basic requirement at their starting level (one Advanced Action for each even-numbered level), shuffle the Advanced Actions offer, any Advanced Actions in the Units offer, and any thrown-away Advanced Actions back into the Advanced Actions deck. Do not yet shuffle back Advanced Actions that other players did not choose for the next scenario. Draw one random Advanced Action for each one still lacking; each drawn card must be kept."
       ],
       "keywords": [
         "campaign",
@@ -450,14 +450,15 @@
         "apocalypse_dragon_campaigns"
       ],
       "exceptions": [
-        "The campaign determines the starting level and any Faction token selection; do not replace those campaign instructions with a universal carry-over rule."
+        "The campaign determines the starting level and any Faction token selection; do not replace those campaign instructions with a universal carry-over rule.",
+        "When replenishing missing Advanced Actions, do not return cards left unchosen by other players to the deck at this stage."
       ],
       "related_rule_ids": [
         "starting-at-higher-level",
         "reputation-influence"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "multiple-dummy-players",
