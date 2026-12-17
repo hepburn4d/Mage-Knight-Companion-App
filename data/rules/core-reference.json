@@ -144,6 +144,8 @@
         "A Spell provides its basic effect when powered by one mana of its depicted colour. During Night, it may instead provide its strong effect when powered by one mana of that colour plus one black mana. A Spell's colour is the colour required for its basic effect.",
         "An Artifact provides its basic effect when played, or its strong effect when it is thrown away (removed from the game).",
         "A Wound card cannot be played. Any non-Wound Deed card may be played sideways into the Play area to provide one of: Move 1, Influence 1, Attack 1 or Block 1.",
+        "A card played sideways provides only its basic sideways value; it cannot be powered by mana.",
+        "In rules text, “Action card” means either a Basic Action or an Advanced Action. “Any card” or “a card” means an Action, Spell or Artifact, but not a Wound unless the effect explicitly says otherwise.",
         "Cards that provide similar effects, including cards of different types, may be played together. Stack them and add their effects to produce a cumulative effect.",
         "At the end of the turn, all played Deed cards go to your discard pile. Unplayed cards remain in your hand unless you choose to discard one or more of them.",
         "Some effects require extra mana, or require you to discard or throw away another card. You cannot play such an effect if you cannot pay the required cost or perform the required card action."
@@ -186,7 +188,10 @@
         "An Action card's colour is determined by the colour required for its strong effect; a Spell's colour is determined by the colour required for its basic effect.",
         "A Spell's strong effect is available only at Night and requires its depicted-colour mana plus one black mana.",
         "An Artifact's strong effect removes the Artifact from the game; it is not a discard.",
-        "An effect requiring extra mana or another card cannot be used when its cost cannot be paid."
+        "An effect requiring extra mana or another card cannot be used when its cost cannot be paid.",
+        "Official Walkthrough clarification (printed p.4): cards played sideways cannot be powered by mana; even Spells and Artifacts may be used sideways, but Wounds may not.",
+        "Official Walkthrough terminology (printed p.4): “Action card” includes Basic and Advanced Actions; “any card” excludes Wounds unless explicitly stated.",
+        "Compendium clarification (printed p.31, Minimum Turn S1–S3): a turn requires at least one Deed card to be played from hand; if none is played, discard one unplayed card. Unit, Skill or site use alone does not satisfy this. Examples that do satisfy it include playing an Artifact for its strong effect, placing a Banner from hand, and a card effect that explicitly plays a Wound sideways."
       ],
       "related_rule_ids": [
         "player-turn",
@@ -199,7 +204,11 @@
         "end-of-turn"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "using-units",
