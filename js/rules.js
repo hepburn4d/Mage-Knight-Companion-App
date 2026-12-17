@@ -1,5 +1,35 @@
 import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=0.5.296";
 const files=["core-reference.json","lost-legion-reference.json","shades-reference.json","apocalypse-dragon-reference.json"];
+
+const opponentDataFiles=["standard-dummy.json","proxy-player.json"];
+const sectionLabels={setup:"Setup",tactics:"Tactics",turn:"Turn procedure",new_round:"Preparing a new Round",solo_skills:"Solo Skills",objectives:"Objectives",movement:"Movement",actions:"Actions",decisions:"Player choices",scenario_compatibility:"Scenario compatibility"};
+function flattenOpponentSection(value,prefix=""){
+ if(Array.isArray(value))return value.flatMap(item=>flattenOpponentSection(item,prefix));
+ if(value&&typeof value==="object")return Object.entries(value).flatMap(([key,item])=>flattenOpponentSection(item,prefix?prefix+" — "+key.replaceAll("_"," "):key.replaceAll("_"," ")));
+ return value==null?[]:[(prefix?prefix+": ":"")+String(value)];
+}
+export function opponentDataToRuleRecord(topic,opponent){
+ const sectionKeys=opponent.id==="standard_dummy"
+  ?["setup","tactics","turn","new_round","solo_skills"]
+  :["setup","tactics","turn","objectives","movement","actions","decisions","new_round"];
+ const procedure=sectionKeys.flatMap(key=>{
+  const values=flattenOpponentSection(opponent[key]);
+  return values.length?["— "+(sectionLabels[key]||key),...values]:[];
+ });
+ const exceptions=[
+  ...flattenOpponentSection(opponent.automation_boundary).map(value=>"Companion boundary: "+value),
+  ...flattenOpponentSection(opponent.scenario_compatibility).map(value=>"Compatibility: "+value),
+  ...flattenOpponentSection(opponent.notes).map(value=>"Note: "+value),
+  ...flattenOpponentSection(opponent.state_requirements).map(value=>"Tracked state: "+value)
+ ];
+ const pages=opponent.source?.printed_pages||[];
+ return {...topic,...opponent,title:topic.title,summary:opponent.id==="standard_dummy"
+  ?"Official automated opponent: setup, Tactic timing, card-flip algorithm, crystal triggers, Round preparation and solo Skill handling."
+  :"Optional active Dummy variant: objective selection, movement, map actions, interactions and decision priorities.",
+  keywords:[...(topic.keywords||[]),...flattenOpponentSection(opponent).filter(value=>typeof value==="string")],
+  procedure,exceptions,source_pages:pages,topic_id:topic.id};
+}
+
 let indexPromise;
 const gameOptions=[
  {id:"base_game",label:"Base Game",tone:"base"},
@@ -10,7 +40,7 @@ const gameOptions=[
 ];
 let activeGameFilters=new Set(["base_game"]);
 function filterSummary(){const selected=gameOptions.filter(option=>activeGameFilters.has(option.id));if(!selected.length)return "No games selected";if(selected.length===1)return selected[0].label;return `${selected.length} games/expansions selected`;}
-async function loadIndex(){if(indexPromise)return indexPromise;indexPromise=(async()=>{const [catalog,...groups]=await Promise.all([fetch("./data/rules/catalog.json").then(r=>{if(!r.ok)throw Error("Rules index unavailable");return r.json()}),...files.map(file=>fetch("./data/rules/"+file).then(r=>{if(!r.ok)throw Error("Rule records unavailable");return r.json()}))]);const records=new Map(groups.flatMap(group=>group.records).map(record=>[record.id,record]));const topics=[];for(const topic of catalog.rules){if(topic.record_ids?.length){for(const id of topic.record_ids){const record=records.get(id);if(record)topics.push({...topic,...record,topic_id:topic.id});}}else if(topic.record_file){const group=groups.find(item=>item.records.some(record=>record.id===topic.id));const record=group?.records.find(item=>item.id===topic.id);if(record)topics.push({...topic,...record,topic_id:topic.id});}else if(topic.data_file){topics.push({...topic,topic_id:topic.id,summary:topic.summary||topic.title,keywords:topic.keywords||[],applies_to:topic.applies_to||defaultApplicability[topic.source_id]||[]});}}return [...new Map(topics.map(item=>[item.id,item])).values()];})();return indexPromise;}
+async function loadIndex(){if(indexPromise)return indexPromise;indexPromise=(async()=>{const [catalog,...loaded]=await Promise.all([fetch("./data/rules/catalog.json").then(r=>{if(!r.ok)throw Error("Rules index unavailable");return r.json()}),...files.map(file=>fetch("./data/rules/"+file).then(r=>{if(!r.ok)throw Error("Rule records unavailable");return r.json()})),...opponentDataFiles.map(file=>fetch("./data/opponents/"+file).then(r=>{if(!r.ok)throw Error("Opponent reference unavailable");return r.json()}))]);const groups=loaded.slice(0,files.length),opponents=new Map(loaded.slice(files.length).map(record=>[record.id,record]));const records=new Map(groups.flatMap(group=>group.records).map(record=>[record.id,record]));const topics=[];for(const topic of catalog.rules){if(topic.record_ids?.length){for(const id of topic.record_ids){const record=records.get(id);if(record)topics.push({...topic,...record,topic_id:topic.id});}}else if(topic.record_file){const group=groups.find(item=>item.records.some(record=>record.id===topic.id));const record=group?.records.find(item=>item.id===topic.id);if(record)topics.push({...topic,...record,topic_id:topic.id});}else if(topic.data_file){const opponent=topic.data_file.startsWith("data/opponents/")?opponents.get(topic.id==="dummy-player"?"standard_dummy":topic.id==="proxy-player"?"proxy_player":""):null;if(opponent)topics.push(opponentDataToRuleRecord(topic,opponent));else topics.push({...topic,topic_id:topic.id,summary:topic.summary||topic.title,keywords:topic.keywords||[],applies_to:topic.applies_to||defaultApplicability[topic.source_id]||[]});}}return [...new Map(topics.map(item=>[item.id,item])).values()];})();return indexPromise;}
 const esc=value=>String(value??"").replace(/[&<>"]/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[char]));
 const sourceLabels={
  ultimate_edition_rulebook_2018:{label:"Base Game",tone:"base"},
@@ -19,7 +49,7 @@ const sourceLabels={
  apocalypse_dragon_rulebook_2026:{label:"The Apocalypse Dragon",tone:"apocalypse"}
 };
 function sourceMarkup(record){const source=sourceLabels[record.source_id]||{label:"Source unclassified",tone:"unknown"};return `<span class="rule-source-badge rule-source-${source.tone}">${esc(source.label)}</span>`;}
-function sourceNote(record){const source=sourceLabels[record.source_id];return source?.note||"";}
+function sourceNote(record){const source=sourceLabels[record.source_id];const pages=record.source_pages?.length?`Official rulebook, printed pp. ${record.source_pages.join(", ")}.`:"";return [source?.note||"",pages].filter(Boolean).join(" ");}
 const expandedRuleIds=new Set();
 function ruleSearchText(record){return [record.title,record.summary,...(record.keywords||[]),...(record.procedure||[]),...(record.exceptions||[])].join(" ").toLowerCase();}
 function renderResults(root,records){const list=root.querySelector("#rule-results");root.querySelector("#result-count").textContent=`${records.length} ${records.length===1?"result":"results"}`;if(!records.length){list.innerHTML='<div class="empty-state">No matching rules.</div>';return;}list.innerHTML=records.map(record=>'<details class="rule-entry" data-rule-entry="'+esc(record.id)+'" '+(expandedRuleIds.has(record.id)?"open":"")+'><summary><span class="rule-entry-heading"><span class="result-title-row"><strong>'+esc(record.title)+'</strong>'+sourceMarkup(record)+'</span><span class="rule-entry-summary">'+esc(record.summary)+'</span></span><span class="rule-entry-chevron" aria-hidden="true"></span></summary><div class="rule-entry-body">'+(sourceNote(record)?'<p class="rule-source-note">'+esc(sourceNote(record))+'</p>':"")+(record.procedure?.length?'<h3>Procedure</h3><ol class="detail-list">'+record.procedure.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ol>':"")+(record.exceptions?.length?'<h3>Exceptions and clarifications</h3><ul class="detail-list">'+record.exceptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>':"")+((record.procedure?.length||record.exceptions?.length)?"":'<p class="rule-entry-no-detail">No further detail is available in this entry yet.</p>')+'</div></details>').join("");list.querySelectorAll("[data-rule-entry]").forEach(entry=>entry.addEventListener("toggle",()=>{if(entry.open)expandedRuleIds.add(entry.dataset.ruleEntry);else expandedRuleIds.delete(entry.dataset.ruleEntry);}));}
