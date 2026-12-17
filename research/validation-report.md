@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.229
+**Application version:** v0.5.230
 
 ## Automated validation
 
@@ -121,3 +121,12 @@ Volkare's Camp in Place of a City needs contextual guidance, not a new scenario.
 ## Checkpoint 93 — Optional Volkare camp selector guidance
 
 Implemented the approved contextual guidance in the Solo Conquest setup selector. The guidance remains collapsed by default and identifies the optional camp replacement, compatibility restriction and source page. It is not a new scenario and does not modify the game state or default setup. Regression coverage added. Site Description cards remain closed and verified.
+
+
+## Checkpoint 94 — Apocalypse Dragon Map Icons audit
+
+Official *The Apocalypse Dragon* rulebook, printed p.8, audited for Oasis, Ziggurat and Pyramid. Expanded the Map Icons reference to capture the official interaction scope and revitalisation effect at an Oasis; the adventure-site action and Unit restrictions for Ziggurats/Pyramids; trap dice counts and colour choice; floor-specific enemy colours; possessed-enemy creation and discard on defeat/failure; Apocalypse Faction token reward; floor marking and re-entry/other-player access restrictions; and the 2 Fame final-scoring contribution towards Greatest Adventurer.
+
+Floor enemy mapping verified against the printed table: Ziggurat — Green/Purple/Brown on floors 1/2/3; Pyramid — Gray/White/Red on floors 1/2/3. Floor rewards remain directed to the physical Site Description cards rather than duplicated or inferred here. The Site Description card inventory/UI remains closed and unchanged.
+
+Added dedicated Map Icons regression tests and wired them into GitHub Actions. Application build/cache versions advanced to v0.5.230. Automated validation and the resulting Pages deployment are pending.
