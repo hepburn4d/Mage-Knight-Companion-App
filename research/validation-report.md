@@ -88,4 +88,4 @@ Checkpoint 86 validation: [run 917](https://github.com/hepburn4d/Mage-Knight-Com
 
 ## Checkpoint 87 — General Volkare combat
 
-Official Lost Legion printed pp.6–8 audited. Added target restrictions, four combat phases, Brutal/Assassination, Arcane Immunity, fortification rules, separate player-assault and Volkare-attack procedures, advance-turn choice and forced-return handling. Searchable reference and regression tests added. No combat engine behaviour changed. Validation pending.
+Official Lost Legion printed pp.6–8 audited. Added target restrictions, four combat phases, Brutal/Assassination, Arcane Immunity, fortification rules, separate player-assault and Volkare-attack procedures, advance-turn choice and forced-return handling. Searchable reference and regression tests added. No combat engine behaviour changed. Validation passed in GitHub Actions run 927 on commit `d4f82715bcc850b2a185a636b4bde23036c7a9b6`. All syntax, opponent transition, scenario inheritance, campaign, scoring, session persistence and structured-data checks passed.
