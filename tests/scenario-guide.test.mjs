@@ -162,7 +162,7 @@ for (const scenario of volkare.scenarios) {
   assert(scenario.audit.dimensions.includes("round_limit"), `${scenario.id} audit includes the Round limit`);
   assert(scenario.audit.dimensions.includes("map_and_tile_setup"), `${scenario.id} audit includes map and tile setup`);
   assert(scenario.audit.dimensions.includes("victory_condition"), `${scenario.id} audit includes the victory condition`);
-  assert(scenario.audit.dimensions.includes("scoring"), `${scenario.id} audit includes scoring`);
+  assert(scenario.audit.dimensions.includes(scenario.id === "volkares_return_blitz" ? "inherited_scoring" : "scoring"), `${scenario.id} audit includes its own or inherited scoring`);
   const resolvedScenario = resolveScenarioInheritance(scenario, volkare.scenarios);
   const guideSections = scenarioGuideSections({ ...resolvedScenario, shared_rules: volkare.common });
   assert(guideSections.some(([name]) => name === "Scenario length"), `${scenario.id} guide exposes the Round limit`);
