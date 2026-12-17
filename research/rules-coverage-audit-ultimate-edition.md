@@ -1503,3 +1503,20 @@ Added both procedures, keywords and regression assertions for the exclusions and
 ### Validation
 
 The v0.5.189 and v0.5.188 workflow lookups returned no associated runs. Validation of v0.5.190 is pending.
+
+## 73. Shades of Tezla optional Ambush and Pursuit variants — v0.5.191
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.3, Variant Rules. Reopened the supplied PDF and checked both variant paragraphs.
+
+### Finding and correction
+
+The existing enemy-ability record noted that optional Ambush and Pursuit variants exist, but did not preserve their actual setup instructions. Added both as explicitly optional variant procedures:
+
+- **Ambush variant:** all rampaging enemies gain Ambush, except those on starting tiles.
+- **Pursuit variant:** all rampaging enemies gain Pursuit with regard to the player who revealed the map tile.
+
+Added keywords and regression assertions for both variant scopes and exclusions. The default rules remain unchanged; these procedures apply only when the relevant variant is selected.
+
+### Validation
+
+The v0.5.190 workflow lookup did not return an associated run. Validation of v0.5.191 is pending.
