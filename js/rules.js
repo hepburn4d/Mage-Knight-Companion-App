@@ -95,9 +95,53 @@ const sourceLabels={
  apocalypse_dragon_rulebook_2026:{label:"The Apocalypse Dragon",tone:"apocalypse",note:"Apocalypse Dragon rulebook."},
  apocalypse_dragon_campaign_book:{label:"The Apocalypse Dragon",tone:"apocalypse",note:"Apocalypse Dragon Campaign Book."}
 };
-function sourceMarkup(record){const source=sourceLabels[record.source_id]||{label:"Source unclassified",tone:"unknown"};return `<span class="rule-source-badge rule-source-${source.tone}">${esc(source.label)}</span>`;}
-function sourceNote(record){const source=sourceLabels[record.source_id];const pages=record.source_pages?.length?`${source?.note||"Official source"}, printed pp. ${record.source_pages.join(", ")}.`:"";return [source?.note||"",pages].filter(Boolean).join(" ");}
+function authorityLabels(record){
+ const labels=[];
+ if(record.status==="official_faq")labels.push(["Publisher FAQ","publisher"]);
+ else if(record.status==="official_variant")labels.push(["Official variant","variant"]);
+ else if(record.status==="optional_variant")labels.push(["Optional variant","variant"]);
+ else if(record.status==="official_rule")labels.push(["Official rule","official"]);
+ else if(record.status==="community_interpretation")labels.push(["Community interpretation","community"]);
+ if(record.supporting_source_ids?.includes("community_qa_2026_12_09"))labels.push(["Community Q&A","community"]);
+ return labels;
+}
+function sourceMarkup(record){
+ const source=sourceLabels[record.source_id]||{label:"Source unclassified",tone:"unknown"};
+ const game=`<span class="rule-source-badge rule-source-${source.tone}">${esc(source.label)}</span>`;
+ const authority=authorityLabels(record).map(([label,tone])=>`<span class="rule-authority-badge rule-authority-${tone}">${esc(label)}</span>`).join("");
+ return game+authority;
+}
+function sourceNote(record){
+ const source=sourceLabels[record.source_id];
+ const pages=record.source_pages?.length?record.source_pages:record.printed_pages;
+ const pageNote=pages?.length?`${source?.note||"Official source"}, printed pp. ${pages.join(", ")}.`:"";
+ const supporting=(record.supporting_source_ids||[]).map(id=>{
+  if(id==="community_qa_2026_12_09")return "Community Q&A is an unofficial secondary cross-check only; it does not override the rulebook and does not cover Apocalypse Dragon.";
+  if(id==="ultimate_edition_walkthrough_2018")return "The official walkthrough is supporting explanation; the rulebook remains primary.";
+  return "";
+ }).filter(Boolean);
+ return [...new Set([source?.note||"",pageNote,...supporting])].filter(Boolean).join(" ");
+}
 const expandedRuleIds=new Set();
 function ruleSearchText(record){return [record.title,record.summary,...(record.keywords||[]),...(record.procedure||[]),...(record.exceptions||[])].join(" ").toLowerCase();}
-function renderResults(root,records){const list=root.querySelector("#rule-results");root.querySelector("#result-count").textContent=`${records.length} ${records.length===1?"result":"results"}`;if(!records.length){list.innerHTML='<div class="empty-state">No matching rules.</div>';return;}list.innerHTML=records.map(record=>'<details class="rule-entry" data-rule-entry="'+esc(record.id)+'" '+(expandedRuleIds.has(record.id)?"open":"")+'><summary><span class="rule-entry-heading"><span class="result-title-row"><strong>'+esc(record.title)+'</strong>'+sourceMarkup(record)+'</span><span class="rule-entry-summary">'+esc(record.summary)+'</span></span><span class="rule-entry-chevron" aria-hidden="true"></span></summary><div class="rule-entry-body">'+(sourceNote(record)?'<p class="rule-source-note">'+esc(sourceNote(record))+'</p>':"")+(record.procedure?.length?'<h3>Procedure</h3><ol class="detail-list">'+record.procedure.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ol>':"")+(record.exceptions?.length?'<h3>Exceptions and clarifications</h3><ul class="detail-list">'+record.exceptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>':"")+((record.procedure?.length||record.exceptions?.length)?"":'<p class="rule-entry-no-detail">No further detail is available in this entry yet.</p>')+'</div></details>').join("");list.querySelectorAll("[data-rule-entry]").forEach(entry=>entry.addEventListener("toggle",()=>{if(entry.open)expandedRuleIds.add(entry.dataset.ruleEntry);else expandedRuleIds.delete(entry.dataset.ruleEntry);}));}
-export async function renderRulesReference(root){root.innerHTML=`<section class="panel"><input class="search-field" id="rule-search" type="search" placeholder="Search rules, details and exceptions" autocomplete="off" aria-label="Search rules, details and exceptions"><details class="rule-game-filter" id="rule-game-filter"><summary><span><strong>Show rules for</strong><small id="rule-filter-summary">${filterSummary()}</small></span><span class="rule-filter-chevron" aria-hidden="true"></span></summary><div class="rule-game-options">${gameOptions.map(option=>`<label class="rule-game-option rule-game-${option.tone}"><input type="checkbox" name="rule-game" value="${option.id}" ${activeGameFilters.has(option.id)?"checked":""}><span>${esc(option.label)}</span></label>`).join("")}</div></details><div class="search-count" id="result-count">Loading…</div><div class="result-list" id="rule-results"></div></section>`;try{const records=await loadIndex();const input=root.querySelector("#rule-search");const search=()=>{const query=input.value.trim().toLowerCase();const available=records.filter(record=>isRuleApplicable(record,activeGameFilters));const results=query?available.filter(record=>ruleSearchText(record).includes(query)).sort((a,b)=>a.title.localeCompare(b.title)):available;renderResults(root,results);};input.addEventListener("input",search);root.querySelectorAll('input[name="rule-game"]').forEach(control=>control.addEventListener("change",()=>{activeGameFilters=new Set([...root.querySelectorAll('input[name="rule-game"]:checked')].map(item=>item.value));root.querySelector("#rule-filter-summary").textContent=filterSummary();search();}));search();}catch(error){root.querySelector("#result-count").textContent="";root.querySelector("#rule-results").innerHTML='<div class="empty-state">Rules could not be loaded. Check your connection and try again.</div>';console.error(error);}}
+function renderResults(root,records,allRecords=records){
+ const list=root.querySelector("#rule-results");
+ root.querySelector("#result-count").textContent=`${records.length} ${records.length===1?"result":"results"}`;
+ if(!records.length){list.innerHTML='<div class="empty-state">No matching rules.</div>';return;}
+ const lookup=new Map(allRecords.map(record=>[record.id,record]));
+ list.innerHTML=records.map(record=>{
+  const related=(record.related_rule_ids||[]).map(id=>lookup.get(id)).filter(Boolean);
+  const relatedMarkup=related.length?`<div class="rule-related"><span>Related rules:</span>${related.map(item=>`<button type="button" data-related-rule="${esc(item.id)}">${esc(item.title)}</button>`).join("")}</div>`:"";
+  return '<details class="rule-entry" data-rule-entry="'+esc(record.id)+'" '+(expandedRuleIds.has(record.id)?"open":"")+'><summary><span class="rule-entry-heading"><span class="result-title-row"><strong>'+esc(record.title)+'</strong>'+sourceMarkup(record)+'</span><span class="rule-entry-summary">'+esc(record.summary)+'</span></span><span class="rule-entry-chevron" aria-hidden="true"></span></summary><div class="rule-entry-body">'+(sourceNote(record)?'<p class="rule-source-note">'+esc(sourceNote(record))+'</p>':"")+(record.procedure?.length?'<h3>Procedure</h3><ol class="detail-list">'+record.procedure.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ol>':"")+(record.exceptions?.length?'<h3>Exceptions and clarifications</h3><ul class="detail-list">'+record.exceptions.map(item=>'<li>'+esc(item)+'</li>').join("")+'</ul>':"")+relatedMarkup+((record.procedure?.length||record.exceptions?.length)?"":'<p class="rule-entry-no-detail">No further detail is available in this entry yet.</p>')+'</div></details>';
+ }).join("");
+ list.querySelectorAll("[data-rule-entry]").forEach(entry=>entry.addEventListener("toggle",()=>{if(entry.open)expandedRuleIds.add(entry.dataset.ruleEntry);else expandedRuleIds.delete(entry.dataset.ruleEntry);}));
+ list.querySelectorAll("[data-related-rule]").forEach(button=>button.addEventListener("click",()=>{
+  const id=button.dataset.relatedRule,target=lookup.get(id),input=root.querySelector("#rule-search");
+  if(!target||!input)return;
+  input.value=target.title;
+  input.dispatchEvent(new Event("input",{bubbles:true}));
+  const entry=root.querySelector('[data-rule-entry="'+esc(id)+'"]');
+  if(entry){entry.open=true;expandedRuleIds.add(id);entry.scrollIntoView({block:"nearest"});}
+ }));
+}
+export async function renderRulesReference(root){root.innerHTML=`<section class="panel"><input class="search-field" id="rule-search" type="search" placeholder="Search rules, details and exceptions" autocomplete="off" aria-label="Search rules, details and exceptions"><details class="rule-game-filter" id="rule-game-filter"><summary><span><strong>Show rules for</strong><small id="rule-filter-summary">${filterSummary()}</small></span><span class="rule-filter-chevron" aria-hidden="true"></span></summary><div class="rule-game-options">${gameOptions.map(option=>`<label class="rule-game-option rule-game-${option.tone}"><input type="checkbox" name="rule-game" value="${option.id}" ${activeGameFilters.has(option.id)?"checked":""}><span>${esc(option.label)}</span></label>`).join("")}</div></details><div class="rule-source-legend" aria-label="Source authority legend"><span><i class="rule-authority-dot rule-authority-official"></i>Official rule</span><span><i class="rule-authority-dot rule-authority-publisher"></i>Publisher FAQ</span><span><i class="rule-authority-dot rule-authority-variant"></i>Official variant</span><span><i class="rule-authority-dot rule-authority-community"></i>Community Q&A (secondary)</span></div><div class="search-count" id="result-count">Loading…</div><div class="result-list" id="rule-results"></div></section>`;try{const records=await loadIndex();const input=root.querySelector("#rule-search");const search=()=>{const query=input.value.trim().toLowerCase();const available=records.filter(record=>isRuleApplicable(record,activeGameFilters));const results=query?available.filter(record=>ruleSearchText(record).includes(query)).sort((a,b)=>a.title.localeCompare(b.title)):available;renderResults(root,results,records);};input.addEventListener("input",search);root.querySelectorAll('input[name="rule-game"]').forEach(control=>control.addEventListener("change",()=>{activeGameFilters=new Set([...root.querySelectorAll('input[name="rule-game"]:checked')].map(item=>item.value));root.querySelector("#rule-filter-summary").textContent=filterSummary();search();}));search();}catch(error){root.querySelector("#result-count").textContent="";root.querySelector("#rule-results").innerHTML='<div class="empty-state">Rules could not be loaded. Check your connection and try again.</div>';console.error(error);}}
