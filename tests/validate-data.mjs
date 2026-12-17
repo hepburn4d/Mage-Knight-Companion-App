@@ -274,3 +274,12 @@ assert(dragonHeads.procedure.some((step) => step.includes("Control head is not d
 assert(dragonHeads.procedure.some((step) => step.includes("Round Order") && step.includes("no other movement is allowed")), "Dragon cooperative attacks must resolve independently in Round Order after entering a Dragon space");
 assert(dragonHeads.procedure.some((step) => step.includes("Do not move any head level markers until every participant")), "Dragon head markers must wait until all cooperative combats finish");
 assert(horsemen.procedure.some((step) => step.includes("one or more adjacent rampaging enemies")), "Horseman combat must allow adjacent rampaging enemies to be challenged");
+
+
+const questRules = data["data/rules/apocalypse-dragon-reference.json"].records.find((record) => record.id === "quest-rules");
+assert(questRules.procedure.some((step) => step.includes("fewer cards than the number of players plus 2") && step.includes("four in a solo game")), "Quest offer must refill to player count plus two");
+assert(questRules.procedure.some((step) => step.includes("discarding the two rightmost Quest cards") && step.includes("Round 2")), "Quest offer must refresh after the Spell offer from Round 2");
+assert(questRules.procedure.some((step) => step.includes("abandon their Personal Quest") && step.includes("neutral Shield token")), "Personal Quest abandonment must retain the neutral marker and Reputation cost");
+assert(questRules.procedure.some((step) => step.includes("Independent uses a separate Shield token") && step.includes("Collective uses a neutral Shield token")), "Quest types must preserve distinct progress ownership");
+assert(questRules.procedure.some((step) => step.includes("may not also challenge rampaging enemies")), "Quest-card combat must prohibit also challenging rampaging enemies");
+assert(questRules.procedure.some((step) => step.includes("shuffle its discard pile") && step.includes("reminder")), "Quest deck recycling must check retained reminder cards");
