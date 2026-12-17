@@ -1,12 +1,39 @@
-// Build v0.5.349
-import {renderReference} from "./reference.js?v=0.5.344";
-import {renderPlay} from "./play.js?v=0.5.348";
-import {renderTurnSequences} from "./turn-sequences.js?v=0.5.292";
-import {renderCampaigns} from "./campaigns.js";
-const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
-function setView(next){view=next;nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));if(view==="play"){renderPlay(root);return;}if(view==="reference"){renderReference(root);return;}if(view==="flow"){renderTurnSequences(root);return;}if(view==="rules"){renderRules(root);return;}renderCampaigns();}
-async function renderRules(root){const {renderRulesReference}=await import("./rules.js?v=0.5.349");renderRulesReference(root);}
-nav.forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
-root.addEventListener("click",e=>{const t=e.target.closest("[data-view]");if(t)setView(t.dataset.view);});root.addEventListener("play-home",()=>setView("play"));
-root.addEventListener("campaign-launch",e=>{view="play";nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));renderPlay(root,e.detail);});
-root.addEventListener("campaign-result",async e=>{try{const result=await(await import("./campaigns.js")).recordCampaignResult(e.detail);const {clearSession}=await import("./domain/session-store.js");clearSession();alert(`Campaign result recorded: ${result.stars} star${result.stars===1?"":"s"}.`);setView("campaign");}catch(error){alert(error.message);console.error(error);}});setView(view);
+// Build v0.5.350
+import {createAppRouter} from "./router.js?v=0.5.350";
+import {renderReference} from "./reference.js?v=0.5.350";
+import {renderPlay} from "./play.js?v=0.5.350";
+import {renderTurnSequences} from "./turn-sequences.js?v=0.5.350";
+import {renderCampaigns} from "./campaigns.js?v=0.5.350";
+
+const root=document.querySelector("#app");
+const nav=[...document.querySelectorAll(".bottom-nav [data-view]")];
+
+async function renderRules(){
+  const {renderRulesReference}=await import("./rules.js?v=0.5.350");
+  renderRulesReference(root);
+}
+
+const router=createAppRouter({
+  root,
+  nav,
+  views:{
+    play:context=>renderPlay(root,context),
+    reference:()=>renderReference(root),
+    flow:()=>renderTurnSequences(root),
+    rules:()=>renderRules(),
+    campaign:()=>renderCampaigns()
+  }
+});
+
+root.addEventListener("campaign-result",async event=>{
+  try{
+    const result=await(await import("./campaigns.js?v=0.5.350")).recordCampaignResult(event.detail);
+    const {clearSession}=await import("./domain/session-store.js");
+    clearSession();
+    alert(`Campaign result recorded: ${result.stars} star${result.stars===1?"":"s"}.`);
+    router.navigate("campaign");
+  }catch(error){
+    alert(error.message);
+    console.error(error);
+  }
+});
