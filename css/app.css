@@ -1688,8 +1688,10 @@ body{
 }
 
 
-/* Mobile footer artwork: trim a small amount from its upper edge · v0.5.315 */
+/* Mobile footer artwork: retain the full-height frame while trimming 10px
+   from the upper edge. The artwork is intentionally scaled to 240% so its
+   decorative frame fills the fixed-height navigation bar. · v0.5.316 */
 .bottom-nav{
-  background-size:100% calc(100% + 10px) !important;
+  background-size:100% calc(240% + 10px) !important;
   background-position:center bottom !important;
 }
