@@ -268,6 +268,10 @@ console.log([
 ].join("\n"));
 
 
+const shadesRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
+const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
+assert(ambushRule.includes("cannot contain mountains or lakes") && ambushRule.includes("cannot cross a wall") && ambushRule.includes("adjacent space"), "Ambush must preserve the terrain, wall and rampaging-enemy route restrictions");
+
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
