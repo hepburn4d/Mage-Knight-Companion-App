@@ -861,3 +861,32 @@ The detailed Multiple Attacks record was re-attributed to the supplied Shades of
 Added regression checks for Poison's extra Hero discard Wounds, Paralyze destroying a Wounded Unit, Swift's Block-only doubling, Summon timing, Assassination's Unit-Block allowance, Elusive Armor timing and the Multiple Attacks source attribution. Added the core Enemy Token Abilities topic to the searchable rule catalogue.
 
 The Ultimate Edition's p.24 summary is a quick reference, not a complete substitute for the individual token text or expansion rules. Defend/Vampiric, faction-specific enemy behaviour and scenario-specific enemy placement still need to be followed from their owning source records. This pass does not audit every individual enemy token's printed stats or all Apocalypse Dragon possessed-enemy interactions.
+
+
+## 40. Apocalypse Dragon possessed enemies, Psychic Attack and combat FAQ audit (v0.5.158)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.7–8 and 46–47 (the FAQ is printed as part of the publisher's rulebook). The FAQ is treated as official publisher clarification for the interactions it names.
+
+### Possessed enemy modifiers — printed p.7 and FAQ p.47
+
+Compared the Possessed Enemy Tokens record with the complete printed procedure and FAQ. Confirmed that the circular token supplies the enemy type and printed abilities; the possessed token modifies Armor, the topmost Attack value and Fame, and may add a Psychic Attack. Where the circular enemy's topmost Attack is Summon, the modifier applies to the summoned enemy's topmost Attack instead.
+
+The FAQ adds two important interactions now explicit in the record:
+- If the circular enemy has Elusive, the possessed Armor modifier changes both Armor values by the same amount.
+- With Krang's Puppet Master Skill, the player gains only the circular enemy token; possession ends when that enemy is defeated.
+
+### Psychic Attack — printed p.8 and FAQ p.47
+
+The Psychic Attack record already represented the attack as neither physical nor elemental, the Psychic Block efficiency rule, Influence as Psychic Block, and the special Unit Armor calculation. Added the publisher FAQ clarification that **Battle Hardened** and **Elemental Resistance** each allow one point of Psychic Attack damage to be ignored. The FAQ also confirms that Unit resistance applies normally, using the Unit's level as its Armor value.
+
+### Combat Healer — FAQ p.46
+
+The FAQ says a Unit still cannot be assigned damage twice in one combat, but it may be wounded and then healed by Combat Healer before damage is assigned to it later in that same combat. This is a specific Skill exception, not a general permission to use Healing during combat.
+
+Corrected the Wounds and Healing record to distinguish normal Healing timing from this named exception. Normal Healing effects remain unavailable during combat; Combat Healer may heal its Unit before a later damage assignment in that combat. The once-per-combat damage-assignment limit remains in force.
+
+### Regression protection and scope
+
+Added assertions for both Elusive Armor values receiving the same possession modifier, Puppet Master's circular-token-only gain, the two Psychic Attack damage-reduction Skills and Combat Healer's timing exception. Updated the Wounds and Healing record to apply to Apocalypse Dragon and cite the official publisher FAQ as supporting authority.
+
+This pass closes the named possessed-enemy and Psychic Attack FAQ interactions. It does not audit every Apocalypse Dragon enemy token, every Faction token, or every individual Skill/card interaction; those still require their own source-level checks.
