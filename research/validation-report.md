@@ -151,3 +151,20 @@ Added regression assertions for all five entries, including wall movement/fortif
 This register separates catalogue presence from content-level verification. A single overall completion percentage would be misleading until the remaining core and expansion sub-rule checks are decomposed into equally sized testable units.
 
 Application version advanced to v0.5.231. GitHub Actions validation and Pages deployment are pending for this checkpoint.
+
+
+## Checkpoint 96 — Base-game and Volkare Map Icons audit
+
+The remaining eight Map Icons entries were checked against the supplied official Ultimate Edition Quick Reference Sheet (Crystal Mines, Magical Glade, Village, Monastery, Monster Den, Spawning Grounds and Tomb) and the official *The Lost Legion* rulebook, printed p.11 (Volkare’s Camp). The Quick Reference Sheet confirms the listed end-of-turn mine crystal, Magical Glade wound removal and day/night mana, village and monastery interaction costs, and the enemy/reward procedures for Monster Den, Spawning Grounds and Tomb.
+
+Two content issues were corrected. The conquered Tomb entry had an internal typo referring to a conquered dungeon; it now correctly says conquered tomb, matching the official Quick Reference Sheet. Volkare’s Camp pursuit now reflects the official choice of a green token, red token, or both (rather than describing the token as random), and the entry now includes the official city-leader scoring equivalence and the +1 Fame per pursuit Shield for Greatest Conqueror. The camp’s existing assault, token-scoring, recruitment and hand-limit text was checked against Lost Legion p.11. No Site Description cards were opened or changed.
+
+Added regression assertions for the eight audited entries. Application build/cache versions advanced to v0.5.232. Automated validation and GitHub Pages deployment are pending verification for this checkpoint.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16 of 16 top-level entries have now received targeted official-source checks. This is a completed first-pass site-reference audit; it does not mean every possible edge case or expansion interaction has been exhaustively tested.
+- Dedicated official solo scenarios: 17 catalogued. 11 have received targeted source work on setup/overrides/end conditions/scoring (8 Apocalypse Dragon and 3 Volkare/Lost Legion entries); 6 still need their first full targeted scenario audit (2 base-game and 4 Shades of Tezla). The 11 are not yet fully signed off end-to-end.
+- Integrated Ultimate Edition core rules: 18 solo-relevant topic areas in the first-pass matrix; the five missing Basic Game Concepts topics have been added, but depth validation of complete sections remains open.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
