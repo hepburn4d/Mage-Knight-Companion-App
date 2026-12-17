@@ -185,7 +185,8 @@
           "scenario_end_timing",
           "reputation_victory_condition",
           "quest_scoring",
-          "scenario_end"
+          "scenario_end",
+          "victory_condition"
         ],
         "audit_depth": "full_targeted_audit_complete"
       }
