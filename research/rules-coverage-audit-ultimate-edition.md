@@ -1888,3 +1888,10 @@ Structured rules, searchable references and regression tests added. No engine be
 Official Lost Legion printed pp.14–19 audited. Return Epic's city phases and plunder/defense outcome thresholds override generic cooperative-combat outcomes. Return Blitz inherits Epic's city and combat procedures but shortens the scenario to four Rounds, uses its own difficulty tables and applies Blitz Conquest starting/progression rules. Quest overrides the Return wound consequence, assault aftermath and movement/portal rules; it also defines its own slow-down threshold and partial-kill carry window. Quest does not specify a deck-exhaustion Frenzy substitute.
 
 Structured scenario overrides, searchable references, catalogue entries and regression tests added. No engine behaviour changed. Site Description cards remain closed and verified.
+
+
+## 91. Lost Legion optional variants and competitive camp — v0.5.227
+
+Official Lost Legion printed pp.11–12 audited. Added the optional any-format stationary Volkare's Camp in Place of a City variant, its setup alternatives, city-like assault/recruitment/pursuit/scoring benefits, and distinction from Return/Quest. Added secondary Compendium clarifications for token reveal, single occupancy and no variant-granted extra Source die/Unit. Also indexed More Players and competitive Slowing Down the Leader (Magic Seals, Envy and Pity, Ghostly Attacks). Earlier Adjusting Volkare's Level and Control Over the Offers audits remain in place.
+
+Structured records, catalogue entries, research notes and regression tests updated. No engine behaviour changed. Site Description cards remain closed and verified.
