@@ -1456,7 +1456,7 @@
         "Ranged and Siege Attacks begin with the defender; Melee Attacks begin with the aggressor.",
         "Ranged and Siege Attack Blocks reduce the attack by 1 per 2 Block, while Melee Blocks reduce it by 1 per 1 Block. A rule effect that removes Swiftness makes the Ranged and Siege Block fully efficient.",
         "Player versus Player damage is assigned by the attacker and must meet the target's Armor; resistant Units double their Armor against any element used in the attack.",
-        "Five Melee damage can steal an eligible Artifact; ten? No: damage is spent at five per Artifact. Artifact location restrictions apply.",
+        "Each Artifact stolen during Melee Attacks costs 5 damage, and only Artifacts in the specified eligible locations can be stolen.",
         "Retreat requires an accessible adjacent safe space and damage equal to its unmodified Move cost; it does not provoke rampaging enemies.",
         "If both players pass in succession, the aggressor withdraws and the combat is a draw with no Fame.",
         "Victory Fame depends on relative Level and Fame; a lower-Level victor gains 1 Fame plus 2 per Level difference, while an equal-Level victor gains 1 Fame only when they have less Fame."
@@ -1468,8 +1468,7 @@
         "end-of-turn",
         "wounds-healing",
         "using-skills",
-        "using-mana",
-        "cooperative-city-assault"
+        "using-mana"
       ],
       "status": "official_rule",
       "version": "1.0.0"
