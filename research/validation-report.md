@@ -298,7 +298,7 @@ Added a regression suite covering immediate Fame-marker movement, deferred End o
 
 - Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
 - Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
-- Integrated Ultimate Edition core rules: 12/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Checkpoint 102 deepens the existing Fame/Level Advancement and Achievement timing references; it does not add a new topic to this count. Six areas remain.
+- Integrated Ultimate Edition core rules: 13/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Fame and Level Advancement, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Five areas remain.
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
