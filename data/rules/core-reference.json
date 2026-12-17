@@ -718,14 +718,14 @@
       "category": "turn_sequence",
       "summary": "The End of Turn sequence resolves Forced Withdrawal, clears the Play area, grants the current space benefit, processes combat rewards and Level Ups, then manages the hand and draws to the modified Hand limit. Used Source dice are rerolled and returned before this sequence.",
       "procedure": [
-        "At the end of the turn, reroll and return every mana die used during the turn to the Source. The next player may begin their turn while you complete this sequence.",
-        "If your Hero is not on a safe space, resolve Forced Withdrawal: backtrack along the path taken during the turn until reaching a safe space, taking one Wound card into your hand for each space moved. Retreating after a failed assault is not itself Forced Withdrawal.",
-        "Clear the Play area. Return mana tokens there to the bank (the official FAQ/errata clarifies that this means mana tokens, not mana crystals). Put all played cards into the discard pile, except cards thrown away; thrown-away cards are removed from the game, while thrown-away Wounds return to the Wound pile.",
+        "At the end of your turn, reroll and return every mana die you used to the Source. The next player may begin their turn while you complete the End of Turn sequence.",
+        "Resolve Forced Withdrawal if your Hero is not on a safe space. Backtrack along your movement route until you reach a safe space, taking one Wound card into your hand for each space moved. The route and safe-space restrictions are detailed in the Forced Withdrawal reference.",
+        "Clear the Play area. Return all mana tokens there to the bank (the FAQ/errata corrects the printed Ultimate Edition wording here: return mana tokens, not mana crystals). Put all cards played this turn into your discard pile, except cards thrown away; thrown-away cards are removed from the game, while thrown-away Wounds return to the Wound pile.",
         "Use the benefit of the space where your Hero ends the turn, if any. A Magical Glade lets you throw away one Wound from your hand or discard pile (it does not Heal a Unit); a Crystal Mine grants a crystal of its colour if you have fewer than three of that colour.",
         "Take rewards earned from combat, in any order. For Artifact rewards, draw one more Artifact than the number gained, put one on the bottom of the Artifact deck, and place the rest on top of your Deed deck in any order. Take Spells or Advanced Actions from their matching offers, put them on top of your Deed deck and replenish the offer; an Advanced Action in the Unit offer cannot be gained this way. A Unit reward may be any Unit in the Unit offer, regardless of type or cost.",
         "If a Unit reward cannot fit under your Command limit, disband a Unit or forfeit the reward. If a Level Up this turn grants a new Command token, you may postpone taking the Unit reward until after resolving that Level Up.",
         "If your Fame marker crossed one or more Level lines this turn, resolve each Level Up now. Advance the Level tile and apply its new Armor and Hand limit. At Command-token levels, flip the removed Level token to its Shield side and add it to your Unit area. At Skill/Advanced Action levels, reveal two Skills: either take one and put the other in Common Skills, or take an available Skill from another player's Common Skills and put both revealed Skills in Common Skills. Also take the Advanced Action specified by the Level Up procedure and refresh the Advanced Action offer.",
-        "Before drawing, you may discard any number of non-Wound cards. If you played no cards during the turn, you must discard at least one non-Wound card if you have one. Draw from your Deed deck up to your current Hand limit, including applicable Keep, conquered-City and Tactic bonuses. If your hand is already above the limit, do not discard down; simply draw no cards. If the Deed deck empties, stop unless an effect such as the Long Night Tactic allows you to reshuffle and continue; Long Night may be used during the draw itself."
+        "Before drawing, you may discard any number of non-Wound cards. If you played no cards during the turn, you must discard at least one non-Wound card if you have one. Draw from your Deed deck up to your current Hand limit, including applicable Keep, conquered-City and Tactic bonuses. If your hand is already above the limit, do not discard down; simply draw no cards. If the Deed deck empties, stop unless an effect such as the Long Night Tactic allows you to reshuffle and continue; Long Night may be used during the draw itself. Once you announce that your turn is over and begin this sequence, you cannot use Skills, Spells or other effects unless an effect explicitly permits it."
       ],
       "keywords": [
         "End of Turn",
@@ -766,7 +766,10 @@
         "At the appropriate Level Up, follow the Level tile's Skill/Advanced Action choice. The two revealed Skills are either split between the player and Common Skills, or both returned to Common Skills when taking an available Skill from another player.",
         "If no cards were played during the turn, discard at least one non-Wound card if possible before drawing.",
         "Cards already in hand above the current Hand limit are not discarded down; the player simply draws no cards.",
-        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic explicitly allows it. Long Night may be used when the deck empties during the draw."
+        "Do not reshuffle the discard pile into the Deed deck when drawing unless an effect such as the Long Night Tactic explicitly allows it. Long Night may be used when the deck empties during the draw.",
+        "Once the End of Turn sequence is announced, the turn is officially over: Skills, Spells and other effects can no longer be used during the sequence.",
+        "The next player may start after used Source dice have been rerolled and returned; the active player completes the remaining End of Turn steps concurrently.",
+        "The printed Ultimate Edition rulebook says to return mana crystals during Play-area cleanup; the supplied rules FAQ/errata corrects this to mana tokens. Inventory crystals are not returned."
       ],
       "related_rule_ids": [
         "combat",
@@ -777,7 +780,7 @@
         "round-sequence"
       ],
       "status": "official_rule",
-      "version": "1.0.2"
+      "version": "1.1.0"
     },
     {
       "id": "wounds-healing",
@@ -785,15 +788,15 @@
       "category": "health",
       "summary": "Hero Wounds are added to the hand; Unit Wounds are placed on the Unit card. Healing removes Wounds, while Rest and certain effects merely discard Hero Wounds to the discard pile.",
       "procedure": [
-        "When the Hero is wounded, take the required Wound cards from the Wound pile and add them to the hand. Wound cards cannot be played, including sideways, and cannot normally be discarded.",
-        "When the Hero discards Wound cards through Standard Rest, Slow Recovery or an effect that explicitly permits discarding them, put them in the discard pile. This does not remove them from the game; they may be drawn again.",
+        "When the Hero is wounded, take the required Wound cards from the Wound pile and add them to the Hero's hand. Wound cards cannot be played, including sideways, and cannot normally be discarded.",
+        "When the Hero discards Wound cards through Standard Rest, Slow Recovery or an effect that explicitly permits discarding them, put them in the discard pile. This is discarding, not Healing; the Wounds may be drawn again later.",
         "At the end of a Round, Wound cards remaining in the Hero's hand are shuffled into the Deed deck with the other Deed cards.",
-        "When a Unit is wounded, place the Wound card across the face of that Unit. A Wounded Unit cannot be activated or assigned damage in combat.",
-        "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated while it remains Wounded.",
-        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Normal Healing effects may be used during your turn, including while Resting, but not during combat. The Combat Healer Skill is an explicit exception: it may heal a Unit during combat before that Unit is assigned damage later in the same combat.",
+        "When a Unit is wounded, place a Wound card across its Unit card. A Wounded Unit cannot be activated or assigned damage in combat.",
+        "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated until it is Healed.",
+        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the applicable site rules permit it. Normal Healing effects may be used during your turn, including while Resting, but not during combat. The Combat Healer Skill is an explicit official expansion exception that permits healing a Unit during combat before it is assigned damage later in that combat.",
         "Spend one Healing point to throw away one Wound card from your hand, returning it to the Wound pile. Healing does not remove Wounds from your discard pile, Deed deck or cards currently in the Play area.",
         "To heal a Unit, spend Healing points equal to that Unit's level for each Wound removed. Each Healing effect normally removes only one Wound from a Unit; a Unit with two Wounds needs two separate healing applications unless an effect explicitly says it fully heals the Unit.",
-        "Damage taken during combat may normally be healed later in the same turn, after combat has ended. The Combat Healer Skill is the specific FAQ exception that may heal a Unit during combat. Any unspent Healing points are lost when combat begins.",
+        "Damage taken during combat may normally be healed later in the same turn, after combat has ended. The Combat Healer Skill is the specific official expansion exception that may heal a Unit during combat. Any unspent Healing points are lost when combat begins.",
         "A Magical Glade is not a Healing effect: at End of Turn it lets you throw away one Wound from your hand or discard pile, cannot heal Units and cannot be combined with Healing effects."
       ],
       "keywords": [
@@ -829,7 +832,11 @@
         "An effect that heals a Unit normally removes one Wound, even if the Unit has two Wounds; only text explicitly stating that it fully heals the Unit removes all of them.",
         "Normal Healing effects cannot heal Units during combat. The official Apocalypse Dragon Rulebook FAQ clarifies that the Combat Healer Skill is an exception: a Unit may be wounded, healed by that Skill, and assigned damage later in the same combat. The Unit still cannot be assigned damage twice in one combat.",
         "Magical Glade Wound removal is not Healing: it cannot heal Units and cannot be combined with other Healing effects.",
-        "Unspent Healing points disappear when combat begins."
+        "Unspent Healing points disappear when combat begins.",
+        "Discarding a Wound through Rest is not Healing: it goes to the discard pile, not the Wound pile.",
+        "A Wound may be healed from the Hero's hand, but normal Healing cannot remove Wounds from the discard pile, Deed deck or Play area.",
+        "The Combat Healer Skill is an official expansion exception to the normal prohibition on healing during combat; it does not allow a Unit to be assigned damage more than once in that combat.",
+        "The Magical Glade's Wound removal is not Healing and can target the discard pile, but cannot heal Units or combine with Healing effects."
       ],
       "related_rule_ids": [
         "player-turn",
@@ -839,7 +846,7 @@
         "discarding-throwing-away"
       ],
       "status": "official_rule",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "supporting_source_ids": [
         "apocalypse_dragon_rulebook_2026"
       ]
@@ -1475,6 +1482,62 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "forced-withdrawal",
+      "title": "Forced Withdrawal",
+      "category": "turn_sequence",
+      "summary": "Forced Withdrawal is resolved during End of Turn only when the Hero is not on a safe space. The Hero backtracks along the movement route until reaching a safe space and takes one Wound for each space moved.",
+      "procedure": [
+        "Check whether the Hero's current space is safe at End of Turn. A safe space must be accessible under normal conditions, must not be an unconquered fortified site or a Keep owned by an opponent, and must not contain another Hero except at a Portal or conquered City.",
+        "If the Hero is not on a safe space, Forced Withdrawal is mandatory. Backtrack along the route taken during movement until reaching the first safe space.",
+        "Take one Wound card into the Hero's hand for each space moved while backtracking. The Wounds are added even if the Hero's Armor is high; Forced Withdrawal does not assign combat damage.",
+        "Forced Withdrawal does not cost Move points and does not provoke Rampaging Enemies.",
+        "If an assault on a fortified site fails, first return to the space from which the assault began. This retreat is not itself Forced Withdrawal and causes no Wounds. If that origin space is unsafe, resolve Forced Withdrawal from there as a separate step.",
+        "If movement ends on a space occupied by another player when Player versus Player combat is not allowed, no Action is taken and Forced Withdrawal applies at End of Turn.",
+        "The supplied rules FAQ clarifies that the retreat route can include spaces traversed on earlier turns: retrace the path space by space until a safe space is reached. Where magical movement skipped spaces, either reverse the magical hops for free or trace the retreat through the skipped spaces."
+      ],
+      "keywords": [
+        "Forced Withdrawal",
+        "safe space",
+        "backtracking",
+        "retreat",
+        "Wound",
+        "End of Turn",
+        "failed assault",
+        "Rampaging Enemies"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        7,
+        11
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Forced Withdrawal occurs only during End of Turn when the Hero is not on a safe space.",
+        "A safe space is accessible under normal conditions, is not an unconquered fortified site or an opponent-owned Keep, and does not contain another Hero except at a Portal or conquered City.",
+        "Take one Wound for every space backtracked; no Move points are spent.",
+        "Forced Withdrawal and retreat from a failed assault do not provoke Rampaging Enemies.",
+        "Returning from a failed fortified-site assault is not itself Forced Withdrawal and does not cause Wounds. Forced Withdrawal applies separately only if the origin space is unsafe.",
+        "The FAQ clarifies how to retrace a route that spans earlier turns or used magical hops; this is a clarification beyond the concise base rulebook procedure."
+      ],
+      "related_rule_ids": [
+        "movement",
+        "end-of-turn",
+        "wounds-healing",
+        "combat",
+        "player-turn"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "mage_knight_rules_faq_2026"
+      ]
     }
   ]
 }
