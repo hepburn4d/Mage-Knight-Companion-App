@@ -484,8 +484,7 @@
 .reference-category[open]>.reference-category-heading .reference-category-icon,
 .reference-card[open]>summary>.reference-expand-icon{transform:rotate(45deg);color:#382d21}
 .reference-category[open]>.reference-category-heading .reference-category-icon::before,
+.reference-card[open]>summary>.reference-expand-icon::before{transform:none}
 .reference-category[open]>.reference-category-heading .reference-category-icon::after,
-.reference-card[open]>summary>.reference-expand-icon::before,
-.reference-card[open]>summary>.reference-expand-icon::after{transform:none}
 .reference-card[open]>summary>.reference-expand-icon::after{transform:rotate(90deg);opacity:1}
 @media(prefers-reduced-motion:reduce){.reference-category-heading,.reference-category-icon,.reference-expand-icon,.reference-category-icon::before,.reference-category-icon::after,.reference-expand-icon::before,.reference-expand-icon::after{transition:none}}
