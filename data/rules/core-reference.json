@@ -379,18 +379,24 @@
       "category": "turn_sequence",
       "summary": "A turn begins with permitted special and healing effects, then the player takes a Regular turn or Rests (unless they announce End of Round or must miss the turn). A Regular turn has one Movement phase followed by at most one Action phase; the turn then closes with Source dice returned and End of Turn procedures.",
       "procedure": [
-        "Resolve effects that may be used before your turn or during another player's turn, subject to their timing and restrictions.",
-        "If your Round Order token is face down, flip it face up and miss this turn. Apply any scenario/cooperative or competitive rules that caused it to be face down; this is not a solo base-game procedure.",
-        "If your Deed deck is empty at the start of your turn, you may announce End of Round instead of taking the turn. If your hand is also empty, you must announce it if it has not already been announced. If you announce End of Round, do not take a normal turn; follow the final-turn rules.",
-        "Otherwise choose a Regular turn or Rest. Special effects and healing effects may be played at any time after the turn starts and before you announce its end, including before choosing Regular turn or Rest. Healing effects cannot be played during combat.",
-        "A Regular turn has a Movement phase followed by an Action phase. You may move and explore during the Movement phase, then take at most one action. If movement causes a mandatory combat or assault, that is your action; you cannot take another action afterwards.",
-        "During your turn, Move and Influence effects may be played at any time, but movement and exploration are normally allowed only during the Movement phase. Unspent Move and Influence points are lost when the Action phase begins.",
-        "If no mandatory action occurred, choose one available action at your location (for example, combat, interaction or a relevant site action), or choose to do nothing. You cannot move or reveal tiles after beginning an action.",
-        "Normally, you must play or discard at least one card during the turn. The exception is when your hand is empty but your Deed deck was not empty at the beginning of the turn. Apply the detailed discard and Wound restrictions in Deed Cards and Discarding and Throwing Away.",
-        "When Resting, you cannot move, explore, initiate combat or interact with locals. You may still play permitted Special and Healing effects, use eligible Skills and Unit abilities, and receive applicable end-of-turn space benefits.",
+        "Resolve effects explicitly labelled 'before your turn' or 'on another player's turn' while other players are playing or just before your turn. These labels have the same timing for this purpose, including before your first turn of a Round and between consecutive turns.",
+        "You may play these effects in reaction to another player announcing an effect, resolving your reaction before that effect is evaluated. You cannot interrupt an effect part-way through its evaluation.",
+        "Do not use these effects during your End of Turn sequence, before Tactic selection is complete at the start of a Round, or after your last turn of the Round. No other effects may be played outside your own turn unless their text explicitly grants that timing.",
+        "If your Round Order token is face down, flip it face up and miss this turn. Any cooperative or interactive Skill tokens still in effect expire. You cannot announce End of Round on this missed turn. This state normally arises from cooperative or competitive multiplayer procedures, not ordinary solo base-game play.",
+        "If your Deed deck is empty at the start of your turn and End of Round has not already been announced, you may forfeit your turn to announce it. If your hand is also empty, you must announce it. If End of Round was already announced and both your hand and deck are empty, you must forfeit the turn.",
+        "If you forfeit your turn, it ends immediately: you do not take a Regular turn or Rest, and you cannot claim the benefit of the space you occupy, including a Mine or Magical Glade.",
+        "Otherwise choose a Regular turn or Rest. You must normally play or discard at least one card during or at the end of the turn. The exception is when your hand is empty but your Deed deck was not empty at the beginning of the turn.",
+        "Special effects may be played any number of times after your turn starts and before you announce its end, including before choosing Regular turn or Rest. Healing effects have the same window, except they cannot be played during combat.",
+        "Move and Influence effects may also be played at any time during your turn, even outside their usual phases. However, unless an effect explicitly says otherwise, movement and tile exploration outside the Movement phase are ignored/not permitted.",
+        "A Regular turn has two voluntary parts in order: Movement, then a single Action. You may move and reveal tiles during Movement, or choose not to move.",
+        "Movement may force an Action: ending movement on another player's space requires Player-versus-Player combat where legal; entering a fortified site requires fighting its garrison; and movement stopped by rampaging enemies requires fighting those enemies.",
+        "If no mandatory Action occurred, you may choose at most one voluntary Action: interact at an inhabited site, explore an eligible adventure site, challenge one or more adjacent rampaging enemies, burn a monastery, or do nothing if no other action is available or desired.",
+        "You may take only one Action per turn, whether mandatory or voluntary. Complete movement and tile exploration before beginning it; you cannot move or reveal tiles afterwards.",
+        "Unspent Move and Influence points from earlier phases are lost as soon as you start the Action phase.",
+        "When Resting, you cannot move, initiate combat or interact with locals. Depending on your hand, you must take either Standard Rest or Slow Recovery.",
         "If you have at least one non-Wound card in hand when Resting, take a Standard Rest: discard one non-Wound card and any number of Wound cards to your discard pile. This is discarding, not Healing.",
         "If your hand contains only Wound cards when Resting, reveal it and take a Slow Recovery: discard one Wound card to your discard pile.",
-        "When you have finished, announce that your turn is over. First reroll and return any Source dice you used. Then notify the next player according to Round Order, and resolve your End of Turn procedure. No effects may be played during the End of Turn sequence."
+        "When you have finished, announce that your turn is over. Reroll and return any Source dice you used first, so the next player can plan with the updated Source. Notify the next player according to Round Order; they may begin while you complete End of Turn. No effects may be played during the End of Turn sequence."
       ],
       "keywords": [
         "Player turn",
@@ -423,13 +429,17 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "An empty Deed deck permits End of Round to be announced instead of taking a turn; an empty hand as well makes the announcement mandatory if it has not already been announced. See Round Sequence for the other players' final turns.",
+        "Effects labelled 'before your turn' and 'on another player's turn' share a timing window. They may be used before your first turn and between consecutive turns, and may be played in reaction to an announced effect before it is evaluated, but not during its evaluation.",
+        "These off-turn effects cannot be used before Tactic selection is complete, during End of Turn, or after your last turn of the Round. Other effects cannot be played outside your turn unless their text explicitly allows it.",
+        "A face-down Round Order token means flip it face up and miss the turn; cooperative/interactive Skills still active expire, and the player cannot announce End of Round on that turn.",
+        "End of Round may be announced only when the Deed deck is empty at the start of the turn. It is mandatory if the hand is also empty and End of Round has not already been announced. If End of Round was already announced and both hand and deck are empty, the player must forfeit the turn.",
+        "Forfeiting the turn ends it immediately and does not grant the occupied space's benefit, including Mine or Magical Glade benefits.",
         "At least one card must normally be played or discarded during the turn, except when the hand is empty but the Deed deck was not empty at the beginning of the turn.",
-        "Resting removes the Movement and Action phases: no movement, exploration, combat initiation or interaction. It does not prevent all card, Skill, Unit or space-benefit effects.",
-        "Standard Rest discards a non-Wound card and any number of Wounds; Slow Recovery requires revealing a hand containing only Wounds and discarding one Wound. These cards go to the discard pile; this is not Healing.",
-        "Special effects and Healing effects can be played before choosing Regular turn or Rest, but Healing effects cannot be played during combat.",
-        "Move and Influence points from earlier phases are lost when the Action phase begins. Movement and tile exploration cannot normally be performed outside the Movement phase.",
-        "Do not play effects during the End of Turn sequence."
+        "Special and Healing effects may be used before choosing Regular turn or Rest; Healing cannot be played during combat.",
+        "Move and Influence effects can be played outside their usual phases, but normal movement and tile exploration remain restricted to the Movement phase unless explicitly overridden.",
+        "A Regular turn has at most one Action. Mandatory combat/assault caused by movement consumes it; otherwise only one voluntary Action may be chosen.",
+        "Standard Rest discards one non-Wound card and any number of Wounds; Slow Recovery requires revealing an all-Wound hand and discarding one Wound. Discarded Wounds go to the discard pile and are not healed.",
+        "Do not play effects during the End of Turn sequence; the next player may begin after the Source dice have been returned."
       ],
       "related_rule_ids": [
         "round-sequence",
@@ -444,7 +454,7 @@
         "using-units"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "id": "movement",
