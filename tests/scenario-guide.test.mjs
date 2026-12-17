@@ -104,3 +104,32 @@ assert.equal(lostRelic.setup.starting_fame, 9);
 assert.equal(lostRelic.scoring.per_relic_piece_found, 5);
 assert.equal(lostRelic.scoring.all_relic_pieces_bonus, 10);
 assert(lostRelic.higher_level_setup_summary.length >= 8, "Lost Relic must retain the official higher-level character preparation procedure");
+
+
+const shades = JSON.parse(await readFile(new URL("../data/scenarios/shades-of-tezla-solo.json", import.meta.url), "utf8"));
+const apocalypse = JSON.parse(await readFile(new URL("../data/scenarios/apocalypse-dragon-solo.json", import.meta.url), "utf8"));
+const catalog = JSON.parse(await readFile(new URL("../data/scenarios/official-solo-catalog.json", import.meta.url), "utf8"));
+const baseShared = baseSolo.shared;
+const scenarioGroups = [baseSolo, volkare, shades, apocalypse];
+const allRecords = scenarioGroups.flatMap(group => group.scenarios);
+assert.equal(catalog.dedicated_solo_scenarios.length, 17, "Official solo catalogue must contain 17 scenarios");
+assert.equal(allRecords.length, 17, "All 17 dedicated solo scenarios must resolve to a data record");
+for (const item of catalog.dedicated_solo_scenarios) {
+  assert(allRecords.some(record => record.id === item.id), `Catalog scenario ${item.id} must have a matching data record`);
+}
+const guideFor = (record, group) => {
+  const shared = group.common_solo || group.shared || group.common;
+  const sharedRules = shared?.shared_solo_setup || shared;
+  return scenarioGuideSections({ ...record, shared_rules: sharedRules });
+};
+for (const [group, expectedLabel] of [[baseSolo, "shared"], [volkare, "common"], [shades, "common_solo"], [apocalypse, "common_solo"]]) {
+  for (const record of group.scenarios) {
+    const sections = guideFor(record, group);
+    const names = sections.map(([name]) => name);
+    assert(names.includes("Scenario length"), `${record.id} guide must display its Round limit`);
+    assert(names.includes("Shared solo rules"), `${record.id} guide must display shared solo procedures`);
+    assert(sections.some(([name]) => name === "Scoring"), `${record.id} guide must display scoring`);
+  }
+}
+assert.equal(scenarioGuideSections({ rounds: 4 })[0][1], "4 Rounds");
+assert.equal(baseShared.opponent, "standard_dummy");
