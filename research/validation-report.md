@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.218
+**Application version:** v0.5.219
 
 ## Automated validation
 
@@ -61,3 +61,8 @@ The v0.5.215 repository-data validation passed in **run 50047875176 (run number 
 ## Latest source audit update (v0.5.215)
 
 Section 79 cross-checks solo scenario map setup against Ultimate Edition p.19, Apocalypse Dragon p.23 and the Q&A compendium Setup S1–S5. It records that initially placed Wedge tiles count toward scenario totals, the Solo Conquest Wedge starts with two Countryside tiles already revealed (five remain to explore), tile counts are random draws from the full pool, and First Reconnaissance is the ascending-number exception. Automated validation passed (run 877); GitHub Pages deployment (run 1200) remains in progress.
+
+
+## Latest source audit update (v0.5.219)
+
+Checkpoint 83 checks all Apocalypse Dragon solo scenario end conditions and scoring against the official expansion rulebook. It corrects Solo Conquest Challenge to inherit the base Solo Conquest end trigger and score schedule, and explicitly records that The Fractured Lands has no separate victory condition. Regression coverage has been added; v0.5.219 validation and Pages deployment are pending.
