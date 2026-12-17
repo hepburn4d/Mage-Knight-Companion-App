@@ -48,6 +48,7 @@ export function scenarioGuideSections(record){
     ["Shared Volkare rules",record.shared_rules],
     ["Special rules",record.special_rules],
     ["End conditions",record.end_conditions||record.end_condition||record.scenario_end],
+    ["Scenario-specific end-condition overrides",record.end_condition_overrides],
     ["Victory condition",record.victory_condition],
     ["Scoring",record.scoring],
     ["Notes",record.notes]
