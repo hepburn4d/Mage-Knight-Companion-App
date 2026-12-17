@@ -94,3 +94,24 @@ assert.ok(units.supporting_source_ids.includes("ultimate_edition_walkthrough_201
 assert.ok(units.supporting_source_ids.includes("lost_legion_rulebook_2013"));
 assert.ok(units.supporting_source_ids.includes("community_qa_2026_12_09"));
 assert.equal(units.status,"official_rule","Secondary clarifications and expansion modifications remain separately labelled");
+// Checkpoint 106 — Using Skills: token acquisition, timing classes and interactive effects.
+const skills=byId.get("using-skills");
+assert.ok(skills,"Missing Using Skills rule record");
+assert.equal(skills.source_id,"ultimate_edition_rulebook_2018");
+assert.deepEqual(skills.printed_pages,[5]);
+assert.ok(skills.procedure.some(x=>/even-numbered Fame level/i.test(x)));
+assert.ok(skills.procedure.some(x=>/own character set or from another character's set/i.test(x)));
+assert.ok(skills.procedure.some(x=>/once per Round symbol/i.test(x)));
+assert.ok(skills.procedure.some(x=>/Motivation.*another player's turn/i.test(x)));
+assert.ok(skills.procedure.some(x=>/persistent\/interactive symbol/i.test(x)));
+assert.ok(skills.procedure.some(x=>/once each turn/i.test(x)));
+assert.ok(skills.procedure.some(x=>/Cooperative Skills replace Competitive Skills/i.test(x)));
+assert.ok(skills.procedure.some(x=>/secondary benefit.*ensuing turn only/i.test(x)));
+assert.ok(skills.procedure.some(x=>/eleven Skill tokens/i.test(x)));
+assert.ok(skills.exceptions.some(x=>/face-up\/face-down Round Order token/i.test(x)));
+assert.ok(skills.exceptions.some(x=>/does not count as the Action phase/i.test(x)));
+assert.ok(skills.exceptions.some(x=>/may not take one of their own Skills/i.test(x)));
+assert.ok(skills.exceptions.some(x=>/Flip-Back abilities/i.test(x)));
+assert.ok(skills.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
+assert.ok(skills.supporting_source_ids.includes("community_qa_2026_12_09"));
+assert.equal(skills.status,"official_rule","Walkthrough and Compendium clarifications remain distinguished from printed rulebook text");
