@@ -696,6 +696,61 @@
       ],
       "status": "official_variant",
       "version": "1.0.0"
+    },
+    {
+      "id": "mage-knight-in-a-city",
+      "title": "Mage Knight in a City",
+      "category": "official_variant",
+      "summary": "In this variant, each city is ruled by a randomly revealed Mage Knight Hero card. The ruling Hero applies specific effects to the city's defenders when its garrison is first revealed or when the city is attacked, as described for that Hero.",
+      "procedure": [
+        "At the start of the game, shuffle all Hero cards that are not being used.",
+        "When each city's garrison is revealed for the first time, reveal one Hero card at random. That Mage Knight rules the city and applies the corresponding effects below.",
+        "Arythea: when the garrison is revealed, place an Arythea Shield token on the defender with the highest Fame. It gains Ice Resistance. Its attacks get +2 Attack and gain Fire attack in addition to any existing elements; attacks that were already Fire or Cold Fire instead get +3 Attack.",
+        "Goldyx: when the garrison is revealed, place a Goldyx Shield token on the defender with the highest Fame. It gets +1 Armor, plus the indicated bonus for each different basic mana colour in the Source: Green gives another +1 Armor; Blue makes its attacks gain Ice attack in addition to existing elements; Red gives its attacks +1 Attack; White gives its attacks Swift. These bonuses change as the Source changes.",
+        "Norowas: when the garrison is revealed, add another enemy token to the defenders, of the same type as the defender with the second-highest Fame. If there is only one defender, add a gray enemy token instead. Place a Norowas Shield token on the added defender. The added defender's attacks get +1 Attack.",
+        "Tovak: when the garrison is revealed, place a Tovak Shield token on the defender with the highest Fame. It gets +2 Armor, Fire Resistance and +1 Attack to its attacks.",
+        "Wolfhawk: when the garrison is revealed, place a Wolfhawk Shield token on the defender with the highest Fame. It gets +1 Armor and +1 Attack to its attacks. If it is the only defender, its attacks get +2 Attack instead of +1.",
+        "Krang: each time the city is attacked, at the start of the Block phase, summon an enemy token of the same type as the defender with the highest Fame. Place a Krang Shield token on the summoned enemy; its attacks are halved, rounded up. Discard the summoned enemy at the end of the Assign Damage phase.",
+        "Braevalar: when the garrison is revealed, place a Braevalar Shield token on the defender with the highest Fame. It gets +2 Armor and an attack bonus based on the terrain of the map space adjacent to the city from which the player assaulted it: Plains or Hills gives +1 Attack and Cold Fire attacks; Forest gives +1 Attack and, during the day, Cold Fire attacks; Desert gives +1 Attack and, at night, Cold Fire attacks; Wasteland or Swamp gives +1 Attack; Lake or Mountain gives no additional bonus.",
+        "Coral: when the garrison is revealed, place a Coral Shield token on the defender with the lowest Fame. It gets +3 Armor and its attacks get +3 Attack.",
+        "If there is a tie for highest, second-highest or lowest Fame defender, the player who revealed the garrison chooses which tied defender receives the bonus.",
+        "If there are not enough Mage Knight Hero cards for each city, reshuffle the Hero cards and use the same Mage Knight for more than one city.",
+        "If all Heroes are already in use because the game is a four-player cooperative game and no other expansions are owned, use the Dummy Player as the ruler of each city."
+      ],
+      "keywords": [
+        "Mage Knight in a City",
+        "city garrison",
+        "Arythea",
+        "Goldyx",
+        "Norowas",
+        "Tovak",
+        "Wolfhawk",
+        "Krang",
+        "Braevalar",
+        "Coral",
+        "Hero card",
+        "city defenders"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43,
+        44
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "Changes to an attack's type do not remove the city's bonus: an attack that gains an elemental type still gets the Blue city's Attack bonus according to the Attack shown on the token.",
+        "A physical attack that gains an elemental type still gains the Brutal or Poison ability in the Red or Green city.",
+        "Goldyx's bonuses depend on the basic mana colours currently in the Source and can change as the Source changes.",
+        "Krang's summoned enemy is discarded at the end of Assign Damage; it is not retained as a city defender."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "apocalypse-dragon-heads"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
     }
   ],
   "version": "1.0.1"
