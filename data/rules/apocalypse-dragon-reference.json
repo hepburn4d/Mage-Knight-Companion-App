@@ -374,8 +374,9 @@
       "summary": "Apocalypse Dragon adds Oases for interaction and movement, plus Ziggurats and Pyramids that are multi-floor adventure sites resolved through traps and possessed enemies.",
       "procedure": [
         "At an Oasis, interaction may be used to recruit Units available at villages, buy healing, and buy or sell mana crystals. A Hero who starts their turn on an Oasis gets Move 2.",
-        "A Ziggurat or Pyramid may be ignored like any other adventure site. To enter, announce it as the action for the turn; no Units may be used for any purpose during that entire action.",
-        "Start on floor 1. On each floor roll 3 mana dice on floor 1, 2 on floor 2 and 1 on floor 3. Choose one rolled colour; on floor 3 there is no choice. Resolve the matching trap on the Site Description card as an attack that must be blocked or assigned as damage.",
+        "A Ziggurat or Pyramid may be ignored like any other adventure site, even while occupying its space. To enter, announce it as the action for the turn. During the entire action part of that turn, you cannot use Units for any purpose: not to activate abilities and not to assign damage to them.",
+        "Start on floor 1. On each floor roll 3 mana dice on floor 1, 2 on floor 2 and 1 on floor 3. Choose one rolled colour; on floor 3 there is no choice. Resolve the matching trap on the Site Description card as an attack that must be blocked or assigned as damage, as if in combat.",
+        "A trap cannot be prevented from attacking. Effects that reduce the value of an attack still function against a trap.",
         "After the trap, choose to fight an Apocalypse possessed enemy and leave, or ascend to the next floor. The enemy colour depends on the site and floor: Ziggurat floors 1/2/3 use Green/Purple/Brown; Pyramid floors 1/2/3 use Gray/White/Red.",
         "If the enemy is not defeated, discard both enemy tokens and end the action without reward. If defeated, take the floor reward and an Apocalypse Faction token, then mark that floor with a Shield token.",
         "After claiming a floor, the player must leave and may not enter that site again during the game."
@@ -403,7 +404,8 @@
       "exceptions": [
         "Healing may be used before combat begins; only Wounds added to the player's hand during combat count towards being knocked out.",
         "Other players may enter a partially claimed site, but may not leave on a marked floor or ascend if that floor and all floors after it are already marked. A site with all three floors marked cannot be entered.",
-        "At final scoring, each Ziggurat or Pyramid gives 2 Fame towards the Greatest Adventurer title to anyone with a Shield token on it."
+        "At final scoring, each Ziggurat or Pyramid gives 2 Fame towards the Greatest Adventurer title to anyone with a Shield token on it.",
+        "Traps must attack; effects that prevent an enemy from attacking do not prevent a trap, but effects that reduce an attack's value still apply."
       ],
       "related_rule_ids": [
         "combat",
@@ -412,7 +414,7 @@
         "movement"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "campaign-higher-level-setup",
