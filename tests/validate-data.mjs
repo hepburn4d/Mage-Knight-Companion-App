@@ -451,11 +451,11 @@ for(const [id,pages] of Object.entries(apocalypsePages)){
   assert(scenario.end_condition,`${id} must define its scenario end`);
   assert(scenario.scoring,`${id} must define scoring`);
 }
-const firstRecon=apocalypseSolo.source_overrides.find((scenario)=>scenario.scenario_id==="first_reconnaissance_solo");
-assert.equal(firstRecon.audit?.status,"verified_against_official_source");
-assert.deepEqual(firstRecon.audit?.printed_pages,[23]);
-assert.equal(firstRecon.scoring.reveal_city,10);
-assert.equal(firstRecon.scoring.per_round_finished_early,30);
+const firstReconAudit=apocalypseSolo.source_overrides.find((scenario)=>scenario.scenario_id==="first_reconnaissance_solo");
+assert.equal(firstReconAudit.audit?.status,"verified_against_official_source");
+assert.deepEqual(firstReconAudit.audit?.printed_pages,[23]);
+assert.equal(firstReconAudit.scoring.reveal_city,10);
+assert.equal(firstReconAudit.scoring.per_round_finished_early,30);
 assert.equal(apocalypseById.solo_blitz.scoring.per_city_conquered,10);
 assert.equal(apocalypseById.solo_blitz.scoring.all_cities_conquered_bonus,15);
 assert.equal(apocalypseById.for_the_council_solo.end_condition,"At the end of the second Day.");
