@@ -631,7 +631,7 @@ assert(coopVolkare.simultaneous_planning.timing.includes("plan their portions si
 assert(coopVolkare.simultaneous_planning.source_dice.includes("not returned until the end of the turn"));
 assert(coopVolkare.simultaneous_planning.reverting.includes("random effects"));
 assert(coopVolkare.simultaneous_planning.summoning.includes("start of the Block phase"));
-assert(coopVolkare.simultaneous_planning.order.includes("earlier players in Round Order"));
+assert(coopVolkare.simultaneous_planning.order.includes("all players earlier in Round Order"));
 const coopVolkareRule=lostLegionRules.find(record=>record.id==="combat-versus-volkare");
 assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative assault outcome")));
 assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative defense")));
