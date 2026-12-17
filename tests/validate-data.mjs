@@ -290,3 +290,9 @@ assert(factionRules.procedure.some((step) => step.includes("used when the player
 assert(factionRules.procedure.some((step) => step.includes("without Faction tokens") && step.includes("gain 1 Fame")), "Just Fame variant must replace each gained Faction token with Fame");
 assert(factionRules.procedure.some((step) => step.includes("reshuffle the discarded tokens") && step.includes("draw pile")), "Faction token piles must recycle their own discard piles");
 assert(factionRules.procedure.some((step) => step.includes("same name per turn")), "Faction token use must enforce the same-name per-turn limit");
+
+
+const dragonSites = data["data/rules/apocalypse-dragon-reference.json"].records.find((record) => record.id === "apocalypse-new-map-sites");
+assert(dragonSites.procedure.some((step) => step.includes("cannot use Units for any purpose") && step.includes("assign damage")), "Ziggurat and Pyramid actions must prohibit all Unit use, including damage assignment");
+assert(dragonSites.procedure.some((step) => step.includes("cannot be prevented from attacking") && step.includes("reduce the value")), "Traps must attack but remain subject to attack-value reduction effects");
+assert(dragonSites.procedure.some((step) => step.includes("3 mana dice") && step.includes("2 on floor 2") && step.includes("1 on floor 3")), "Site trap dice count must decrease by floor");
