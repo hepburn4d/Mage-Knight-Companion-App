@@ -1170,6 +1170,31 @@ body::before{
   line-height:1.2;
 }
 
+
+/* Restore full-height footer and action plaque artwork · v0.5.287
+   The source images contain generous vertical transparent/empty margins.
+   Scale the artwork inside its controls so the visible frames fill the
+   available height without changing the controls' touch targets. */
+.bottom-nav{
+  min-height:82px;
+  align-items:stretch;
+  padding:6px 8px max(6px,env(safe-area-inset-bottom));
+  background-size:100% 240% !important;
+  background-position:center center !important;
+}
+.bottom-nav button{
+  align-self:stretch;
+  min-height:64px;
+  height:auto;
+}
+#app button.primary[data-action="start"],
+#app button[data-action="final-scoring"],
+#app button[data-action="end-session"]{
+  min-height:64px;
+  background-size:100% 180%;
+  background-position:center center;
+}
+
 /* Use the supplied dark leather-and-gold plaque for the three key actions.
    Text and click behaviour remain live HTML controls above the artwork. */
 #app button.primary[data-action="start"],
