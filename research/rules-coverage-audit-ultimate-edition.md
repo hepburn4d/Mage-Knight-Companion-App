@@ -890,3 +890,27 @@ Corrected the Wounds and Healing record to distinguish normal Healing timing fro
 Added assertions for both Elusive Armor values receiving the same possession modifier, Puppet Master's circular-token-only gain, the two Psychic Attack damage-reduction Skills and Combat Healer's timing exception. Updated the Wounds and Healing record to apply to Apocalypse Dragon and cite the official publisher FAQ as supporting authority.
 
 This pass closes the named possessed-enemy and Psychic Attack FAQ interactions. It does not audit every Apocalypse Dragon enemy token, every Faction token, or every individual Skill/card interaction; those still require their own source-level checks.
+
+
+## 41. Apocalypse Dragon cooperative combat and Horsemen audit (v0.5.159)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.10–11.
+
+### Cooperative attacks on the Dragon — printed p.11
+
+Compared the existing Dragon-head record with the full cooperative-attack section. Added the expansion-specific procedure alongside the general cooperative city-attack framework:
+
+- All participants agree to the attack and the proposed random allocation; everyone except the active player forfeits their next turn, and all participants must be adjacent to a Dragon space.
+- Only undefeated heads are allocated. The Control head is never allocated and instead attacks every participant, or contributes its bonus to each other head's attack at the specified levels.
+- Participants resolve combat independently in Round Order. Each enters a Dragon space first, with no other movement, then resolves their allocation. They may choose whether to attack allocated heads but still suffer the allocated heads' attacks and the Control head's effect.
+- Head markers are not advanced until every participant has completed combat. If the Dragon is defeated, the initiating player enters the attacked Dragon space; other participants remain where they were.
+
+### Horsemen — printed p.11
+
+The existing Horsemen record covered level-based stats, fighting from the same space, fortified-site interaction, rampaging enemies provoked by entry, and defeat rewards. It omitted the explicit option to challenge one or more adjacent rampaging enemies and fight them in the same combat as the Horseman. Added that option and a regression assertion.
+
+### Validation and scope
+
+Added regression assertions for cooperative agreement/forfeiture, Control-head allocation and attack behaviour, Round Order and movement restrictions, delayed head-marker movement, and adjacent rampaging enemies in Horseman combat. These changes remain specific to *The Apocalypse Dragon* expansion; the generic cooperative city-attack rules remain the referenced framework.
+
+This increment audits the Dragon's cooperative combat and the missing Horsemen adjacency option. It does not complete the wider Apocalypse Dragon expansion audit, including every scenario, Quest, Faction token, map site, or individual card interaction.
