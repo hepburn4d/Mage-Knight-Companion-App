@@ -218,3 +218,33 @@ assert.equal(councilSolo.scoring.reputation_x_space_penalty, -10);
 const councilSections = guideSectionsFor("for_the_council_solo", apocalypse).map(([name]) => name);
 for (const section of ["Scenario length", "Setup", "Special rules", "End conditions", "Victory condition", "Scoring"]) assert(councilSections.includes(section), `For the Council guide must show ${section}`);
 assert.deepEqual(scenarioGuideSourcePages(councilSolo), [24, 25]);
+
+
+// Apocalypse Dragon: Against the Apocalypse solo source-to-data-to-guide audit (printed pp. 26, 28).
+const againstApocalypse = apocalypse.scenarios.find((scenario) => scenario.id === "against_the_apocalypse_solo");
+assert.equal(againstApocalypse.audit.audit_depth, "full_targeted_audit_complete");
+assert.deepEqual(againstApocalypse.audit.printed_pages, [28]);
+assert.equal(againstApocalypse.rounds, 3);
+assert.equal(againstApocalypse.setup.map_shape, "wedge");
+assert.equal(againstApocalypse.setup.countryside_tiles, 4);
+assert.equal(againstApocalypse.setup.required_countryside_features.ziggurat_tiles, 1);
+assert.equal(againstApocalypse.setup.core_city_tiles, 1);
+assert.equal(againstApocalypse.setup.core_non_city_tiles, 1);
+assert.equal(againstApocalypse.setup.required_core_features.pyramid_tile, 1);
+assert(againstApocalypse.setup.city.includes("human and Dummy each place one Shield"));
+assert(againstApocalypse.special_rules.some((rule) => rule.includes("neutral Shield") && rule.includes("mana colour")));
+assert(againstApocalypse.special_rules.some((rule) => rule.includes("Do not apply this procedure to tiles revealed after the tile deck is exhausted")));
+assert(againstApocalypse.special_rules.some((rule) => rule.includes("restoring a Mage Tower does not grant a Spell")));
+assert(againstApocalypse.special_rules.some((rule) => rule.includes("green rampaging enemy defeated")));
+assert(againstApocalypse.special_rules.some((rule) => rule.includes("red rampaging enemy defeated")));
+assert.equal(againstApocalypse.end_conditions.length, 2);
+assert(againstApocalypse.end_condition.includes("human player has one last turn"));
+assert(againstApocalypse.victory_condition.includes("Both scenario end conditions"));
+assert.equal(againstApocalypse.scoring.per_destroyed_site_token, 3);
+assert.equal(againstApocalypse.scoring.per_ziggurat_or_pyramid_with_floor_conquered, 5);
+assert.equal(againstApocalypse.scoring.victory_bonus, 15);
+const againstApocalypseSections = guideSectionsFor("against_the_apocalypse_solo", apocalypse).map(([name]) => name);
+for (const section of ["Setup", "Special rules", "End conditions", "Victory condition", "Scoring"]) {
+  assert(againstApocalypseSections.includes(section), `Against the Apocalypse guide must show ${section}`);
+}
+assert.deepEqual(scenarioGuideSourcePages(againstApocalypse), [26, 28]);
