@@ -1,6 +1,6 @@
-// Build v0.5.196
+// Build v0.5.199
 import {renderReference} from "./reference.js?v=0.5.194";
-import {renderPlay} from "./play.js?v=0.5.195";
+import {renderPlay} from "./play.js?v=0.5.199";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.117";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
