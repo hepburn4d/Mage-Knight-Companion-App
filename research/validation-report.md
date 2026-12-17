@@ -65,4 +65,4 @@ Section 79 cross-checks solo scenario map setup against Ultimate Edition p.19, A
 
 ## Latest source audit update (v0.5.219)
 
-Checkpoint 83 checks all Apocalypse Dragon solo scenario end conditions and scoring against the official expansion rulebook. It corrects Solo Conquest Challenge to inherit the base Solo Conquest end trigger and score schedule, and explicitly records that The Fractured Lands has no separate victory condition. Regression coverage has been added; v0.5.219 validation and Pages deployment are pending.
+Checkpoint 83 checks all Apocalypse Dragon solo scenario end conditions and scoring against the official expansion rulebook. It corrects Solo Conquest Challenge to inherit the base Solo Conquest end trigger and score schedule, and explicitly records that The Fractured Lands has no separate victory condition. Regression coverage has been added; v0.5.219 repository validation passed in GitHub Actions run 893 on commit `e950c49345952380eaa77ab9a44bda47037fd8e6`. The Pages deployment workflow for that commit was queued at the time of this update; deployment is not yet confirmed.
