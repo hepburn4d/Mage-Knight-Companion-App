@@ -45,9 +45,9 @@ assert(dummyRule.procedure.some(step => step.includes("initial flip count: 3")),
 assert(dummyRule.procedure.some(step => step.includes("crystals of that colour")), "Dummy Player Rules entry must expose the crystal-triggered additional flips");
 assert.deepEqual(dummyRule.source_pages, [14, 15], "Dummy Player Rules entry must cite Ultimate Edition printed pages 14–15");
 assert(proxyRule.procedure.length > 0 && proxyRule.exceptions.length > 0, "Proxy Player Rules entry must render its active-opponent procedures and limits");
-assert(proxyRule.procedure.some(step => step.includes("closest unconquered adventure site")), "Proxy Player Rules entry must expose green objectives");
-assert(proxyRule.procedure.some(step => step.includes("rampaging enemy")), "Proxy Player Rules entry must expose movement interruption by rampaging enemies");
-assert(proxyRule.procedure.some(step => step.includes("lowest Influence cost")), "Proxy Player Rules entry must expose interaction priorities");
+assert(proxyRule.procedure.some(step => step.toLowerCase().includes("closest unconquered adventure site")), "Proxy Player Rules entry must expose green objectives");
+assert(proxyRule.procedure.some(step => step.toLowerCase().includes("rampaging enemy")), "Proxy Player Rules entry must expose movement interruption by rampaging enemies");
+assert(proxyRule.procedure.some(step => step.toLowerCase().includes("lowest influence cost")), "Proxy Player Rules entry must expose interaction priorities");
 assert.deepEqual(proxyRule.source_pages, [16, 17, 18, 19], "Proxy Player Rules entry must cite Apocalypse Dragon printed pages 16–19");
 
 
