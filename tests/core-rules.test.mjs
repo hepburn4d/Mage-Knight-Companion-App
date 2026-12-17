@@ -87,7 +87,7 @@ assert.ok(units.procedure.some(x=>/end of the Round.*automatically Readied/i.tes
 assert.ok(units.procedure.some(x=>/timing significance of Unit ability icons is disputed|phase-related icons/i.test(x)));
 assert.ok(units.exceptions.some(x=>/readiness and Wounded state are independent/i.test(x)));
 assert.ok(units.exceptions.some(x=>/voluntary disbanding is normally allowed only while recruiting/i.test(x)));
-assert.ok(units.exceptions.some(x=>/timing of Unit ability icons is disputed/i.test(x)));
+assert.ok(units.exceptions.some(x=>/timing.*Unit ability icons.*disputed/i.test(x)));
 assert.ok(units.exceptions.some(x=>/Banner of Command may replace a Command token/i.test(x)));
 assert.ok(units.exceptions.some(x=>/Thugs and Heroes have special Reputation-based recruitment modifiers/i.test(x)));
 assert.ok(units.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
