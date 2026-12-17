@@ -21,7 +21,7 @@ for (const [id, record, page] of [
 }
 
 assert.match(setup.summary, /scenario.*solo setup/i);
-assert.match(setup.procedure.join(" "), /actual players plus 2/);
+assert.match(setup.procedure.join(" "), /number of actual players plus two/);
 assert.match(setup.procedure.join(" "), /At least half.*basic colours/);
 assert.match(setup.procedure.join(" "), /Core tiles together.*Countryside tiles on top/);
 assert.match(setup.procedure.join(" "), /reveal and orient the required starting tiles/);
@@ -31,7 +31,7 @@ assert.match(setup.exceptions.join(" "), /Site Description cards own the rules/)
 
 assert.match(round.procedure.join(" "), /Skip Round preparation for the first Round/);
 assert.match(round.procedure.join(" "), /return all Units currently offered to the bottoms/);
-assert.match(round.procedure.join(" "), /Regular only before that.*alternating Elite and Regular/s);
+assert.match(round.procedure.join(" "), /deal Regular Units only.*alternate Elite and Regular Units/s);
 assert.match(round.procedure.join(" "), /monastery on the map that has not been burned/);
 assert.match(round.procedure.join(" "), /lowest-position card/);
 assert.match(round.procedure.join(" "), /lowest Fame first/);
