@@ -1185,3 +1185,18 @@ Added apocalypse-dragon-general-faq with printed-page provenance and explicit ca
 The structured-data validator found two records with the same ID, `elusive-enemies`, in the Lost Legion reference file. Both described the same rule but carried complementary detail and different printed-page provenance (p.5 and p.20). Consolidated them into one record, retained both page references, and merged the exceptions. This preserves the fuller final-Attack/Cumbersome and “prevented from attacking” details while restoring unique IDs across the combined rule catalogue.
 
 The v0.5.170 workflow had already passed JavaScript syntax checks, Dummy Player, Volkare, scenario-guide, Proxy Player, campaign and session-store tests. Its structured-data validation failed specifically on this duplicate ID. The duplicate has now been removed; final validation is pending for v0.5.171.
+
+
+## 54. Elusive Enemies regression repair and Apocalypse Dragon card-source gap — v0.5.172
+
+**Primary sources:** *Lost Legion Rulebook*, printed p.5 and p.20; *The Apocalypse Dragon Rulebook*, printed p.6 and pp.46–47.
+
+### Validation repair
+
+The v0.5.171 workflow confirmed that JavaScript syntax and all domain tests passed, but structured-data validation still failed because its Elusive Enemies assertion expected a different phrase from the consolidated record. The record's rule meaning was already correct; aligned the wording to the validator's precise higher-Armor check and updated the assertion to match the clarified wording. The duplicate record itself remains consolidated into one record with both printed-page references.
+
+### Faction-token reference-card audit boundary
+
+The Apocalypse Dragon rulebook p.6 confirms there are 24 Faction tokens, 12 from each faction, and two reference cards describing their effects. It explains that the effects are described on those cards, but the rulebook text does not transcribe the 24 individual token effects. The supplied repository tree contains no corresponding Faction-token reference-card transcription or card-face assets. The uploaded rulebook and FAQ therefore support the general token lifecycle and the FAQ's inhabited-site/player clarifications, but do not support a reliable card-by-card effects catalogue.
+
+No individual token effects have been invented or inferred. The card-level audit remains open until the two reference cards (or clear front/back images of all 24 tokens) are available. The next appropriate source targets remain the Faction-token cards, City cards, and site-description cards; the latter card faces also require direct evidence before their individual effects are transcribed.
