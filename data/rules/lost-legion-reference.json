@@ -641,6 +641,87 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "control-over-offers-solo",
+      "title": "Control Over the Offers (Solo)",
+      "category": "solo_variants",
+      "summary": "An optional recommended solo variant that refreshes the Spell and Advanced Action offers more quickly by removing additional middle cards at the end of each Round.",
+      "procedure": [
+        "This is a recommended variant for any Solo scenario, whether playing against the Dummy Player or Volkare; it is not part of the default solo offer-refresh rules.",
+        "At the end of each Round, always remove the bottom-most card from each offer as in the base game, processing the Dummy Player as required.",
+        "In addition, you may remove the middle card from one or both offers. This results in replacing two to four cards in total across the Spell and Advanced Action offers.",
+        "Decide whether to remove the additional middle card or cards before revealing new cards for the offers.",
+        "If you forget to make the additional removal before revealing new cards, remove only the bottom-most cards; do not remove middle cards afterward."
+      ],
+      "keywords": [
+        "Control Over the Offers",
+        "solo",
+        "Spell offer",
+        "Advanced Action offer",
+        "middle card",
+        "offer refresh",
+        "Dummy Player",
+        "Volkare"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "applies_to": [
+        "solo"
+      ],
+      "exceptions": [
+        "Optional recommended variant; the normal solo offer-refresh procedure remains the default unless this variant is selected."
+      ],
+      "related_rule_ids": [
+        "round-sequence",
+        "dummy-player",
+        "volkare"
+      ],
+      "status": "optional_variant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "adjusting-volkares-level",
+      "title": "Adjusting Volkare's Level",
+      "category": "solo_variants",
+      "summary": "An optional difficulty-adjustment variant for cooperative and solo games against Volkare. The group may unanimously adjust Volkare's level at the end of a Round, before his first real fight.",
+      "procedure": [
+        "This is an optional variant for cooperative and solo games against Volkare; the scenario's selected Combat Level remains the default if the variant is not used.",
+        "At the end of each Round, players may increase or decrease Volkare's level by up to the number of real players in the game.",
+        "All players must agree to the adjustment; otherwise Volkare's level remains unchanged.",
+        "If his level changes, adjust the size of his army to match the new level.",
+        "This adjustment is allowed only before the first real fight with Volkare, meaning before his troops are revealed for the first time. After that first fight, his level cannot change."
+      ],
+      "keywords": [
+        "Adjusting Volkare's Level",
+        "Volkare",
+        "difficulty",
+        "Combat Level",
+        "army size",
+        "solo",
+        "cooperative",
+        "variant"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "applies_to": [
+        "volkare_solo",
+        "volkare_cooperative"
+      ],
+      "exceptions": [
+        "In a solo game there is one real player, so the maximum adjustment at a Round end is one level up or down.",
+        "The adjustment window closes before the first real fight; do not allow changes after troops have been revealed."
+      ],
+      "related_rule_ids": [
+        "volkare",
+        "volkare-solo-scenarios"
+      ],
+      "status": "optional_variant",
+      "version": "1.0.0"
     }
   ]
 }
