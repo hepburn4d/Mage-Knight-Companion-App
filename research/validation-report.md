@@ -253,4 +253,4 @@ Added regression tests for source provenance, printed-page mapping, the complete
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
-Source build advanced to v0.5.238. Automated validation and GitHub Pages deployment are pending verification.
+Source build advanced to v0.5.238. Validation run 1044 (workflow run ID 50070230145) passed, including the new End of Turn/Forced Withdrawal/Wounds and Healing test and all existing repository checks. GitHub Pages deployment run 1452 (workflow run ID 50069982310) completed successfully: build, deploy and status-report jobs all passed for the v0.5.238 application/rules commit. A later test-only assertion wording commit does not alter the deployed application or rule data.
