@@ -362,3 +362,33 @@ Extended tests/core-rules.test.mjs to assert the official source and printed pag
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
 Source build v0.5.261. GitHub Actions validation run 1108 (workflow run ID 50079552213) completed successfully: syntax checks, all rule-depth suites, opponent/campaign/session tests and structured-data validation passed. The last independently confirmed GitHub Pages deployment remains run 1539 for v0.5.260; a new Pages deployment for v0.5.261 could not be triggered or verified through the available GitHub connection in this session.
+## Checkpoint 105 — Using Units
+
+Audited Using Units against the supplied September 2018 Ultimate Edition Rulebook (printed p.5), with supporting checks against the official Walkthrough (printed pp.5 and 9–10), Lost Legion (printed p.5), and the Compendium of Q&A (9 December 2026; printed pp.70 and 83).
+
+### Source distinctions
+
+- **Printed Ultimate Edition rulebook (p.5):** confirmed Regular/Elite decks; Units beginning outside the Deed deck; one Command token per Unit; Ready, Spent and Wounded markers; Command limit; recruitment and disbanding; activation and mana costs; Ready effects; ability modification limits; Banner assignment, basic-only attached effect, replacement/destruction handling and Round-end keep-or-return choice.
+- **Official Walkthrough (pp.5, 9–10):** explains that Command tokens are the Unit slots gained through Level advancement, and that Units are refreshed at the start of the next Round, not the next turn. It also describes phase-related Unit icons as showing when abilities may be used.
+- **Compendium (p.70, Silver Units S1–S10):** clarifies Unit offer dealing (start with Elite after the first Core tile); recruiting from any location when an effect has no site restriction; immediate use and multiple recruitment of purchased Units; normal limits on voluntary disbanding; “any card” excluding Unit cards; and the independent Ready/Spent and Wounded/unwounded states. It also records that damage assignment does not spend a Unit and that a Unit can be assigned damage only once per turn. The timing meaning of Unit ability icons (O8) is explicitly disputed and remains unresolved.
+- **Compendium (p.83, Artifact Cards S1–S2):** attached Banners provide only their basic effect; a Banner's strong effect must be played from hand; and reuse depends on the individual Banner's wording.
+- **Lost Legion (p.5):** adds Banner of Command, which replaces a Command token to support an additional Unit. If the Banner is reclaimed or lost, its Unit is removed from the game. Thugs, Heroes and Delphana Masters also have specific recruitment restrictions; these are expansion-specific and do not redefine ordinary Unit recruitment.
+- **Shades of Tezla:** no general change to the core Command-token/readiness model was identified in the supplied expansion rules. Its scenario-specific Unit-offer and recruitment adjustments remain local to those scenarios.
+
+### Existing implementation cross-check
+
+The app does not implement a live Unit roster, activation/readiness controls, Wound state or Banner assignment. It does represent Command-token gains as Fame-level progression rewards and includes Unit levels in final scoring inputs. No new Unit-management interface or gameplay automation was introduced. The searchable Using Units record was expanded to preserve the official core procedure and label secondary/expansion clarifications separately.
+
+### Regression coverage
+
+Extended tests/core-rules.test.mjs to assert the official source/page, Regular and Elite decks, Command-token capacity, independent Unit states, recruitment/disbanding, mana costs, Banner lifecycle, Round refresh, unresolved Unit-icon interpretation, Compendium clarifications and Lost Legion Banner of Command exception.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 16/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Deed Cards, Units, Fame and Level Advancement, Reputation and Influence, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Two areas remain: Skills and Mana.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
+
+Source build advanced to v0.5.262. Automated validation and GitHub Pages deployment pending verification.
