@@ -247,10 +247,36 @@
           28
         ],
         "dimensions": [
-          "scenario_end",
+          "round_limit",
+          "map_and_tile_setup",
+          "required_ziggurat_tile",
+          "required_pyramid_tile",
+          "friendly_city_and_shields",
+          "dummy_player_and_card_skill_setup",
+          "scenario_card_and_initial_shield",
+          "tile_reveal_site_destruction",
+          "apocalypse_possessed_enemy_creation",
+          "neutral_shield_cycle_and_repeat_check",
+          "tile_deck_exhaustion_exception",
+          "destroyed_site_restoration_and_rewards",
+          "mage_tower_spell_exception",
+          "possessed_enemy_destroyed_site_token_rewards",
+          "tactic_procedure",
+          "scenario_end_objective_one",
+          "scenario_end_objective_two",
+          "last_turn_timing",
           "victory_condition",
+          "achievement_scoring",
+          "destroyed_site_token_scoring",
+          "ziggurat_and_pyramid_scoring",
+          "victory_bonus",
+          "early_round_scoring",
+          "dummy_deck_scoring",
+          "end_of_round_announcement_bonus",
+          "scenario_end",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
