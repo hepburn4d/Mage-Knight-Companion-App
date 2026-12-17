@@ -1316,3 +1316,23 @@ Added regression assertions for these details. No rules data change was necessar
 ### Scope and validation
 
 Scenario-specific initial levels and guard counts remain controlled by the scenario; this audit does not infer them as universal values. Validation of v0.5.179 is pending.
+
+## 62. Shades of Tezla faction enemy sorting audit — v0.5.180
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.2.
+
+### Coverage verification
+
+Checked the Faction Enemy Tokens record against the official expansion rules. Existing rule data accurately captures the five key provisions; this increment adds regression coverage:
+
+- Only scenarios that require faction sorting use separate piles; regular enemy tokens are used unless the scenario instructs otherwise.
+- An enemy with Summon summons tokens from its own faction.
+- Random faction selection uses a mana die: Gold, Green or White selects Elementalist; Black, Red or Blue selects Dark Crusader.
+- If all tokens of a faction and a particular colour are in use, substitute a regular token of that colour. It counts as that faction for the scenario but does not award a faction token when defeated.
+- In other scenarios, faction tokens may be mixed with regular tokens, used instead of regular tokens, or omitted. Where only one faction is used, the other faction's tokens may be mixed with regular tokens if desired.
+
+Added regression assertions for these details. No gameplay data change was required.
+
+### Scope and validation
+
+The rulebook leaves sorting, placement and use to scenario instructions; this record does not make faction sorting universal. The Life and Death scenario's north/south placement rules are scenario-specific and remain separate from this general rule. Validation of v0.5.180 is pending.
