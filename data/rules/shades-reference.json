@@ -215,6 +215,7 @@
         "To reduce a leader by one level, make a successful attack with total Attack at least equal to its current Armor. Mark that level with your Shield token; do not move the level marker during combat.",
         "One attack may reduce multiple levels if its Attack value reaches a multiple of the leader's Armor. Mark each level reduced, beginning with the current level. All Attack abilities targeting the leader must be played in the same attack during that combat phase.",
         "An attack may also target other enemies. If the leader or another target has Fortified or resistances, handle those normally.",
+        "The Faction Leader's attack or attacks used in combat are shown by the position of its level marker on the leader token.",
         "The leader's attacks are blocked and damage assigned as for other enemies. Its attack values depend on its current level. If level 1 is marked by a player's Shield, the leader does not attack.",
         "After combat, move the level marker to the next level not marked by a player's Shield. If level 1 is marked, the leader is defeated and its level marker is removed.",
         "The accompanying enemy count is determined by the leader's initial scenario level; do not add new enemies when the leader is reduced in level.",
@@ -250,7 +251,7 @@
         "arcane-immunity"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "shades-publisher-faq",
