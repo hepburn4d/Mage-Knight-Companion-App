@@ -1868,3 +1868,16 @@ Official Lost Legion printed pp.7–8 audited. Cooperative assault requires agre
 Cooperative defense requires agreement or fails; uses the same enemy distribution, but no movement or fortification effects apply. Players with no assigned enemies do not participate. The full-turn-in-advance option is unavailable to a player with a face-down Round Order token or no non-Wound cards.
 
 Simultaneous planning covers shared Source-die allocation, dice retained until end of turn, reverting limits around random/new information, Summoning declarations before reveal, and narration in Round Order. Structured data, searchable reference and regression tests added. No engine behaviour changed.
+
+
+## 89. Cooperative Skills and multiplayer coordination — v0.5.225
+
+Official Lost Legion printed pp.6 and 9 audited. Cooperative Skills replace competitive interactive Skills in cooperative/solo games. The owner initiates and receives the primary benefit; another player may use the secondary effect in cooperative play, while the owner uses it on their next turn in solo. Secondary effects expire before the owner's next turn or at Round end.
+
+Out-of-turn effects can be played between turns, including in reaction to another player's action, but not during effect resolution, End of Turn, before Tactic selection completes or after the player's final Round turn. Outside their turn, players cannot take other actions or turn crystals into mana.
+
+Full attendance is optional in defence/cooperative defence and mandatory in cooperative assault. It requires a face-up Round Order token and at least one non-Wound card. Full and partial attendance have different permitted resources; no free movement, map reveal or unrelated action is allowed.
+
+During End of Round/Game, PvP combat and cooperative assaults are prohibited. Competitive Skills and interactive Spells cannot affect other players; only owner-benefiting components apply. These restrictions are limited to that timing window.
+
+Structured rules, searchable references and regression tests added. No engine behaviour changed.
