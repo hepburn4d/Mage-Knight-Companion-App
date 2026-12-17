@@ -573,3 +573,6 @@ Checkpoint 112 validation correction: the Blitz scenario inherits its scoring mo
 
 
 Checkpoint 112 test correction: the first audit assertion still expected a separately transcribed `scoring` dimension on Blitz, although Blitz inherits Epic scoring. Updated the regression assertion to require `inherited_scoring` for Blitz and `scoring` for the two independently specified scenarios. Source build advanced to v0.5.282; validation and Pages deployment are pending.
+
+
+Checkpoint 112 structured-data validation correction: the repository-wide validator retains the established `end_conditions`, `victory_condition` and `scoring` audit dimension contract. Preserved those dimension labels alongside the more granular scenario-specific coverage labels (including `inherited_scoring` for Blitz), rather than weakening the validator. The targeted guide tests passed in run 1188; the structured-data validator exposed this compatibility requirement. Source build advanced to v0.5.283; validation and Pages deployment are pending.
