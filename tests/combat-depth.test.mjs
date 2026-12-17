@@ -57,7 +57,7 @@ assert.match(player, /Blocks reduce the attack by 1 for each point/);
 assert.match(player, /spend 5 damage to steal an Artifact/);
 assert.match(player, /damage equal to that space's unmodified Move cost/);
 assert.match(player, /does not provoke rampaging enemies/);
-assert.match(player, /both pass in succession, it is a draw/);
+assert.match(player, /both players pass, it is a draw/);
 assert.match(player, /1 Fame plus 2 Fame for each Level they are below/);
 assert.match(pvpExceptions, /Portal and City spaces/);
 assert.match(pvpExceptions, /Fully Attending consumes the defender's next turn/);
