@@ -402,7 +402,7 @@
         "Human player chooses Tactic first; the Dummy Player takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactic cards from the game.",
         "See the official Combat Versus the Apocalypse Dragon rules when attacking it in its lair; after it has been attacked there for the first time, it no longer takes turns."
       ],
-      "end_condition": "When the Apocalypse Dragon is defeated, the human player has one last turn; the Dummy Player does not.",
+      "end_condition": "When the Apocalypse Dragon is defeated; human player has one last turn, Dummy does not.",
       "victory_condition": "Defeat the Apocalypse Dragon.",
       "scoring": {
         "base": "Fame",
