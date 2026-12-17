@@ -238,7 +238,7 @@ assert(againstApocalypse.special_rules.some((rule) => rule.includes("restoring a
 assert(againstApocalypse.special_rules.some((rule) => rule.includes("green rampaging enemy defeated")));
 assert(againstApocalypse.special_rules.some((rule) => rule.includes("red rampaging enemy defeated")));
 assert.equal(againstApocalypse.end_conditions.length, 2);
-assert(againstApocalypse.end_condition.includes("human player has one last turn"));
+assert(againstApocalypse.end_condition_timing.includes("human player has one last turn"));
 assert(againstApocalypse.victory_condition.includes("Both scenario end conditions"));
 assert.equal(againstApocalypse.scoring.per_destroyed_site_token, 3);
 assert.equal(againstApocalypse.scoring.per_ziggurat_or_pyramid_with_floor_conquered, 5);
