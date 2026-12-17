@@ -104,6 +104,7 @@ Where the scenario says to use a standard Dummy Player:
 - Standard Dummy Player; remove competitive Spells and competitive interactive Skill; use cooperative interactive Skills if available.
 - Solo tactic selection: player first, Dummy random remaining; remove both used Tactics at end of each Day or Night.
 - End: at end of second day.
+- Victory: no separate victory condition; the official overview describes this as an adventure without a definitive goal. Score at the end of the second Day.
 - Score: Fame base plus standard Achievements and Greatest Quester scoring, no titles; do not apply city scoring.
 
 ### Solo Conquest Challenge — pp.41–42
@@ -156,3 +157,17 @@ Where the scenario says to use a standard Dummy Player:
 - Keep Campaign Book star thresholds separate from each scenario's ordinary score calculation.
 - Do not treat the Proxy Player as the default Dummy Player.
 - Store the Horsemen's Horses and Hero-specific Solo Conquest Challenge rules as explicit optional/campaign-driven modifiers, not implicit global rules.
+
+## Official end-condition and scoring verification — checkpoint 83
+
+All nine Apocalypse Dragon solo entries (including the First Reconnaissance source override) have been checked against the official *Mage Knight: The Apocalypse Dragon* rulebook. The structured scenario records now retain official-source audit metadata and printed page references for the scenario-end trigger, victory test and scoring dimensions.
+
+Important distinctions confirmed from the primary text:
+- **For the Council** ends at the end of the second Day; success is separately determined by reaching Reputation +2. It uses Quest points as its base, adds/subtracts the Reputation modifier, and applies the -10 penalty for the X space. Its Tactic cards are removed only at the end of the first Day.
+- **Against the Apocalypse** has two simultaneous objective requirements (at least two Destroyed Site tokens and one conquered floor in each of the Ziggurat and Pyramid). Both must be satisfied before the final turn; the scenario awards +15 for victory in addition to the objective and time bonuses.
+- **Against the Horsemen** ends when all four Horsemen are defeated, before the ritual is completed; scoring is +4 per Horseman and +15 for all four, plus the ordinary early-Round, Dummy-deck and final-Round bonuses.
+- **Against the Dragon** and **Apocalypse is Here** end when the Dragon is defeated. Both score +5 per non-Control head and +15 for defeating all heads; Apocalypse is Here additionally scores +3 per Horseman defeated.
+- **The Fractured Lands** is intentionally open-ended: the official overview says it has no definitive goal. It ends at the end of the second Day and scores Fame, standard Achievements and Greatest Quester, without titles or city scoring. It has no separate victory test.
+- **Solo Conquest Challenge** is a six-Round Solo Conquest variant. It inherits the base Solo Conquest end trigger and scoring schedule, then applies the chosen Hero's additional objective and scoring substitutions. The earlier research summary incorrectly described its end as the end of the second Day; that has been corrected. The base-game City Leader scoring ambiguity remains unresolved and is not settled by this expansion.
+
+No community Q&A was used to establish these findings. Any Q&A clarification relevant to the inherited City Leader issue remains secondary and explicitly unresolved.
