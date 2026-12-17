@@ -1859,3 +1859,12 @@ Community Q&A remains secondary; no community clarification was required for thi
 - Scenario rules still determine when the encounter occurs and what fleeing or surviving means. Cooperative assault and defense have additional multiplayer rules on pp.7–8.
 
 Changes: detailed shared combat structure and separate assault/defense records in data/scenarios/volkare-solo.json; searchable combat-versus-volkare entry and catalogue index; regression tests. No combat engine behaviour changed.
+
+
+## 88. Cooperative Volkare combat — v0.5.224
+
+Official Lost Legion printed pp.7–8 audited. Cooperative assault requires agreement, adjacent participants, class-based enemy distribution (elite white/red; common gray/green), separate random dealing, independent fights in Round Order, one shared Volkare attack roll, and collective defeat only when every participant clears their portion. A player clearing their own portion in Ranged/Siege ends their combat before Volkare attacks them even if others are still fighting. Rampaging enemies and fortification are handled per participant.
+
+Cooperative defense requires agreement or fails; uses the same enemy distribution, but no movement or fortification effects apply. Players with no assigned enemies do not participate. The full-turn-in-advance option is unavailable to a player with a face-down Round Order token or no non-Wound cards.
+
+Simultaneous planning covers shared Source-die allocation, dice retained until end of turn, reverting limits around random/new information, Summoning declarations before reveal, and narration in Round Order. Structured data, searchable reference and regression tests added. No engine behaviour changed.
