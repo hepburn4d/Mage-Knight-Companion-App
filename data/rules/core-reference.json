@@ -1317,6 +1317,73 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "enemy-token-abilities",
+      "title": "Enemy Token Abilities",
+      "category": "combat",
+      "summary": "Enemy token icons modify attacks, blocking, damage assignment, resistance and combat targeting. Apply the specific ability text alongside the normal combat phases.",
+      "procedure": [
+        "Brutal: if an unblocked enemy attack deals damage, assign damage equal to twice its Attack value.",
+        "Swift: the enemy's Attack value is doubled only for determining the Block value required to stop it. If the Block fails, damage is still based on the enemy's normal Attack value (or twice that value if it is also Brutal).",
+        "Summon: at the start of the Block phase, draw a brown enemy token. The summoned enemy replaces the summoner during the Block and Assign Damage phases; the summoner returns for the final Attack phase. Assign damage using the summoned enemy's own abilities, then discard it after its attack has been resolved. A summoned enemy successfully blocked is discarded without Fame.",
+        "Poison: when a Poisonous enemy's damage would Wound a Unit, give that Unit two Wound cards instead of one. When its damage Wounds the Hero, for each Wound added to the Hero's hand, put one additional Wound into the Hero's discard pile.",
+        "Paralyze: when a Paralyzing enemy's damage would Wound a Unit, destroy that Unit and remove it from the game. When a Paralyzing attack adds one or more Wounds to the Hero's hand, immediately discard all non-Wound cards from the Hero's hand.",
+        "Assassination: if the attack is not blocked, all its damage and additional effects must be assigned to the Hero; it cannot be assigned to Units. Units may still contribute to blocking it.",
+        "Multiple Attacks: resolve each attack separately during Block and Assign Damage, in any order. An effect that prevents the enemy from attacking stops all its attacks; an effect that modifies an enemy attack affects only one attack, chosen by the player. The enemy counts as successfully blocked only if every attack was blocked.",
+        "Elemental attacks: only the appropriate elemental Blocks are fully efficient. Against Fire, Ice or Cold Fire attacks, use the matching efficiency rules; inefficient Block points are halved, rounded down. The reference summary on printed p.24 lists the matching elements.",
+        "Resistance: against enemy Resistance, total attacks of the matching type and halve that subtotal, rounding down. Cold Fire is halved only against an enemy with both Ice and Fire Resistance. Unit resistance uses the separate damage-assignment procedure in Combat.",
+        "Fortified: during the Ranged and Siege Attack phase, only Siege Attacks can target an enemy fortified by its ability or site. An enemy fortified both by its ability and by its site cannot be targeted in that phase.",
+        "Physical, Fire and Ice Resistance: the corresponding enemy Resistance halves matching attacks. The Rulebook summary also states that an enemy ignores non-Attack effects of red cards or red-powered Unit abilities if it has Fire Resistance, and non-Attack effects of blue cards or blue-powered Unit abilities if it has Ice Resistance.",
+        "Both Fire and Ice Resistance: also makes Cold Fire Attacks inefficient.",
+        "Defend and Vampiric are listed in the Rulebook's enemy-ability summary on printed p.24. That summary gives only a brief reminder: Defend enemies defend themselves or other enemies when attacked; Vampiric increases Armor during combat for Units wounded and Hero Wounds caused by their attacks. Consult the relevant enemy token and applicable expansion rules for exact use."
+      ],
+      "keywords": [
+        "enemy ability",
+        "Brutal",
+        "Swift",
+        "Summon",
+        "Poison",
+        "Paralyze",
+        "Assassination",
+        "Multiple Attacks",
+        "elemental Attack",
+        "Resistance",
+        "Fortified",
+        "Physical Resistance",
+        "Fire Resistance",
+        "Ice Resistance",
+        "Defend",
+        "Vampiric"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        10,
+        24
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Brutal doubles damage dealt by an unblocked attack; Swift doubles the Block requirement only. Do not apply Swift's doubled value to damage if the Block fails.",
+        "Poison gives a Unit two Wounds instead of one; Poison damage to the Hero also adds one Wound to the discard pile for each Wound put into the hand.",
+        "Paralyze destroys a Unit that would be Wounded; for the Hero, it immediately discards all non-Wound cards from hand when the attack adds Wounds to hand.",
+        "Assassination prevents damage assignment to Units, but Units may still help block the attack.",
+        "Summon replaces the summoner only for Block and Assign Damage; the summoner returns for the final Attack phase.",
+        "Multiple Attacks are handled individually; a single Block cannot stop multiple attacks.",
+        "Defend and Vampiric are only briefly summarized on Rulebook p.24 here; do not infer additional timing or target-selection details beyond the token and expansion text."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "wounds-healing",
+        "using-units",
+        "deed-cards"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
