@@ -352,5 +352,13 @@
       "Return to the Void",
       "Revenge of the Dragon Lords"
     ]
+  },
+  "shared_setup_clarifications": {
+    "source_id": "community_qa_2026_12_09",
+    "authority": "secondary_only",
+    "map_tile_counting": "Tiles placed during initial map layout count toward the scenario's stated Countryside tile total and are already revealed. For Solo Conquest's Wedge layout, the Portal plus two Countryside tiles are initially on the map, leaving five of the seven Countryside tiles to explore.",
+    "countryside_tile_selection": "Unless a scenario explicitly specifies otherwise, shuffle the full available Countryside tile set (tiles 1–11 without Lost Legion; 1–14 with Lost Legion) and draw the stated number. A count of seven does not mean tiles numbered 1–7.",
+    "countryside_tile_order": "Only First Reconnaissance uses the numbered ascending Countryside tile order. Other scenarios shuffle Countryside tiles and stack them above the separately shuffled Core tiles.",
+    "initial_tile_placement": "Choose the positions of the initial revealed tiles before revealing them."
   }
 }
