@@ -546,3 +546,7 @@ summary,
 .dummy-draw-track .dummy-card-pull.dummy-card-first{margin-left:0}
 .dummy-draw-track .dummy-card-pull.dummy-card-trigger{z-index:2}
 .dummy-draw-separator{position:relative;z-index:3;flex:0 0 14px;margin:0 10px}
+
+
+/* Rely on the existing card outlines instead of drop shadows · v0.5.243 */
+.dummy-draw-track .dummy-card-pull{box-shadow:none}
