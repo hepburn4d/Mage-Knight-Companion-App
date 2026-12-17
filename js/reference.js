@@ -1,4 +1,4 @@
-import {referenceCardGroups} from "./reference-cards.js?v=0.5.240";
+import {referenceCardGroups} from "./reference-cards.js?v=0.5.241";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.132";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function renderDescription(value){const text=String(value??"");const label=/\b([A-Z][A-Za-z0-9’'&()/\-]*(?:\s+(?:[A-Z][A-Za-z0-9’'&()/\-]*|a|and|of|the|to|vs\.)){0,4}):(?=\s|$)/g;let html="",cursor=0,match;while((match=label.exec(text))){if(match[1].length>42)continue;const prefix=text.slice(cursor,match.index);html+=esc(prefix);if(text.slice(0,match.index).trim())html+="<br>";html+="<strong>"+esc(match[1])+":</strong>";cursor=match.index+match[0].length;}return html+esc(text.slice(cursor));}
@@ -39,7 +39,7 @@ function cardsView(root){
     if(q&&!groupMatches&&!titleMatches&&!bodyMatches&&!childMatches&&!extraMatches)return "";
     const visibleChildren=(children||[]).filter(([name,description])=>!q||groupMatches||titleMatches||name.toLowerCase().includes(q)||description.toLowerCase().includes(q));
     const itemOpen=!!q&&!groupMatches&&(titleMatches||bodyMatches||childMatches||extraMatches);
-    const icon=g.title==="Cities"&&iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':children?"":t==="Combat with enemies"?"":iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':'<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>';
+    const icon=g.title==="Enemy movement"?"":g.title==="Cities"&&iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':children?"":t==="Combat with enemies"?"":iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':'<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>';
     let body="";
     if(g.title==="Cities"&&extra)body=renderCityReference(extra,b);
     else if(g.title==="Cities")body=renderCityLevels(b);
