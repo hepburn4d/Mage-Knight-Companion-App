@@ -547,3 +547,12 @@ Checkpoint 110 test correction: retained the established scenario-guide assertio
 
 
 Checkpoint 110 inheritance-test refinement: the guide test helper now resolves inherited records before checking their displayed sections, matching the production renderer's behaviour. This ensures Volkare's Return — Blitz is tested with its inherited scoring and phases. Validation run 1167 exposed the test-helper omission; the application inheritance resolver itself passed its existing regression assertions. Source build bumped to v0.5.277. Final validation and Pages deployment are pending.
+
+
+## Checkpoint 111 — Scenario guide completeness (v0.5.278)
+
+Verified that v0.5.277 is published: GitHub Pages run 1651 succeeded on commit 52261bea9bfe6889c22095b10dc6f3af92cdfdb5. Repository validation run 1172 also passed on that commit.
+
+A further presentation audit compared all 17 structured scenario records with the guide's rendered sections. It found important player-facing fields that were stored but not displayed: Lost Relic higher-level character preparation and Elite Unit exclusions; Volkare deck construction, deck exhaustion and scenario overrides; Solo Conquest Challenge Hero objectives and Hero-specific scoring adjustments; and Apocalypse Dragon end-condition timing and campaign-variant references. The guide now includes dedicated sections for these fields, along with friendly-city details, official solo-conversion permission, scoring scope, campaign modifiers and final-turn information. Nested arrays and objects are now rendered as readable nested lists rather than flattened JSON strings.
+
+Regression tests assert the presence of these scenario-specific sections. Source build advanced to v0.5.278. Validation and Pages deployment for this checkpoint are pending. This remains a data-to-guide completeness audit, not a physical playthrough of all 17 scenarios.
