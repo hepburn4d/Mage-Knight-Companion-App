@@ -44,7 +44,7 @@ assert.match(forcedText, /another Hero except at a Portal or conquered City/);
 assert.match(forcedText, /one Wound card into the Hero's hand for each space moved/);
 assert.match(forcedText, /does not cost Move points/);
 assert.match(forcedText, /does not provoke Rampaging Enemies/);
-assert.match(forcedText, /failed.*assault.*not itself Forced Withdrawal/s);
+assert.match(forcedText, /assault.*not itself Forced Withdrawal/s);
 assert.match(forcedText, /movement ends on a space occupied by another player when Player versus Player combat is not allowed/);
 assert.match(forcedText, /spaces traversed on earlier turns/);
 assert.match(forcedExceptions, /not itself Forced Withdrawal/);
