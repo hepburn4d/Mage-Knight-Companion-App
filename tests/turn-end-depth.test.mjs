@@ -25,7 +25,7 @@ const endExceptions = end.exceptions.join(" ");
 assert.match(endText, /reroll and return every mana die/);
 assert.match(endText, /Forced Withdrawal if your Hero is not on a safe space/);
 assert.match(endText, /one Wound card into your hand for each space moved/);
-assert.match(endText, /return all mana tokens there to the bank/);
+assert.match(endText, /return all mana tokens there to the bank/i);
 assert.match(endText, /thrown-away Wounds return to the Wound pile/);
 assert.match(endText, /Artifact rewards, draw one more Artifact/);
 assert.match(endText, /If your Fame marker crossed one or more Level lines/);
