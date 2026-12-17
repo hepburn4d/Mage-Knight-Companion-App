@@ -111,6 +111,19 @@ const knockoutRule=records.find((record)=>record.id==="combat");
 assert(knockoutRule.exceptions.some((step)=>step.includes("Poison damage that sends Wounds to the discard pile does not count")), "Poison discard damage must not count toward Knockout");
 assert(knockoutRule.exceptions.some((step)=>step.includes("Knocked Out only once per turn")), "Knockout may occur only once per turn");
 
+const enemyAbilities=records.find((record)=>record.id==="enemy-token-abilities");
+assert(enemyAbilities.procedure.some((step)=>step.startsWith("Poison:")&&step.includes("additional Wound into the Hero's discard pile")), "Poison must add matching Wounds to the Hero discard pile");
+assert(enemyAbilities.procedure.some((step)=>step.startsWith("Paralyze:")&&step.includes("destroy that Unit")), "Paralyze must destroy a Unit that would be Wounded");
+assert(enemyAbilities.procedure.some((step)=>step.startsWith("Swift:")&&step.includes("only for determining the Block value")), "Swift must affect the Block threshold, not unblocked damage");
+assert(enemyAbilities.procedure.some((step)=>step.startsWith("Summon:")&&step.includes("returns for the final Attack phase")), "Summon must replace the summoner only in the middle combat phases");
+assert(enemyAbilities.procedure.some((step)=>step.startsWith("Assassination:")&&step.includes("Units may still contribute to blocking")), "Assassination must still allow Unit Blocks");
+const elusiveRule=records.find((record)=>record.id==="elusive-enemies");
+assert(elusiveRule.procedure.some((step)=>step.includes("higher value during the Ranged and Siege Attack phase")), "Elusive must use higher Armor in the first Attack phase");
+assert(elusiveRule.procedure.some((step)=>step.includes("prevented from attacking")), "Elusive must not treat prevention as a successful Block");
+const multipleAttackRule=records.find((record)=>record.id==="multiple-enemy-attacks");
+assert.equal(multipleAttackRule.source_id,"shades_of_tezla_rulebook_2015","Detailed multiple-attack procedure must cite the supplied Shades rulebook");
+assert(enemyAbilities && topics.some((topic)=>topic.id==="enemy-token-abilities"), "Enemy abilities must be searchable through the rule catalogue");
+
 const interactionRule=records.find((record)=>record.id==="interaction");
 const combatRule=records.find((record)=>record.id==="combat");
 const endTurnRule=records.find((record)=>record.id==="end-of-turn");
