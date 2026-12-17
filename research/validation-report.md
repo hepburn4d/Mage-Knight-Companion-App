@@ -544,3 +544,6 @@ README version metadata corrected from v0.5.272 to v0.5.274. Source build bumped
 Checkpoint 110 correction: the first validation attempt exposed literal newline escapes in the generated scenario-guide source. Corrected the source and test declarations; bumped the source version to v0.5.275. The initial failed validation run was 1159; subsequent validation and Pages workflows for the corrected commits are being checked.
 
 Checkpoint 110 test correction: retained the established scenario-guide assertion by updating its expected shared-rules heading to the normalized “Shared solo rules” label. Earlier validation run 1163 failed on this outdated heading expectation, not on application logic. Source build bumped to v0.5.276; latest validation and Pages results remain pending.
+
+
+Checkpoint 110 inheritance-test refinement: the guide test helper now resolves inherited records before checking their displayed sections, matching the production renderer's behaviour. This ensures Volkare's Return — Blitz is tested with its inherited scoring and phases. Validation run 1167 exposed the test-helper omission; the application inheritance resolver itself passed its existing regression assertions. Source build bumped to v0.5.277. Final validation and Pages deployment are pending.
