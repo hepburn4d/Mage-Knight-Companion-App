@@ -1,4 +1,4 @@
-import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=0.5.347";
+import {isRuleApplicable,defaultApplicability} from "./rule-applicability.mjs?v=0.5.349";
 const files=["core-reference.json","lost-legion-reference.json","shades-reference.json","apocalypse-dragon-reference.json"];
 
 const opponentDataFiles=["standard-dummy.json","proxy-player.json"];
