@@ -47,7 +47,7 @@ assert.deepEqual(dummyRule.source_pages, [14, 15], "Dummy Player Rules entry mus
 assert(proxyRule.procedure.length > 0 && proxyRule.exceptions.length > 0, "Proxy Player Rules entry must render its active-opponent procedures and limits");
 assert(proxyRule.procedure.some(step => step.toLowerCase().includes("closest unconquered adventure site")), "Proxy Player Rules entry must expose green objectives");
 assert(proxyRule.procedure.some(step => step.toLowerCase().includes("rampaging enemy")), "Proxy Player Rules entry must expose movement interruption by rampaging enemies");
-assert(proxyRule.procedure.some(step => step.toLowerCase().includes("lowest influence cost")), "Proxy Player Rules entry must expose interaction priorities");
+assert(proxyRule.procedure.some(step => step.toLowerCase().includes("influence-cost")), "Proxy Player Rules entry must expose interaction priorities");
 assert.deepEqual(proxyRule.source_pages, [16, 17, 18, 19], "Proxy Player Rules entry must cite Apocalypse Dragon printed pages 16–19");
 
 
