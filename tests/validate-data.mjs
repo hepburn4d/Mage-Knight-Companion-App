@@ -8,7 +8,7 @@ import { readFile } from "node:fs/promises";
 import { isRuleApplicable } from "../js/rule-applicability.mjs";
 
 const jsonFiles = [
-  "data/references/sources.json",
+  "data/references/sources.json",\n  "data/scoring/standard-achievements.json",
   "data/heroes/catalog.json",
   "data/rules/catalog.json",
   "data/rules/core-reference.json",
@@ -37,7 +37,7 @@ const unique = (items, label) => {
   assert.equal(new Set(ids).size, ids.length, `Duplicate IDs in ${label}`);
 };
 
-const sources = data["data/references/sources.json"].sources;
+const sources = data["data/references/sources.json"].sources;\nconst scoringReference=data["data/scoring/standard-achievements.json"];\nassert.equal(scoringReference.achievements.length,6,"Scoring reference must define all six standard achievements");\nassert.equal(scoringReference.solo_title_rules.award_titles,false,"Solo scoring must not award achievement titles");
 const sourceIds = new Set(sources.map((source) => source.id));
 const heroes = data["data/heroes/catalog.json"].heroes;
 const topics = data["data/rules/catalog.json"].rules;

@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: 22
       - name: Check application JavaScript syntax
-        run: node --check js/app.js && node --check js/reference.js && node --check js/play.js && node --check js/scenario-guide.js && node --check js/campaigns.js && node --check js/domain/dummy-player.js && node --check js/domain/volkare.js && node --check js/domain/proxy-player.js && node --check js/domain/session-store.js
+        run: node --check js/app.js && node --check js/reference.js && node --check js/play.js && node --check js/domain/scoring.js && node --check js/scenario-guide.js && node --check js/campaigns.js && node --check js/domain/dummy-player.js && node --check js/domain/volkare.js && node --check js/domain/proxy-player.js && node --check js/domain/session-store.js
       - name: Test Dummy Player transitions
         run: node --experimental-default-type=module tests/dummy-player.test.mjs
       - name: Test Volkare transitions
@@ -42,7 +42,7 @@ jobs:
         run: node --experimental-default-type=module tests/proxy-player.test.mjs
       - name: Test campaign scoring
         run: node --experimental-default-type=module tests/campaigns.test.mjs
-      - name: Test session persistence and recovery
+      - name: Test solo end-game scoring\n        run: node --experimental-default-type=module tests/scoring.test.mjs\n      - name: Test session persistence and recovery
         run: node --experimental-default-type=module tests/session-store.test.mjs
       - name: Validate structured game data
         run: node tests/validate-data.mjs
