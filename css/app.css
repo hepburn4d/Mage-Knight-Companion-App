@@ -510,3 +510,20 @@ summary,
   -webkit-user-select:none;
   user-select:none;
 }
+
+
+/* Explicitly suppress text-selection cursor on Solo setup title and Fame stepper controls · v0.5.237 */
+.home-brand-title,
+.home-brand-title *{
+  -webkit-user-select:none;
+  user-select:none;
+  cursor:default;
+}
+.fame-control,
+.fame-control *{
+  -webkit-user-select:none;
+  user-select:none;
+}
+.fame-control .fame-step{
+  cursor:pointer;
+}
