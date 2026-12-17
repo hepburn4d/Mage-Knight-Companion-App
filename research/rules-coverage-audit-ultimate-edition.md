@@ -1539,3 +1539,17 @@ Expanded the cooperative procedure to include these details while retaining the 
 ### Validation
 
 The v0.5.191 workflow lookup returned no associated run. Validation of v0.5.192 is pending.
+
+## 75. Shades of Tezla Faction Leader attack selection — v0.5.193
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.5, Blocking a Faction Leader. Reopened the exact supplied PDF and checked the paragraph describing the leader's attacks.
+
+### Finding and correction
+
+The Faction Leader record already said that attack values depend on the current level, and that the leader's attacks are blocked and assigned as for other enemies. It did not explicitly tell the player how to determine which attack or attacks are used in a combat. The rulebook states that the attack(s) used are shown by the position of the leader's level marker.
+
+Added this explicit lookup instruction and a regression assertion. No attack values were copied into the data; those remain printed on the physical Faction Leader token and are selected using its marker position.
+
+### Validation
+
+The v0.5.192 workflow lookup returned no associated run. Validation of v0.5.193 is pending.
