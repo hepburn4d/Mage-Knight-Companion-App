@@ -16,7 +16,7 @@ for (const siteName of ["Pyramid", "Ziggurat"]) {
   assert.match(site.description, /Adventure site/);
   assert.match(site.description, /cannot use any Units/);
   assert.match(site.description, /Healing may be used before combat starts/);
-  assert.match(site.sections.get("Traps"), /3 mana dice.*2 mana dice.*1 die/s);
+  assert.match(site.sections.get("Traps"), /3 mana dice.*2 mana dice.*1 mana die/s);
   assert.match(site.sections.get("Traps"), /cannot be prevented from attacking/);
   assert.match(site.sections.get("Apocalypse-Possessed Enemy"), /random possessed enemy token/);
   assert.match(site.sections.get("Apocalypse-Possessed Enemy"), /gain an Apocalypse Faction token/);
