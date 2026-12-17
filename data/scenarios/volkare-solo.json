@@ -415,10 +415,34 @@
           16
         ],
         "dimensions": [
-          "deck_construction_inheritance",
+          "deck_construction",
           "unit_offer_marking_inheritance",
           "wound_resolution_inheritance"
         ]
+      },
+      "deck_setup": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          16
+        ],
+        "cards": {
+          "basic_action_cards": 16,
+          "interactive_spell_cards": 4,
+          "wound_cards_by_race_level": {
+            "Fair": 16,
+            "Tight": 13,
+            "Thrilling": 10
+          }
+        },
+        "total_cards_by_race_level": {
+          "Fair": 36,
+          "Tight": 33,
+          "Thrilling": 30
+        },
+        "basic_action_hero": "Choose a Hero not in play.",
+        "shuffle": "Shuffle well so Wounds and Spells do not group together.",
+        "inherits_shared_composition": "volkares_return_epic",
+        "scenario_specific_wound_count": true
       }
     },
     {
