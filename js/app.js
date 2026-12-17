@@ -1,5 +1,5 @@
-// Build v0.5.232
-import {renderReference} from "./reference.js?v=0.5.232";
+// Build v0.5.233
+import {renderReference} from "./reference.js?v=0.5.233";
 import {renderPlay} from "./play.js?v=0.5.210";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.117";
 import {renderCampaigns} from "./campaigns.js";
