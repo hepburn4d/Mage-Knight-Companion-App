@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.220
+**Application version:** v0.5.221
 
 ## Automated validation
 
@@ -71,3 +71,8 @@ Checkpoint 83 checks all Apocalypse Dragon solo scenario end conditions and scor
 ## Latest source audit update (v0.5.220)
 
 Checkpoint 84 audits Volkare's Return — Epic, Return — Blitz and Volkare's Quest against the official Lost Legion rulebook. Structured data now records distinct scenario end/victory conditions, explicit Race Level multipliers, the separate city scoring rules, Blitz's four-Round inheritance and standalone scoring scope. Validation run 904 passed; final HEAD validation run 905 and Pages deployment run 1250 are pending.
+
+
+## Latest source audit update (v0.5.221)
+
+Checkpoint 85 adds official Lost Legion solo variant references for Control Over the Offers (Solo) and Adjusting Volkare's Level, explicitly marked optional. Volkare scenario data now distinguishes Return's Frenzy deck-exhaustion rule (inherited by Blitz) from Quest's no-source-specified exhaustion fallback and sufficient-deck expectation. Regression tests have been added; validation and Pages deployment are pending.
