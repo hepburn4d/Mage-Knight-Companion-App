@@ -284,8 +284,8 @@
       "name": "Against the Horsemen — Solo",
       "printed_pages": [
         28,
-        30,
-        31
+        29,
+        30
       ],
       "rounds": 4,
       "setup": {
@@ -297,19 +297,21 @@
         "horsemen_count": 4,
         "horseman_level_each": 2,
         "central_magical_glade": true,
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "solo_preparation": "Use one standard Dummy Player. Remove the four competitive Spells from the Spell deck and the competitive interactive Skill from the player's Skill tokens; use cooperative interactive Skill tokens if available.",
+        "predefined_map": "Place Countryside tile 1 (with the central magical glade) face up at the centre. Place six Countryside tiles face down around it; then place four more Countryside, four Core non-city and four City tiles face down in the prescribed layout. The 11 Countryside tiles include the central tile and all six surrounding tiles.",
+        "horsemen_placement": "Shuffle the four Horsemen enemy tokens and place one face down on each Core non-city tile, each six spaces from the central magical glade."
       },
       "special_rules": [
-        "Use the predefined map: central Countryside tile 1 contains the magical glade; place six Countryside tiles face down around it, then four more Countryside, four Core non-city and four City tiles face down in the specified layout.",
-        "Treat each space at the edge of the map as a coastline space for Coral's Commandeer Vessel Skill.",
-        "Shuffle the four Horsemen enemy tokens and place one face down on each Core non-city tile, each six spaces from the central magical glade.",
-        "At the end of each Round except the last, each Horseman moves two spaces closer to the central magical glade. They may move onto unrevealed spaces, mountains, lakes, fortified sites or Hero spaces; they do not attack Heroes during this movement. If there is a choice, the player with the lowest-numbered Tactic chooses.",
-        "At the end of the third Round, surviving Horsemen move into the central magical glade and begin the ritual. The space ceases to be a portal and safe space; any Hero there is out of the game. Entering it afterward requires fighting all undefeated Horsemen as an Action. Forced Withdrawal applies if Horsemen remain.",
-        "Reveal a Horseman as soon as its face-down token is on a revealed map space; it remains face up.",
-        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night.",
-        "Optional official variant: The Horsemen's Horses. Add one face-down brown enemy token as each Horseman's horse; flip it when the Horseman is revealed. The horse moves with the Horseman. Defeat of horse awards its normal Fame; if Horseman is defeated but horse is not, discard horse without Fame."
+        "The central space is both a magical glade and a portal. Multiple figures may occupy it. A Hero ending a turn there is removed from the map and returned to the space at the start of their next turn. Player-versus-player combat is not allowed there. The Healing Essence and Imbued With Magic effects still apply, including on the first turn.",
+        "Treat every space at the edge of the map as a coastline space for Coral's Commandeer Vessel Skill.",
+        "At the end of each Round except the last, move each Horseman two spaces closer to the central magical glade. Horsemen may move onto unrevealed spaces, mountains, lakes, fortified sites or spaces containing a Hero; they do not attack Heroes during this movement. If a Horseman has a choice of spaces, the player with the lowest-numbered Tactic chooses.",
+        "At the end of the third Round, surviving Horsemen move into the central magical glade and begin the ritual. The space ceases to be a portal and safe space; any Hero there is out of the game. Thereafter, entering the space requires fighting all undefeated Horsemen as an Action. The Horsemen gain site fortification from the central space, which counts as a fortified site. Forced Withdrawal applies at the end of a turn if any Horsemen remain undefeated.",
+        "Immediately reveal a face-down Horseman token when it is on a revealed map space. It remains face up for the rest of the scenario. Resolve combat using the official Combat Versus a Horseman rules.",
+        "Human player chooses Tactic first; the Dummy takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactic cards from the game.",
+        "Optional official variant — The Horsemen's Horses: place one face-down brown enemy token with each Horseman as its horse. The horse moves with its Horseman and is revealed when the Horseman is revealed. Defeating the horse awards its normal Fame; if the Horseman is defeated but its horse is not, discard the horse without Fame."
       ],
-      "end_condition": "When all Horsemen are defeated; human player has one last turn, Dummy does not.",
+      "end_condition": "When all four Horsemen are defeated, the human player has one last turn; the Dummy Player does not. If the Round ends during this last-turn sequence, the game ends immediately.",
       "victory_condition": "Defeat all four Horsemen before the ritual is completed.",
       "scoring": {
         "base": "Fame",
@@ -332,10 +334,34 @@
           31
         ],
         "dimensions": [
+          "four_round_limit",
+          "predefined_map_tile_counts_and_layout",
+          "central_magical_glade_and_portal",
+          "horsemen_count_level_and_initial_placement",
+          "dummy_player_and_card_skill_setup",
+          "coral_commandeer_vessel_coastline_rule",
+          "central_space_portal_and_magical_glade_effects",
+          "horsemen_movement_timing_and_distance",
+          "horsemen_movement_terrain_and_hero_exceptions",
+          "horsemen_movement_tie_break",
+          "ritual_timing_and_central_space_transition",
+          "central_space_fortification_and_forced_withdrawal",
+          "horseman_reveal_timing",
+          "horseman_combat_reference",
+          "tactic_procedure_and_removal",
+          "official_horsemen_horses_variant",
           "scenario_end",
+          "last_turn_timing",
           "victory_condition",
+          "achievement_scoring",
+          "horseman_defeat_scoring",
+          "all_horsemen_victory_bonus",
+          "early_round_scoring",
+          "dummy_deck_scoring",
+          "end_of_round_announcement_bonus",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
