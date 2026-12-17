@@ -270,6 +270,10 @@ console.log([
 
 const shadesRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
 const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
+const multipleAttacksRule = shadesRules.procedure.find((step) => step.startsWith("Multiple Attacks:"));
+assert(multipleAttacksRule.includes("each attack separately") && multipleAttacksRule.includes("cannot be grouped") && multipleAttacksRule.includes("stop all its attacks") && multipleAttacksRule.includes("only one attack") && multipleAttacksRule.includes("all its attacks are blocked"), "Multiple Attacks must preserve separate attack handling and block conditions");
+const cumbersomeRule = shadesRules.procedure.find((step) => step.startsWith("Cumbersome:"));
+assert(cumbersomeRule.includes("spend Move points") && cumbersomeRule.includes("reduces one attack") && cumbersomeRule.includes("Assign Damage phase") && cumbersomeRule.includes("reduced to 0") && cumbersomeRule.includes("successfully blocked"), "Cumbersome must preserve Move-point reduction, timing and zero-attack blocking");
 const elusiveRule = shadesRules.procedure.find((step) => step.startsWith("Elusive:"));
 assert(elusiveRule.includes("two Armor values") && elusiveRule.includes("Ranged and Siege Attack phases") && elusiveRule.includes("all of that enemy's attacks") && elusiveRule.includes("prevented from attacking") && elusiveRule.includes("reduced to 0") && elusiveRule.includes("both values simultaneously"), "Elusive must preserve its two Armor values, attack-phase timing, successful-block condition, zeroed attack and simultaneous modifiers");
 const assassinationRule = shadesRules.procedure.find((step) => step.startsWith("Assassination:"));
