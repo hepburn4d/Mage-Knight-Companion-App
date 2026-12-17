@@ -1591,7 +1591,7 @@ No further discrepancy was found in these four map-feature procedures during thi
 
 ### Source limitation retained
 
-The one-page MK_individual_reference.pdf is a consolidated player aid, not a complete set of official Site Description cards. The supplied City_Reference_Cards.pdf contains the four City garrison tables, not the 14 official Site Description cards. These aids remain useful discovery/cross-check material, but they do not close the primary-source gap for the complete site-card audit. The Lost Legion rulebook confirms three expansion Site Description cards (Monster Den/Spawning Grounds, Keep/Mage Tower, Ruins/City); their general map-feature rules were checked here, but the complete base-game card set is still not available as a verified readable source.
+The supplied City_Reference_Cards.pdf contains the four City garrison tables and is distinct from the Site Description cards. The Site Description cards have now been checked physically by the project owner, who confirms that their content matches the application's existing Reference > Map Icons entries. The Map Icons entries are therefore accepted as the verified transcription of the physical Site Description cards. There is no outstanding card-set source requirement and no further card transcription is required. Future audit work should focus on checking the rules represented in Map Icons against the official rulebooks and applicable expansion rules, rather than seeking another copy of the card set.
 
 ### Validation
 
@@ -1650,3 +1650,23 @@ The Q&A compendium remains registered as a community reference, secondary only. 
 ### Validation
 
 Automated validation passed in GitHub Actions run 877 on commit `d5707830c0264cd5ffa64e99eeee7eb5a7405ddf`. The latest v0.5.215 GitHub Pages deployment workflow (run 1200) is still in progress.
+
+
+## 80. Site Description card source verification — v0.5.216
+
+**Source:** Physical Site Description cards checked by the project owner; existing application Reference > Map Icons content.
+
+### Finding
+
+The project owner has checked the physical Site Description cards and confirmed that all card data is already represented in the application's Reference > Map Icons section. The earlier audit note describing the complete card set as an outstanding source requirement was incorrect and has been withdrawn.
+
+### Audit decision
+
+- Treat the existing Map Icons entries as the verified transcription of the physical Site Description cards.
+- Do not request further card scans or transcription work.
+- Treat `City_Reference_Cards.pdf` separately: it contains the four City garrison reference tables, not the Site Description card set.
+- Continue checking the Map Icons rules against official rulebooks and expansion sources for accuracy, without treating the card inventory itself as incomplete.
+
+### Status
+
+**Closed — no missing Site Description card data identified.** This closes the source-collection item; it does not imply that every site rule has completed its full rules-accuracy audit.
