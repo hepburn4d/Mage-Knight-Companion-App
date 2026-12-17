@@ -1740,3 +1740,11 @@ body{
 
 /* Tighten vertical spacing between Choose an Opponent buttons · v0.5.330 */
 .dummy-round-panel .hero-tile-grid{row-gap:3px}
+
+
+/* Keep Choose an Opponent rows packed at their natural height · v0.5.331 */
+.dummy-round-panel .hero-tile-grid{
+  align-content:start;
+  grid-auto-rows:max-content;
+  row-gap:7px;
+}
