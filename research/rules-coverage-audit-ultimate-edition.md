@@ -1252,3 +1252,22 @@ The existing Ambush summary captured the two-space trigger and rampaging-enemy a
 ### Validation and scope
 
 Added a regression assertion for the terrain, wall and rampaging-enemy restrictions. This is a precision improvement to the existing official rule record, not a change to the rule. No optional Ambush/Pursuit variants were promoted to default rules. Validation of v0.5.176 is pending.
+
+## 59. Shades of Tezla Pursuit movement and engagement audit — v0.5.177
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed pp.2–3.
+
+### Rule-data refinement
+
+Expanded the existing Pursuit procedure to preserve the full printed sequence and constraints:
+
+- Mark the pursuing enemy with the pursued Hero's Shield; the scenario identifies the pursued Hero.
+- Move pursuing tokens when that Hero ends their movement for the turn, one space at a time, to the closest revealed space that contains neither another player's Hero nor a fortified site. Distance is measured by the fewest revealed spaces.
+- Pursuers may enter mountains and lakes. The pursued Hero chooses among equally close spaces. A token stays put if its current space is at least as close as any legal destination.
+- An already-adjacent pursuer that can attack does not move; the Hero fights it as their action. Pursuers join an assault on a fortified site, and multiple eligible pursuers attack together.
+- A Hero cannot be legally attacked while at a fortified location they are not assaulting or at a location where interaction is possible. Burned monasteries and Magical Glades are explicit allowed exceptions.
+- An undefeated Pursuit token stays in place and flips. At its next movement/attack opportunity it flips back instead; pursuit resumes on following turns.
+
+### Validation and scope
+
+Added regression assertions for end-of-movement timing, destination restrictions, mountain/lake movement, tie choice, adjacent engagement, legal attack locations and the flip-back sequence. Optional Ambush/Pursuit variants remain variants, not default rules. No new scenario behaviour was inferred. Validation of v0.5.177 is pending.
