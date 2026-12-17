@@ -275,4 +275,4 @@ Added regression coverage for the announcement timing, mandatory/optional condit
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
-Source build advanced to v0.5.244. Validation run 1064 (workflow run ID 50071564881) passed all checks, including the new End of Round and Final Scoring depth suite. GitHub Pages deployment for v0.5.244 is pending verification.
+Source build advanced to v0.5.244. Validation run 1064 (workflow run ID 50071564881) passed all checks, including the new End of Round and Final Scoring depth suite. GitHub Pages deployment run 1484 (workflow run ID 50071697425) completed successfully for the v0.5.244 source. The Jekyll build, artifact upload, status report and Deploy to GitHub Pages steps all passed.
