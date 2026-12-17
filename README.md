@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.237 · Suppress text selection on Solo title and Fame controls
+**Version:** v0.5.238 · Refine Dummy Player card marker and preserve draw-history scroll
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
