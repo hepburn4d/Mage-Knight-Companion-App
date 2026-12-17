@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.344 · Reorder Tokens reference cards
+**Version:** v0.5.345 · Fix Tokens reference-card separators
 **Current stage:** Core solo flows and reference implementation; Rules Reference completion pass continuing; solo scenario entries render their structured source data; four site tiles now follow Draconum in Tokens  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
