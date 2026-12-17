@@ -84,6 +84,12 @@ const psychicAttackLine=referenceCardsSource.split("\n").find((line)=>line.start
 assert(psychicAttackLine?.includes("assets/icons/reference/psychic-attack-type.svg"),"Psychic Attack must reference its icon");
 await readFile(new URL("../assets/icons/reference/psychic-attack-type.svg",import.meta.url),"utf8");
 
+const setupRule=records.find((record)=>record.id==="game-setup");
+const roundSequenceRule=records.find((record)=>record.id==="round-sequence");
+assert(setupRule.procedure.some((step)=>step.includes("one Advanced Action card to the Unit offer")), "Game setup must account for Advanced Actions supplied by monasteries already on the map");
+assert(roundSequenceRule.procedure.some((step)=>step.includes("lower position in the Round Order column chooses first")), "Tactic selection ties must use the lower Round Order position");
+assert(!roundSequenceRule.procedure.some((step)=>step.includes("Round Order token is currently higher")), "Tactic selection ties must not award priority to the higher Round Order position");
+
 const movementRule=records.find((record)=>record.id==="movement");
 assert(movementRule.procedure.some((step)=>step.includes("Countryside tile removed from the game during setup")),"Movement must describe tile-deck exhaustion fallback");
 assert(movementRule.procedure.some((step)=>step.includes("add it to the Unit offer")),"Movement must describe the monastery reveal offer");
