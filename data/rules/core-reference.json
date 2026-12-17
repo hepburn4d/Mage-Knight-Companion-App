@@ -360,17 +360,24 @@
       "id": "using-mana",
       "title": "Using Mana",
       "category": "core_mechanics",
-      "summary": "Basic-colour mana is stored as temporary pure mana or persistent crystals. Gold and black mana are temporary special colours with Day/Night restrictions; Source dice are taken only when their mana is to be spent.",
+      "summary": "Mana is either temporary pure mana (a die or Play-area token) or a persistent basic-colour crystal in Inventory. The Source provides one free die per turn plus any additional dice explicitly granted by effects; Day/Night, depleted-die and special-site exceptions govern what can be spent.",
       "procedure": [
-        "The four basic mana colours are red, blue, white and green. They can exist as pure mana or as crystals.",
-        "Pure mana is represented by a mana die or mana token in the Play area. When gained, it must be used before the end of the player's turn or it disappears.",
-        "Crystals are mana tokens stored in the player's Inventory on their Hero card. A player may store up to three crystals of each basic colour.",
-        "A crystal may be turned into pure mana at any moment during the player's turn. Pure mana cannot be turned into crystals unless an effect specifically allows it.",
-        "Gold and black are special mana colours and exist only as pure mana; they cannot be stored as crystals.",
-        "During Day, gold mana may be used as any one basic colour, while black mana cannot be used. During Night, black mana may be used to amplify eligible basic-colour effects, while gold mana cannot be used.",
-        "The Source represents pure mana in the world. During a turn, a player may take one mana die from the Source when they are ready to use the mana shown on it. They must use that mana and cannot take a die and then decline to spend it.",
-        "At the end of the turn, reroll each die taken from the Source and return it to the Source.",
-        "During Day, any Source die showing black mana is immediately depleted. During Night, any Source die showing gold mana is immediately depleted. Depleted dice generally cannot be used and should be placed in the depleted area of the Source."
+        "The four basic colours of mana are red, blue, white and green. Basic-colour mana can exist as pure mana or as a crystal.",
+        "Pure mana is represented by a mana die or a mana token in the player's Play area. A mana token gained from an effect is available during the player's turn; unused mana tokens are normally returned to the bank during the End-of-Turn sequence.",
+        "Crystals are represented by mana tokens stored in the Inventory on the player's Hero card. A player may store up to three crystals of each basic colour; gold and black crystals do not exist.",
+        "A crystal may be turned into pure mana at any moment during its owner's turn by moving it from Inventory into the Play area. Pure mana cannot be turned into a crystal unless a card or effect specifically allows it.",
+        "When an effect instructs a player to gain a crystal of a basic colour and they already have three crystals of that colour, they gain a mana token of that colour in the Play area instead. Specific rewards such as a Crystal Mine or a combat reward have their own explicit over-cap handling; see the exceptions.",
+        "Gold and black are the two special colours and exist only as pure mana. During Day, gold mana may be used as any one basic colour; black mana normally cannot be used. During Night, black mana can amplify basic-colour mana for eligible effects; gold mana normally cannot be used.",
+        "The Source is the shared pool of mana dice. At the start of a Round, roll the number of dice specified by setup (the number of actual players plus two); at least half must show basic colours. Reroll all gold and black dice as necessary until at least half the Source shows basic colours.",
+        "Each player may take and use one free mana die from the Source during their turn. Take the die only when ready to spend its mana; the mana must be used immediately and cannot be held for later in the turn.",
+        "A card or other effect that instructs a player to take or use a Source die grants a separate use and does not consume the player's one free Source die for the turn. Follow any restriction in that effect.",
+        "Unless an effect says otherwise, mana from a Source die may be used for any eligible mana cost or effect. At the end of the player's turn, reroll every Source die they took and used and return it to the Source.",
+        "During Day, any Source die showing black mana is depleted; during Night, any Source die showing gold mana is depleted. Keep depleted dice in the depleted area of the Source. A depleted die is normally unusable, but being depleted does not itself prevent a player from taking it if an effect or special rule permits; whether its mana can be spent is a separate question.",
+        "When taking a gold die from the Source during Day, immediately choose which basic colour it represents and immediately spend it. Do not carry it into a Dungeon or Tomb and decide its colour or spend it there. If an effect such as Crystallize immediately turns it into a basic-colour crystal, that crystal can later be used normally.",
+        "Unless an effect explicitly permits otherwise, black mana cannot be used during Day and gold mana cannot be used during Night. Gold mana can only substitute for one of the four basic colours; it cannot become black. Black mana is not a wildcard and cannot substitute for another colour unless an effect explicitly says so.",
+        "At a Dungeon or Tomb, it is always Night for mana purposes. This can permit black mana from the Source to be used during a Day Round, but only effects that are usable during combat may be played there.",
+        "Mana tokens gained while it is not the player's turn are retained until used or until the end of that player's upcoming turn, whichever occurs first, even if that turn does not include an End-of-Turn sequence. Crystals cannot be converted into mana tokens outside their owner's turn.",
+        "At End-of-Turn step 3a, unused mana tokens are returned to the bank. A mana token gained after that step remains until used or until step 3a of the next End-of-Turn sequence, whichever comes first."
       ],
       "keywords": [
         "mana",
@@ -392,6 +399,7 @@
       ],
       "source_id": "ultimate_edition_rulebook_2018",
       "printed_pages": [
+        3,
         5
       ],
       "applies_to": [
@@ -401,12 +409,18 @@
         "shades_of_tezla"
       ],
       "exceptions": [
-        "A player may store no more than three crystals of each basic colour; an effect that would grant a fourth crystal of a colour instead grants a mana token of that colour to the Play area as pure mana.",
-        "Gold mana is usable only during Day and substitutes for one basic colour; black mana is usable only during Night and has no effect by itself, instead amplifying basic-colour mana for eligible effects.",
-        "Gold and black mana cannot be crystallized.",
-        "Pure mana cannot normally be crystallized; a card or effect must specifically allow it.",
-        "Source dice are taken only when the player is ready to spend their mana; a taken die cannot be left unused.",
-        "Black Source dice are depleted during Day; gold Source dice are depleted during Night. Depleted dice cannot generally be used."
+        "Printed rulebook (p.5): a general effect that grants a crystal when the player already has three of that colour grants a mana token in the Play area instead. The printed Crystal Mine and combat-reward procedures are specific exceptions: if the player already has three crystals of the relevant colour, those rewards give nothing rather than a mana token.",
+        "Compendium clarification (p.5, Mana S3/S9): a fourth crystal from a Mine or combat reward gained after End-of-Turn step 3a gives nothing, not even a mana token. Do not generalize the general gain-a-crystal conversion to these specific rewards.",
+        "Compendium clarification (p.5, Mana Q1–Q2): Source dice taken because an effect says to take a die are additional to the one free Source die each turn. A player may use such additional dice even if they have not used their free die.",
+        "Compendium clarification (p.5, Mana S3): depleted Source dice may still be taken; whether their mana can actually be used is a separate matter. Day/Night restrictions apply to mana tokens and Source dice alike.",
+        "Compendium clarification (p.5, Mana S3/S7): a Dungeon or Tomb is always Night for mana purposes. Black Source mana may therefore be used there during a Day Round, but only combat-usable effects may be played. The basic effect of Mana Pull is a named exception that can use black mana as any colour.",
+        "Compendium clarification (p.5, Mana S5): a gold Source die taken during Day must be assigned a basic colour and spent immediately. It cannot be carried into a Dungeon/Tomb. It may be immediately converted by Crystallize into a basic-colour crystal, which can then be carried and used later.",
+        "Compendium clarification (p.5, Mana S6): gold is wild only among the four basic colours and cannot be used as black; black is not wild and can represent another colour only when a specific effect says so.",
+        "Compendium clarification (p.5, Mana S4): Daytime gold mana can pay ordinary basic-colour costs, including Altar costs and Mage Tower Spell purchases.",
+        "Compendium clarification (p.5, Mana Q8/S9 and p.6, Mana Q10): a mana token gained outside its owner's turn persists until used or until the end of the upcoming turn; crystals remain in Inventory and cannot be converted into mana outside the owner's turn. Mana tokens and crystals use the same physical tokens but are distinguished by their location.",
+        "Compendium clarification (p.6, Mana S11): spending red or blue mana to power an effect that grants Attack or Block does not make those points Fire or Ice; the effect text must explicitly say so.",
+        "Compendium clarification (p.6, Mana S12–S13): all Source dice taken and used are rerolled at End of Turn. The half-basic-colour condition is enforced when setting up the Source at the start of a Round; do not reroll dice mid-Round merely because later returns produce more gold/black dice.",
+        "Expansion-specific card/site exceptions override the general colour rules only as their text states. Dungeon/Tomb handling and Mana Pull are explicit examples; they do not make gold/black mana generally interchangeable."
       ],
       "related_rule_ids": [
         "round-sequence",
@@ -416,7 +430,11 @@
         "end-of-turn"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "player-turn",
