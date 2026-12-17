@@ -12,13 +12,6 @@
     "opponent": "standard_dummy",
     "solo_tactic_selection": "Human player chooses first; Dummy Player takes one random remaining Tactic.",
     "solo_tactic_removal": "At the end of each Day or Night, remove both used Tactic cards. Each Tactic is picked exactly once.",
-    "remove_competitive_spells": [
-      109,
-      110,
-      111,
-      112
-    ],
-    "remove_competitive_interactive_skill": true,
     "end_sequence": "When scenario end condition is triggered, human player takes one last turn; Dummy Player does not.",
     "map_setup_clarifications_source": "community_qa_2026_12_09"
   },
@@ -38,14 +31,17 @@
         "cities": "Cities may not be conquered or entered.",
         "dummy_player": "standard",
         "countryside_tile_order": "ascending_tile_number",
-        "countryside_tile_order_source": "apocalypse_dragon_rulebook_2026"
+        "countryside_tile_order_source": "ultimate_edition_rulebook_2018"
       },
       "special_rules": [
         "Use the two-player setup with 8 Countryside tiles.",
         "Adjust the game length to four rounds (two days and two nights).",
-        "Use the special Tactic selection rules from Solo Conquest.",
-        "The player may ignore the Dummy Player for a pressure-free first learning game; this is an optional introductory alternative, not the standard solo mode.",
-        "Arrange the Countryside tiles in ascending numerical order; this is the First Reconnaissance exception to the normal shuffled Countryside tile stack."
+        "Use the Solo Conquest Tactic-selection rules: the player chooses first and the Dummy Player takes one random remaining Tactic; remove both used Tactics at the end of each Day or Night so each is picked exactly once.",
+        "Score 1 Fame whenever you reveal a new tile, regardless of tile type.",
+        "No Elite Units are used in this scenario.",
+        "Do not reveal Spells and Advanced Action cards until they are needed for the first time.",
+        "Arrange the Countryside tiles in ascending numerical order.",
+        "The Dummy Player may optionally be ignored for a pressure-free introductory game; this is an optional learning alternative, not the standard solo variant."
       ],
       "scenario_end": "When the city is revealed, player has one last turn; Dummy Player does not.",
       "victory_condition": "Reveal the city.",
@@ -53,9 +49,9 @@
         "base": "Fame",
         "achievements": "standard",
         "titles": false,
-        "scenario_specific_bonus": "Not specified in Ultimate Edition p.18; use the later Apocalypse Dragon solo scenario-book scoring where that version is in use."
+        "scenario_specific_bonus": "The Ultimate Edition First Reconnaissance solo variant specifies no additional scenario-specific scoring bonus. The +1 Fame per newly revealed tile is awarded during play."
       },
-      "notes": "The Apocalypse Dragon scenario book provides a later solo summary on p.23; use it as an additional official source for scenario-specific setup and scoring details where applicable."
+      "notes": "Audited against Ultimate Edition Rulebook p.18. Do not import Apocalypse Dragon p.23 changes (competitive Spell/Skill removal, Gold Unit exclusion or its separate goal/time scoring) into the Ultimate Edition base solo variant."
     },
     {
       "id": "solo_conquest",
@@ -81,9 +77,9 @@
       },
       "special_rules": [
         "Remove the four competitive Spells (Ultimate Edition card numbers 109–112) from the Spell deck.",
-        "Remove the one interactive Skill marked in the rulebook from the player's Skill deck.",
-        "Player chooses Tactic first; Dummy Player takes one random remaining Tactic.",
-        "At the end of each Day or Night, remove both used Tactic cards. Each Tactic is picked exactly once."
+        "Remove the one interactive Skill marked by the icon in the Ultimate Edition rulebook from the player's Skill deck.",
+        "Player chooses a Tactic first; the Dummy Player takes one random remaining Tactic.",
+        "At the end of each Day or Night, remove both used Tactic cards from the game. Each Tactic card is picked exactly once."
       ],
       "scenario_end": "When all cities are conquered, player has one last turn; Dummy Player does not.",
       "victory_condition": "Defeat all cities.",
@@ -104,7 +100,8 @@
           "note": "The official Solo Conquest scoring list on Ultimate Edition p.19 does not explicitly include City Leader victory points, while the scoring card groups those points under Conquest Scenarios. Community interpretations differ; do not hard-code either choice."
         }
       },
-      "official_conversion_permission": "The rulebook says any other mission may be played solo using similar setup modifications and special rules as this mission. This is a general conversion permission, not a dedicated solo scenario write-up."
+      "official_conversion_permission": "The rulebook says any other mission may be played solo using similar setup modifications and special rules as this mission. This is a general conversion permission, not a dedicated solo scenario write-up.",
+      "notes": "Audited against Ultimate Edition Rulebook p.19. The scenario permits adjustment of city levels and use of a Megapolis as variants; these are optional difficulty choices, not the default setup."
     }
   ]
 }
