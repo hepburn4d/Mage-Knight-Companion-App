@@ -1684,6 +1684,171 @@
       "record_ids": [
         "scenario-scoring"
       ]
+    },
+    {
+      "id": "forced-withdrawal",
+      "title": "Forced Withdrawal",
+      "category": "turn_sequence",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        7,
+        11
+      ],
+      "keywords": [
+        "forced withdrawal",
+        "unsafe space",
+        "backtrack",
+        "movement route",
+        "Wound",
+        "safe space",
+        "end of turn"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "forced-withdrawal"
+      ]
+    },
+    {
+      "id": "greatest-quester",
+      "title": "Greatest Quester Variant",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "keywords": [
+        "Greatest Quester",
+        "Quest points",
+        "variant",
+        "final scoring"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "greatest-quester"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-in-place-of-city",
+      "title": "The Apocalypse Dragon in Place of a City",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "city replacement",
+        "variant",
+        "unconquered city"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-in-place-of-city"
+      ]
+    },
+    {
+      "id": "randomized-apocalypse-dragon-head-levels",
+      "title": "Apocalypse Dragon: Randomized Levels of Heads",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "randomized head levels",
+        "variant",
+        "head level"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "randomized-apocalypse-dragon-head-levels"
+      ]
+    },
+    {
+      "id": "alternative-random-mana-crystal-rewards",
+      "title": "Alternatives When Gaining a Random Mana Crystal",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        45
+      ],
+      "keywords": [
+        "random mana crystal",
+        "alternative rewards",
+        "variant",
+        "Faction token",
+        "Quest"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "alternative-random-mana-crystal-rewards"
+      ]
+    },
+    {
+      "id": "mage-knight-in-a-city",
+      "title": "Mage Knight in a City",
+      "category": "official_variant",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43,
+        44
+      ],
+      "keywords": [
+        "Mage Knight in a City",
+        "city",
+        "Hero card",
+        "garrison",
+        "variant"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "mage-knight-in-a-city"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-quest-card-faq",
+      "title": "Apocalypse Dragon FAQ: Individual Quest Cards",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        47
+      ],
+      "keywords": [
+        "Quest card FAQ",
+        "Magic Familiars",
+        "Knock Out",
+        "multiple enemies",
+        "destroyed monasteries",
+        "Volkare"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-quest-card-faq"
+      ]
+    },
+    {
+      "id": "apocalypse-dragon-general-faq",
+      "title": "Apocalypse Dragon Rulebook FAQ: General Card, Quest and Scenario Clarifications",
+      "category": "official_faq",
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        46,
+        47
+      ],
+      "keywords": [
+        "publisher FAQ",
+        "Combat Healer",
+        "Coordinated Attack",
+        "Commandeer Vessel",
+        "Fate cards",
+        "inhabited sites",
+        "The Fractured Lands"
+      ],
+      "record_file": "data/rules/apocalypse-dragon-reference.json",
+      "record_ids": [
+        "apocalypse-dragon-general-faq"
+      ]
     }
   ]
 }

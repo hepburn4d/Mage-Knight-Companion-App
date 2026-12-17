@@ -1907,3 +1907,52 @@ Volkare's Camp in Place of a City is an optional variant for scenarios without V
 ## 93. Optional Volkare camp selector guidance — v0.5.229
 
 Implemented the approved discoverability recommendation as a collapsed, contextual note on the Solo Conquest setup selector only. The note explains that the camp replaces an unconquered enemy city only in a scenario without Volkare, identifies the stationary/city-like rules and warns against importing Return/Quest procedures. Source link text identifies Lost Legion printed p.11 and the searchable Reference rules topic. No new scenario was created, no default setup changed and no other scenario selector was modified. Regression coverage verifies the variant appears only on Solo Conquest selector metadata and retains the compatibility restriction.
+
+
+## 94. Rules Reference completion pass — solo indexing, authority labels and Shades of Tezla source audit (v0.5.341)
+
+**Scope:** Rules catalogue discoverability, authority presentation, related-rule navigation and a source-level completeness check of the general Shades of Tezla rules. This is a focused completion increment, not a declaration that the entire rules reference is complete.
+
+### Catalogue corrections
+
+Added the eight solo-scope rule records that already existed in structured data but were not discoverable from the Rules catalogue:
+
+- Forced Withdrawal (Ultimate Edition, printed pp.7 and 11).
+- Greatest Quester (Apocalypse Dragon, p.43).
+- The Apocalypse Dragon in Place of a City (p.43).
+- Randomized Levels of Dragon Heads (p.43).
+- Alternatives When Gaining a Random Mana Crystal (p.45).
+- Mage Knight in a City (pp.43–44).
+- Individual Quest Card FAQ (p.47).
+- General Apocalypse Dragon FAQ (pp.46–47).
+
+Player versus Player Combat remains intentionally unindexed because this application is solo-only. No multiplayer rules were removed from the underlying source records.
+
+### Shades of Tezla general-rule source audit
+
+The supplied official Shades of Tezla rulebook was checked directly, printed pp.2–5:
+
+- **p.2:** faction sorting and random-faction selection, faction-pile exhaustion, faction variants, and Defend, Vampiric and Ambush procedures.
+- **p.3:** Pursuit movement, legal attack conditions, pursuit token flip/recovery, optional Ambush and Pursuit variants, faction-token use/exchange/recycling/Knock Out/final scoring, and the optional Just Fame rule.
+- **p.4:** reprinted Lost Legion multiple-attack and enemy ability procedures, plus Hidden Valley, Graveyard and Necropolis movement and Day/Night rules.
+- **p.5:** Faction Leader setup, level-dependent Armor/Attacks, attack and block procedure, post-combat level movement, Fame, faction-token exclusion and cooperative assault.
+
+The existing Shades records cover these general-rule topics. Lost Legion records provide the shared enemy abilities reprinted on Shades p.4. The individual faction-token abilities remain on the physical faction-token reference card; the application points users to that component rather than inventing or paraphrasing token-face effects. Scenario-specific setup remains in the four official Shades solo scenario records. No unsupported rules were added.
+
+### Rules Reference usability and source authority
+
+- Added catalogue links for the eight solo-scope orphan records.
+- Added visible authority labels to distinguish official rules, publisher FAQs, official variants and community Q&A secondary material.
+- Source notes now show printed page provenance and explicitly state that the community Compendium is unofficial, secondary and does not cover Apocalypse Dragon.
+- Added expandable-record cross-links using existing related-rule IDs; no duplicate rule content was created.
+- Corrected the Rules filter so integrated Ultimate Edition core rules remain visible when a player selects an expansion on its own, including Apocalypse Dragon. This restores the intended inherited-core behaviour already asserted by the repository tests.
+- Corrected two stale test expectations for Apocalypse Dragon solo source pages after checking the supplied rulebook: Against the Horsemen uses printed pp.28–30; Against the Dragon's shared and solo procedures span pp.31–37.
+- Added regression assertions for the new catalogue links, related-rule integrity, solo-only PvP exclusion and the principal Shades source sections.
+
+### Documentation and validation boundary
+
+The source register and README were updated to reflect the current structured reference count and the remaining coverage boundary. The Rules catalogue remains marked partial: indexing the known orphan records and verifying Shades general rules does not close every base-game, expansion, site-card, card-interaction or scenario-specific audit question.
+
+No gameplay rules engine, tracker behaviour, scenario setup or scoring logic was changed.
+
+**Validation:** repository-side automated checks are added/updated in `tests/validate-data.mjs`. They must be run by the repository's Node/GitHub Actions workflow before this increment is considered validated. No browser/mobile playtest or deployment is claimed.
