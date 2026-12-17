@@ -1213,3 +1213,16 @@ The v0.5.172 GitHub Actions run passed JavaScript syntax checks and all six doma
 ### Outcome and limits
 
 This is a test-to-source wording alignment only. Cooperative Dragon rules remain sourced to printed pp.10–11, and the existing procedure continues to preserve participant agreement, turn forfeiture, adjacency, independent Round Order combats, the Control head's effect on all participants, and delayed head-marker movement. Validation of v0.5.173 is pending.
+
+
+## 56. Faction-token recycling validation alignment — v0.5.174
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.6.
+
+### Validation repair
+
+After the cooperative Dragon assertion was aligned in v0.5.173, the next structured-data validation run advanced to a pre-existing Faction-token recycling assertion and failed. The test expected “reshuffle the discarded tokens”, while the official-rule record states “reshuffle its discarded tokens to make a new draw pile”. Updated the assertion to match the existing source-derived procedure. The rule data is unchanged: each faction's discard pile is recycled into its own draw pile when that draw pile runs out.
+
+### Outcome and limits
+
+This is another test wording alignment, not a rules change. The card-specific effects of the 24 Faction tokens remain outside the available source evidence; this repair concerns only the general token-pile lifecycle on p.6. Validation of v0.5.174 is pending.
