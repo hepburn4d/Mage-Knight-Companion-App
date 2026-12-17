@@ -90,6 +90,20 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "shades_of_tezla_rulebook_2015",
+        "printed_pages": [
+          6,
+          7
+        ],
+        "dimensions": [
+          "end_condition",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -156,6 +170,20 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "shades_of_tezla_rulebook_2015",
+        "printed_pages": [
+          9,
+          10
+        ],
+        "dimensions": [
+          "end_condition",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -218,6 +246,20 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "shades_of_tezla_rulebook_2015",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "dimensions": [
+          "end_condition",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -277,7 +319,21 @@
         "Receive 6 Influence per starting level to spend. If any Influence remains, gain 1 Fame.",
         "Return unselected cards to decks; arrange Units; shuffle purchased cards into starting Deed deck; draw to Hand limit.",
         "Each player also receives two crystals of the colours shown at the bottom of their Hero card."
-      ]
+      ],
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "shades_of_tezla_rulebook_2015",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "dimensions": [
+          "end_condition",
+          "victory_condition",
+          "scoring"
+        ]
+      }
     }
   ],
   "source_id": "shades_of_tezla_rulebook_2015"
