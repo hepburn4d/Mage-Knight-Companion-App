@@ -219,7 +219,7 @@
         "After combat, move the level marker to the next level not marked by a player's Shield. If level 1 is marked, the leader is defeated and its level marker is removed.",
         "The accompanying enemy count is determined by the leader's initial scenario level; do not add new enemies when the leader is reduced in level.",
         "Gain the Fame shown for the levels defeated. Defeating a Faction Leader does not award a faction token.",
-        "Cooperative assaults follow the cooperative city-assault procedure. All participants must agree, be adjacent, move into the leader's space in turn order and resolve their allocated combat independently. Each player may choose whether to target the leader. The leader's level marker moves only after all participants finish. If the leader is defeated during a cooperative assault, remove its figure from the map and the player who initiated the assault moves to its space."
+        "Cooperative assaults follow the cooperative city-assault procedure. All players must agree to the assault and proposed distribution of enemies; all players except the active player forfeit their next turn. All participants must be adjacent to the leader's space. Resolve their allocated combat independently, one by one in turn order, with each participant moving into the leader's space before their combat and taking no other movement. Each player may choose whether to target the leader, and all participants suffer the leader's attacks normally. The leader's level marker moves only after all participants finish. If the leader is defeated during a cooperative assault, remove its figure from the map and the player who initiated the assault moves to its space."
       ],
       "keywords": [
         "Faction Leader",
@@ -250,7 +250,7 @@
         "arcane-immunity"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "shades-publisher-faq",
