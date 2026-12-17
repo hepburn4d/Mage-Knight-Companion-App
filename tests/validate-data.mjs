@@ -510,3 +510,33 @@ assert(volkareById.volkares_quest.end_conditions.some(x=>x.condition.includes("a
 assert(volkareById.volkares_quest.victory_condition.includes("before he enters the portal"));
 assert(volkareById.volkares_quest.scoring.volkare_defeat_bonus_formula.includes("2 × cards remaining"));
 assert(volkareSolo.common.shared_solo_setup.deck_exhaustion.includes("scenario-specific"),"Volkare deck exhaustion must remain scenario-specific");
+
+ 
+const lostLegionRules=data["data/rules/lost-legion-reference.json"].records;
+const offerControl=lostLegionRules.find(record=>record.id==="control-over-offers-solo");
+const volkareLevelVariant=lostLegionRules.find(record=>record.id==="adjusting-volkares-level");
+assert(offerControl,"Missing Control Over the Offers (Solo) rule");
+assert.equal(offerControl.status,"optional_variant","Offer control must remain an optional variant");
+assert.deepEqual(offerControl.printed_pages,[12]);
+assert(offerControl.procedure.some(step=>step.includes("always remove the bottom-most card from each offer")),"Offer control must preserve normal bottom-card removal");
+assert(offerControl.procedure.some(step=>step.includes("middle card from one or both offers")&&step.includes("two to four cards")),"Offer control must permit optional middle-card removal");
+assert(offerControl.procedure.some(step=>step.includes("before revealing new cards")),"Offer control choice must happen before revealing replacement cards");
+assert(volkareLevelVariant,"Missing Adjusting Volkare's Level variant");
+assert.equal(volkareLevelVariant.status,"optional_variant","Volkare level adjustment must remain optional");
+assert.deepEqual(volkareLevelVariant.printed_pages,[12]);
+assert(volkareLevelVariant.procedure.some(step=>step.includes("All players must agree")),"Volkare level adjustment requires unanimous agreement");
+assert(volkareLevelVariant.procedure.some(step=>step.includes("before the first real fight")&&step.includes("troops are revealed")),"Volkare level adjustment must stop before first troop reveal");
+assert(volkareLevelVariant.exceptions.some(step=>step.includes("maximum adjustment")&&step.includes("one level")),"Solo level adjustment must be capped at one level per Round");
+const lostLegionCatalog=data["data/rules/catalog.json"].rules;
+assert(lostLegionCatalog.some(rule=>rule.id==="control-over-offers-solo"&&rule.record_ids.includes("control-over-offers-solo")),"Control Over Offers must be indexed in the rules catalogue");
+assert(lostLegionCatalog.some(rule=>rule.id==="adjusting-volkares-level"&&rule.record_ids.includes("adjusting-volkares-level")),"Adjusting Volkare's Level must be indexed in the rules catalogue");
+const returnExhaustion=volkareById.volkares_return_epic.deck_exhaustion;
+assert.equal(returnExhaustion.status,"official_rule");
+assert.deepEqual(returnExhaustion.printed_pages,[15]);
+assert(returnExhaustion.rule.includes("as if a Spell were revealed")&&returnExhaustion.rule.includes("blue for direction")&&returnExhaustion.rule.includes("reroll no die"),"Return Frenzy must use Spell movement twice, blue direction and no die reroll");
+assert.equal(volkareById.volkares_return_blitz.deck_exhaustion_inherits_from,"volkares_return_epic","Return Blitz must inherit Return's Frenzy rule");
+const questExhaustion=volkareById.volkares_quest.deck_exhaustion;
+assert.equal(questExhaustion.status,"official_rule_no_frenzy_substitute_specified");
+assert.deepEqual(questExhaustion.printed_pages,[19]);
+assert.equal(questExhaustion.fallback,"none_specified_by_source","Do not invent a Quest deck-exhaustion Frenzy fallback");
+assert(questExhaustion.source_expectation.includes("always have enough cards"),"Quest deck construction must retain the rulebook's sufficient-deck expectation");
