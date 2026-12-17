@@ -159,7 +159,7 @@ export const referenceCardGroups=[
 ["Level 5","Attack 8 (green droplet symbol); Armor 10; Fame 8+."],
 ["Level 6","Attack 9 (green droplet symbol); Armor 11; Fame 9+."]]]
 ]}
-,{title:"Quest reference",items:[
+,{title:"Quests",items:[
 ["Quest types","Simple: No Shield token; only 1 step. Personal: Use one player’s Shield token to mark their progress. Independent: Use one or more players’ Shield tokens to mark their progress. Collective: Use one neutral Shield token to mark collective progress.",null,[
 ["Simple quest","No Shield token is used. The quest has only one step."],
 ["Personal quest","One player’s Shield token marks that player’s progress."],
