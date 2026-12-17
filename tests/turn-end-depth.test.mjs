@@ -33,7 +33,7 @@ assert.match(endText, /If your hand is already above the limit, do not discard d
 assert.match(endText, /Long Night may be used during the draw itself/);
 assert.match(endText, /cannot use Skills, Spells or other effects/);
 assert.match(endExceptions, /return mana tokens, not mana crystals/);
-assert.match(endExceptions, /cannot be used during the sequence/);
+assert.match(endExceptions, /no longer be used during the sequence/);
 
 const forcedText = forced.procedure.join(" ");
 const forcedExceptions = forced.exceptions.join(" ");
