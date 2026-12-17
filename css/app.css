@@ -1318,3 +1318,21 @@ body::before{
 body{
   padding-bottom:calc(92px + env(safe-area-inset-bottom)) !important;
 }
+
+
+/* Restore the Fame-level progression indicator beneath its heading · v0.5.297 */
+.fame-progress-track{
+  display:block;
+  width:100%;
+  height:8px;
+  margin:2px 0 10px;
+  border:1px solid rgba(112,83,47,.28);
+  border-radius:8px;
+  background:#c9b894;
+  overflow:hidden;
+}
+.fame-progress-track .xp-fill{
+  min-width:0;
+  background:linear-gradient(90deg,#8f5527,#d5a64e,#e8c77e);
+  box-shadow:0 0 5px rgba(169,107,45,.28);
+}
