@@ -1072,16 +1072,19 @@ body{
   min-height:100vh;
   min-height:100dvh;
   padding-bottom:calc(68px + env(safe-area-inset-bottom));
-  background:#e7d4b0;
+  background:transparent;
 }
 body::before{
   content:"";
   position:fixed;
-  z-index:-1;
+  z-index:0;
   inset:0;
   pointer-events:none;
   background:#e7d4b0 url("../assets/paper-background.jpg") center center / 100% 100% no-repeat;
 }
+/* Keep the parchment layer above the body canvas and below all app content. */
+body>*{position:relative;z-index:1}
+
 #app.app-shell{
   min-height:calc(100vh - 68px);
   min-height:calc(100dvh - 68px);
@@ -1682,4 +1685,11 @@ body{
   border-color:rgba(224,203,238,.32);
   background:rgba(16,10,21,.48);
   color:#eadcf2;
+}
+
+
+/* Mobile footer artwork: trim a small amount from its upper edge · v0.5.315 */
+.bottom-nav{
+  background-size:100% calc(100% + 10px) !important;
+  background-position:center bottom !important;
 }
