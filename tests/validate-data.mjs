@@ -103,6 +103,14 @@ assert(movementRule.procedure.some((step)=>step.includes("add it to the Unit off
 assert(movementRule.procedure.some((step)=>step.includes("safe space")),"Movement must describe safe-space requirements for direct movement");
 assert(movementRule.procedure.some((step)=>step.includes("another player's figure")),"Movement must describe movement through player-occupied spaces");
 
+const woundsRule=records.find((record)=>record.id==="wounds-healing");
+assert(woundsRule.procedure.some((step)=>step.includes("Wounds from your hand only")), "Healing must target Hero Wounds in hand only");
+assert(woundsRule.procedure.some((step)=>step.includes("normally removes only one Wound")), "Healing effects must default to one Unit Wound");
+assert(woundsRule.procedure.some((step)=>step.includes("A Magical Glade is not a Healing effect")), "Magical Glade removal must remain distinct from Healing");
+const knockoutRule=records.find((record)=>record.id==="combat");
+assert(knockoutRule.exceptions.some((step)=>step.includes("Poison damage that sends Wounds to the discard pile does not count")), "Poison discard damage must not count toward Knockout");
+assert(knockoutRule.exceptions.some((step)=>step.includes("Knocked Out only once per turn")), "Knockout may occur only once per turn");
+
 const interactionRule=records.find((record)=>record.id==="interaction");
 const combatRule=records.find((record)=>record.id==="combat");
 const endTurnRule=records.find((record)=>record.id==="end-of-turn");
