@@ -727,3 +727,13 @@ assert(lostLegionCatalog.find(rule=>rule.id==="slowing-down-the-leader-competiti
 assert(lostLegionCatalog.some(rule=>rule.id==="volkare-camp-in-place-of-city"));
 assert(lostLegionCatalog.some(rule=>rule.id==="more-players-lost-legion"));
 assert(lostLegionCatalog.some(rule=>rule.id==="slowing-down-the-leader-competitive"));
+
+
+// Checkpoint 93 — Optional Volkare camp guidance in the compatible scenario selector.
+const selectorCatalog=JSON.parse(await readFile(new URL("../data/scenarios/official-solo-catalog.json",import.meta.url),"utf8"));
+const soloConquestSelector=selectorCatalog.dedicated_solo_scenarios.find(s=>s.id==="solo_conquest");
+const firstReconSelector=selectorCatalog.dedicated_solo_scenarios.find(s=>s.id==="first_reconnaissance_solo");
+assert(soloConquestSelector.optional_variants.some(v=>v.id==="volkare-camp-in-place-of-city"));
+assert(soloConquestSelector.optional_variants[0].compatibility.includes("does not already include Volkare"));
+assert(soloConquestSelector.optional_variants[0].printed_pages.includes(11));
+assert(!firstReconSelector.optional_variants?.some(v=>v.id==="volkare-camp-in-place-of-city"));
