@@ -212,3 +212,24 @@ Added a dedicated regression test for both sections, source provenance, printed 
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.235. The application version markers in `js/app.js` and `js/reference.js` were aligned with the v0.5.235 site build marker after the subsequent documentation/CSS-only increments. Automated validation passed in GitHub Actions run 1008 (run ID 50066942423) on commit `a04d91081ddf56e155c84ab0bda098a7345362f6`. All syntax, Map Icons, core-rule depth, new Movement/Interaction depth assertions, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured-data checks passed. GitHub Pages deployment run 1408 (run ID 50066940949) completed successfully on the same commit; build, deploy and report-build-status jobs all succeeded. The validation/deployment runs were triggered before the final report-only documentation commit.
+
+
+## Checkpoint 99 — Combat with Enemies and Player versus Player Combat
+
+Compared the app's Combat with Enemies record and the new Player versus Player Combat record with the supplied official *Mage Knight Board Game: Ultimate Edition Rulebook*, September 2018.
+
+Combat with Enemies (printed pages 8–10): checked phase order and timing, Ranged/Siege restrictions and Fortification, resistance calculations, Block efficiency and Swift, Summon timing and replacement, damage assignment to Units and Hero, resistant Unit damage handling, Brutal/Poison/Paralyze, Knock Out timing, final Attack phase and combat outcomes. The record was expanded to make explicit the damage and special-ability handling that is easy to misapply in play. The official source distinguishes damage assigned to a resistant Unit from a Wound actually placed; a Unit assigned damage cannot be assigned damage again in that combat even when resistance prevented a Wound.
+
+Player versus Player Combat (printed pages 12–13): added a dedicated official-rule record covering eligibility and prohibited spaces/timing, aggressor/defender roles, Full versus Partial Attendance, the two combat phases and their different starting players, partial Ranged/Siege blocking versus fully efficient Melee blocking, attacker-assigned damage and Armor thresholds, Artifact theft, forced retreat, draw/victory Fame and special effects.
+
+Added regression tests for both records, printed-page provenance, core combat timing, damage distinctions, attendance choices, phase sequencing, blocking efficiency, retreat and outcome rules. Wired the new test into the repository validation workflow.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 7/18 solo-relevant topic areas have now received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat); 11 remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.236. Automated validation and GitHub Pages deployment are pending verification.
