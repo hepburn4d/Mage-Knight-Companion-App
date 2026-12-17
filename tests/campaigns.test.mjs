@@ -34,3 +34,5 @@ for(const campaign of data.campaigns){
   assert.equal(visited.size,sections.size,`Every section must be reachable from ${campaign.start} in ${campaign.id}.`);
 }
 console.log("Campaign graph and scenario-reference tests passed.");
+
+assert(data.rules.higher_level_procedure.some(step=>step.includes("Advanced Actions in the Units offer")&&step.includes("Do not return Advanced Actions that other players did not choose")),"Campaign carry-over must include the full Advanced Action replenishment pool and preserve unchosen cards");
