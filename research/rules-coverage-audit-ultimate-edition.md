@@ -1342,3 +1342,7 @@ The rulebook leaves sorting, placement and use to scenario instructions; this re
 The v0.5.180 GitHub Actions run failed only in the new structured-data assertion for optional faction-token use. All application syntax, Dummy Player, Volkare, scenario guide, Proxy Player, campaign scoring, and session persistence checks passed. The structured-data validator also passed its JSON, source, Hero, topic, rule-record and scenario checks before reaching the new assertion.
 
 The assertion expected the wording "mixed in with the regular enemy tokens" and "used instead of them". The authoritative Shades rule record instead says "mixed with regular tokens" and "used instead of regular tokens". Updated the test to match the actual rule-record wording while retaining the three distinct permitted approaches. This is a test correction only; no rule data was changed.
+
+## 64. v0.5.181 validation repair — optional faction-token wording
+
+The v0.5.181 workflow repeated the same single assertion failure. Inspection of the exact committed test and source record showed the test was still expecting "mixed with regular tokens", whereas the record says "may mix faction tokens with regular tokens". Corrected the test to match the exact source-record phrase. All other workflow steps passed, and the structured-data validator passed its preceding checks. This remains a test-only correction; no gameplay data changed.
