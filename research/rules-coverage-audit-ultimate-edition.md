@@ -1520,3 +1520,22 @@ Added keywords and regression assertions for both variant scopes and exclusions.
 ### Validation
 
 The v0.5.190 workflow lookup did not return an associated run. Validation of v0.5.191 is pending.
+
+## 74. Shades of Tezla cooperative Faction Leader assault completeness — v0.5.192
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.5, Cooperative Attacks on Faction Leaders. Reopened the exact supplied PDF and compared the cooperative procedure with the structured rule.
+
+### Finding and correction
+
+The existing Faction Leader record described agreement, adjacency, movement into the leader's space, independent combat and marker timing, but omitted several explicit conditions inherited from cooperative city assaults:
+
+- Players agree both to the assault and the proposed distribution of enemies.
+- All participants except the active player forfeit their next turn.
+- Participants move into the leader's space before their combat and may not make other movement.
+- All participants suffer the Faction Leader's attacks normally.
+
+Expanded the cooperative procedure to include these details while retaining the existing rules for individual targeting, turn order, leader-marker timing and who occupies the space if the leader is defeated. Added a regression assertion for the omitted conditions.
+
+### Validation
+
+The v0.5.191 workflow lookup returned no associated run. Validation of v0.5.192 is pending.
