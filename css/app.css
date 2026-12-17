@@ -1397,46 +1397,9 @@ body{
 
 
 /* Reference section redesign · v0.5.300 */
-.reference-page-head{
-  margin:0 0 14px;
-  padding:15px 16px 16px;
-  text-align:center;
-}
-.reference-page-head .eyebrow{letter-spacing:.2em}
-.reference-page-head .page-title{font-size:clamp(22px,6vw,29px);letter-spacing:.08em}
-.reference-page-head p{margin:5px 0 0;color:#d8c6a5;font-size:11px;line-height:1.45}
 .reference-search-wrap{display:block;position:relative;margin-bottom:10px}
 .reference-search-wrap .search-field{width:100%;margin:0;padding-left:42px}
 .reference-search-icon{position:absolute;z-index:1;left:14px;top:50%;transform:translateY(-55%);color:#866b43;font:26px Georgia,serif;pointer-events:none}
-.reference-category-nav{
-  display:flex;
-  gap:7px;
-  overflow-x:auto;
-  overscroll-behavior-x:contain;
-  padding:2px 1px 10px;
-  margin:0 -1px 3px;
-  scrollbar-width:none;
-}
-.reference-category-nav::-webkit-scrollbar{display:none}
-.reference-category-nav[hidden]{display:none}
-.reference-category-nav button{
-  flex:0 0 auto;
-  min-height:39px;
-  padding:7px 12px;
-  border:1px solid #8a704c;
-  border-radius:5px;
-  background:linear-gradient(145deg,#39302a,#211e1c);
-  color:#eadcc2;
-  font:600 10px Cinzel,Georgia,serif;
-  letter-spacing:.035em;
-  white-space:nowrap;
-}
-.reference-category-nav button.active{
-  border-color:#d9ad63;
-  background:linear-gradient(145deg,#e5c88f,#bd8a42);
-  color:#302216;
-  box-shadow:inset 0 1px 0 rgba(255,245,215,.65),0 0 8px rgba(190,137,58,.2);
-}
 .reference-category{margin-top:9px}
 .reference-category-heading{
   min-height:51px;
