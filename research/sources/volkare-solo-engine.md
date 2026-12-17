@@ -389,3 +389,44 @@ Volkare's personal attack is always **Brutal** and has **Assassination**. Damage
 - Added regression assertions for target restrictions, phases, Brutal/Assassination, Arcane Immunity, fortification, rampaging enemies, retreat and advance-turn choices.
 - These are reference and test updates only; no combat engine or damage-resolution behaviour changed.
 - Cooperative assault and cooperative defense have additional multi-player distribution procedures on printed pages 7–8; those are identified as related rules rather than folded into the solo procedure.
+
+
+## 12. Cooperative Volkare combat — checkpoint 88
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.7–8, sections “Cooperative Assault on Volkare”, “Cooperative Defense”, “Simultaneous Planning” and “A Few Words about Cooperative Fights”. Community Q&A was not used to establish these findings.
+
+### Cooperative assault
+
+- Participants must agree to the assault and the proposed distribution. All must be adjacent to Volkare. All except the active player forfeit their next turn.
+- Divide the army into **elite** (white and red) and **common** (gray and green) groups. Agree how many elite and common enemies each player will face; shuffle each group separately and deal randomly. Players choose totals by class, not exact colours. Distribute all troops.
+- Resolve separate fights independently, beginning with the active player and continuing in Round Order. Each participant first moves to Volkare's space; no other movement is allowed.
+- Roll Volkare's attack die once after distribution and before the first player's combat. All participants face that same attack type.
+- A participant who eliminates their entire assigned portion in Ranged and Siege Attack ends their part and does not face Volkare's attack, even if another participant has not cleared their portion.
+- A participant attacking across a wall faces fortified troops; if Volkare is at a fortified space, all participants face fortified troops. Effects ignoring site fortification, and effects affecting all enemies, affect only that player's portion.
+- Each participant fights rampaging enemies provoked by their movement. If two participants would provoke the same monster, the earlier player in Round Order fights it.
+- If any participant fails to eliminate their assigned enemies, Volkare is not defeated and all participants return to their original spaces. If every participant clears their portion, Volkare is collectively defeated: remove his figure, move the initiator into his space, and return the others to their original positions. Consult the scenario in either case.
+
+### Cooperative defense
+
+- This applies in some cooperative scenarios where Volkare attacks players in spaces such as cities or a portal, where multiple figures may coexist and player-versus-player combat is not allowed.
+- Defenders must agree on enemy distribution; otherwise cooperative defense fails and the scenario defines the consequence.
+- If a separate group or lone player volunteers to face Volkare independently, choose the group containing the player who plays soonest after Volkare.
+- Distribute elite and common enemies using the same separate-group, agreed-total, random-deal procedure as cooperative assault. A player assigned no enemies does not participate.
+- Each defender may take their full turn in advance, flipping their Round Order token. A player whose token is already face down, or who has no non-Wound cards in hand, cannot choose to attend fully.
+- Resolve as for cooperative assault, except participants do not move and fortifications play no role for either side. Consult the scenario for the collective outcome.
+
+### Simultaneous planning and combat narration
+
+- After distribution, roll Volkare's attack die. All players reveal their assigned tokens and plan their portions simultaneously.
+- Players may agree who uses which Source die. Earlier players may use Source-manipulating effects to help later players, but Source dice are not returned until the end of the turn.
+- Normal reverting rules apply. Players may plan the entire combat except for random effects and newly revealed information; actions before such an event are fixed.
+- Summoned enemies appear at the start of the Block phase. Any intended Ranged/Siege attacks against them must be declared exactly before the summoned enemy is revealed.
+- When the first player in Round Order finishes planning, they announce it and demonstrate combat phase by phase and attack by attack (or enemy by enemy in Block and Assign Damage). Other players should watch for overlooked abilities, including Volkare's attack.
+- A player must not describe their combat until all players earlier in Round Order have finished. If summoned enemies will not be shot, players may describe movement and Ranged/Siege first, reveal the summoned enemies, then return to planning with the earlier phase fixed.
+
+### Interpretation boundary and implementation
+
+- The rulebook's collective defeat test is explicit: **every participant must eliminate their own assigned portion**. A single participant's success is not enough.
+- The special early-finish rule is narrower: clearing one's own portion during Ranged and Siege lets that participant skip Volkare's attack, even if the group as a whole has not yet defeated him.
+- Cooperative defense has no movement and no fortification effects; do not reuse the assault movement/fortification procedure unchanged.
+- Added structured cooperative assault, cooperative defense and simultaneous-planning records, searchable reference details and regression tests. No combat engine behaviour changed.
