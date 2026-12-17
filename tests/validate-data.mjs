@@ -468,7 +468,7 @@ assert(shadesById.lost_relic_solo.end_condition.includes("If Round ends during t
 
 const apocalypseSolo=data["data/scenarios/apocalypse-dragon-solo.json"];
 const apocalypseById=Object.fromEntries(apocalypseSolo.scenarios.map((scenario)=>[scenario.id,scenario]));
-const apocalypsePages={solo_blitz:[24],for_the_council_solo:[25],against_the_apocalypse_solo:[28],against_the_horsemen_solo:[28,30,31],against_the_dragon_solo:[31,32,34],apocalypse_is_here_solo:[34,38],fractured_lands_solo:[40,41],solo_conquest_challenge:[41,42]};
+const apocalypsePages={solo_blitz:[24],for_the_council_solo:[25],against_the_apocalypse_solo:[28],against_the_horsemen_solo:[28,29,30],against_the_dragon_solo:[31,32,34],apocalypse_is_here_solo:[34,38],fractured_lands_solo:[40,41],solo_conquest_challenge:[41,42]};
 for(const [id,pages] of Object.entries(apocalypsePages)){
   const scenario=apocalypseById[id];
   assert(scenario,`Missing Apocalypse Dragon solo scenario: ${id}`);
