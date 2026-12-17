@@ -1562,3 +1562,31 @@ body{
 @media(max-width:360px){
   .bottom-nav button.active{font-size:12px !important}
 }
+
+
+/* Footer active state: glow the label, not the tab surface · v0.5.304 */
+.bottom-nav button.active{
+  width:auto;
+  max-width:100%;
+  flex:1 1 25%;
+  border:0 !important;
+  outline:0 !important;
+  background:transparent !important;
+  box-shadow:none !important;
+  transform:none !important;
+  color:#fff0c9 !important;
+  font-size:13px !important;
+  font-weight:700 !important;
+  text-shadow:
+    0 0 3px rgba(255,232,184,.98),
+    0 0 7px rgba(246,190,100,.9),
+    0 0 13px rgba(224,157,64,.65),
+    0 1px 3px rgba(0,0,0,.95) !important;
+}
+.bottom-nav button.active:focus-visible{
+  outline:2px solid rgba(255,222,164,.85) !important;
+  outline-offset:-5px;
+}
+@media(max-width:360px){
+  .bottom-nav button.active{font-size:12px !important}
+}
