@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.336 · Sync website version and add faceted crystal styling
+**Version:** v0.5.337 · Crop the top of the footer navigation texture
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
