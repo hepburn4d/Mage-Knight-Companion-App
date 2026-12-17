@@ -722,6 +722,55 @@
       ],
       "status": "optional_variant",
       "version": "1.0.0"
+    },
+    {
+      "id": "combat-versus-volkare",
+      "title": "Combat Versus Volkare",
+      "category": "volkare",
+      "summary": "Volkare cannot be targeted directly; players fight his troops while his personal Brutal, Assassination attack joins the battle. The rules differ depending on whether a player assaults Volkare or Volkare attacks a Hero.",
+      "procedure": [
+        "Roll Volkare's mana die before combat to determine his personal attack.",
+        "Resolve the normal four combat phases. Ranged, Siege and Attack effects target Volkare's troops, never Volkare himself.",
+        "Volkare's troops are not fortified by default. They are fortified if Volkare is at a fortified site or the assaulting player attacks across a wall.",
+        "Volkare's personal attack is always Brutal and has Assassination. Unblocked damage from it cannot be assigned to Units.",
+        "If all Volkare's troops are eliminated in the Ranged and Siege Attack phase, Volkare is defeated immediately and combat ends.",
+        "Arcane Immunity protects Volkare from special effects that would destroy him, prevent him from attacking, or otherwise affect him.",
+        "When a player assaults Volkare, rampaging enemies provoked by that player's movement join the battle and are tracked separately. If Volkare survives, the player returns to the space attacked from for free, then resolves forced withdrawal if unsafe. If Volkare is defeated, remove his figure and move the assaulting figure to his space.",
+        "When Volkare attacks a Hero, he ignores terrain, map features, walls and site fortifications, and does not provoke rampaging enemies.",
+        "A Hero attacked by Volkare may take their full turn in advance, flip their Round Order token, resolve End of Turn and skip their next turn. If they decline, they cannot use their normal mana die or once-per-turn skills and do not resolve End of Turn.",
+        "Volkare may attack a Hero whose Round Order token is already face down; that Hero cannot choose to take a full turn in advance."
+      ],
+      "keywords": [
+        "Volkare",
+        "combat",
+        "Arcane Immunity",
+        "Brutal",
+        "Assassination",
+        "assault",
+        "forced withdrawal",
+        "Round Order token",
+        "fortified",
+        "rampaging enemies"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6,
+        7,
+        8
+      ],
+      "applies_to": [
+        "volkare"
+      ],
+      "exceptions": [
+        "Scenario text determines when combat occurs and the consequences of fleeing or surviving combat.",
+        "Cooperative assault and cooperative defense have additional procedures on printed pages 7–8."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "volkare"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
