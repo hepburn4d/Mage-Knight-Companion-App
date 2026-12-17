@@ -1,4 +1,4 @@
-// Build v0.5.301
+// Build v0.5.303
 import {renderReference} from "./reference.js?v=0.5.300";
 import {renderPlay} from "./play.js?v=0.5.297";
 import {renderTurnSequences} from "./turn-sequences.js?v=0.5.292";
