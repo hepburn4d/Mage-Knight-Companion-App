@@ -717,7 +717,7 @@ assert(leaderVariants91.procedure.some(x=>x.includes("Envy and Pity")));
 assert(leaderVariants91.procedure.some(x=>x.includes("Ghostly Attacks")));
 assert.equal(leaderVariants91.ghostly_attacks.level_up_check.safe_if.length,2);
 assert.deepEqual(leaderVariants91.ghostly_attacks.level_up_check.attack_thresholds.map(x=>x.attack),["tan_monster","red_draconum","both"]);
-assert(leaderVariants91.ghostly_attacks.level_up_check.first_level_up.includes("negative Fame"));
+assert(leaderVariants91.ghostly_attacks.level_up_check.first_level_up.includes("Fame is negative"));
 assert(leaderVariants91.ghostly_attacks.level_up_check.progression_notes[0].includes("Second level-up"));
 assert(leaderVariants91.ghostly_attacks.attack.phases.join("|")==="Ranged and Siege Attack|Block|Assign Damage");
 assert(leaderVariants91.ghostly_attacks.attack.omitted_phase.includes("no Attack phase"));
