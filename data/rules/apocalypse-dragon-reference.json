@@ -198,13 +198,21 @@
       "category": "expansion_rules",
       "summary": "Quest cards define ordered tasks and rewards. Their type determines who may attempt steps and how progress is marked; scenario instructions determine whether Quest scoring is used.",
       "procedure": [
-        "If the scenario uses Quests, prepare the Quest offer and Quest deck as instructed. In a solo game, set aside four starting Quest cards.",
-        "Reveal two Quest cards to form the initial offer and resolve any instructions printed before the first step.",
-        "When attempting a step, satisfy its site, terrain and other requirements. Complete steps in ascending numerical order; where a step offers lettered alternatives, complete one option.",
-        "A green tick marks a completed step and normally awards a quest point. More than one step may be completed in a turn; the same combat or interaction may satisfy steps on multiple Quests.",
-        "Mark progress according to Quest type: Personal uses the player's Shield token; Independent allows each player to track their own progress; Collective uses a neutral Shield token; Simple has one step and needs no progress marker.",
-        "When quest points are gained, update the Quest Score marker if the scenario scores quest points.",
-        "Follow the Quest card and scenario instructions for rewards, failures, abandoning a Quest and replenishing the offer."
+        "Set aside the starting Quest cards indicated by their card marking, then place them on top of the Quest deck. Reveal the top two Quest cards to form the initial offer and resolve any instructions printed before their first steps.",
+        "Place Quest markers and neutral Shield tokens beside the offer in separate piles. If the scenario scores Quest points, place each Hero's Quest Score marker on 0 of the Fame track; otherwise Quest Score markers are not needed.",
+        "At the start of a player's turn, if the offer contains fewer cards than the number of players plus 2 (four in a solo game), reveal one Quest card into the leftmost offer space and shift the others right. This can occur on the first turns of a game or Round and after a Quest is completed or failed.",
+        "To attempt a step, meet all its requirements and follow its instructions. Complete numbered steps in ascending order; where a step has lettered alternatives, complete one option. Any site, terrain, inhabited-site, adjacency, straight-line or Quest-marker requirements shown on the card must be met.",
+        "Unless the Quest card says otherwise, a monastery shown in a step must not be destroyed, and a keep, Mage Tower or city must be conquered or friendly so interaction is possible. Inhabited sites include villages, monasteries, keeps, Mage Towers, cities, Oases and Refugee Camps.",
+        "A completed step marked with a green tick awards 1 Quest point. Move the Quest Score marker one space on the Fame track if Quest scoring is being used. More than one step and more than one Quest may be completed in a turn; the same combat or interaction may satisfy steps on multiple Quests.",
+        "Mark progress by Quest type: Simple has one step and needs no marker; Personal uses the player's Shield token and only that player may attempt it after completing its first step; Independent uses a separate Shield token for each player's progress and any player may attempt their own next step; Collective uses a neutral Shield token and any player may attempt the next step.",
+        "When a step does not complete the Quest, place or move the appropriate progress Shield token, then move the Quest card to the leftmost offer space and shift the others right. When a Quest is completed, remove its Shield tokens and any Quest marker on the map; keep the card only if its remaining Quest-marker rules require it as a reminder.",
+        "Quest markers identify map spaces or provide rewards as directed by their Quest card. Once placed on a map space, a Quest marker cannot be moved unless the card says otherwise; no more than one Quest marker may occupy a map space.",
+        "A player may abandon their Personal Quest at any time on their turn: lose 1 Reputation, replace their Shield token on the card with a neutral Shield token, and move the card to the leftmost offer space. A player without a Shield token on a Personal Quest may take over an abandoned one by replacing its neutral token with their own.",
+        "If a Quest card instructs a player to fail a Quest, the step is not completed and awards no Quest point. Lose 1 Reputation, remove all tokens and cards underneath the Quest card from the game, remove any Quest marker on the map, and keep the card only if required as a reminder.",
+        "At the start of Round 2 and later, immediately after refreshing the Spell offer, refresh the Quest offer by discarding the two rightmost Quest cards. A player with a Shield token on a discarded Personal Quest loses 1 Reputation; remove tokens, cards underneath and matching Quest markers. Keep a card only if required as a reminder.",
+        "When taking a Quest-card combat as the action for the turn, you may not also challenge rampaging enemies.",
+        "If the Quest deck runs out, shuffle its discard pile to make a new deck, first checking whether any Quest cards kept as reminders can now be discarded.",
+        "If Quest cards are used in a scenario that does not require them, remove and replace any Quest card that does not work well with that scenario, as allowed by the rulebook."
       ],
       "keywords": [
         "Quest",
@@ -228,12 +236,12 @@
         "apocalypse_dragon"
       ],
       "exceptions": [
-        "In a solo game, set aside four starting Quest cards; the offer eventually contains four cards.",
-        "A Personal Quest may be attempted by only one player; once a player completes its first step, no other player may attempt it. A player may have only one Personal Quest marker at a time.",
-        "Independent Quest progress is tracked separately by each player. Collective Quest progress is shared and any player may attempt the next step.",
-        "Unless the Quest card says otherwise, a monastery shown in a step must not be destroyed; a keep, mage tower or city must be conquered or friendly so interaction is possible.",
-        "A failed Quest step is not completed, costs 1 Reputation, removes progress markers and associated cards, and may require the Quest card to be retained as a reminder.",
-        "The rulebook allows optional Quest use in scenarios that do not require them; any Greatest Quester scoring choice must be made before play."
+        "In solo play, the Quest offer eventually contains four cards, but begins with only two; reveal replacements at the start of turns when below the player-count-plus-two limit.",
+        "A Personal Quest becomes exclusive only after a player completes its first step; a player may have a Shield token on only one Personal Quest at a time.",
+        "Independent Quest progress is separate for each player; Collective progress is shared.",
+        "No more than one Quest marker may be placed in the same map space. A placed marker cannot be moved unless its Quest card explicitly allows it.",
+        "Combats performed on Quest cards as the turn's action cannot also challenge rampaging enemies.",
+        "Quest Score markers are only needed when the scenario scores Quest points, including the Greatest Quester title."
       ],
       "related_rule_ids": [
         "reputation-influence",
@@ -241,7 +249,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "destroyed-sites",
