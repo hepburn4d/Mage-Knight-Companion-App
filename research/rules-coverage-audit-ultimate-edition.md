@@ -1373,3 +1373,24 @@ The rulebook directs players to the Faction Token Reference Card for each token'
 ### Validation
 
 v0.5.182 passed the full repository validation workflow. Validation of v0.5.183 is pending.
+
+## 66. Shades of Tezla publisher FAQ completeness — v0.5.184
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.15 (FAQ). Reopened and checked against the supplied PDF text.
+
+### Finding and correction
+
+The existing FAQ record contained most of the printed clarifications but omitted two entries from the page:
+
+- **Forked Lightning in PvP:** Ranged Cold Fire Attack 1 for each enemy faced, up to 3. During damage assignment, if possible, at least 1 damage must be assigned to that many different enemies, even where the damage has no effect. The FAQ gives an example involving a Hero and two Units.
+- **Tovak with Shapeshift:** Cold Toughness can provide only 5 Move or Ice Attack, because it is no longer being used to block an enemy.
+
+Added both clarifications to the official FAQ record, with keywords, and incremented that record to version 1.0.1. Added regression assertions for the attack value/cap, damage-distribution rule and Shapeshift restriction.
+
+### Scope
+
+These are publisher FAQ clarifications, not generalisations to unrelated cards or situations. Other FAQ entries already represented in the record were retained unchanged.
+
+### Validation
+
+v0.5.183 passed the full repository validation workflow. Validation of v0.5.184 is pending.
