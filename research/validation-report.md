@@ -98,4 +98,4 @@ Official Lost Legion printed pp.7–8 audited. Structured cooperative assault, c
 
 ## Checkpoint 89 — Cooperative Skills and coordination
 
-Official Lost Legion printed pp.6 and 9 audited. Added Cooperative Skill ownership, primary/secondary effect timing and expiry; out-of-turn effect windows; full versus partial combat attendance; Round Order and hand requirements; End of Round/Game competitive boundaries. Searchable references and regression tests added. Validation pending.
+Official Lost Legion printed pp.6 and 9 audited. Added Cooperative Skill ownership, primary/secondary effect timing and expiry; out-of-turn effect windows; full versus partial combat attendance; Round Order and hand requirements; End of Round/Game competitive boundaries. Searchable references and regression tests added. Validation passed in GitHub Actions run 940 on commit `53203aa1db6d766e32815d59f8340a951512818c`. All syntax, opponent transition, scenario inheritance, campaign, scoring, session persistence and structured-data checks passed.
