@@ -42,6 +42,63 @@ assert.match(oasis.sections.get("Crystal Trading"), /2 Influence for each/);
 assert.match(oasis.sections.get("Crystal Trading"), /4 Influence each/);
 
 
+const crystalMines = sites.get("Crystal Mines");
+assert.ok(crystalMines, "Crystal Mines reference must exist");
+assert.match(crystalMines.description, /end your turn on a mine/);
+assert.match(crystalMines.description, /one mana crystal of the color that the mine produces/);
+
+const magicalGlade = sites.get("Magical Glade");
+assert.ok(magicalGlade, "Magical Glade reference must exist");
+assert.match(magicalGlade.description, /throw away one Wound card from your hand or discard pile/);
+assert.match(magicalGlade.description, /cannot be combined with other Healing effects/);
+assert.match(magicalGlade.description, /gold mana token/);
+assert.match(magicalGlade.description, /black mana token/);
+
+const village = sites.get("Village");
+assert.ok(village, "Village reference must exist");
+assert.match(village.description, /village icon can be recruited/);
+assert.match(village.description, /1 point of Healing for 3 Influence/);
+assert.match(village.description, /plunder a village during another player’s turn/);
+assert.match(village.description, /draw two cards and you get Reputation -1/);
+
+const monastery = sites.get("Monastery");
+assert.ok(monastery, "Monastery reference must exist");
+assert.match(monastery.description, /1 point of Healing for 2 Influence/);
+assert.match(monastery.description, /top card of the Advanced Actions deck face up in the Units offer/);
+assert.match(monastery.description, /bought at any monastery for 6 Influence/);
+assert.match(monastery.description, /Reputation -3/);
+assert.match(monastery.description, /random violet enemy token/);
+assert.match(monastery.description, /Your Units cannot be used/);
+assert.match(monastery.description, /get an Artifact as your reward/);
+
+const monsterDen = sites.get("Monster Den");
+assert.ok(monsterDen, "Monster Den reference must exist");
+assert.match(monsterDen.description, /draw a brown enemy token/);
+assert.match(monsterDen.description, /leave the enemy token face up/);
+assert.match(monsterDen.description, /two random mana crystals/);
+assert.match(monsterDen.description, /Fame \+1 instead of a crystal/);
+
+const spawningGrounds = sites.get("Spawning Grounds");
+assert.ok(spawningGrounds, "Spawning Grounds reference must exist");
+assert.match(spawningGrounds.description, /draw two brown enemy tokens/);
+assert.match(spawningGrounds.description, /any defeated enemies are replaced with a new face down brown enemy token/);
+assert.match(spawningGrounds.description, /gain an Artifact and three random mana crystals/);
+
+const tomb = sites.get("Tomb");
+assert.ok(tomb, "Tomb reference must exist");
+assert.match(tomb.description, /red Draconum enemy token/);
+assert.match(tomb.description, /Night rules apply/);
+assert.match(tomb.description, /Units cannot be used/);
+assert.match(tomb.description, /one Spell and one Artifact/);
+assert.match(tomb.description, /conquered tomb to fight a random red Draconum enemy token/);
+
+const volkareCamp = sites.get("Volkare’s Camp");
+assert.ok(volkareCamp, "Volkare’s Camp reference must exist");
+assert.match(volkareCamp.sections.get("Pursuit"), /choose to fight a green enemy token, a red enemy token, or both/);
+assert.match(volkareCamp.sections.get("Pursuit"), /only Fame/);
+assert.match(volkareCamp.sections.get("Bonus"), /counts as a city leader/);
+assert.match(volkareCamp.sections.get("Bonus"), /Greatest Conqueror category/);
+
 const walls = sites.get("Walls");
 assert.ok(walls, "Walls reference must exist");
 assert.match(walls.description, /1 extra Move point/);
