@@ -1695,3 +1695,29 @@ body{
   background-size:100% 240% !important;
   background-position:center center !important;
 }
+
+
+/* Choose an Opponent: test the transparent leather-and-gold button texture · v0.5.318 */
+.dummy-round-panel .hero-tile{
+  border:0;
+  border-radius:9px;
+  background-color:transparent;
+  background-image:url("../assets/button_transparent.png");
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:100% 100%;
+  color:#f3e6c8;
+  text-shadow:0 1px 2px rgba(0,0,0,.9);
+  box-shadow:none;
+}
+.dummy-round-panel .hero-tile:active{
+  filter:brightness(1.12);
+  transform:translateY(1px);
+}
+.dummy-round-panel .hero-tile:focus-visible{
+  outline:3px solid #e7c27c;
+  outline-offset:2px;
+}
+.dummy-round-panel .hero-tile-name{
+  color:inherit;
+}
