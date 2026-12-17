@@ -1291,3 +1291,28 @@ Added regression assertions for all five points to prevent future simplification
 ### Scope and validation
 
 This is a source-verification and test-coverage increment, not a rules change. Placement, faction-leader setup, enemy guards and liberation rewards remain scenario-specific and are not generalised from this page. Validation of v0.5.178 is pending.
+
+## 61. Shades of Tezla Faction Leader combat audit — v0.5.179
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.5.
+
+### Coverage verification
+
+Checked the existing Faction Leaders record against the printed rules. The record already represents the key combat sequence, so this increment adds regression coverage rather than changing gameplay data:
+
+- Scenario-selected initial level is marked with a mana crystal and determines current Armor and Attack values.
+- Both leaders have Arcane Immunity; accompanying enemies are scenario-defined and must use the matching faction.
+- Leaders count as enemy tokens for card effects such as Flame Wave.
+- A successful attack meeting current Armor marks the current level with the attacking player's Shield; the level marker does not move during combat.
+- A single attack can mark multiple levels by reaching a multiple of current Armor. All Attack abilities targeting the leader must be played in that same attack.
+- The leader's attacks are blocked and damage assigned normally. A leader whose level 1 is marked does not attack.
+- Only after combat does the level marker move to the next unmarked level. Marking level 1 defeats the leader.
+- Guard count is based on the leader's initial scenario level; no new guards are added as its level falls.
+- Fame is awarded for the levels defeated; defeating a leader does not grant a faction token.
+- Cooperative assaults preserve city-assault conditions, resolve participants independently in Round Order, defer level-marker movement until all participants finish, and move the initiating player into the leader's space if it is defeated.
+
+Added regression assertions for these details. No rules data change was necessary.
+
+### Scope and validation
+
+Scenario-specific initial levels and guard counts remain controlled by the scenario; this audit does not infer them as universal values. Validation of v0.5.179 is pending.
