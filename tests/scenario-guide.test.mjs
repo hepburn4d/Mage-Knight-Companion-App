@@ -70,7 +70,8 @@ assert(shades.common_solo.skill_handling.includes("cooperative interactive Skill
 assert(shades.common_solo.tactic_selection.includes("Human player chooses first"));
 assert(shades.common_solo.tactic_removal.includes("each Tactic is picked exactly once"));
 for (const scenario of shades.scenarios) {
-  assert.equal(scenario.audit.status, "full_targeted_audit_complete", `${scenario.id} must carry full targeted audit status`);
+  assert.equal(scenario.audit.status, "verified_against_official_source", `${scenario.id} must retain its official-source verification status`);
+  assert.equal(scenario.audit.audit_depth, "full_targeted_audit_complete", `${scenario.id} must carry full targeted audit depth`);
   for (const dimension of ["round_limit", "map_and_tile_setup", "leader_setup", "dummy_player_and_friendly_city", "card_and_skill_setup", "tactic_procedure", "faction_enemy_setup", "scenario_specific_rules", "end_condition", "last_turn_timing", "victory_condition", "scoring"]) {
     assert(scenario.audit.dimensions.includes(dimension), `${scenario.id} audit must cover ${dimension}`);
   }
