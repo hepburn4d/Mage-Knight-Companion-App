@@ -41,3 +41,18 @@ const apocalypseSolo = JSON.parse(await readFile(new URL("../data/scenarios/apoc
 const againstApocalypse = apocalypseSolo.scenarios.find(s=>s.id==="against_the_apocalypse_solo");
 assert(againstApocalypse.end_condition.includes("at least 2 Destroyed Site tokens")&&againstApocalypse.end_condition.includes("one floor each of the Ziggurat and Pyramid"),"Against the Apocalypse solo must end only after both inventory and site-conquest conditions are met");
 assert(againstApocalypse.end_condition.includes("human player then has one last turn"),"Against the Apocalypse solo must grant the human player one final turn after triggering the end");
+
+
+const againstHorsemen = apocalypseSolo.scenarios.find(s=>s.id==="against_the_horsemen_solo");
+assert.equal(againstHorsemen.rounds,4,"Against the Horsemen solo must use its four-round limit");
+assert(againstHorsemen.end_condition.includes("all Horsemen are defeated")&&againstHorsemen.end_condition.includes("human player has one last turn")&&againstHorsemen.end_condition.includes("Dummy does not"),"Against the Horsemen solo must grant only the human player a final turn after all Horsemen are defeated");
+assert(againstHorsemen.victory_condition.includes("all four Horsemen")&&againstHorsemen.victory_condition.includes("ritual"),"Against the Horsemen solo victory requires defeating all four before the ritual");
+assert.equal(againstHorsemen.scoring.per_horseman_defeated,4);
+assert.equal(againstHorsemen.scoring.all_four_defeated_bonus,15);
+
+const againstDragon = apocalypseSolo.scenarios.find(s=>s.id==="against_the_dragon_solo");
+assert.equal(againstDragon.rounds,4,"Against the Dragon solo must use its four-round limit");
+assert(againstDragon.end_condition.includes("Dragon is defeated")&&againstDragon.end_condition.includes("human player has one last turn")&&againstDragon.end_condition.includes("Dummy does not"),"Against the Dragon solo must grant only the human player a final turn after the Dragon is defeated");
+assert.equal(againstDragon.victory_condition,"Defeat the Apocalypse Dragon.");
+assert.equal(againstDragon.scoring.per_head_defeated_except_control,5);
+assert.equal(againstDragon.scoring.all_heads_defeated_bonus,15);
