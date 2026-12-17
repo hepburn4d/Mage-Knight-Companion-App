@@ -1945,6 +1945,7 @@ The existing Shades records cover these general-rule topics. Lost Legion records
 - Added visible authority labels to distinguish official rules, publisher FAQs, official variants and community Q&A secondary material.
 - Source notes now show printed page provenance and explicitly state that the community Compendium is unofficial, secondary and does not cover Apocalypse Dragon.
 - Added expandable-record cross-links using existing related-rule IDs; no duplicate rule content was created.
+- Corrected the Rules filter so integrated Ultimate Edition core rules remain visible when a player selects an expansion on its own, including Apocalypse Dragon. This restores the intended inherited-core behaviour already asserted by the repository tests.
 - Added regression assertions for the new catalogue links, related-rule integrity, solo-only PvP exclusion and the principal Shades source sections.
 
 ### Documentation and validation boundary
