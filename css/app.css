@@ -550,3 +550,19 @@ summary,
 
 /* Rely on the existing card outlines instead of drop shadows · v0.5.243 */
 .dummy-draw-track .dummy-card-pull{box-shadow:none}
+
+
+/* Fame reward claim and next-unlock preview · v0.5.245 */
+.fame-reward-list{display:grid;gap:7px;margin-top:12px}
+.level-reward-row{display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:8px 12px;border-radius:5px;text-align:left}
+.level-reward-current{border:1px solid #9a753c;background:linear-gradient(145deg,#f0dfbd 0%,#dfc79b 52%,#cdb181 100%);color:#30271e;cursor:pointer;font:600 14px Inter,sans-serif}
+.level-reward-current:active{filter:brightness(.94);transform:translateY(1px)}
+.level-reward-current:focus-visible{outline:3px solid #b58a43;outline-offset:3px}
+.level-reward-label{display:grid;gap:2px;min-width:0}
+.level-reward-current .level-reward-label{font-weight:700}
+.level-reward-next{border:1px solid #c7b28f;background:#e6dac2;color:#776b59;cursor:default}
+.level-reward-next .level-reward-display{opacity:.42;filter:grayscale(1)}
+.level-reward-next .level-reward-label{font-size:12px}
+.level-reward-next .level-reward-label strong{font-weight:700}
+.level-reward-next .level-reward-label small{font-size:10px;color:#897c68}
+.level-reward-row .level-reward-icons{flex:0 0 auto}
