@@ -91,8 +91,8 @@ const monasteryPosition=referenceCardsSource.indexOf('["Monastery"');
 assert(villagePosition>=0&&monasteryPosition>villagePosition,"Village must appear before Monastery in the reference list");
 assert.equal(multipleAttackEntries.length,1,"Reference must contain exactly one Multiple Attacks entry");
 const psychicAttackLine=referenceCardsSource.split("\n").find((line)=>line.startsWith('["Psychic Attack"'));
-assert(psychicAttackLine?.includes("assets/icons/reference/psychic-attack-type.svg"),"Psychic Attack must reference its icon");
-await readFile(new URL("../assets/icons/reference/psychic-attack-type.svg",import.meta.url),"utf8");
+assert(psychicAttackLine?.includes("assets/icons/reference/pyschic-icon.png"),"Psychic Attack must reference its icon");
+await readFile(new URL("../assets/icons/reference/pyschic-icon.png",import.meta.url),"utf8");
 
 const wallsRule = records.find((record) => record.id === "walls");
 assert(wallsRule.procedure.some((step) => step.includes("Rampaging enemies never assault a Hero across a wall")), "Walls must state that rampaging enemies cannot assault across a wall");
