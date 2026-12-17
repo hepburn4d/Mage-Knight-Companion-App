@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { resolveScenarioInheritance, scenarioGuideSections } from "../js/scenario-guide.js";
+import { resolveScenarioInheritance, scenarioGuideSections, scenarioGuideSourcePages } from "../js/scenario-guide.js";
 
 const volkare = JSON.parse(await readFile(new URL("../data/scenarios/volkare-solo.json", import.meta.url), "utf8"));
 const blitz = volkare.scenarios.find((scenario) => scenario.id === "volkares_return_blitz");
@@ -153,3 +153,20 @@ const apocalypseSections = guideSectionsFor("against_the_apocalypse_solo", apoca
 assert(apocalypseSections.includes("End-condition timing"), "Against the Apocalypse guide must show end-condition timing");
 const horsemenSections = guideSectionsFor("against_the_horsemen_solo", apocalypse).map(([name]) => name);
 assert(horsemenSections.includes("Campaign variant reference"), "Against the Horsemen guide must show its campaign variant reference");
+
+
+// Volkare scenario source-to-guide sign-off: audit coverage and printed-page provenance.
+for (const scenario of volkare.scenarios) {
+  assert.equal(scenario.audit.status, "verified_against_official_source", `${scenario.id} retains official-source verification`);
+  assert.equal(scenario.audit.audit_depth, "full_targeted_audit_complete", `${scenario.id} records full targeted audit depth`);
+  assert(scenario.audit.dimensions.includes("round_limit"), `${scenario.id} audit includes the Round limit`);
+  assert(scenario.audit.dimensions.includes("map_and_tile_setup"), `${scenario.id} audit includes map and tile setup`);
+  assert(scenario.audit.dimensions.includes("victory_condition"), `${scenario.id} audit includes the victory condition`);
+  assert(scenario.audit.dimensions.includes("scoring"), `${scenario.id} audit includes scoring`);
+  const resolvedScenario = resolveScenarioInheritance(scenario, volkare.scenarios);
+  const guideSections = scenarioGuideSections({ ...resolvedScenario, shared_rules: volkare.common });
+  assert(guideSections.some(([name]) => name === "Scenario length"), `${scenario.id} guide exposes the Round limit`);
+  assert(guideSections.some(([name]) => name === "Map"), `${scenario.id} guide exposes the map`);
+  assert(guideSections.some(([name]) => name === "Scoring"), `${scenario.id} guide exposes scoring`);
+  assert.deepEqual(scenarioGuideSourcePages(scenario), [...new Set([...(scenario.audit.printed_pages || []), ...(scenario.setup_audit?.printed_pages || [])])].sort((a,b)=>a-b), `${scenario.id} guide provenance includes scenario and setup audit pages`);
+}
