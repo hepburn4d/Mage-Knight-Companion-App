@@ -556,3 +556,14 @@ Verified that v0.5.277 is published: GitHub Pages run 1651 succeeded on commit 5
 A further presentation audit compared all 17 structured scenario records with the guide's rendered sections. It found important player-facing fields that were stored but not displayed: Lost Relic higher-level character preparation and Elite Unit exclusions; Volkare deck construction, deck exhaustion and scenario overrides; Solo Conquest Challenge Hero objectives and Hero-specific scoring adjustments; and Apocalypse Dragon end-condition timing and campaign-variant references. The guide now includes dedicated sections for these fields, along with friendly-city details, official solo-conversion permission, scoring scope, campaign modifiers and final-turn information. Nested arrays and objects are now rendered as readable nested lists rather than flattened JSON strings.
 
 Regression tests assert the presence of these scenario-specific sections. Source build advanced to v0.5.278. Validation and Pages deployment for this checkpoint are pending. This remains a data-to-guide completeness audit, not a physical playthrough of all 17 scenarios.
+
+
+## Checkpoint 112 — Volkare scenario source-to-guide audit (v0.5.280)
+
+Rechecked the three dedicated Lost Legion solo scenarios against the supplied official Lost Legion rulebook and the structured scenario records: Volkare's Return — Epic (printed pp.14–15), Volkare's Return — Blitz (p.16, inheriting the Epic procedures with its own four-Round/map/difficulty/end-condition changes), and Volkare's Quest (printed pp.17–19). The existing structured procedures were checked across map and tile setup, independent Combat/Race difficulty axes, deck construction, marked Unit-offer slots and Wound handling, solo Tactic procedure, Volkare's turn algorithm, portal movement/closure, attacked-player outcomes, combat outcomes, Round end, final-turn timing, victory and scoring.
+
+The source-to-guide pass found that Volkare records retained their official printed-page references inside the scenario and setup audit metadata, but the guide footer only read top-level page fields. This meant the rendered guide could fall back to “see rulebook” despite having precise provenance. Added a shared page resolver that combines and de-duplicates scenario and setup audit page references. Added explicit full-targeted-audit metadata and dimensions for all three Volkare records, including the inherited scope for Blitz. Regression tests now assert official audit status/depth, key audit dimensions, guide section presence and the combined page provenance.
+
+No gameplay rules or scenario setup values were changed. Site Description cards remain closed and untouched. This is a source/data/guide consistency check, not a physical table playthrough.
+
+Source build advanced to **v0.5.280**. Validation and GitHub Pages deployment are pending verification.
