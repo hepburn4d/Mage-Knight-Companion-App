@@ -291,7 +291,7 @@ const factionRules = data["data/rules/apocalypse-dragon-reference.json"].records
 assert(factionRules.procedure.some((step) => step.includes("used when the player is Knocked Out") && step.includes("Skill tokens")), "Faction tokens must remain usable when Knocked Out");
 assert(factionRules.procedure.some((step) => step.includes("without Faction tokens") && step.includes("gain 1 Fame")), "Just Fame variant must replace each gained Faction token with Fame");
 assert(factionRules.procedure.some((step) => step.includes("reshuffle its discarded tokens") && step.includes("draw pile")), "Faction token piles must recycle their own discard piles");
-assert(factionRules.procedure.some((step) => step.includes("same name per turn")), "Faction token use must enforce the same-name per-turn limit");
+assert(factionRules.procedure.some((step) => step.includes("same name in a turn")), "Faction token use must enforce the same-name per-turn limit");
 
 
 const dragonSites = data["data/rules/apocalypse-dragon-reference.json"].records.find((record) => record.id === "apocalypse-new-map-sites");
