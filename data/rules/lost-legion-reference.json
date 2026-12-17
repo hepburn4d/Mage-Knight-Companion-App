@@ -828,6 +828,78 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "volkare-return-city-defense",
+      "title": "Volkare's Return: City Defense",
+      "category": "scenario_rules",
+      "summary": "In Volkare's Return, the conquered city can be plundered or taken by Volkare if left undefended; cooperative defense uses scenario-specific troop-loss thresholds and consequences.",
+      "procedure": [
+        "If the city is unconquered when Volkare reaches it, he enters and wins.",
+        "If players conquered the city but nobody defends it on the first attack, Volkare plunders it: flip the City card face down, prohibit interaction there and remove the associated hand-limit increase for players who participated in conquering it.",
+        "If nobody defends the city on a subsequent attack, Volkare takes it and wins.",
+        "If defended, Volkare wins if he loses fewer tokens than the number of real players. If he loses at least one token per real player, he is repelled and moves one space away to distance 2.",
+        "After being repelled, he continues his approach. Resolve each Spell movement step separately; a Spell can allow a second city attack in the same turn."
+      ],
+      "keywords": [
+        "Volkare's Return",
+        "city defense",
+        "cooperative defense",
+        "plunder",
+        "city walls",
+        "troop-loss threshold"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        15
+      ],
+      "applies_to": [
+        "volkares_return_epic",
+        "volkares_return_blitz"
+      ],
+      "related_rule_ids": [
+        "combat-versus-volkare"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "volkare-quest-special-rules",
+      "title": "Volkare's Quest: Scenario Overrides",
+      "category": "scenario_rules",
+      "summary": "Volkare's Quest has portal-specific movement, closure, cooperative assault, Wound and slow-down rules that differ from Volkare's Return.",
+      "procedure": [
+        "Only players adjacent to Volkare at the moment of assault may join a cooperative assault. After the assault, participants return to their original spaces; the assault never moves or slows Volkare.",
+        "When Volkare reaches distance 3 from the portal, it closes and any player on its space is out of the game. After closure, it is an ordinary space with single-player occupancy and Volkare may be attacked there.",
+        "Volkare walks over unexplored spaces without revealing tiles. If movement would leave the map, move him one space closer to the portal.",
+        "On a Wound, remove a Unit from the occupied marked fearful slot matching his mana-die colour, if present; do not add an enemy token.",
+        "If Volkare loses at least twice as many army tokens as there are players, flip his Round Order token face down. On his next turn flip it face up and skip that turn.",
+        "Partial kills may be combined with another player's attack only if that attack occurs before Volkare's next turn. Discard them when his turn arrives; surplus kills do not carry forward to later slow-down attempts.",
+        "Volkare wins after reaching the portal and performing another move; eliminating all his troops wins the scenario."
+      ],
+      "keywords": [
+        "Volkare's Quest",
+        "portal",
+        "portal closure",
+        "cooperative assault",
+        "fearful Units",
+        "slow down",
+        "partial kills"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        18,
+        19
+      ],
+      "applies_to": [
+        "volkares_quest"
+      ],
+      "related_rule_ids": [
+        "combat-versus-volkare",
+        "cooperative-skills"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
