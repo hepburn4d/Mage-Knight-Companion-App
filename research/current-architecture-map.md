@@ -1,6 +1,6 @@
 # Current Application Architecture Map
 
-**As-built snapshot:** v0.5.350
+**As-built snapshot:** v0.5.351
 **Purpose:** Record the current implementation boundaries before incremental refactoring. This is an implementation map, not a replacement for the approved target architecture.
 
 ## Application composition and navigation
@@ -30,7 +30,8 @@ These are current implementation responsibilities, not the desired final module 
 - `js/domain/dummy-player.js`, `volkare.js` and `proxy-player.js` remain distinct opponent engines.
 - `js/domain/scoring.js` owns scenario score calculations.
 - `js/domain/session-store.js` owns active-session localStorage persistence and backup recovery.
-- Campaign state is currently stored separately by `js/campaigns.js` in localStorage.
+- `js/domain/campaign-store.js` owns the campaign record's localStorage read/write/clear contract; it accepts an injected storage object for isolated tests.
+- Campaign state is coordinated by `js/campaigns.js` and persisted through `js/domain/campaign-store.js` in localStorage.
 - Reference definitions and scenario/campaign data are loaded from versioned JSON files under `data/`.
 
 ## State ownership observed
