@@ -605,3 +605,34 @@ const volkareCombat87Rule=lostLegionRules.find(record=>record.id==="combat-versu
 assert(volkareCombat87Rule,"Missing searchable Combat Versus Volkare rule");
 assert.deepEqual(volkareCombat87Rule.printed_pages,[6,7,8]);
 assert(lostLegionCatalog.some(rule=>rule.id==="combat-versus-volkare"&&rule.record_ids.includes("combat-versus-volkare")),"Combat Versus Volkare must be indexed");
+
+// Checkpoint 88 — cooperative Volkare procedures.
+const coopVolkare=volkareSolo.common.cooperative_combat;
+assert.deepEqual(coopVolkare.printed_pages,[7,8]);
+assert.deepEqual(coopVolkare.cooperative_assault.distribution.groups.elite,["white","red"]);
+assert.deepEqual(coopVolkare.cooperative_assault.distribution.groups.common,["gray","green"]);
+assert(coopVolkare.cooperative_assault.distribution.method.includes("shuffle each group separately"));
+assert(coopVolkare.cooperative_assault.agreement.includes("adjacent"));
+assert(coopVolkare.cooperative_assault.agreement.includes("forfeit their next turn"));
+assert(coopVolkare.cooperative_assault.sequence.includes("active player and continuing in Round Order"));
+assert(coopVolkare.cooperative_assault.sequence.includes("no other movement"));
+assert(coopVolkare.cooperative_assault.shared_attack.includes("once"));
+assert(coopVolkare.cooperative_assault.early_finish.includes("do not face Volkare's attack"));
+assert(coopVolkare.cooperative_assault.outcome.failure.includes("all participants return"));
+assert(coopVolkare.cooperative_assault.outcome.success.includes("player who initiated"));
+assert(coopVolkare.cooperative_assault.distribution.rampaging.includes("earlier in Round Order"));
+assert(coopVolkare.cooperative_defense.agreement.includes("otherwise cooperative defense fails"));
+assert(coopVolkare.cooperative_defense.exception_group.includes("soonest after Volkare"));
+assert(coopVolkare.cooperative_defense.distribution.includes("A player assigned no enemies does not participate"));
+assert(coopVolkare.cooperative_defense.attention.includes("no non-Wound cards"));
+assert(coopVolkare.cooperative_defense.sequence.includes("do not move"));
+assert(coopVolkare.cooperative_defense.sequence.includes("fortifications play no role"));
+assert(coopVolkare.simultaneous_planning.timing.includes("plan their portions simultaneously"));
+assert(coopVolkare.simultaneous_planning.source_dice.includes("not returned until the end of the turn"));
+assert(coopVolkare.simultaneous_planning.reverting.includes("random effects"));
+assert(coopVolkare.simultaneous_planning.summoning.includes("start of the Block phase"));
+assert(coopVolkare.simultaneous_planning.order.includes("earlier players in Round Order"));
+const coopVolkareRule=lostLegionRules.find(record=>record.id==="combat-versus-volkare");
+assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative assault outcome")));
+assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative defense")));
+assert(coopVolkareRule.procedure.some(x=>x.includes("Simultaneous planning")));
