@@ -46,6 +46,7 @@ root.innerHTML=`<section class="panel dashboard-panel">
 <div class="reputation-block"><div class="reputation-head"><label class="field-label">Reputation</label></div><div class="reputation-slider"><div class="reputation-track" style="--rep-index:${reputationIndex}">${reputation.map((r,i)=>`<button type="button" class="rep-space ${i===reputationIndex?"active":""} ${i===0?"rep-blocked":""}" data-rep-index="${i}" aria-label="Reputation ${r}, space ${i+1}" aria-pressed="${i===reputationIndex}">${r}</button>`).join("")}</div></div></div>
 </section>
 ${dummyPanel}
+<section class="dashboard-footer"><span class="muted">Ready to finish?</span>${button("Final scoring","final-scoring","primary")}</section>
 ${!session.dummy&&session.opponent==="volkare"?`<div id="volkare-tracker"></div>`:""}
 <section class="dashboard-footer"><span class="muted">Session saved on this device</span>${button("End session","end-session")}</section>`;
 if(session.opponent==="volkare")renderVolkare(root,true);

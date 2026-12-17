@@ -61,7 +61,8 @@ export function calculateScenarioScore({fame=0,scoring={},achievements={},bonusI
  if(scoring.base!=="Fame"||scoring.hero_specific_achievement_modifiers||scoring.hero_specific_scoring)return {base:n(fame),achievements:[],bonuses:[],total:n(fame),supported:false};
  const achievementLines=String(scoring.achievements||"").includes("standard")?calculateStandardAchievements(achievements):[];
  const bonusLines=[];
- for(const [key,config] of Object.entries(BONUS).filter(([key])=>Number.isFinite(scoring[key])||typeof scoring[key]==="boolean")){\n  const item={key,...config,points:Number(scoring[key])||0};
+ for(const [key,config] of Object.entries(BONUS).filter(([key])=>Number.isFinite(scoring[key])||typeof scoring[key]==="boolean")){
+  const item={key,...config,points:Number(scoring[key])||0};
   const value=bonusInputs[item.field];let count=item.type==="checkbox"?(value?1:0):n(value);
   if(item.key==="all_cities_conquered_bonus")count=n(value)>0&&n(bonusInputs.citiesConquered)>=n(value)?1:0;
   if(item.key==="both_defeated_bonus")count=n(bonusInputs.avatarsDefeated)>=2?1:0;

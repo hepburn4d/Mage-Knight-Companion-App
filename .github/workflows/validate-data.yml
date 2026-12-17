@@ -42,7 +42,9 @@ jobs:
         run: node --experimental-default-type=module tests/proxy-player.test.mjs
       - name: Test campaign scoring
         run: node --experimental-default-type=module tests/campaigns.test.mjs
-      - name: Test solo end-game scoring\n        run: node --experimental-default-type=module tests/scoring.test.mjs\n      - name: Test session persistence and recovery
+      - name: Test solo end-game scoring
+        run: node --experimental-default-type=module tests/scoring.test.mjs
+      - name: Test session persistence and recovery
         run: node --experimental-default-type=module tests/session-store.test.mjs
       - name: Validate structured game data
         run: node tests/validate-data.mjs
