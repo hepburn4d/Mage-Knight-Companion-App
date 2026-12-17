@@ -618,3 +618,10 @@ summary,
 
 /* Tighten the Fame heading and remove the redundant progression bar · v0.5.259 */
 .fame-card .progress-meta{margin-top:0;margin-bottom:4px}
+
+
+/* Mobile-friendly full-width Dummy Player opt-out · v0.5.260 */
+.setup-option{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;box-sizing:border-box;margin:12px 0 6px;padding:12px 14px;border:1px solid #c7b28f;border-radius:5px;background:#f0e3c9;color:var(--paper-ink);font-size:14px;font-weight:600;cursor:pointer;transition:background-color .15s,border-color .15s}
+.setup-option:has(input:checked){background:#e6d6b5;border-color:#9a753c}
+.setup-option:focus-within{outline:3px solid #b58a43;outline-offset:2px}
+.setup-option input{flex:0 0 24px;width:24px;height:24px;margin:0;accent-color:#8a632e;cursor:pointer}
