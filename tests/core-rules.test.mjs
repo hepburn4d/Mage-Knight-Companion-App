@@ -26,7 +26,7 @@ assert.match(setup.procedure.join(" "), /At least half.*basic colours/);
 assert.match(setup.procedure.join(" "), /Core tiles together.*Countryside tiles on top/);
 assert.match(setup.procedure.join(" "), /Reveal and orient the required starting tiles as shown by the setup diagram/);
 assert.match(setup.procedure.join(" "), /16 Basic Action cards/);
-assert.match(setup.exceptions.join(" "), /standard Dummy Player is not counted/);
+assert.match(setup.exceptions.join(" "), /use the number of actual players, not a standard Dummy Player/);
 assert.match(setup.exceptions.join(" "), /Site Description cards own the rules/);
 
 assert.match(round.procedure.join(" "), /Skip Round preparation for the first Round/);
