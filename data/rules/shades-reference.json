@@ -46,10 +46,12 @@
       "id": "shades-enemy-token-abilities",
       "title": "New Enemy Token Abilities",
       "category": "expansion_rules",
-      "summary": "Shades of Tezla reproduces Lost Legion enemy rules and adds enemy abilities including Defend, Vampiric, Elusive, Assassination, Ambush and Pursuit. These modify combat or allow enemies to engage and follow Heroes under defined conditions.",
+      "summary": "Shades of Tezla reproduces Lost Legion enemy rules and includes Multiple Attacks, Cumbersome, Unfortified, Arcane Immunity, Defend, Vampiric, Elusive, Assassination, Ambush and Pursuit.",
       "procedure": [
         "Multiple Attacks: handle each attack separately in the Block and Assign Damage phases, one by one in any order, as if they came from different enemies. They cannot be grouped into one block. Effects that prevent an enemy from attacking stop all its attacks; effects that affect an enemy attack affect only one attack of your choice. An enemy is successfully blocked only if all its attacks are blocked. For city attack bonuses or abilities affecting the garrison, handle each attack separately.",
         "Cumbersome: during the Block phase, you may spend Move points; each Move point reduces one attack of a Cumbersome enemy by 1 for the rest of the turn, affecting both the Block phase and Assign Damage phase if the attack is not blocked. An attack reduced to 0 is considered successfully blocked.",
+        "Unfortified: ignore all site fortifications for an Unfortified enemy.",
+        "Arcane Immunity: an enemy with Arcane Immunity is unaffected by non-Attack and non-Block effects, regardless of their source. This includes effects that directly destroy an enemy, prevent it from attacking or reduce its Armor. Attacks and Blocks of any element work normally; if an effect has both an Attack or Block part and another part, only the Attack or Block part applies. Arcane Immunity protects the enemy, not its attacks: effects that reduce or otherwise affect an enemy attack may still be used against an attack made by an Arcane Immune enemy.",
         "Defend: the first enemy attacked in combat, in either the Ranged or normal Attack phase, gains Armor equal to the Defend value until combat ends. If several enemies have Defend, each ability must be assigned to a different enemy; the fighting player chooses the order. If the source enemy is defeated before its ability is applied, ignore that ability.",
         "Vampiric: increase the enemy's Armor by 1 for the rest of the combat for each Unit its attacks wound and each Wound its attacks add to a player's hand.",
         "Elusive: an Elusive enemy has two Armor values. Use the higher value in the Ranged and Siege Attack phases. In the Attack phase, use the lower value only if all of that enemy's attacks were successfully blocked. If any attack is not blocked, or the enemy is prevented from attacking, use the higher value for the rest of combat. An attack reduced to 0 during the Block phase counts as successfully blocked. Any effects that increase or decrease the enemy's Armor apply to both values simultaneously.",
@@ -79,7 +81,12 @@
         "Multiple Attacks",
         "Cumbersome",
         "Move points",
-        "Assign Damage"
+        "Assign Damage",
+        "Unfortified",
+        "Arcane Immunity",
+        "site fortifications",
+        "non-Attack effects",
+        "non-Block effects"
       ],
       "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
@@ -103,7 +110,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.6"
+      "version": "1.0.7"
     },
     {
       "id": "shades-faction-tokens",
