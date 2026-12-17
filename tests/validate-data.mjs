@@ -56,6 +56,7 @@ assert(campaignRule.procedure.length>20,"Apocalypse Dragon Campaigns Rules entry
 assert(campaignRule.procedure.some(step=>step.includes("Short Campaign: Apocalypse")),"Campaign reference must expose the Short Apocalypse campaign");
 assert(campaignRule.procedure.some(step=>step.includes("Long Campaign: The Council of the Void")),"Campaign reference must expose the Long Council of the Void campaign");
 assert(campaignRule.procedure.some(step=>step.includes("Solo Conquest Challenge")),"Campaign reference must expose the final campaign branch");
+assert(campaignRule.procedure.some(step=>step.includes("Scenario option: Solo Blitz")),"Campaign reference must expose scenario alternatives nested in campaign branches");
 assert(campaignRule.exceptions.some(step=>step.includes("Non-victory does not end the campaign")),"Campaign reference must preserve the one-star non-victory rule");
 
 
