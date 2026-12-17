@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.332 · Rename Quests reference and match Four Horsemen styling
+**Version:** v0.5.333 · Increase opponent button height and crop transparent artwork
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
