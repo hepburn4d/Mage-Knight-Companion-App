@@ -138,3 +138,13 @@ The v0.5.169 GitHub Actions run failed in tests/campaigns.test.mjs because the G
 ### Outcome and limits
 
 Added apocalypse-dragon-general-faq with printed-page provenance and explicit card/scenario terminology. Regression checks cover the distinct FAQ topics. Diagram-dependent coastline and Quest 7 examples remain explicitly linked to their printed illustrations rather than being reconstructed from text alone.
+
+
+## 53. Rules-data validation repair — duplicate Elusive Enemies records
+
+**Build:** v0.5.171  
+**Scope:** Resolve a repository-wide duplicate record ID discovered by the v0.5.170 validation run.
+
+The structured-data validator found two records with the same ID, `elusive-enemies`, in the Lost Legion reference file. Both described the same rule but carried complementary detail and different printed-page provenance (p.5 and p.20). Consolidated them into one record, retained both page references, and merged the exceptions. This preserves the fuller final-Attack/Cumbersome and “prevented from attacking” details while restoring unique IDs across the combined rule catalogue.
+
+The v0.5.170 workflow had already passed JavaScript syntax checks, Dummy Player, Volkare, scenario-guide, Proxy Player, campaign and session-store tests. Its structured-data validation failed specifically on this duplicate ID. The duplicate has now been removed; final validation is pending for v0.5.171.
