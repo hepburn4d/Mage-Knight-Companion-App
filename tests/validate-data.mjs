@@ -118,7 +118,7 @@ assert(enemyAbilities.procedure.some((step)=>step.startsWith("Swift:")&&step.inc
 assert(enemyAbilities.procedure.some((step)=>step.startsWith("Summon:")&&step.includes("returns for the final Attack phase")), "Summon must replace the summoner only in the middle combat phases");
 assert(enemyAbilities.procedure.some((step)=>step.startsWith("Assassination:")&&step.includes("Units may still contribute to blocking")), "Assassination must still allow Unit Blocks");
 const elusiveRule=records.find((record)=>record.id==="elusive-enemies");
-assert(elusiveRule.procedure.some((step)=>step.includes("higher value during the Ranged and Siege Attack phase")), "Elusive must use higher Armor in the first Attack phase");
+assert(elusiveRule.procedure.some((step)=>step.includes("higher Armor value during the Ranged and Siege Attack phase")), "Elusive must use higher Armor in the first Attack phase");
 assert(elusiveRule.procedure.some((step)=>step.includes("prevented from attacking")), "Elusive must not treat prevention as a successful Block");
 const multipleAttackRule=records.find((record)=>record.id==="multiple-enemy-attacks");
 assert.equal(multipleAttackRule.source_id,"shades_of_tezla_rulebook_2015","Detailed multiple-attack procedure must cite the supplied Shades rulebook");
