@@ -53,3 +53,37 @@ No scenario-data correction was required: the existing records already represent
 ### Outcome
 
 Added four distinct official_variant records to data/rules/apocalypse-dragon-reference.json, preserving printed-page provenance and links to the underlying Quest, Faction-token and Dragon-head rules. No base-game or scenario rules were changed. The source presents these as optional variants; the companion must not silently apply them by default.
+
+
+## 50. Mage Knight in a City variant audit — printed pp.43–44
+
+**Build:** v0.5.168  
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.43–44.  
+**Scope:** Full transcription of the official Mage Knight in a City variant into a searchable expansion-reference record.
+
+### General procedure verified
+
+- Shuffle all Hero cards not being used at the start of the game.
+- Reveal one unused Hero card at random when each city's garrison is first revealed; that Hero rules the city and applies its effects.
+- If the number of Mage Knight cards is insufficient for the cities, reshuffle and allow a Mage Knight to rule more than one city.
+- If all Heroes are already in use in the specified four-player cooperative/no-other-expansions case, use the Dummy Player as ruler of each city.
+- For tied highest, second-highest or lowest Fame defenders, the player who revealed the garrison chooses the tied defender that receives the bonus.
+
+### Hero-specific effects transcribed
+
+- **Arythea:** highest-Fame defender; Ice Resistance; attacks +2 and gain Fire, except attacks already Fire/Cold Fire receive +3 instead.
+- **Goldyx:** highest-Fame defender; +1 Armor, plus Source-colour bonuses (Green +1 Armor, Blue adds Ice to attacks, Red +1 Attack, White Swift). Bonuses change with the Source.
+- **Norowas:** add a defender matching the second-highest-Fame defender, or gray if there is only one; mark the added defender; its attacks +1.
+- **Tovak:** highest-Fame defender; +2 Armor, Fire Resistance, attacks +1.
+- **Wolfhawk:** highest-Fame defender; +1 Armor and attacks +1, or attacks +2 if it is the only defender.
+- **Krang:** each city attack summons a copy of the highest-Fame defender's enemy type at the start of Block; mark it, halve its attacks rounding up, then discard it at the end of Assign Damage.
+- **Braevalar:** highest-Fame defender; +2 Armor; attack bonus depends on the terrain adjacent to the city from which it was assaulted, with the Plains/Hills, Forest, Desert, Wasteland/Swamp, and Lake/Mountain distinctions recorded in the data.
+- **Coral:** lowest-Fame defender; +3 Armor and attacks +3.
+
+### Attack-type clarifications
+
+The rulebook explicitly says attack-type changes do not remove the city's attack bonus: an attack gaining an elemental type still receives the Blue city's Attack bonus according to the token's printed Attack, and a physical attack gaining an elemental type still receives Brutal or Poison in the Red or Green city. These clarifications are retained as exceptions in the record.
+
+### Outcome and limits
+
+Added one `official_variant` record with page provenance, all eight Hero-specific effects, tie handling, Hero-card reuse/fallback and attack-type clarifications. This is an optional variant, not a default city rule. The audit transcribes the rulebook's named effects; it does not claim to reproduce every Hero card's artwork or other card text beyond the variant instructions.
