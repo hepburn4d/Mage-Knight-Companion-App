@@ -189,3 +189,26 @@ No content correction was warranted in these three records during this pass. Add
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.233 for this audit/test increment. Automated validation passed in GitHub Actions run 997 (run ID 50066011271) on commit `a9742b5220b7e3fbf0ac9ec3b220e9d01f39482b`. All syntax, Map Icons, new core-rule depth assertions, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured-data checks passed. GitHub Pages deployment run 1395 (run ID 50066008561) completed successfully on the same commit; build, deploy and report-build-status jobs all succeeded. This verifies the GitHub Pages workflow, not manual browser/device behaviour.
+
+
+## Checkpoint 98 — Ultimate Edition Movement and Interacting with Locals depth audit
+
+First verified the prior documentation-only GitHub Pages deployment: run 1396 (run ID 50066187041) completed successfully on commit `dc23719efd446dbc0f6c4ed4f54d245820434f16`. Build, deploy and report-build-status jobs all succeeded.
+
+Compared the app's Movement and Interacting with Locals core-reference records with the supplied official *Mage Knight Board Game: Ultimate Edition Rulebook*, September 2018, printed pages 7–8.
+
+Movement review covered the Movement-phase restriction; Move generation and sideways cards; destination-terrain costs and fixed City cost; tile reveal cost, legal positions, fixed orientation, coastline/map shape and tile-back adjacency; fallback tile order and stricter fallback placement; revealed Monastery and City setup; additional Move generation after exploration; fixed power choices for previously played cards; rampaging-enemy provocation; fortified-site assault; adventure-site pass-through; direct movement effects; safe-space definition; and other-player occupancy/forced withdrawal boundaries. The existing movement entry had omitted one explicit safe-space restriction: a safe space cannot contain another Hero except at a Portal or conquered City. That was added.
+
+Interaction review covered eligible inhabited sites, Action timing, the Reputation modifier and red-X prohibition, conquered-City Shield bonus, influence generation, the distinction between influence generation outside an Interaction and the Interaction-only bonuses, site-specific purchase menus and costs, Unit recruitment icon eligibility and printed Influence cost, immediate use of a newly recruited Unit, offer replenishment timing, and loss of unused Influence at the Action boundary. The previous record claimed that players may alternate between generating Influence and spending it. The official sequence says to calculate the Influence total and then spend it, so that unsupported claim was removed. Unit recruitment eligibility and the printed Influence cost were made explicit.
+
+Added a dedicated regression test for both sections, source provenance, printed pages, procedural coverage and the corrected rule boundaries. Wired it into the repository validation workflow.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 5/18 solo-relevant topic areas have now received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals); 13 remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.234. Automated validation and GitHub Pages deployment are pending verification.
