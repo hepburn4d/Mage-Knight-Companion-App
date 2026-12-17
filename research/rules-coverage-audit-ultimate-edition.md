@@ -1802,3 +1802,42 @@ Pending for v0.5.220.
 ### Authority note
 
 All rules above are taken from the official Lost Legion rulebook. Community Q&A remains secondary and was not used. Optional variants are not silently applied as defaults.
+
+
+## 86. Lost Legion Volkare setup and Wound effects — v0.5.222
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.14–16 (Return — Epic/Blitz) and pp.18–19 (Quest). Community Q&A was not used to establish this checkpoint.
+
+### Verified setup rules
+
+All three Volkare solo scenarios use 16 Basic Action cards from a Hero not in play, the four interactive Spells removed from the Spell deck, and the scenario/Race Level-specific Wound cards. Shuffle thoroughly so Wounds and Spells do not group together. No deck reshuffle is used.
+
+| Scenario | Wounds Fair / Tight / Thrilling | Total deck Fair / Tight / Thrilling |
+|---|---|---|
+| Return — Epic | 18 / 15 / 12 | 38 / 35 / 32 |
+| Return — Blitz | 16 / 13 / 10 | 36 / 33 / 30 |
+| Quest | 20 / 16 / 12 | 40 / 36 / 32 |
+
+The first N Unit-offer slots are marked with crystals of different basic colours (the actual colours do not matter). At each Round's offer setup, the first Units dealt occupy marked slots. Units added during the Round, including Bond of Loyalty and White City interaction additions, do not enter marked slots. A removed Unit leaves its marked slot empty until the next Round's offer refresh. Volkare's Camp is not a Core tile for Elite Unit dealing.
+
+Return uses **indecisive** marked slots; Quest uses **fearful** slots. Solo counts are Fair 1, Tight 2 and Thrilling 3.
+
+### Wound-card difference
+
+A Wound card causes Volkare to make camp/rest and roll his mana die. If the rolled colour matches a marked slot that contains a Unit, remove that Unit from the game until the next Round.
+
+- **Return — Epic and Blitz:** Add one grey enemy token if and only if a Unit was actually removed. The grey token is independent of the removed Unit's type. No matching occupied slot means no Unit removal and no grey token.
+- **Quest:** Remove the matching Unit if present, but never add an enemy token.
+
+This checkpoint corrected the previous Return summary, which could be read as adding a grey token on every Wound card even when no matching occupied slot existed.
+
+### Changes and tests
+
+- Added common deck composition and shared marked Unit-offer slot rules to data/scenarios/volkare-solo.json.
+- Added exact deck component counts and totals for every scenario/Race Level.
+- Added explicit indecisive/fearful slot distinctions, marked-slot refill timing and mid-Round Unit exclusions.
+- Made Return's grey enemy addition conditional on actual Unit removal; preserved Quest's no-token rule.
+- Added official source audit metadata and regression tests for deck totals, slot counts/types, conditional Wound effects and Blitz inheritance.
+- No opponent-engine behaviour changed.
+
+Community Q&A remains secondary; no community clarification was required for this checkpoint.
