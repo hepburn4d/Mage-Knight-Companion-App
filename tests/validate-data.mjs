@@ -153,6 +153,8 @@ const multipleDummyRule=records.find((record)=>record.id==="multiple-dummy-playe
 assert(coralRule && isRuleApplicable(coralRule,["apocalypse_dragon"]),"Coral-specific rule must appear with The Apocalypse Dragon selected");
 assert(campaignSetupRule && isRuleApplicable(campaignSetupRule,["apocalypse_dragon"]),"Apocalypse Dragon campaign setup rule must appear with its expansion selected");
 assert(multipleDummyRule && isRuleApplicable(multipleDummyRule,["apocalypse_dragon"]),"Solo-compatible multiple Dummy Players variant must appear with its expansion selected");
+assert(campaignSetupRule.procedure.some((step)=>step.includes("any Advanced Actions in the Units offer")&&step.includes("Do not yet shuffle back Advanced Actions that other players did not choose")),"Campaign setup must specify the exact Advanced Action replenishment pool and preserve unchosen cards");
+assert(campaignSetupRule.procedure.some((step)=>step.includes("one Advanced Action for each even-numbered level")),"Campaign setup must state the basic Advanced Action requirement by level");
 assert(!isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to:["cooperative"]},["apocalypse_dragon"]),"Cooperative-only rules must remain excluded from the solo companion");
 assert(isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to:["cooperative","solo"]},["apocalypse_dragon"]),"Rules explicitly marked for both cooperative and solo play must remain visible in solo");
 assert(!isRuleApplicable(coralRule,["base_game"]),"Coral-specific rule must not appear in Base Game only");
