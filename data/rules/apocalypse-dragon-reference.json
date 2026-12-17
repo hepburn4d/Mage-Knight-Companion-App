@@ -38,14 +38,16 @@
         "The normal circular token determines the enemy type and its printed abilities; the possessed token supplies the indicated modifiers and any additional attack.",
         "The Attack modifier applies to the enemy's topmost Attack only. If that Attack is Summon, modify the summoned enemy's topmost Attack instead.",
         "Possessed enemies award the Faction token specified by the instruction that caused them to be drawn.",
-        "Do not add a possessed token when all possessed enemy tokens are already in use."
+        "Do not add a possessed token when all possessed enemy tokens are already in use.",
+        "If the circular enemy has Elusive, apply the possessed enemy's Armor modifier to both of its Armor values.",
+        "With Krang's Puppet Master Skill, gain only the circular enemy token; the possession ends when that enemy is defeated."
       ],
       "related_rule_ids": [
         "combat",
         "faction-tokens"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "psychic-attacks",
@@ -57,7 +59,8 @@
         "Use Psychic Block to block it efficiently.",
         "Other Block types are inefficient and are halved.",
         "Influence points may be spent as Psychic Block. Influence from the same source may be allocated to block different Psychic Attacks.",
-        "When assigning Psychic Attack damage to a Unit, use the Unit's level as its Armor value. For a Hero, use the Hero's normal Armor."
+        "When assigning Psychic Attack damage to a Unit, use the Unit's level as its Armor value. For a Hero, use the Hero's normal Armor.",
+        "The Battle Hardened Skill and the Elemental Resistance Skill each allow 1 point of Psychic Attack damage to be ignored."
       ],
       "keywords": [
         "Psychic Attack",
@@ -77,14 +80,18 @@
       "exceptions": [
         "Psychic Attacks cannot gain offensive abilities from the enemy.",
         "A Psychic Attack is not physical and cannot have an elemental type.",
-        "Psychic Block cannot be used against physical, Ice, Fire or Cold Fire attacks."
+        "Psychic Block cannot be used against physical, Ice, Fire or Cold Fire attacks.",
+        "Battle Hardened and Elemental Resistance each ignore 1 point of Psychic Attack damage; this does not replace the normal Unit resistance procedure."
       ],
       "related_rule_ids": [
         "combat",
         "apocalypse-possessed-enemies"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1",
+      "supporting_source_ids": [
+        "apocalypse_dragon_rulebook_2026"
+      ]
     },
     {
       "id": "apocalypse-dragon-heads",
@@ -476,10 +483,10 @@
       "summary": "The rulebook FAQ clarifies Coral card timing, damage and resistance interactions, possessed enemies, Faction token sites, Quest card restrictions and Fractured Lands teleporting.",
       "procedure": [
         "Tempered Steel: its basic effect in the Attack phase grants only the Attack value. Coordinated Attack compares original Attack values before applying its +1; its own Attack 1 counts when checking whether values differ.",
-        "Combat Healer: a Unit cannot be assigned damage twice in one combat, but it may be wounded and healed before damage is assigned to it later in that combat.",
+        "Combat Healer: a Unit cannot be assigned damage twice in one combat, but it may be wounded and healed by this Skill before damage is assigned to it later in that same combat.",
         "Commandeer Vessel: coastline movement works like Wings of Wind for choosing Move points and an ending space, and intermediate spaces are not visited. It may be used repeatedly, with exploration between movements.",
         "Improve Fate and Change Fate: the discarded card may not be a Wound.",
-        "Possessed enemies: Elusive modifies both Armor values by the same amount. With Krang's Puppet Master, only the circular enemy token is gained; possession ends when that enemy is defeated.",
+        "Possessed enemies: an Elusive enemy has both Armor values modified by the same amount. With Krang's Puppet Master Skill, gain only the circular enemy token; possession ends when that enemy is defeated.",
         "Psychic Attack: Battle Hardened and Elemental Resistance each allow 1 point of Psychic Attack damage to be ignored. Unit resistance applies normally, using the Unit's level as its Armor value.",
         "Scroll of Seeking: an inhabited site includes a village, monastery, keep, mage tower, city, Oasis or Refugee Camp.",
         "Quest rules: references to a 'player' mean a real player, not a Dummy Player. The FAQ also clarifies individual Quest cards, including Magic Familiar restrictions, Wounds that do not count towards knock out, restoration of a destroyed monastery and Volkare's ability to attack during Under Siege.",
@@ -526,7 +533,7 @@
         "elusive-enemies"
       ],
       "status": "official_faq",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ],
   "version": "1.0.1"
