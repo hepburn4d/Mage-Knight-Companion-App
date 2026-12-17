@@ -29,3 +29,27 @@
 No scenario-data correction was required: the existing records already represented the checked setup, special rules, end conditions, victory conditions and scoring. Added regression assertions for the round limits, final-turn rules, victory criteria and key scoring values. This increment strengthens validation rather than changing gameplay data.
 
 **Source limitation:** The rulebook's predefined Horsemen map diagram and individual Horseman card faces carry visual/card-specific information. This audit validates the text and structured map summary; it does not claim a pixel-level or card-face transcription audit.
+
+
+## 49. Apocalypse Dragon optional variants audit — printed pp.43–45
+
+**Build:** v0.5.167  
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.43–45.  
+**Scope:** Variant rules with direct relevance to the solo companion's searchable expansion reference.
+
+### Added structured official-variant records
+
+- **Greatest Quester (p.43):** each player scores 1 Fame per Quest point; the highest Quest-point total gains +3 Fame, or +1 each when tied.
+- **Apocalypse Dragon in Place of a City (p.43):** captured both the guaranteed and chance-based placement options, the black-mana trigger and stopping further rolls once placed, the three-space figure placement, site removal, terrain treatment, scenario city-level head setup and the special fortification rule for the player entering the City space.
+- **Randomized Levels of Heads (p.43):** recorded the initial -1 level adjustment, four mana-die rolls, rerolling black/gold, colour-to-head mapping, Control-head rule and the three permitted timing choices.
+- **Alternatives When Gaining a Random Mana Crystal (p.45):** captured the three eligible situations, the alternative reward choices, pre-game faction selection and the irreversible decision to allow other players to progress a gained Quest.
+
+### Explicitly scoped or deferred
+
+- **Order of Choosing Tactic Cards (Competitive) (p.44):** excluded from the solo rules catalogue because the rulebook labels it competitive and its procedure depends on multiple human players choosing/pass ordering. It does not replace the solo tactic-selection rule.
+- **Mage Knight in a City (pp.43–44):** identified as a substantial hero-specific city-garrison variant. Its detailed Arythea, Goldyx, Norowas, Tovak, Wolfhawk, Krang, Braevalar and Coral effects require a dedicated transcription and cross-check against the relevant Hero/expansion components. This increment does not flatten those card-specific effects into a partial generic rule.
+- The Multiple Dummy Players variant on p.45 was already audited and recorded in the earlier increment; it was not duplicated.
+
+### Outcome
+
+Added four distinct official_variant records to data/rules/apocalypse-dragon-reference.json, preserving printed-page provenance and links to the underlying Quest, Faction-token and Dragon-head rules. No base-game or scenario rules were changed. The source presents these as optional variants; the companion must not silently apply them by default.
