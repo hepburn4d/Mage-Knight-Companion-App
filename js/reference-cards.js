@@ -74,12 +74,6 @@ export const referenceCardGroups=[
 ["Summon Attack","At the start of the Block phase, draw the enemy token specified by the scenario or faction rules. It replaces the summoning enemy for the Block and Assign Damage phases, then is discarded. If the summoning enemy was defeated in the Ranged and Siege Attack phase, ignore its Summon ability. While the summoned enemy is present, effects cannot target the summoner.", "assets/icons/reference/summon-attack-type.png"],
 ["Multiple Attacks","Handle each separate attack individually during the Block phase or Assign Damage phase. Effects that prevent an enemy from attacking prevent all of its attacks. An enemy is successfully blocked only if all of its attacks are blocked.", "assets/icons/reference/multiple-attack.png"],
 ["Psychic Attack","Apocalypse Dragon attack type. A Psychic Attack is neither physical nor elemental and cannot benefit from an enemy's offensive abilities. Only Psychic Block is efficient; all other Block types are halved. Influence may be spent as Psychic Block, and Influence from the same source may be used against different Psychic Attacks. When assigning Psychic damage to a Unit, use the Unit's level as its Armor; use the Hero's normal Armor for damage assigned to the Hero.","assets/icons/reference/pyschic-icon.png"],
-]},
-{title:"Offensive abilities",items:[
-
-
-
-
 
 ["Swift","To block this enemy, you need twice as much Block as its Attack value.", "assets/icons/reference/swift-type.png"],
 ["Brutal","If unblocked, it deals twice as much damage as its Attack value.", "assets/icons/reference/brutal-type.png"],
@@ -96,7 +90,7 @@ export const referenceCardGroups=[
 ["Both Fire and Ice Resistance","Also counts as resistance to Cold Fire Attacks of enemies and Cold Fire Attacks of an opponent.", "assets/icons/reference/fire-and-ice-resistance.png"],
 
 ["Combat with enemies","If a Unit is assigned damage from an attack it resists, first reduce the damage by its Armor without giving it a Wound. If damage remains, give the Unit a Wound and reduce the remaining damage by its Armor again. A Unit may be assigned damage only once during a Combat Phase, even if resistance prevents it from taking a Wound."],
-]},
+
 
 {title:"Cities",items:[
 ["Blue City","Level 1: Grey ×1, Purple ×1 Level 2: Purple ×2 Level 3: Purple ×1, White ×1 Level 4: Grey ×1, Purple ×1, White ×1 Level 5: Purple ×2, White ×1 Level 6: Purple ×1, White ×2 Level 7: Grey ×1, Purple ×2, White ×1 Level 8: Purple ×2, White ×2 Level 9: Purple ×1, White ×3 Level 10: Grey ×1, Purple ×2, White ×2 Level 11: Purple ×2, White ×3","assets/icons/reference/blue-city.png",null,{defender:"Defenders with Ice or Fire Attacks get +2 Attack; defenders with Cold Fire Attacks get +1 Attack.",interaction:"Buy Spells for 7 Influence plus one mana matching the Spell’s colour. Put the Spell on top of your Deed deck and replenish the offer.",interactionShort:"Spells · 7 Influence + matching mana"}],
