@@ -10,12 +10,11 @@ const applicabilityAliases={
   coral:"apocalypse_dragon"
 };
 export function effectiveGameIds(selectedGames){
-  const selected=new Set(selectedGames||[]);
-  if([...selected].some(id=>id!=="base_game"))selected.add("base_game");
-  return selected;
+  return new Set(selectedGames||[]);
 }
 export function isRuleApplicable(record,selectedGames){
   const selected=effectiveGameIds(selectedGames);
+  if(record.source_id==="ultimate_edition_rulebook_2018"&&!selected.has("base_game"))return false;
   const applies=record.applies_to?.length?record.applies_to:defaultApplicability[record.source_id]||[];
   if(applies.includes("solo")&&record.source_id==="apocalypse_dragon_rulebook_2026"&&selected.has("apocalypse_dragon"))return true;
   return applies.some(tag=>selected.has(applicabilityAliases[tag]||tag));
