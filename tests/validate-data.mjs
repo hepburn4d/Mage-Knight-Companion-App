@@ -540,3 +540,42 @@ assert.equal(questExhaustion.status,"official_rule_no_frenzy_substitute_specifie
 assert.deepEqual(questExhaustion.printed_pages,[19]);
 assert.equal(questExhaustion.fallback,"none_specified_by_source","Do not invent a Quest deck-exhaustion Frenzy fallback");
 assert(questExhaustion.source_expectation.includes("always have enough cards"),"Quest deck construction must retain the rulebook's sufficient-deck expectation");
+
+
+// Checkpoint 86 — official Lost Legion Volkare deck/Unit-offer setup.
+const sharedVolkareSetup=volkareSolo.common.shared_solo_setup;
+assert.deepEqual(sharedVolkareSetup.volkare_deck_definition.components,{basic_action_cards:16,interactive_spell_cards:4,wound_cards:"scenario_and_race_level_specific"},"Volkare deck must contain 16 Basic Actions, four interactive Spells and scenario/Race Level Wounds");
+assert.equal(sharedVolkareSetup.volkare_deck_definition.never_reshuffle,true);
+assert(sharedVolkareSetup.marked_unit_offer_slots.placement.includes("first Units dealt at the start of each Round"),"Marked slots are filled from the first Units dealt each Round");
+assert(sharedVolkareSetup.marked_unit_offer_slots.mid_round_units.includes("not placed in marked slots"),"Mid-Round Units must never receive a marked colour");
+assert(sharedVolkareSetup.marked_unit_offer_slots.camp_tile.includes("not a Core tile"),"Volkare's Camp must not trigger Elite Unit dealing");
+assert(sharedVolkareSetup.wound_resolution.common.includes("If the rolled colour matches a marked offer slot containing a Unit"),"Wound resolution must require a matching occupied slot");
+assert(sharedVolkareSetup.wound_resolution.return.includes("If and only if a Unit is removed"),"Return grey enemy token is conditional on Unit removal");
+assert(sharedVolkareSetup.wound_resolution.quest.includes("do not add any enemy token"),"Quest Wounds never add enemy tokens");
+for(const [id,expected] of Object.entries({
+ volkares_return_epic:{wounds:{Fair:18,Tight:15,Thrilling:12},slots:{Fair:1,Tight:2,Thrilling:3},total:{Fair:38,Tight:35,Thrilling:32},type:"indecisive"},
+ volkares_return_blitz:{wounds:{Fair:16,Tight:13,Thrilling:10},slots:{Fair:1,Tight:2,Thrilling:3},total:{Fair:36,Tight:33,Thrilling:30},type:"indecisive"},
+ volkares_quest:{wounds:{Fair:20,Tight:16,Thrilling:12},slots:{Fair:1,Tight:2,Thrilling:3},total:{Fair:40,Tight:36,Thrilling:32},type:"fearful"}
+})){
+ const scenario=volkareById[id];
+ const setup=scenario.deck_setup||volkareById[scenario.deck_setup_inherits_from].deck_setup;
+ const offer=scenario.unit_offer||volkareById[scenario.unit_offer_inherits_from].unit_offer;
+ const wound=scenario.turn_algorithm?.wound||volkareById[scenario.wound_resolution_inherits_from].turn_algorithm.wound;
+ assert.equal(scenario.setup_audit?.status,"verified_against_official_source",id+" setup must be officially audited");
+ assert.deepEqual(setup.cards.wound_cards_by_race_level,expected.wounds,id+" Wound-card counts must match its Race Level table");
+ assert.deepEqual(setup.total_cards_by_race_level,expected.total,id+" total deck sizes must be correct");
+ assert.equal(setup.cards.basic_action_cards,16);
+ assert.equal(setup.cards.interactive_spell_cards,4);
+ assert.deepEqual(offer.slot_count_by_race_level,expected.slots,id+" marked slot count must match Race Level");
+ assert.equal(offer.slot_type,expected.type,id+" must distinguish indecisive from fearful Units");
+ assert(offer.refill.includes("until the next Round"),id+" marked slot must refill next Round");
+ if(id==="volkares_return_epic"||id==="volkares_return_blitz"){
+   assert(wound.includes("add one grey enemy token"),id+" Return Wound effect adds a grey token");
+   assert(wound.includes("If no matching occupied slot exists, remove no Unit and add no grey enemy token"),id+" grey token is conditional");
+ }else{
+   assert(wound.includes("Do not add an enemy token"),"Quest Wound effect must not add enemy tokens");
+ }
+}
+assert.equal(volkareById.volkares_return_blitz.deck_setup_inherits_from,"volkares_return_epic");
+assert.equal(volkareById.volkares_return_blitz.unit_offer_inherits_from,"volkares_return_epic");
+assert.equal(volkareById.volkares_return_blitz.wound_resolution_inherits_from,"volkares_return_epic");
