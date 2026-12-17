@@ -19,7 +19,8 @@
       112
     ],
     "remove_competitive_interactive_skill": true,
-    "end_sequence": "When scenario end condition is triggered, human player takes one last turn; Dummy Player does not."
+    "end_sequence": "When scenario end condition is triggered, human player takes one last turn; Dummy Player does not.",
+    "map_setup_clarifications_source": "community_qa_2026_12_09"
   },
   "scenarios": [
     {
@@ -35,13 +36,16 @@
         "core_city_tiles": 1,
         "core_non_city_tiles": 2,
         "cities": "Cities may not be conquered or entered.",
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "countryside_tile_order": "ascending_tile_number",
+        "countryside_tile_order_source": "apocalypse_dragon_rulebook_2026"
       },
       "special_rules": [
         "Use the two-player setup with 8 Countryside tiles.",
         "Adjust the game length to four rounds (two days and two nights).",
         "Use the special Tactic selection rules from Solo Conquest.",
-        "The player may ignore the Dummy Player for a pressure-free first learning game; this is an optional introductory alternative, not the standard solo mode."
+        "The player may ignore the Dummy Player for a pressure-free first learning game; this is an optional introductory alternative, not the standard solo mode.",
+        "Arrange the Countryside tiles in ascending numerical order; this is the First Reconnaissance exception to the normal shuffled Countryside tile stack."
       ],
       "scenario_end": "When the city is revealed, player has one last turn; Dummy Player does not.",
       "victory_condition": "Reveal the city.",
@@ -69,7 +73,11 @@
           5,
           8
         ],
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "initial_revealed_countryside_tiles": 2,
+        "countryside_tiles_remaining_to_explore": 5,
+        "initial_map_layout_note": "The Wedge layout begins with the Portal and two revealed Countryside tiles. These two tiles count toward the seven Countryside tiles specified for the scenario.",
+        "initial_map_layout_source": "community_qa_2026_12_09"
       },
       "special_rules": [
         "Remove the four competitive Spells (Ultimate Edition card numbers 109–112) from the Spell deck.",
