@@ -333,3 +333,32 @@ Added a dedicated regression suite for source coverage, X-space restriction, fix
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
 Source build v0.5.260. Validation run 1106 passed every repository check, including the Reputation and Influence depth suite. The final GitHub Pages run 1539 completed successfully for commit 32a70dcb7a9a9925adfd7468c3afb3f0cb6d7297; Jekyll build, artifact upload, Deploy to GitHub Pages and status reporting all passed. The application and reference cache markers are aligned to v0.5.260.
+
+## Checkpoint 104 — Deed Cards
+
+Audited the integrated Ultimate Edition Deed Cards rules against the supplied September 2018 Ultimate Edition Rulebook, with supporting checks against the official Ultimate Edition Walkthrough and the Compendium of Q&A (9 December 2026).
+
+### Source distinctions
+
+- **Printed rulebook (p.4):** confirmed the four Deed-card families; Basic/Advanced Action powering; Spell basic/strong effects and Night-only black-mana requirement; Artifact basic effect versus throw-away strong effect; Wound restrictions; sideways Move/Influence/Attack/Block values; cumulative effects; end-of-turn disposition; and additional mana/card costs.
+- **Official Walkthrough (p.4):** made explicit that sideways cards cannot be powered by mana, that Spell and Artifact cards may also be played sideways, that “Action card” means Basic or Advanced Action, and that “any/a card” excludes Wounds unless stated.
+- **Compendium (p.31, Minimum Turn S1–S3):** recorded as secondary clarification, not printed rulebook text: every turn must include at least one Deed card played from hand or, failing that, one unplayed card must be discarded. Unit, Skill or site use alone does not satisfy this requirement; qualifying examples include playing an Artifact for its strong effect, placing a Banner from hand, and an explicitly permitted Wound sideways play.
+- No expansion modification was identified that changes the general Deed-card taxonomy or these core play modes in the integrated Ultimate Edition. Expansion card text and special abilities remain subject to their own authoritative wording.
+
+### Existing implementation cross-check
+
+The application exposes Deed Cards through the searchable Rules reference; it does not simulate hand management or enforce the minimum-card-play requirement. No gameplay automation was added. The searchable record now includes the Walkthrough's sideways-powering and terminology guidance and keeps the Compendium's minimum-turn interpretation clearly labelled as secondary clarification.
+
+### Regression coverage
+
+Extended tests/core-rules.test.mjs to assert the official source and printed page, all four card families and play modes, sideways restrictions, Action/“any card” terminology, Wound exclusions, and the separately labelled Compendium minimum-turn clarification.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 15/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Deed Cards, Fame and Level Advancement, Reputation and Influence, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Three areas remain: Units, Skills and Mana.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
+
+Source build advanced to v0.5.261. Automated validation and GitHub Pages deployment pending verification.
