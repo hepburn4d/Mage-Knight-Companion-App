@@ -1428,7 +1428,7 @@
     },
     {
       "id": "combat-versus-volkare",
-      "title": "Combat Versus Volkare",
+      "title": "Combat and Cooperative Fights Versus Volkare",
       "record_ids": [
         "combat-versus-volkare"
       ],
@@ -1438,7 +1438,13 @@
         "Arcane Immunity",
         "Assassination",
         "Brutal",
-        "forced withdrawal"
+        "forced withdrawal",
+        "cooperative assault",
+        "cooperative defense",
+        "simultaneous planning",
+        "enemy distribution",
+        "Round Order",
+        "Source dice"
       ],
       "category": "combat",
       "source_id": "lost_legion_rulebook_2013",
