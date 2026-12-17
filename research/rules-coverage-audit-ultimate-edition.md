@@ -1413,3 +1413,21 @@ Strengthened the regression assertion to protect these example values and the mi
 ### Validation
 
 v0.5.184 passed the full repository validation workflow. Validation of v0.5.185 is pending.
+
+## 68. Shades of Tezla Assassination damage assignment — v0.5.186
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.3, New Enemy Token Abilities. Reopened and checked the exact supplied PDF.
+
+### Finding and correction
+
+The existing New Enemy Token Abilities record covered Defend, Vampiric, Ambush and Pursuit, but omitted the separately described Assassination ability. Added the rule as printed:
+
+- If an Assassination attack is not blocked, all resulting damage must be assigned to the Hero, not a Unit.
+- This includes any additional effects of the damage.
+- Units may still help block the attack.
+
+Added Assassination and damage-assignment keywords and a regression assertion covering the Hero-only assignment, additional effects and Unit-assisted blocking. This records the source rule without extending it beyond the text.
+
+### Validation
+
+v0.5.185 passed the full repository validation workflow. Validation of v0.5.186 is pending.
