@@ -1384,6 +1384,47 @@
       "record_ids": [
         "enemy-token-abilities"
       ]
+    },
+    {
+      "id": "control-over-offers-solo",
+      "title": "Control Over the Offers (Solo)",
+      "category": "solo_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "solo",
+        "Spell offer",
+        "Advanced Action offer",
+        "offer refresh",
+        "middle card"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "control-over-offers-solo"
+      ]
+    },
+    {
+      "id": "adjusting-volkares-level",
+      "title": "Adjusting Volkare's Level",
+      "category": "solo_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "Volkare",
+        "difficulty",
+        "Combat Level",
+        "army size",
+        "solo",
+        "cooperative"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "adjusting-volkares-level"
+      ]
     }
   ]
 }
