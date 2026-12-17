@@ -1394,3 +1394,142 @@ body{
 .reference-category-quest>.reference-category-heading{
   scroll-margin-top:8px;
 }
+
+
+/* Reference section redesign · v0.5.300 */
+.reference-page-head{
+  margin:0 0 14px;
+  padding:15px 16px 16px;
+  text-align:center;
+}
+.reference-page-head .eyebrow{letter-spacing:.2em}
+.reference-page-head .page-title{font-size:clamp(22px,6vw,29px);letter-spacing:.08em}
+.reference-page-head p{margin:5px 0 0;color:#d8c6a5;font-size:11px;line-height:1.45}
+.reference-search-wrap{display:block;position:relative;margin-bottom:10px}
+.reference-search-wrap .search-field{width:100%;margin:0;padding-left:42px}
+.reference-search-icon{position:absolute;z-index:1;left:14px;top:50%;transform:translateY(-55%);color:#866b43;font:26px Georgia,serif;pointer-events:none}
+.reference-category-nav{
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  padding:2px 1px 10px;
+  margin:0 -1px 3px;
+  scrollbar-width:none;
+}
+.reference-category-nav::-webkit-scrollbar{display:none}
+.reference-category-nav[hidden]{display:none}
+.reference-category-nav button{
+  flex:0 0 auto;
+  min-height:39px;
+  padding:7px 12px;
+  border:1px solid #8a704c;
+  border-radius:5px;
+  background:linear-gradient(145deg,#39302a,#211e1c);
+  color:#eadcc2;
+  font:600 10px Cinzel,Georgia,serif;
+  letter-spacing:.035em;
+  white-space:nowrap;
+}
+.reference-category-nav button.active{
+  border-color:#d9ad63;
+  background:linear-gradient(145deg,#e5c88f,#bd8a42);
+  color:#302216;
+  box-shadow:inset 0 1px 0 rgba(255,245,215,.65),0 0 8px rgba(190,137,58,.2);
+}
+.reference-category{margin-top:9px}
+.reference-category-heading{
+  min-height:51px;
+  gap:9px;
+  padding:10px 12px;
+}
+.reference-category-title{flex:1;min-width:0}
+.reference-category-count{
+  flex:0 0 auto;
+  padding:4px 7px;
+  border:1px solid rgba(83,49,24,.3);
+  border-radius:4px;
+  background:rgba(255,235,194,.42);
+  color:#51351f;
+  font:600 9px Inter,Arial,sans-serif;
+  letter-spacing:.02em;
+}
+.reference-category-icon{flex:0 0 22px;width:22px}
+.reference-category-content{
+  display:grid;
+  gap:7px;
+  padding:9px;
+}
+.reference-card{
+  overflow:hidden;
+  border:1px solid rgba(154,119,68,.48);
+  border-radius:7px;
+  background:linear-gradient(135deg,#f7ecd5,#ead9b8);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.62),0 1px 3px rgba(79,53,25,.09);
+}
+.reference-card>summary{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  min-height:76px;
+  padding:8px 10px;
+}
+.reference-card-icon{
+  display:block;
+  flex:0 0 58px;
+  width:58px;
+  height:58px;
+  object-fit:contain;
+  border-radius:5px;
+}
+.reference-card .reference-icon-placeholder{
+  flex:0 0 58px;
+  width:58px;
+  height:58px;
+}
+.reference-card-copy{
+  display:grid;
+  flex:1 1 auto;
+  min-width:0;
+  gap:3px;
+}
+.reference-card-title{
+  color:#39291b;
+  font-size:14px;
+  font-weight:750;
+  line-height:1.25;
+}
+.reference-card-preview{
+  display:-webkit-box;
+  overflow:hidden;
+  color:#766247;
+  font-size:10px;
+  font-weight:450;
+  line-height:1.35;
+  -webkit-box-orient:vertical;
+  -webkit-line-clamp:2;
+}
+.reference-card>summary>.reference-expand-icon{flex:0 0 24px;color:#80623d}
+.reference-card[open]>summary{
+  background:linear-gradient(100deg,rgba(224,191,135,.24),rgba(255,249,233,.5));
+}
+.reference-card-body{padding:3px 12px 13px}
+.reference-card:not(.ability-card)>.reference-card-body{padding-left:12px}
+.reference-card-body p{font-size:12px;line-height:1.55}
+.reference-card.ability-card{border-radius:5px;background:rgba(255,250,237,.78)}
+.reference-card.ability-card>summary{min-height:64px}
+.reference-card.ability-card .reference-card-icon,
+.reference-card.ability-card .reference-icon-placeholder{flex-basis:46px;width:46px;height:46px}
+.reference-category-apocalypse .reference-category-count,
+.reference-category-quest .reference-category-count{
+  border-color:rgba(52,32,67,.35);
+  background:rgba(237,220,249,.45);
+  color:#35213f;
+}
+@media(max-width:380px){
+  .reference-category-heading{padding-inline:9px}
+  .reference-category-count{font-size:8px;padding:4px 5px}
+  .reference-card>summary{gap:8px;padding-inline:8px}
+  .reference-card-icon,.reference-card .reference-icon-placeholder{flex-basis:50px;width:50px;height:50px}
+  .reference-card-title{font-size:13px}
+}
