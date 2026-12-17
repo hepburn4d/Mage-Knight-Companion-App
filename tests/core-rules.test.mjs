@@ -24,7 +24,7 @@ assert.match(setup.summary, /scenario.*solo setup/i);
 assert.match(setup.procedure.join(" "), /number of actual players plus two/);
 assert.match(setup.procedure.join(" "), /At least half.*basic colours/);
 assert.match(setup.procedure.join(" "), /Core tiles together.*Countryside tiles on top/);
-assert.match(setup.procedure.join(" "), /reveal and orient the required starting tiles/);
+assert.match(setup.procedure.join(" "), /Reveal two.*three.*tiles from the Tile deck and place them as depicted/s);
 assert.match(setup.procedure.join(" "), /16 Basic Action cards/);
 assert.match(setup.exceptions.join(" "), /standard Dummy Player is not counted/);
 assert.match(setup.exceptions.join(" "), /Site Description cards own the rules/);
