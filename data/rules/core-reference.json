@@ -1419,7 +1419,7 @@
         "Players alternate attacker and blocker roles in Melee Attacks until one is forced to retreat or both pass in succession.",
         "If a player is forced to retreat, the other player is victorious. The victor gains 1 Fame plus 2 Fame for each Level they are below the player forced to retreat; if they are the same Level but have less Fame, they gain 1 Fame; otherwise they gain no Fame.",
         "If combat ends because both players pass, it is a draw, no Fame is gained, and the aggressor withdraws to the space they were attacking from. This is not Forced Withdrawal, although End of Turn Forced Withdrawal applies if that space is unsafe.",
-        "Apply special combat effects only as allowed by the rules: effects targeting enemies may target an opponent's Unwounded Units but never the Hero; red and blue effects respect Fire and Ice Resistance; an effect that would destroy an enemy Wounds a Unit instead; Unit Armor cannot be reduced below 1; and effects modifying values or rules last for the entire combat."
+        "Most special effects usable in regular combat can also be used in Player versus Player combat. Effects that target enemies may target the opponent's Unwounded Units, but never the Hero. A red card or red-mana Unit effect has no effect against a Unit with Fire Resistance; a blue card or blue-mana Unit effect has no effect against a Unit with Ice Resistance. An effect that would destroy an enemy Wounds the Unit instead, and Unit Armor cannot be reduced below 1. A Block special effect that affects the blocked enemy may target any Unit contributing to the attack; if it triggers only on a successful Block, it works only when the blocker reduces the attack to zero. For effects whose strength or cost depends on the number of enemies, count the opponent's Ready Unwounded Units, Units contributing to the current attack or Block, and the enemy Hero. Effects that modify values or rules last for the entire combat. An effect preventing an enemy from attacking may be played while blocking: choose a Unit contributing to the attack and deduct its contribution; that Unit remains Spent, and this does not cancel enemy special effects or Blocks. An effect that skips the Blocking and Damage-dealing phases can cancel one Ranged, Siege or Melee attack; no damage is dealt, but played cards remain played and Units remain Spent, and combat continues."
       ],
       "keywords": [
         "Player versus Player",
@@ -1459,7 +1459,10 @@
         "Each Artifact stolen during Melee Attacks costs 5 damage, and only Artifacts in the specified eligible locations can be stolen.",
         "Retreat requires an accessible adjacent safe space and damage equal to its unmodified Move cost; it does not provoke rampaging enemies.",
         "If both players pass in succession, the aggressor withdraws and the combat is a draw with no Fame.",
-        "Victory Fame depends on relative Level and Fame; a lower-Level victor gains 1 Fame plus 2 per Level difference, while an equal-Level victor gains 1 Fame only when they have less Fame."
+        "Victory Fame depends on relative Level and Fame; a lower-Level victor gains 1 Fame plus 2 per Level difference, while an equal-Level victor gains 1 Fame only when they have less Fame.",
+        "Most regular-combat special effects may also be used in Player versus Player combat, subject to the stated target and timing restrictions.",
+        "An effect preventing an enemy from attacking removes a contributing Unit's attack value but leaves that Unit Spent; it cannot cancel enemy special effects or Blocks.",
+        "An effect skipping the Blocking and Damage-dealing phases cancels one attack without damage, but does not undo played cards or Spent Units and does not end the combat."
       ],
       "related_rule_ids": [
         "combat",
