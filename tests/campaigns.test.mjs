@@ -80,3 +80,12 @@ for (const hero of ["Arythea","Goldyx","Norowas","Tovak","Wolfhawk","Krang","Bra
 assert(mageKnightCity.procedure.some(step=>step.includes("reshuffle the Hero cards")),"Mage Knight in a City must explain reuse when there are too few Hero cards");
 assert(mageKnightCity.procedure.some(step=>step.includes("Dummy Player as the ruler")),"Mage Knight in a City must include the specified Dummy Player fallback");
 assert(mageKnightCity.exceptions.some(step=>step.includes("Brutal or Poison")),"Mage Knight in a City must preserve the attack-type city bonus clarification");
+
+
+const questFaq = variantById.get("apocalypse-dragon-quest-card-faq");
+assert(questFaq, "Individual Quest-card FAQ clarifications must be catalogued");
+assert.deepEqual(questFaq.printed_pages,[47]);
+for (const quest of ["Quest card 5","Quest card 7","Quest card 10","Quest card 12","Quest card 13","Quest card 15"]) {
+  assert(questFaq.procedure.some(step=>step.startsWith(quest+",")),`Missing FAQ clarification for ${quest}`);
+}
+assert(mageKnightCity.procedure.some(step=>step.includes("Wolfhawk's Shield token is defeated")&&step.includes("remaining highest-Fame defender")),"Wolfhawk's city Shield token must transfer after its defender is defeated");
