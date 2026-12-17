@@ -417,3 +417,12 @@
 .final-score-number{display:flex;align-items:center;justify-content:space-between;padding-top:14px;font-size:16px;font-weight:700}
 .final-score-number strong{font-size:30px;color:var(--accent,#8b6a35);font-variant-numeric:tabular-nums}
 @media(max-width:420px){.score-input-grid{grid-template-columns:1fr}.score-field{font-size:14px}}
+
+/* Final scoring: touch-friendly, consistently aligned controls. */
+.score-input-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:14px}
+.score-field{min-width:0;display:flex;flex-direction:column;gap:7px;line-height:1.4}
+.score-field>span{display:flex;align-items:flex-end;min-height:2.6em}
+.score-field .search-field,.score-field select{min-height:52px;width:100%;padding:13px 14px;font-size:16px}
+.score-field small{min-height:2.8em;line-height:1.45}
+.scoring-total .secondary{width:100%;min-height:48px;margin-top:12px;color:var(--paper-ink);border-color:#77634a}
+@media(max-width:520px){.score-input-grid{grid-template-columns:minmax(0,1fr);gap:16px}.score-field>span{min-height:0}.score-field small{min-height:0}.score-field .search-field,.score-field select{min-height:54px;font-size:16px}.scoring-section{padding:16px}.scoring-total{padding:16px}}
