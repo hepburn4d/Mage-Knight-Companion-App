@@ -24,7 +24,7 @@ The source register, official scenario data, campaign model and proposed archite
 
 ## Design direction
 
-Approved visual direction: a hybrid of a dark Obsidian/leather framework, parchment reading surfaces and modern functional controls.
+Approved visual direction: **The Mage Knight Field Guide** — grain-textured charcoal chapter headings with antique-gold detailing, warm parchment knowledge pages, and expansion-coloured gradients/tags. The canonical direction is documented in [Design Foundations](research/design-foundations.md), the [Visual Identity System](research/visual-identity-system.md), the [Component Visual Guide](research/component-visual-guide.md) and [Visual North Star](research/visual-north-star.md).
 
 Primary destinations:
 - Play
@@ -49,7 +49,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 ## Repository structure
 
-- `research/` — source analysis, design foundations, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
+- `research/` — source analysis, design foundations, visual identity and component guidance, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
 - `prototype/` — isolated clickable design exploration; not production application code.
 - `index.html`, `css/` and `js/` — production application shell, Reference, Play, scenario guides, campaign tracking and domain logic.
 - `research/sources/` — source-grounded rule and scenario transcriptions.
