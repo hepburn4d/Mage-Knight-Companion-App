@@ -1061,3 +1061,54 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
   font-weight:600;
   text-shadow:0 1px 0 rgba(255,248,230,.38);
 }
+
+/* Continuous parchment canvas and clean footer join · v0.5.277
+   Keep the page material behind every view and outside the scrolling content
+   so short screens and long Rules pages share the same surface. */
+html{min-height:100%;background:#e7d4b0}
+body{
+  position:relative;
+  isolation:isolate;
+  min-height:100vh;
+  min-height:100dvh;
+  padding-bottom:calc(68px + env(safe-area-inset-bottom));
+  background:#e7d4b0;
+}
+body::before{
+  content:"";
+  position:fixed;
+  z-index:-1;
+  inset:0;
+  pointer-events:none;
+  background:#e7d4b0 url("../assets/paper-background.jpg") center center / 100% 100% no-repeat;
+}
+#app.app-shell{
+  min-height:calc(100vh - 68px);
+  min-height:calc(100dvh - 68px);
+  background:transparent !important;
+  background-image:none !important;
+  box-shadow:none;
+}
+.app-footer{
+  margin:0;
+  padding:0 12px 8px;
+  border:0;
+  box-shadow:none;
+  background:transparent;
+  color:#211e1c;
+}
+.bottom-nav{
+  border:0 !important;
+  outline:0;
+  box-shadow:0 -2px 8px rgba(0,0,0,.18);
+}
+.bottom-nav::before{content:none !important;display:none !important}
+
+/* Let the parchment grain remain visible through the large Rules surface. */
+#app:has(#rule-search) > .panel{
+  background-color:rgba(243,235,217,.88);
+  background-image:linear-gradient(rgba(243,235,217,.78),rgba(243,235,217,.78)),url("../assets/paper-background.jpg");
+  background-position:center top;
+  background-repeat:no-repeat;
+  background-size:cover;
+}
