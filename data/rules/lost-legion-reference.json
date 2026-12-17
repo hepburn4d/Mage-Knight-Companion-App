@@ -359,9 +359,9 @@
       "category": "enemy_abilities",
       "summary": "An unblocked Assassination attack must be assigned entirely to the Hero, not Units. Units may still help block it.",
       "procedure": [
-        "Resolve the attack in the normal Block phase.",
-        "If any damage from the Assassination attack remains unblocked, assign it to the Hero; it cannot be assigned to a Unit.",
-        "Units may still contribute to blocking the attack."
+        "Resolve the enemy's attack in the normal Block phase.",
+        "If any damage from an Assassination attack remains unblocked, assign all of that attack's damage to the Hero. It cannot be assigned to Units.",
+        "Any additional effects caused by the Assassination attack are also applied to the Hero; Units may still contribute to blocking the attack."
       ],
       "keywords": [
         "Assassination",
@@ -381,14 +381,14 @@
         "apocalypse_dragon"
       ],
       "exceptions": [
-        "This changes damage assignment, not whether Units may help block."
+        "Assassination changes damage assignment, not whether Units may help block. An unblocked Assassination attack and its additional effects are assigned to the Hero."
       ],
       "related_rule_ids": [
         "combat",
         "multiple-enemy-attacks"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "cumbersome-enemies",
@@ -625,6 +625,46 @@
         "player-turn",
         "end-of-turn",
         "deed-cards"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "elusive-enemies",
+      "title": "Elusive Enemies",
+      "category": "combat",
+      "summary": "Elusive enemies have a higher Armor value unless every one of their attacks is successfully blocked; the lower value is then used only in the final Attack phase.",
+      "procedure": [
+        "An Elusive enemy has two Armor values. Use the higher value during the Ranged and Siege Attack phase.",
+        "If every attack made by the Elusive enemy is successfully blocked, use its lower Armor value during the final Attack phase.",
+        "If any attack is not blocked, or the enemy is prevented from attacking, keep using the higher Armor value for the rest of the combat.",
+        "If the enemy has multiple attacks, all of them must be blocked to qualify for the lower Armor value. An attack reduced to 0 by Cumbersome is considered successfully blocked.",
+        "Any Armor increase or decrease applies to both Armor values simultaneously."
+      ],
+      "keywords": [
+        "Elusive",
+        "Armor",
+        "successfully blocked",
+        "Multiple Attacks",
+        "Cumbersome"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        20
+      ],
+      "applies_to": [
+        "lost_legion",
+        "krang",
+        "shades_of_tezla",
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The lower Armor value is used only in the final Attack phase, and only after all attacks from the Elusive enemy have been successfully blocked.",
+        "Preventing an Elusive enemy from attacking does not count as successfully blocking it; it retains the higher Armor value."
+      ],
+      "related_rule_ids": [
+        "combat",
+        "multiple-enemy-attacks"
       ],
       "status": "official_rule",
       "version": "1.0.0"
