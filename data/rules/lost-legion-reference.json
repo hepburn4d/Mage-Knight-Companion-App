@@ -935,10 +935,31 @@
         11
       ],
       "supporting_source_ids": [
-        "lost_legion_qa_compendium_2026"
+        "community_qa_2026_12_09"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "community_qa_clarifications": [
+        {
+          "topic": "Army tokens",
+          "clarification": "When using the Camp in Place of a City variant, Volkare's army tokens behave as tokens in a city for revealing purposes.",
+          "source_id": "community_qa_2026_12_09",
+          "entry": "Volkare S8"
+        },
+        {
+          "topic": "Occupancy",
+          "clarification": "Multiple Mage Knights cannot occupy the camp simultaneously, unlike a normal city or portal.",
+          "source_id": "community_qa_2026_12_09",
+          "entry": "Volkare S3"
+        },
+        {
+          "topic": "Additional Source dice and Units",
+          "clarification": "The variant itself does not add a Source die or Unit card. Extra dice and Units come from specific scenario rules, not from replacing a city with the camp.",
+          "source_id": "community_qa_2026_12_09",
+          "entry": "Volkare Q20",
+          "status": "community_interpretation_of_official_rules"
+        }
+      ]
     },
     {
       "id": "more-players-lost-legion",
