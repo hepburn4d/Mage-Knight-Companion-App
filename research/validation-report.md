@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.290
+**Application version:** v0.5.291
 
 ## Automated validation
 
@@ -602,3 +602,6 @@ Checkpoint 114 provenance-test correction: For the Council's solo section is on 
 
 
 Checkpoint 114 schema-alignment correction: the shared repository validator requires the established `scenario_end` audit dimension on Apocalypse Dragon records. Added this stable dimension alongside the new scenario-specific dimensions for Solo Blitz and For the Council — Solo. The targeted scenario-guide test passed after correcting the For the Council page expectation; the structured-data validator then caught the missing legacy dimension. Source build advanced to v0.5.290; validation and Pages deployment are pending.
+
+
+Checkpoint 114 audit-schema correction: the structured-data validator also requires the stable `victory_condition` dimension for every Apocalypse Dragon solo record. Added it to both Solo Blitz and For the Council — Solo, retaining the more detailed audit dimensions. The first schema-alignment pass had restored `scenario_end` but had not yet restored this required label; validation run 1215 caught it. Source build advanced to v0.5.291; validation and deployment are pending.
