@@ -1346,3 +1346,30 @@ The assertion expected the wording "mixed in with the regular enemy tokens" and 
 ## 64. v0.5.181 validation repair — optional faction-token wording
 
 The v0.5.181 workflow repeated the same single assertion failure. Inspection of the exact committed test and source record showed the test was still expecting "mixed with regular tokens", whereas the record says "may mix faction tokens with regular tokens". Corrected the test to match the exact source-record phrase. All other workflow steps passed, and the structured-data validator passed its preceding checks. This remains a test-only correction; no gameplay data changed.
+
+## 65. Shades of Tezla Faction Token lifecycle audit — v0.5.183
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.3.
+
+### Coverage verification
+
+Checked the general Faction Token lifecycle against the official expansion rules. The existing data accurately captures the provisions; this increment adds dedicated regression checks:
+
+- At setup, shuffle each faction's tokens separately into two face-down piles.
+- Defeating a faction enemy awards the top token from that enemy's faction pile, placed face up in the player's area.
+- Unless the token states otherwise, it can only be used on the player's turn; no more than one token with the same name may be used in a turn; discard it after use.
+- When a faction pile is exhausted, reshuffle only that faction's discarded tokens.
+- During interaction, a token may instead be discarded for either 1 Fame or 3 Influence.
+- Faction tokens can be used while knocked out, like Skill tokens.
+- Each unused token is worth 1 Fame at game end.
+- The optional Just Fame rule replaces faction tokens with 1 additional Fame when defeating an enemy marked with a faction icon.
+
+Added regression assertions for all eight provisions. No gameplay data change was needed.
+
+### Source limitation
+
+The rulebook directs players to the Faction Token Reference Card for each token's individual ability. The supplied source set does not currently provide verified readable text for those token faces. This audit therefore covers lifecycle and reward rules only; it does not infer or invent individual token effects.
+
+### Validation
+
+v0.5.182 passed the full repository validation workflow. Validation of v0.5.183 is pending.
