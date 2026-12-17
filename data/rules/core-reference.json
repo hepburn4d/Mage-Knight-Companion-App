@@ -782,10 +782,10 @@
         "At the end of a Round, Wound cards remaining in the Hero's hand are shuffled into the Deed deck with the other Deed cards.",
         "When a Unit is wounded, place the Wound card across the face of that Unit. A Wounded Unit cannot be activated or assigned damage in combat.",
         "A Wounded Unit retains its Ready or Spent state. A Spent Unit still becomes Ready at the start of a new Round, but cannot be activated while it remains Wounded.",
-        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Healing effects may be used during your turn, including while Resting, but not during combat.",
+        "Generate Healing points through cards, Skills, Units or other effects, or buy Healing points at a village or monastery where the Site Description permits it. Normal Healing effects may be used during your turn, including while Resting, but not during combat. The Combat Healer Skill is an explicit exception: it may heal a Unit during combat before that Unit is assigned damage later in the same combat.",
         "Spend one Healing point to throw away one Wound card from your hand, returning it to the Wound pile. Healing does not remove Wounds from your discard pile, Deed deck or cards currently in the Play area.",
         "To heal a Unit, spend Healing points equal to that Unit's level for each Wound removed. Each Healing effect normally removes only one Wound from a Unit; a Unit with two Wounds needs two separate healing applications unless an effect explicitly says it fully heals the Unit.",
-        "Damage taken during combat may be healed later in the same turn, after combat has ended. Any unspent Healing points are lost when combat begins.",
+        "Damage taken during combat may normally be healed later in the same turn, after combat has ended. The Combat Healer Skill is the specific FAQ exception that may heal a Unit during combat. Any unspent Healing points are lost when combat begins.",
         "A Magical Glade is not a Healing effect: at End of Turn it lets you throw away one Wound from your hand or discard pile, cannot heal Units and cannot be combined with Healing effects."
       ],
       "keywords": [
@@ -810,7 +810,8 @@
         "base_game",
         "lost_legion",
         "krang",
-        "shades_of_tezla"
+        "shades_of_tezla",
+        "apocalypse_dragon"
       ],
       "exceptions": [
         "Wound cards cannot be played sideways, played for their printed effects, or discarded normally. An effect must explicitly permit a Wound to be discarded or thrown away.",
@@ -818,7 +819,7 @@
         "Healing effects remove Wounds from the Hero's hand only; they do not heal Wounds in the discard pile, Deed deck or Play area. A Magical Glade can throw away a Wound from the hand or discard pile, but that is not Healing.",
         "Each Healing point removes one Wound from the Hero's hand. Healing a Unit costs Healing points equal to its level for each Wound removed.",
         "An effect that heals a Unit normally removes one Wound, even if the Unit has two Wounds; only text explicitly stating that it fully heals the Unit removes all of them.",
-        "Units cannot be healed during combat. A Unit wounded during the Assign Damage phase cannot be healed to participate in the same combat's Attack phase.",
+        "Normal Healing effects cannot heal Units during combat. The official Apocalypse Dragon Rulebook FAQ clarifies that the Combat Healer Skill is an exception: a Unit may be wounded, healed by that Skill, and assigned damage later in the same combat. The Unit still cannot be assigned damage twice in one combat.",
         "Magical Glade Wound removal is not Healing: it cannot heal Units and cannot be combined with other Healing effects.",
         "Unspent Healing points disappear when combat begins."
       ],
@@ -830,9 +831,9 @@
         "discarding-throwing-away"
       ],
       "status": "official_rule",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "supporting_source_ids": [
-        "community_qa_2026_12_09"
+        "apocalypse_dragon_rulebook_2026"
       ]
     },
     {
