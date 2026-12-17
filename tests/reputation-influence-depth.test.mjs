@@ -35,7 +35,7 @@ const interactionText = interaction.procedure.join(" "), interactionNotes = inte
 assert.ok(interaction.supporting_source_ids.includes("lost_legion_rulebook_2013"));
 assert.match(interactionText, /at any time during your turn/);
 assert.match(interactionText, /during Combat/);
-assert.match(interactionText, /disappears when you move to the Action phase/);
+assert.match(interactionText, /unspent Influence disappears when you move from the Movement phase to the Action phase/);
 assert.match(interactionText, /lost at the end of the turn/);
 assert.match(interactionNotes, /p\.9 broadens when Move and Influence effects may be played/);
 assert.match(interactionNotes, /purchased Artifacts are gained during End of Turn/);
