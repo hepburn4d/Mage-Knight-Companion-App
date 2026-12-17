@@ -173,8 +173,34 @@
           "Legendary": 50
         },
         "remaining_volkare_deck_card_bonus": 2,
-        "race_multiplier": "Apply the multiplier specified for the chosen Race Level; source gives 1 / 1.5 / 2 but this structured record does not assign labels without an explicit table mapping."
-      }
+        "race_multiplier_by_level": {
+          "Fair": 1,
+          "Tight": 1.5,
+          "Thrilling": 2
+        },
+        "volkare_defeat_bonus_formula": "(Combat Level bonus + 2 × cards remaining in Volkare's deck) × Race Level multiplier",
+        "city_bonus_rule": "20 points if the city is conquered."
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "dimensions": [
+          "end_conditions",
+          "victory_condition",
+          "scoring"
+        ]
+      },
+      "scoring_scope": "standalone_scenario",
+      "campaign_modifiers": {
+        "applied": false,
+        "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
+      },
+      "final_turn_after_victory": "Each player may take one more turn to count score; optional."
     },
     {
       "id": "volkares_return_blitz",
@@ -226,7 +252,46 @@
           }
         }
       },
-      "notes": "All other rules inherit from Volkare's Return — Epic."
+      "notes": "All other rules inherit from Volkare's Return — Epic.",
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          16
+        ],
+        "dimensions": [
+          "end_conditions",
+          "victory_condition",
+          "scoring"
+        ]
+      },
+      "scoring_scope": "standalone_scenario_inherits_epic_scoring",
+      "campaign_modifiers": {
+        "applied": false,
+        "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
+      },
+      "end_conditions_inherit_from": "volkares_return_epic",
+      "scoring_inherits_from": "volkares_return_epic",
+      "end_conditions": [
+        {
+          "condition": "Volkare enters unconquered city",
+          "result": "defeat"
+        },
+        {
+          "condition": "Volkare attacks conquered city twice without defence",
+          "result": "defeat"
+        },
+        {
+          "condition": "Round 4 ends before entire army is defeated",
+          "result": "defeat"
+        },
+        {
+          "condition": "Entire Volkare army destroyed",
+          "result": "victory"
+        }
+      ],
+      "final_turn_after_victory": "Inherits Epic: optional one final turn per player for scoring."
     },
     {
       "id": "volkares_quest",
@@ -329,8 +394,36 @@
           "Legendary": 50
         },
         "remaining_volkare_deck_card_bonus": 2,
-        "race_multiplier": "Apply the multiplier specified for the chosen Race Level; source gives 1 / 1.5 / 2 but this structured record does not assign labels without an explicit table mapping."
-      }
+        "race_multiplier_by_level": {
+          "Fair": 1,
+          "Tight": 1.5,
+          "Thrilling": 2
+        },
+        "volkare_defeat_bonus_formula": "(Combat Level bonus + 2 × cards remaining in Volkare's deck) × Race Level multiplier",
+        "city_bonus_rule": "5 points per conquered city; city conquest is not the scenario objective.",
+        "city_conquest_is_objective": false
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          17,
+          18,
+          19
+        ],
+        "dimensions": [
+          "end_conditions",
+          "victory_condition",
+          "scoring"
+        ]
+      },
+      "scoring_scope": "standalone_scenario",
+      "campaign_modifiers": {
+        "applied": false,
+        "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
+      },
+      "final_turn_after_victory": "Each player may take one more turn to count score; optional."
     }
   ],
   "source_id": "lost_legion_rulebook_2013"
