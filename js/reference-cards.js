@@ -92,4 +92,17 @@ export const referenceCardGroups=[
 ["Mask of Fear","Reduce one enemy attack by 2. You may not use regular (silver) Units for the remainder of this combat."],
 ["Blade of Dominance","Spend an amount of Attack. One enemy with total attack(s) equal to or less than this amount does not attack this turn."]
 ]}
+,{title:"Apocalypse Dragon · Against the Apocalypse",items:[
+["Against the Apocalypse","Whenever you restore a destroyed site, place the Destroyed Site token into your Inventory.",null,[
+["House site","Pay 2 Influence from the same or an adjacent map space. Reward: Reputation +1."],
+["Island site","Pay 2 Influence from the same or an adjacent map space. Reward: Reputation +1."],
+["Camp site","Pay 2 Influence from the same or an adjacent map space. Reward: Reputation +1."],
+["Keep","Pay 4 Block. Mark the keep with a Shield token. You now own that keep. Fame +1."],
+["Mage Tower","Pay 2 Block and 1 mana of the same color as a Spell in the Spell offer. Mark the Mage Tower with a Shield token. Fame +1."],
+["Mana source","Pay a basic color of mana. Gain a crystal of the same color."],
+["Apocalypse-possessed rampaging enemy","Defeat the enemy. Place 1 or 2 Destroyed Site tokens into your Inventory."],
+["Mine","Pay 2 Attack and 2 Influence. Gain a crystal of the color that the mine produces."],
+["Final site (tower-shaped icon)","Pay 2 Block and 2 Influence. Add an Advanced Action to the Unit offer, then gain an Advanced Action from the Unit offer."]
+]]
+}
 ];
