@@ -1000,3 +1000,22 @@ Also checked the optional Multiple Dummy Players variant on printed p.45. The ex
 ### Validation and scope
 
 Added regression checks for the Advanced Action requirement and exact replenishment pool, including the exclusion of unchosen cards belonging to other players. This pass covers the general campaign carry-over procedure and the named optional Dummy variant; it does not replace the separate scenario-by-scenario campaign progression audit.
+
+
+## 46. Apocalypse Dragon campaign data consistency audit (v0.5.164)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon — Campaign Book*, owner-supplied photographs of printed pp.2–8; higher-level setup cross-checked against the Apocalypse Dragon rulebook, printed p.21.
+
+### Campaign structure and scoring cross-check
+
+Compared the structured solo campaign data with the source transcription covering both the Short Campaign: Apocalypse and Long Campaign: The Council of the Void. The data represents the campaign section order, branch choices, scenario references, score-to-star thresholds, starting levels, Horsemen's Horses variant requirements, Council of the Void Faction token allowances, Dragon head level increase, conditional Dragon victory outcomes, final campaign paths, and reduced-round instructions.
+
+The general campaign rules are also represented: campaigns continue after a non-victory; a non-victory earns exactly one star regardless of score; Reputation position and duplicate-space L/H notation are recorded after each scenario; and campaign performance is the sum of stars.
+
+### Carry-over procedure consistency
+
+The structured campaign data's higher-level setup list omitted the Advanced Action replenishment procedure that is now explicit in the general campaign setup reference. Added the same source-grounded detail to the campaign data: the requirement is one Advanced Action for each even-numbered level; the replenishment pool includes the Advanced Actions offer, Advanced Actions in the Units offer and thrown-away Advanced Actions; unchosen Advanced Actions belonging to other players are not returned at this stage; and one random Advanced Action is drawn and kept for each missing card.
+
+### Validation and scope
+
+Added a campaign test to ensure the structured carry-over instructions retain the exact Advanced Action replenishment pool and the exclusion of other players' unchosen cards. The campaign source transcription covers all eight supplied Campaign Book photographs; no additional campaign-page material is currently required for these general solo campaign rules. This does not certify every linked scenario's full rule text or every physical card effect; those remain part of the wider scenario/card audit.
