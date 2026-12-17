@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.287
+**Application version:** v0.5.288
 
 ## Automated validation
 
@@ -587,3 +587,12 @@ The review identified a provenance gap for The Lost Relic: its higher-level char
 Also aligned the application module cache-busting version with the current app build. The repository's HTML shell and README were already at v0.5.286 while js/app.js still imported its modules with v0.5.283 query strings; v0.5.287 now consistently versions those imports. Site Description cards were not changed. This is a source/data/guide consistency audit, not a physical table playthrough.
 
 The v0.5.286 validation run 1200 passed. v0.5.287 validation and Pages deployment are pending verification.
+
+
+## Checkpoint 114 — Apocalypse Dragon solo scenarios: opening pair (v0.5.288)
+
+Compared the first two Apocalypse Dragon solo scenario records with the supplied official 2026 rulebook: Solo Blitz (printed p.24) and For the Council — Solo (p.25). Solo Blitz checks cover its four-Round limit, Wedge setup, level-6 city, standard Dummy/card/Skill preparation, Blitz starting Fame/Reputation/level-up bonus/extra Source die/Unit, Tactic selection/removal, last-turn timing, victory and scoring. For the Council checks cover its three-Round limit, Wedge and tile counts, seeded Village Countryside stack, friendly city and shared Shields, Dummy/card/Skill preparation, Quest rules, first-Day-only Tactic removal, end at the end of the second Day, Reputation +2 victory threshold and Quest-point scoring adjustments.
+
+Both records previously had official-source status but only three coarse audit dimensions. Expanded them with full targeted-audit depth and scenario-specific dimensions. Regression tests now verify the source page, key setup and scoring values, and the presence of the relevant guide sections and source provenance. No scenario rules were changed; this checkpoint improves explicit audit coverage and protects the current transcription. The remaining Apocalypse Dragon solo records still require the same detailed pass. Site Description cards remain untouched.
+
+Source build advanced to v0.5.288. v0.5.287 validation passed in run 1204; Pages deployment run 1702 is pending. v0.5.288 validation and deployment are pending verification.
