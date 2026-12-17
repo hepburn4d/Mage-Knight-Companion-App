@@ -334,3 +334,8 @@ The resulting total deck sizes (16 + 4 + Wounds) are Epic 38/35/32, Blitz 36/33/
 - Corrected Return's Wound summary so the grey enemy token is added only when a Unit is actually removed; Quest remains no-token.
 - Added official-source audit metadata and regression assertions for deck counts, marked slots, conditional Wound effects and Blitz inheritance.
 - Reference/data and tests only; no Volkare turn engine behaviour changed.
+
+
+### Blitz deck-count distinction confirmed
+
+Return — Blitz inherits the composition of 16 Basic Actions and four interactive Spells from Epic, but it does **not** inherit Epic's Wound count. Its own printed p.16 Race Level table specifies 16 / 13 / 10 Wounds for Fair / Tight / Thrilling. Its total deck sizes are therefore 36 / 33 / 30. The structured Blitz record now stores these scenario-specific counts explicitly while retaining inheritance for the common marked-slot and Wound-resolution procedure.
