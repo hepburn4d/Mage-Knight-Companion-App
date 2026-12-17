@@ -44,3 +44,14 @@ The supplied base-game rulebook is the original 2011 English rulebook. The Lost 
 - Initial revealed tile positions are chosen before revealing the tiles.
 
 The Apocalypse Dragon rulebook p.23 independently confirms the ascending tile-number instruction for First Reconnaissance Solo.
+
+
+## Solo Conquest City Leader scoring — unresolved interpretation
+
+**Primary source:** Mage Knight Ultimate Edition Rulebook, printed p.19. **Secondary source:** Mage Knight Compendium of Q&A — 9 December 2026, entry O31, printed p.40.
+
+The official Solo Conquest scoring paragraph lists the scenario-specific bonuses (+10 per city conquered, +15 for conquering all cities, +30 per round finished early, +1 per unflipped Dummy Player Deed card, and +5 if the End of Round was not announced in the final round). It does not explicitly list City Leader victory points. The scoring card, however, places City Leader victory points under the broader heading “Conquest Scenarios”.
+
+The compendium labels O31 as an open question. It notes that some players include the City Leader points on the basis that Solo Conquest is a Conquest scenario, while others omit them because the Solo Conquest scoring paragraph does not mention them. The compendium advises awareness of the difference when comparing scores; it does not resolve the rule authoritatively.
+
+**Audit treatment:** preserve the explicit Solo Conquest scoring list as printed, but do not encode the absence of City Leader points as a definitive exclusion. Keep the question visible as an unresolved, secondary-source interpretation. The companion should not automatically award or suppress the points; a player/table choice may be recorded if scoring comparison is desired.
