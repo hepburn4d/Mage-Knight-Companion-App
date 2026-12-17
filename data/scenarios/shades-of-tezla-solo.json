@@ -92,7 +92,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "full_targeted_audit_complete",
+        "status": "verified_against_official_source",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -113,7 +113,8 @@
           "last_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
@@ -182,7 +183,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "full_targeted_audit_complete",
+        "status": "verified_against_official_source",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -203,7 +204,8 @@
           "last_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
@@ -268,7 +270,7 @@
         "last_round_end_not_announced": 5
       },
       "audit": {
-        "status": "full_targeted_audit_complete",
+        "status": "verified_against_official_source",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -289,7 +291,8 @@
           "last_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
@@ -351,7 +354,7 @@
         "Each player also receives two crystals of the colours shown at the bottom of their Hero card."
       ],
       "audit": {
-        "status": "full_targeted_audit_complete",
+        "status": "verified_against_official_source",
         "authority": "official",
         "source_id": "shades_of_tezla_rulebook_2015",
         "printed_pages": [
@@ -372,7 +375,8 @@
           "last_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     }
   ],
