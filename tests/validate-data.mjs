@@ -264,3 +264,13 @@ console.log([
   `PASS: ${allScoreBands.length} continuous campaign score tables`,
   "PASS: campaign transitions and opponent separation"
 ].join("\n"));
+
+
+const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
+const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
+const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
+assert(dragonHeads.procedure.some((step) => step.includes("all participating players must agree") && step.includes("forfeit their next turn")), "Dragon cooperative attacks must preserve agreement and forfeited-turn conditions");
+assert(dragonHeads.procedure.some((step) => step.includes("Control head is not distributed") && step.includes("every participating Hero")), "Dragon cooperative attacks must keep the Control head undistributed and attacking all participants");
+assert(dragonHeads.procedure.some((step) => step.includes("Round Order") && step.includes("no other movement is allowed")), "Dragon cooperative attacks must resolve independently in Round Order after entering a Dragon space");
+assert(dragonHeads.procedure.some((step) => step.includes("Do not move any head level markers until every participant")), "Dragon head markers must wait until all cooperative combats finish");
+assert(horsemen.procedure.some((step) => step.includes("one or more adjacent rampaging enemies")), "Horseman combat must allow adjacent rampaging enemies to be challenged");
