@@ -694,3 +694,27 @@ assert(questOverrideRule.procedure.some(x=>x.includes("never moves or slows Volk
 assert(questOverrideRule.procedure.some(x=>x.includes("distance 3")));
 assert(lostLegionCatalog.some(rule=>rule.id==="volkare-return-city-defense"));
 assert(lostLegionCatalog.some(rule=>rule.id==="volkare-quest-special-rules"));
+
+// Checkpoint 91 — Lost Legion optional variants and competitive camp.
+const campVariant91=lostLegionRules.find(record=>record.id==="volkare-camp-in-place-of-city");
+const morePlayers91=lostLegionRules.find(record=>record.id==="more-players-lost-legion");
+const leaderVariants91=lostLegionRules.find(record=>record.id==="slowing-down-the-leader-competitive");
+assert(campVariant91,"Missing Volkare Camp in Place of a City variant");
+assert(campVariant91.procedure.some(x=>x.includes("does not already include Volkare")));
+assert(campVariant91.procedure.some(x=>x.includes("Volkare never moves")));
+assert(campVariant91.procedure.some(x=>x.includes("no Reputation")));
+assert(campVariant91.procedure.some(x=>x.includes("round down")));
+assert(campVariant91.procedure.some(x=>x.includes("camp leader counts as a city leader")));
+assert(campVariant91.procedure.some(x=>x.includes("one Regular (silver) Unit")));
+assert(campVariant91.community_qa_clarifications.some(x=>x.topic==="Occupancy"));
+assert(campVariant91.community_qa_clarifications.some(x=>x.topic==="Additional Source dice and Units"));
+assert.equal(campVariant91.supporting_source_ids[0],"community_qa_2026_12_09");
+assert(morePlayers91.procedure.some(x=>x.includes("two countryside tiles")));
+assert(morePlayers91.procedure.some(x=>x.includes("four-player cooperative")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Mild Seals")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Heavy Seals")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Envy and Pity")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Ghostly Attacks")));
+assert(lostLegionCatalog.some(rule=>rule.id==="volkare-camp-in-place-of-city"));
+assert(lostLegionCatalog.some(rule=>rule.id==="more-players-lost-legion"));
+assert(lostLegionCatalog.some(rule=>rule.id==="slowing-down-the-leader-competitive"));
