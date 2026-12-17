@@ -298,7 +298,9 @@
         "Unless the token says otherwise, use it only during the player's turn. Do not use more than one token with the same name in a turn.",
         "After use, place the token in that faction's discard pile. If a draw pile runs out, reshuffle its discarded tokens to make a new draw pile.",
         "Instead of using a token's ability, it may be discarded during interaction for either 1 Fame or 3 Influence.",
-        "At final scoring, each unused Faction token is worth 1 Fame."
+        "Faction tokens may be used when the player is Knocked Out, in the same way as Skill tokens.",
+        "At final scoring, each unused Faction token is worth 1 Fame.",
+        "If playing without Faction tokens, gain 1 Fame instead of gaining a Faction token."
       ],
       "keywords": [
         "Faction token",
@@ -318,7 +320,8 @@
       ],
       "exceptions": [
         "The faction pile from which the token is drawn is specified by the effect that awards it.",
-        "A token's own text may specify an exception to the normal once-per-turn use restriction."
+        "A token's own text may specify an exception to the normal once-per-turn use restriction.",
+        "The optional Just Fame variant removes Faction tokens from play and substitutes 1 Fame whenever a token would be gained."
       ],
       "related_rule_ids": [
         "apocalypse-possessed-enemies",
@@ -326,7 +329,7 @@
         "apocalypse-dragon-solo-scenarios"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "coral-set-aside",
