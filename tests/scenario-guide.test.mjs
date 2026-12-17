@@ -23,7 +23,7 @@ assert.deepEqual(resolved.scoring, epic.scoring, "Epic scoring must be inherited
 assert.equal("inherits" in resolved, false, "Resolved record must not retain inheritance metadata");
 assert.equal("inherits" in blitz, true, "Source record must not be mutated");
 const sectionNames = scenarioGuideSections({ ...resolved, shared_rules: volkare.common }).map(([name]) => name);
-for (const required of ["Map", "Difficulty", "Blitz rules", "Phases", "Turn algorithm", "Shared Volkare rules", "End conditions", "Scoring"]) {
+for (const required of ["Map", "Difficulty", "Blitz rules", "Phases", "Turn algorithm", "Shared solo rules", "End conditions", "Scoring"]) {
   assert(sectionNames.includes(required), `Blitz guide must display ${required}`);
 }
 
