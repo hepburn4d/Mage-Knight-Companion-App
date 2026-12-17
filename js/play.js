@@ -1,6 +1,6 @@
 import {beginDummyTurn,createDummyState,addDummyCrystal,startNewDummyRound} from "./domain/dummy-player.js?v=0.5.32";
 import {loadSession,saveSession,clearSession,getSessionRecoveryNotice} from "./domain/session-store.js";
-import {renderScenarioGuide} from "./scenario-guide.js";
+import {renderScenarioGuide} from "./scenario-guide.js?v=0.5.220";
 import {createVolkareState,revealVolkareDeed,resolveVolkareWound,confirmVolkareStep,applyVolkareCombatResult,resolveVolkareCityOutcome,advanceVolkareRound} from "./domain/volkare.js";
 import {calculateScenarioScore,getScenarioBonusFields,scoringInputDefaults} from "./domain/scoring.js?v=0.5.195";
 let session=loadSession();const storageRecoveryNotice=getSessionRecoveryNotice();let scenarios=[];let volkareDefinitions=null;let scenarioDetails={};
