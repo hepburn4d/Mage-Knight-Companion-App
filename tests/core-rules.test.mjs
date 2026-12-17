@@ -110,7 +110,7 @@ assert.ok(skills.procedure.some(x=>/secondary benefit.*ensuing turn only/i.test(
 assert.ok(skills.procedure.some(x=>/eleven Skill tokens/i.test(x)));
 assert.ok(skills.exceptions.some(x=>/face-up\/face-down Round Order token/i.test(x)));
 assert.ok(skills.exceptions.some(x=>/does not count as the Action phase/i.test(x)));
-assert.ok(skills.exceptions.some(x=>/may not take one of your own Skills/i.test(x)));
+assert.ok(skills.exceptions.some(x=>/may not take one of their own Skills/i.test(x)));
 assert.ok(skills.exceptions.some(x=>/Flip-Back abilities/i.test(x)));
 assert.ok(skills.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
 assert.ok(skills.supporting_source_ids.includes("community_qa_2026_12_09"));
