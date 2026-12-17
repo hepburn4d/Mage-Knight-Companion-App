@@ -370,7 +370,11 @@
       "printed_pages": [
         31,
         32,
-        34
+        33,
+        34,
+        35,
+        36,
+        37
       ],
       "rounds": 4,
       "setup": {
@@ -381,24 +385,30 @@
         "required_core_non_city_tile": "*3*",
         "city": "Friendly; human and Dummy each place one Shield; neither is leader.",
         "dragon_head_level": 4,
-        "dummy_player": "standard"
+        "dummy_player": "standard",
+        "horsemen_count": 4,
+        "horseman_level_each": 4,
+        "dragon_head_level_each": 5,
+        "cards_and_skills": "Use one standard Dummy Player. Remove the four competitive Spells from the Spell deck and the competitive interactive Skill from the player's Skill tokens; use cooperative interactive Skill tokens if available."
       },
       "special_rules": [
-        "At the start of each Round, place the Apocalypse Dragon Round Order token below all other Round Order tokens; Dragon acts last. From Round 2 onward, discard the black mana token next to each player's Round Order token.",
-        "Solo Dragon turn table: first Dragon turn destroys a site; second turn none; third turn attacks a player; fourth turn none; fifth and subsequent turns destroy a site. Dragon takes no further turns after End of Round is announced, or after it is attacked in its lair for the first time.",
-        "Destroy-site target is an undefeated rampaging enemy or an undestroyed inhabited site (village, monastery, keep, mage tower, Oasis, or Refugee Camp) or a Crystal Mine. A city cannot be destroyed, and a burned monastery does not count as an undestroyed site. Before the lair is revealed, choose the eligible site furthest from the portal, measured in revealed spaces; after the lair is revealed, choose the eligible site closest to a lair space. The player with the lowest-numbered Tactic chooses in a tie. Remove any enemy tokens on the space. If the target was not a rampaging enemy, place a Destroyed Site token on the space. A Hero on the space suffers no negative effect. If no Destroyed Site tokens remain, the Dragon considers only rampaging enemies; if none are on the map, it destroys no site.",
-        "When attacking a player, choose a player not yet attacked this Round. Before lair reveal target the Hero furthest from portal; after lair reveal target the Hero closest to a lair space. Lowest-numbered Tactic breaks ties. If only eligible Hero is off-map at portal, do not attack; mark them with a black mana token and destroy a site instead.",
-        "When attacked, the player may choose to take their full turn in advance, as when attacked by another player: flip their Round Order token, use everything as if it were their turn, perform the End of Turn sequence, then skip their next turn. If they do not take the turn, they cannot use their normal one mana die or once-per-turn Skills and do not perform the End of Turn sequence. In either case, they may not move, reveal a map tile or perform another action during the Dragon attack response.",
-        "During a Dragon attack on a player, each head except Control attacks at a level equal to the current Round number, not its printed level. The heads cannot be attacked or defeated during this combat, and these site-protection effects ignore Arcane Immunity: a fortified site (Keep, Mage Tower or City) or Crystal Mine prevents two chosen heads from attacking; another inhabited site (Village, Monastery, Oasis or Refugee Camp) prevents one chosen head; at a Magical Glade, spend mana of the matching basic colour to prevent the corresponding head. Multiple heads may be prevented at a Magical Glade by paying different basic colours. If any site-protection effect is used, destroy the site at the end of combat and place a Destroyed Site token on it, except a City is never destroyed this way. After the attack, the player gains Fame equal to the current Round number and is marked as already attacked this Round.",
-        "Core non-city tile *3* is always used. When revealed, Dragon figure covers the central wasteland space and two spaces above it; these three spaces are the lair. Ignore the ruins in the top-right covered space; terrain remains unchanged.",
-        "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
+        "At the start of each Round, place the Apocalypse Dragon Round Order token below all other Round Order tokens; the Dragon always acts last. From Round 2 onwards, discard the black mana token next to each player's Round Order token.",
+        "Solo Dragon turn sequence: on its first turn, the Dragon destroys a site; on its second turn, it does nothing; on its third turn, it attacks a player; on its fourth turn, it does nothing; on its fifth and subsequent turns, it destroys a site. The Dragon takes no further turns in a Round after End of Round is announced, and takes no further turns after it has been attacked in its lair for the first time.",
+        "When destroying a site, the Dragon considers undefeated rampaging enemies and undestroyed inhabited sites (Village, Monastery, Keep, Mage Tower, Oasis or Refugee Camp) or a Crystal Mine. Cities cannot be destroyed; a burned Monastery is not an undestroyed site. Before the lair is revealed, choose the eligible target furthest from the portal, measured in revealed spaces; after the lair is revealed, choose the eligible target closest to a lair space. The lowest-numbered Tactic breaks ties. Remove enemy tokens on the target space; if the target was not a rampaging enemy, place a Destroyed Site token there. A Hero on the space suffers no negative effect. If no Destroyed Site tokens remain, the Dragon considers only rampaging enemies; if none are on the map, it destroys no site.",
+        "When attacking, the Dragon can choose only a player not already attacked this Round (no black mana token beside their Round Order token). Before the lair is revealed, target the Hero furthest from the portal; after it is revealed, target the Hero closest to a lair space. The lowest-numbered Tactic breaks ties. If the only eligible player is off-map because they ended their turn on the portal, they are not attacked; place a black mana token beside their Round Order token and destroy a site instead.",
+        "When attacked, a player may choose to take their full turn in advance: flip their Round Order token, use everything as if it were their turn, perform End of Turn, then skip their next turn. If they decline, they cannot use their normal one mana die or once-per-turn Skills and do not perform End of Turn. Either way, they may not move, reveal a map tile or perform another action during the Dragon's attack response.",
+        "During a Dragon attack on a player, each head except Control attacks at a level equal to the current Round number, not its printed level. Heads cannot be attacked or defeated during this combat. Site-protection effects ignore Arcane Immunity: a fortified site (Keep, Mage Tower or City) or Crystal Mine prevents two chosen heads from attacking; another inhabited site (Village, Monastery, Oasis or Refugee Camp) prevents one chosen head; at a Magical Glade, spend mana of the matching basic colour to prevent the corresponding head. Different basic colours may prevent multiple heads. If a site-protection effect is used, destroy the site after combat and place a Destroyed Site token there, except a City is never destroyed this way. After the attack, the player gains Fame equal to the current Round number and is marked as already attacked this Round.",
+        "Core non-city tile *3* is always used. When revealed, place the Apocalypse Dragon figure over the central wasteland space and the two spaces above it; these three spaces are the lair. Ignore the ruins in the top-right covered space; the terrain of all covered spaces remains unchanged.",
+        "Human player chooses Tactic first; the Dummy Player takes one random remaining Tactic. At the end of each Day or Night, remove both used Tactic cards from the game.",
+        "See the official Combat Versus the Apocalypse Dragon rules when attacking it in its lair; after it has been attacked there for the first time, it no longer takes turns."
       ],
-      "end_condition": "When the Apocalypse Dragon is defeated; human player has one last turn, Dummy does not.",
+      "end_condition": "When the Apocalypse Dragon is defeated, the human player has one last turn; the Dummy Player does not.",
       "victory_condition": "Defeat the Apocalypse Dragon.",
       "scoring": {
         "base": "Fame",
         "achievements": "standard",
         "titles": false,
+        "per_horseman_defeated": 3,
         "per_head_defeated_except_control": 5,
         "all_heads_defeated_bonus": 15,
         "per_round_finished_early": 30,
@@ -412,13 +422,50 @@
         "printed_pages": [
           31,
           32,
-          34
+          33,
+          34,
+          35,
+          36,
+          37
         ],
         "dimensions": [
+          "four_round_limit",
+          "wedge_map_and_tile_counts",
+          "required_core_non_city_tile_3",
+          "friendly_city_and_shared_shields",
+          "horsemen_count_and_starting_level",
+          "dragon_head_starting_level",
+          "dummy_player_and_card_skill_setup",
+          "dragon_round_order_and_black_mana_reset",
+          "solo_dragon_turn_sequence",
+          "dragon_site_destruction_target_types",
+          "dragon_site_targeting_before_and_after_lair_reveal",
+          "dragon_site_destruction_tie_break",
+          "destroyed_site_token_exhaustion",
+          "dragon_player_attack_targeting",
+          "portal_off_map_player_attack_exception",
+          "player_response_to_dragon_attack",
+          "dragon_attack_head_levels_and_control_exception",
+          "dragon_attack_site_protection",
+          "dragon_attack_magical_glade_mana_protection",
+          "dragon_attack_site_destruction_and_city_exception",
+          "dragon_attack_fame_and_repeat_attack_marker",
+          "required_lair_tile_and_lair_spaces",
+          "dragon_lair_combat_and_turn_suspension",
+          "tactic_procedure_and_removal",
           "scenario_end",
+          "last_turn_timing",
           "victory_condition",
+          "achievement_scoring",
+          "horseman_defeat_scoring",
+          "head_defeat_scoring",
+          "all_heads_defeated_bonus",
+          "early_round_scoring",
+          "dummy_deck_scoring",
+          "end_of_round_announcement_bonus",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
