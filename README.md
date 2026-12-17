@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.220 · Lost Legion Volkare solo scoring and end conditions audited
+**Version:** v0.5.221 · Lost Legion solo variants and Volkare deck exhaustion audited
 **Current stage:** Core solo flows and reference implementation; full source audit continuing  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
