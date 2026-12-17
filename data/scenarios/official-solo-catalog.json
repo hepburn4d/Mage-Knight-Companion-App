@@ -63,7 +63,21 @@
       "support": "dedicated_solo_scenario",
       "source_id": "ultimate_edition_rulebook_2018",
       "data_file": "data/scenarios/base-game-solo.json",
-      "opponent_type": "standard_dummy"
+      "opponent_type": "standard_dummy",
+      "optional_variants": [
+        {
+          "id": "volkare-camp-in-place-of-city",
+          "title": "Volkare's Camp in Place of a City",
+          "type": "Optional variant",
+          "compatibility": "Replace one unconquered enemy city only in a scenario that does not already include Volkare.",
+          "summary": "Volkare remains stationary at the camp. Use the camp's city-like assault, recruitment and scoring rules; do not use the roaming Return or Quest rules.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            11
+          ],
+          "rule_reference_id": "volkare-camp-in-place-of-city"
+        }
+      ]
     },
     {
       "id": "volkares_return_epic",
