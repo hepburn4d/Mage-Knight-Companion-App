@@ -1844,3 +1844,18 @@ Community Q&A remains secondary; no community clarification was required for thi
 
 
 **Audit refinement:** Return — Blitz inherits Epic's deck component types and common Unit-offer/Wound procedure, but its Wound-card quantity is scenario-specific. The p.16 Blitz table gives 16 / 13 / 10 Wounds (Fair / Tight / Thrilling), yielding 36 / 33 / 30 total cards. The Blitz data now explicitly overrides Epic's Wound counts rather than inheriting the Epic deck size.
+
+
+## 87. General Volkare combat — v0.5.223
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.6–8. Community Q&A was not used to establish this checkpoint.
+
+- Volkare himself cannot be targeted by player attacks; player Ranged, Siege and Attack effects target his troops. Defeat requires eliminating all troops. If all are eliminated in Ranged and Siege, Volkare is defeated immediately.
+- Volkare's troops are not fortified by default. They are fortified when he is at a fortified site or the assaulting player attacks across a wall.
+- Roll Volkare's mana die before combat. His personal attack is always Brutal and has Assassination; its element, strength and other abilities depend on the roll. Damage from it cannot be assigned to Units.
+- Arcane Immunity protects Volkare from special effects that would destroy him, prevent him attacking or otherwise affect him.
+- When a player assaults Volkare, the assaulting player's provoked rampaging enemies join the battle but are kept separate and do not determine Volkare's defeat. If Volkare survives, the attacker returns to the original space for free and resolves forced withdrawal if unsafe. If Volkare is defeated, his figure is removed and the attacker moves into his space. This assault does not cost Reputation.
+- When Volkare attacks a Hero, he ignores terrain, walls and site fortifications and does not provoke rampaging enemies. The Hero may take their full turn in advance, flip their Round Order token, resolve End of Turn and skip their next turn. If they decline, they cannot use their normal mana die or once-per-turn skills and do not resolve End of Turn. A Hero whose token is already face down cannot take the advance-turn option.
+- Scenario rules still determine when the encounter occurs and what fleeing or surviving means. Cooperative assault and defense have additional multiplayer rules on pp.7–8.
+
+Changes: detailed shared combat structure and separate assault/defense records in data/scenarios/volkare-solo.json; searchable combat-versus-volkare entry and catalogue index; regression tests. No combat engine behaviour changed.
