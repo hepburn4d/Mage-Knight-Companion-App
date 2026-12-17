@@ -1627,27 +1627,27 @@ body{
 }
 
 
-/* Apply the Lost Legion expansion purple treatment to Enemy movement · v0.5.310 */
+/* Apply the Lost Legion pink treatment to Enemy movement · v0.5.311 */
 .reference-category-lost-legion{
-  border-color:#75518c;
+  border-color:#a64f69;
   background:
-    radial-gradient(ellipse at 14% 18%,rgba(227,204,244,.2),transparent 48%),
-    radial-gradient(ellipse at 88% 84%,rgba(45,25,65,.17),transparent 55%),
-    repeating-linear-gradient(135deg,rgba(48,28,66,.045) 0 1px,transparent 1px 4px),
-    linear-gradient(112deg,#a889ba 0%,#806094 48%,#694a7e 100%);
-  box-shadow:inset 0 1px 0 rgba(237,218,251,.42),inset 0 -2px 5px rgba(41,22,56,.18),0 2px 5px rgba(36,22,45,.13);
+    radial-gradient(ellipse at 14% 18%,rgba(255,220,229,.24),transparent 48%),
+    radial-gradient(ellipse at 88% 84%,rgba(93,31,52,.16),transparent 55%),
+    repeating-linear-gradient(135deg,rgba(91,36,54,.035) 0 1px,transparent 1px 4px),
+    linear-gradient(112deg,#e5a4b4 0%,#d8899e 48%,#c66f86 100%);
+  box-shadow:inset 0 1px 0 rgba(255,238,242,.48),inset 0 -2px 5px rgba(104,43,61,.15),0 2px 5px rgba(68,43,22,.12);
 }
 .reference-category-lost-legion>.reference-category-heading{
-  color:#281b32;
+  color:#492331;
   background:
-    radial-gradient(ellipse at 18% 12%,rgba(238,221,250,.23),transparent 58%),
-    repeating-linear-gradient(0deg,rgba(48,28,66,.045) 0 1px,transparent 1px 3px),
-    linear-gradient(110deg,#b59ac5,#8c6ba0 55%,#a382b5);
-  border-bottom-color:rgba(64,39,79,.4);
+    radial-gradient(ellipse at 18% 12%,rgba(255,231,237,.3),transparent 58%),
+    repeating-linear-gradient(0deg,rgba(91,36,54,.035) 0 1px,transparent 1px 3px),
+    linear-gradient(110deg,#edbdc9,#d98da2 55%,#e3a3b3);
+  border-bottom-color:rgba(105,48,65,.35);
 }
 .reference-category-lost-legion[open]>.reference-category-heading{
   background:
-    radial-gradient(ellipse at 50% 0%,rgba(239,220,252,.27),transparent 70%),
-    repeating-linear-gradient(0deg,rgba(48,28,66,.045) 0 1px,transparent 1px 3px),
-    linear-gradient(110deg,#b99bc9,#805d96 58%,#9b78ad);
+    radial-gradient(ellipse at 50% 0%,rgba(255,235,240,.34),transparent 70%),
+    repeating-linear-gradient(0deg,rgba(91,36,54,.035) 0 1px,transparent 1px 3px),
+    linear-gradient(110deg,#eab1bf,#ce7890 58%,#df9aab);
 }
