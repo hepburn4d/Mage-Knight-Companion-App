@@ -312,6 +312,10 @@ assert(factionTokenRules.procedure.some((step) => step.includes("when interactin
 assert(factionTokenRules.procedure.some((step) => step.includes("used while knocked out") && step.includes("Skill tokens")), "Faction tokens remain usable while knocked out like Skill tokens");
 assert(factionTokenRules.procedure.some((step) => step.includes("unused faction token") && step.includes("1 Fame")), "Each unused faction token must score 1 Fame at game end");
 assert(factionTokenRules.procedure.some((step) => step.includes("without faction tokens") && step.includes("1 additional Fame")), "The Just Fame option must award 1 additional Fame for defeating a faction-marked enemy");
+const shadesFaq = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-publisher-faq");
+assert(shadesFaq.procedure.some((step) => step.includes("Forked Lightning in PvP") && step.includes("Ranged Cold Fire Attack 1") && step.includes("maximum of 3")), "Shades FAQ must retain the Forked Lightning PvP attack cap and value");
+assert(shadesFaq.procedure.some((step) => step.includes("at least 1 damage") && step.includes("different enemies") && step.includes("even if the damage has no effect")), "Forked Lightning PvP damage assignment must preserve the minimum distribution requirement");
+assert(shadesFaq.procedure.some((step) => step.includes("Tovak gains Shapeshift") && step.includes("Cold Toughness") && step.includes("only 5 Move or Ice Attack")), "Shades FAQ must preserve the Tovak Shapeshift Cold Toughness restriction");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
