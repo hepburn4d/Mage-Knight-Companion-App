@@ -70,7 +70,7 @@ assert.match(player, /if it triggers only on a successful Block, it works only w
 assert.match(player, /count the opponent\x27s Ready Unwounded Units, Units contributing to the current attack or Block, and the enemy Hero/);
 assert.match(player, /deduct its contribution; that Unit remains Spent/);
 assert.match(player, /skips the Blocking and Damage-dealing phases can cancel one Ranged, Siege or Melee attack/);
-assert.match(pvpExceptions, /does not cancel enemy special effects or Blocks/);
+assert.match(pvpExceptions, /cannot cancel enemy special effects or Blocks/);
 assert.match(pvpExceptions, /does not undo played cards or Spent Units/);
 
 console.log("Ultimate Edition enemy combat and Player versus Player combat depth assertions passed.");
