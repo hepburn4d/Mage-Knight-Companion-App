@@ -207,3 +207,41 @@ The opponent engine needs separate state for:
 - Victory/defeat conditions and optional score inputs.
 
 **Critical boundary:** The app can guide the card-driven algorithm and record the player's physical execution. It cannot autonomously calculate shortest paths, map reveals, adjacency or distance without a digital map. The player must provide/confirm the relevant physical map state, or the app should display the scenario card procedure as a guided manual step.
+
+## 8. Official end-condition and scoring audit — checkpoint 84
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.14–16 (Volkare's Return — Epic and Blitz) and pp.17–19 (Volkare's Quest). The general Volkare combat rules on pp.6–8 remain the authority for shared opponent/combat procedure. Community Q&A was not used to establish this checkpoint.
+
+### Volkare's Return — Epic
+- Lose if Volkare enters the unconquered city; attacks the conquered city twice without a player defending; or the sixth Round ends before the entire army is defeated.
+- Win when the entire Volkare army is destroyed. For optional scoring, each player may take one final turn; this is not mandatory to claim victory.
+- Score the lowest Fame as the base, the best player result in each Achievement category, and no titles. Add 20 points if the city was conquered.
+- If Volkare is defeated, add the Combat Level bonus (Daring 30, Heroic 40, Legendary 50) and 2 points per card remaining in Volkare's deck, then multiply that subtotal by the Race Level multiplier.
+
+### Volkare's Return — Blitz
+- Uses the Epic rules except for its four-Round (two Day/two Night) limit, reduced map, and Blitz rules/difficulty table.
+- The Epic defeat triggers remain, but the Round-limit loss is the end of Round 4, not Round 6. Victory still requires destroying the entire army.
+- The ordinary Epic scoring formula carries over unchanged: +20 if the city was conquered, plus the same Combat Level / remaining-deck / Race Level Volkare bonus. Blitz starting Fame, Reputation and Fame-per-level rules affect the play state, not the scoring formula.
+
+### Volkare's Quest
+- Lose if Volkare enters the portal and then performs another move. Win when his entire army is destroyed. A victory may be followed by one optional final turn per player for scoring.
+- Use lowest Fame as the base, the best player result in each Achievement category, and no titles.
+- Add 5 points per conquered city; the rulebook explicitly says city conquest is not the objective of this scenario.
+- If Volkare is defeated, add the same Combat Level bonus (30/40/50) and 2 points per remaining Volkare deck card, then apply the Race Level multiplier.
+
+### Race Level multiplier mapping
+
+The scoring paragraph gives multipliers of 1, 1.5 and 2 for the three Race Levels. The rulebook's ordered Race Level scale is Fair, Tight, Thrilling; the structured mapping records Fair = 1, Tight = 1.5 and Thrilling = 2. This mapping is now explicit rather than left as an unresolved text note.
+
+### Standalone versus campaign scoring
+
+These are ordinary standalone Lost Legion scenario scores. The campaign star thresholds and carry-over rules in other campaign systems are not part of these formulas and must not be added to Volkare's standalone scoring. The data now marks the scoring scope and records that no campaign modifier is applied. The optional 'Adjusting Volkare's Level' rule on printed p.12 is a difficulty variant, not a campaign scoring modifier.
+
+### Data and regression coverage
+
+- All three scenarios now carry official-source audit metadata with printed page references for end conditions, victory tests and scoring.
+- Return Epic and Quest store the Race Level multiplier as an explicit Fair/Tight/Thrilling mapping and retain the common Volkare defeat formula as a readable expression.
+- Return Blitz explicitly inherits Epic scoring and end conditions while replacing the six-Round loss with a four-Round loss.
+- Quest retains its separate +5-per-conquered-city score and an explicit `city_conquest_is_objective: false` marker.
+- Tests assert all page references, victory/defeat triggers, scoring values, multiplier mappings, Blitz inheritance and separation from campaign modifiers.
+- No Volkare engine or scoring-calculator behaviour was changed in this audit increment.
