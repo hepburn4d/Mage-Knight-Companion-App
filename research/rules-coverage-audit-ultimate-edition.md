@@ -1431,3 +1431,21 @@ Added Assassination and damage-assignment keywords and a regression assertion co
 ### Validation
 
 v0.5.185 passed the full repository validation workflow. Validation of v0.5.186 is pending.
+
+## 69. Shades of Tezla Assassination source-page and wording precision — v0.5.187
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.4, Enemy Token Abilities. Reopened the supplied PDF and checked the actual paragraph.
+
+### Finding and correction
+
+The v0.5.186 entry captured the damage-assignment restriction but its audit note gave the wrong printed page (p.3), and the concise rule text omitted the introductory behaviour that Assassination enemies go directly after the Hero. Corrected both:
+
+- The enemy goes directly after the Hero.
+- If its attack is not blocked, all damage, including additional effects, must be assigned to the Hero rather than a Unit.
+- Units may still help block the attack.
+
+The record's source page range now includes printed p.4 alongside the other abilities on pp.2–3. Strengthened the regression assertion to check the direct-targeting behaviour. No other ability behaviour was changed.
+
+### Validation
+
+v0.5.186 passed the full repository validation workflow. Validation of v0.5.187 is pending.
