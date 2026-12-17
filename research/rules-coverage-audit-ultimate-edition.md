@@ -1449,3 +1449,23 @@ The record's source page range now includes printed p.4 alongside the other abil
 ### Validation
 
 v0.5.186 passed the full repository validation workflow. Validation of v0.5.187 is pending.
+
+## 70. Shades of Tezla Elusive enemy ability coverage — v0.5.188
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.4, Enemy Token Abilities. Reopened the supplied PDF and checked the complete Elusive explanation.
+
+### Finding and correction
+
+The Shades enemy-ability record covered Defend, Vampiric, Assassination, Ambush and Pursuit, but omitted Elusive. Added the printed two-Armor-value procedure:
+
+- Use the higher Armor in Ranged and Siege Attack.
+- Use the lower Armor in the Attack phase only if all attacks by that enemy were successfully blocked.
+- If an attack is not blocked, or the enemy is prevented from attacking, retain the higher Armor for the rest of combat.
+- An attack reduced to 0 in the Block phase counts as successfully blocked.
+- Armor increases and decreases apply simultaneously to both values.
+
+Added Elusive keywords and a regression assertion for each important condition. The source section explicitly introduces these abilities as Lost Legion rules included in the Shades rulebook; the record retains that source context rather than presenting Elusive as a newly invented Shades-only mechanic.
+
+### Validation
+
+v0.5.187 has no associated workflow run visible yet. Validation of v0.5.188 is pending.
