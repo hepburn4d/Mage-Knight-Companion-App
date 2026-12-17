@@ -248,3 +248,39 @@ for (const section of ["Setup", "Special rules", "End conditions", "Victory cond
   assert(againstApocalypseSections.includes(section), `Against the Apocalypse guide must show ${section}`);
 }
 assert.deepEqual(scenarioGuideSourcePages(againstApocalypse), [26, 28]);
+
+
+// Apocalypse Dragon: Against the Horsemen solo source-to-data-to-guide audit (printed pp. 28–30).
+const againstHorsemen = apocalypse.scenarios.find((scenario) => scenario.id === "against_the_horsemen_solo");
+assert.equal(againstHorsemen.audit.audit_depth, "full_targeted_audit_complete");
+assert.deepEqual(againstHorsemen.audit.printed_pages, [28, 29, 30]);
+assert.equal(againstHorsemen.rounds, 4);
+assert.equal(againstHorsemen.setup.map_shape, "predefined_special");
+assert.equal(againstHorsemen.setup.countryside_tiles, 11);
+assert.equal(againstHorsemen.setup.core_city_tiles, 4);
+assert.equal(againstHorsemen.setup.core_non_city_tiles, 4);
+assert.equal(againstHorsemen.setup.city_level, 1);
+assert.equal(againstHorsemen.setup.horsemen_count, 4);
+assert.equal(againstHorsemen.setup.horseman_level_each, 2);
+assert(againstHorsemen.setup.predefined_map.includes("six Countryside tiles face down"));
+assert(againstHorsemen.setup.horsemen_placement.includes("each six spaces"));
+assert(againstHorsemen.setup.solo_preparation.includes("four competitive Spells"));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("Healing Essence") && rule.includes("Imbued With Magic")));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("At the end of each Round except the last")));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("At the end of the third Round")));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("Forced Withdrawal")));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("lowest-numbered Tactic")));
+assert(againstHorsemen.special_rules.some((rule) => rule.includes("horse moves with its Horseman")));
+assert(againstHorsemen.end_condition.includes("human player has one last turn"));
+assert(againstHorsemen.end_condition.includes("If the Round ends during this last-turn sequence"));
+assert.equal(againstHorsemen.victory_condition, "Defeat all four Horsemen before the ritual is completed.");
+assert.equal(againstHorsemen.scoring.per_horseman_defeated, 4);
+assert.equal(againstHorsemen.scoring.all_four_defeated_bonus, 15);
+assert.equal(againstHorsemen.scoring.per_round_finished_early, 30);
+assert.equal(againstHorsemen.scoring.dummy_unflipped_cards, 1);
+assert.equal(againstHorsemen.scoring.last_round_end_not_announced, 5);
+const againstHorsemenSections = guideSectionsFor("against_the_horsemen_solo", apocalypse).map(([name]) => name);
+for (const section of ["Scenario length", "Setup", "Special rules", "End conditions", "Victory condition", "Scoring", "Campaign variant reference"]) {
+  assert(againstHorsemenSections.includes(section), `Against the Horsemen guide must show ${section}`);
+}
+assert.deepEqual(scenarioGuideSourcePages(againstHorsemen), [28, 29, 30]);
