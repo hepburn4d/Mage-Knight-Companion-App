@@ -70,3 +70,27 @@ assert.ok(deed.exceptions.some(x=>/Compendium clarification.*at least one Deed c
 assert.ok(deed.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
 assert.ok(deed.supporting_source_ids.includes("community_qa_2026_12_09"));
 assert.equal(deed.status,"official_rule","Compendium material must remain labelled as clarification, not printed rule text");
+// Checkpoint 105 — Using Units: Command tokens, readiness, wounds, recruitment and Banners.
+const units=byId.get("using-units");
+assert.ok(units,"Missing Using Units rule record");
+assert.equal(units.source_id,"ultimate_edition_rulebook_2018");
+assert.deepEqual(units.printed_pages,[5]);
+assert.ok(units.procedure.some(x=>/Regular and Elite decks/i.test(x)));
+assert.ok(units.procedure.some(x=>/Command token above.*Ready.*token on.*Spent.*Wound card.*Wounded/i.test(x)));
+assert.ok(units.procedure.some(x=>/Ready\/Spent state and Wounded\/unwounded state are independent/i.test(x)));
+assert.ok(units.procedure.some(x=>/newly recruited Unit.*Ready and not Wounded/i.test(x)));
+assert.ok(units.procedure.some(x=>/disband one of your Units/i.test(x)));
+assert.ok(units.procedure.some(x=>/mana before choosing an ability/i.test(x)));
+assert.ok(units.procedure.some(x=>/Banner Artifact may be assigned/i.test(x)));
+assert.ok(units.procedure.some(x=>/Banner.*strong effect.*inaccessible/i.test(x)));
+assert.ok(units.procedure.some(x=>/end of the Round.*automatically Readied/i.test(x)));
+assert.ok(units.procedure.some(x=>/timing significance of Unit ability icons is disputed|phase-related icons/i.test(x)));
+assert.ok(units.exceptions.some(x=>/readiness and Wounded state are independent/i.test(x)));
+assert.ok(units.exceptions.some(x=>/Voluntary disbanding is normally allowed only while recruiting/i.test(x)));
+assert.ok(units.exceptions.some(x=>/timing of Unit ability icons is disputed/i.test(x)));
+assert.ok(units.exceptions.some(x=>/Banner of Command may replace a Command token/i.test(x)));
+assert.ok(units.exceptions.some(x=>/Thugs and Heroes have special Reputation-based recruitment modifiers/i.test(x)));
+assert.ok(units.supporting_source_ids.includes("ultimate_edition_walkthrough_2018"));
+assert.ok(units.supporting_source_ids.includes("lost_legion_rulebook_2013"));
+assert.ok(units.supporting_source_ids.includes("community_qa_2026_12_09"));
+assert.equal(units.status,"official_rule","Secondary clarifications and expansion modifications remain separately labelled");
