@@ -61,7 +61,9 @@
         "Pursuit: mark the pursuing enemy with the pursued Hero's Shield; the scenario determines which Hero is pursued. Whenever that Hero ends their movement for the turn, move each pursuing enemy one space into the closest revealed space to that Hero that contains neither another player's Hero nor a fortified site. 'Closest' means the fewest revealed spaces between the enemy and the Hero. Pursuers may move onto mountains and lakes. If two or more spaces are equally close, the pursued Hero chooses. If the enemy's current space is at least as close to the Hero as any space it could move into, it does not move.",
         "If a pursuing enemy was already adjacent to the Hero before it would move, and can attack that Hero this turn, it does not move; the Hero fights it as their action, as with a provoked rampaging enemy. If the Hero is assaulting a fortified site, the pursuing enemy joins that fight. Multiple pursuing enemies that can attack join together.",
         "A pursuing enemy can legally attack only if the Hero is not in a fortified location they are not assaulting and not in a location where interaction is possible. Burned monasteries and Magical Glades are allowed.",
-        "If a pursuing enemy is not defeated, leave it in its space and flip it. The next time it would move or attack, flip it back instead; pursuit continues on the Hero's following turns."
+        "If a pursuing enemy is not defeated, leave it in its space and flip it. The next time it would move or attack, flip it back instead; pursuit continues on the Hero's following turns.",
+        "Optional Ambush variant: in scenarios using this variant, all rampaging enemies gain Ambush except enemies on the starting tiles.",
+        "Optional Pursuit variant: in scenarios using this variant, all rampaging enemies gain Pursuit with regard to the player who revealed the map tile."
       ],
       "keywords": [
         "Defend",
@@ -86,7 +88,12 @@
         "Arcane Immunity",
         "site fortifications",
         "non-Attack effects",
-        "non-Block effects"
+        "non-Block effects",
+        "Ambush variant",
+        "Pursuit variant",
+        "rampaging enemies",
+        "starting tiles",
+        "map tile revealer"
       ],
       "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
@@ -110,7 +117,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.7"
+      "version": "1.0.8"
     },
     {
       "id": "shades-faction-tokens",
