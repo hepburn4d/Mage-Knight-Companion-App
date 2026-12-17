@@ -1881,3 +1881,10 @@ Full attendance is optional in defence/cooperative defence and mandatory in coop
 During End of Round/Game, PvP combat and cooperative assaults are prohibited. Competitive Skills and interactive Spells cannot affect other players; only owner-benefiting components apply. These restrictions are limited to that timing window.
 
 Structured rules, searchable references and regression tests added. No engine behaviour changed.
+
+
+## 90. Lost Legion scenario-specific overrides — v0.5.226
+
+Official Lost Legion printed pp.14–19 audited. Return Epic's city phases and plunder/defense outcome thresholds override generic cooperative-combat outcomes. Return Blitz inherits Epic's city and combat procedures but shortens the scenario to four Rounds, uses its own difficulty tables and applies Blitz Conquest starting/progression rules. Quest overrides the Return wound consequence, assault aftermath and movement/portal rules; it also defines its own slow-down threshold and partial-kill carry window. Quest does not specify a deck-exhaustion Frenzy substitute.
+
+Structured scenario overrides, searchable references, catalogue entries and regression tests added. No engine behaviour changed. Site Description cards remain closed and verified.
