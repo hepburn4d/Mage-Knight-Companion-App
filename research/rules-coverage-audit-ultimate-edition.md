@@ -1596,3 +1596,28 @@ The one-page MK_individual_reference.pdf is a consolidated player aid, not a com
 ### Validation
 
 Added regression assertions for the Walls rule, consistency with the Walls Reference Card, and solo applicability of Maze/Labyrinth title scoring. Automated validation for v0.5.212 is pending.
+
+
+## 78. Maze/Labyrinth timing and re-entry clarifications — v0.5.214
+
+**Primary source:** *The Lost Legion Expansion Rulebook*, printed p.4. **Secondary cross-check:** *Mage Knight Compendium of Q&A — 9 December 2026*, Movement (printed p.7), Combat (printed p.11), and Miscellaneous (printed p.35).
+
+### Findings
+
+The official Lost Legion rule text already makes the key distinction that unused Move from the Movement phase cannot pay the Maze/Labyrinth path cost. The Q&A compendium adds useful timing detail: Move generated during the Action phase to pay the path cost can leave an excess that carries into Combat when the effect permits; Heal points generated during the Movement phase remain available while moving through the site, but any unspent Heal is lost when Combat begins.
+
+The Q&A compendium also makes two entry restrictions explicit: the Hero must be standing on the site (being adjacent is insufficient), and a Hero cannot enter a Maze/Labyrinth already marked with one of their Shield tokens. The official expansion text says a player cannot successfully conquer the same site twice; the compendium supplies the practical entry interpretation.
+
+### Changes made
+
+- Added the three timing/entry clarifications to the structured Maze/Labyrinth rule record, each explicitly labelled as a **secondary community Q&A clarification**, and linked the Q&A source as supporting material rather than replacing the official Lost Legion source.
+- Added the same labelled note to both Maze and Labyrinth Reference Cards.
+- Added regression assertions for the standing-on-site requirement, Shield-token re-entry restriction, Action-phase Move carry-over, Heal timing, and the secondary-source label.
+
+### Authority note
+
+The Q&A compendium is registered as a community reference (authority: community_reference; status: secondary_only). These clarifications are not presented as new official errata. Where a table prefers to follow only the printed official rules, the official Lost Legion rulebook remains primary.
+
+### Validation
+
+Automated validation for v0.5.214 is pending.
