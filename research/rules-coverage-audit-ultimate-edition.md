@@ -1746,3 +1746,33 @@ The official Apocalypse Dragon rulebook is primary for this checkpoint. The Apoc
 ### Validation
 
 Pending for v0.5.219.
+
+
+## 84. Lost Legion Volkare solo scenario end conditions and scoring — v0.5.220
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.14–16 (Volkare's Return — Epic and Blitz) and pp.17–19 (Volkare's Quest); shared Volkare combat rules pp.6–8. Community Q&A was not used to establish this checkpoint.
+
+### Findings
+
+All three dedicated Volkare solo scenarios were checked against the official Lost Legion rulebook. Return — Epic loses if Volkare reaches the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends before his army is destroyed; victory requires destroying the entire army. Return — Blitz inherits the same rules but its Round-limit loss occurs at the end of Round 4. Quest loses when Volkare enters the portal and performs another move, and is won by destroying his entire army.
+
+Scoring is scenario-specific. Return awards 20 points if the city is conquered; Quest awards 5 per conquered city and explicitly says city conquest is not its objective. Both use the lowest Fame as base, best result in each Achievement category, no titles, and a Volkare defeat subtotal of the Combat Level bonus plus 2 per remaining deck card, multiplied by Race Level. The ordered Race Level mapping is recorded explicitly as Fair 1, Tight 1.5 and Thrilling 2.
+
+### Changes made
+
+- Added official-source audit metadata and printed page references to all three records in `data/scenarios/volkare-solo.json`.
+- Added explicit victory-condition statements and the optional final-turn-after-victory note.
+- Replaced the ambiguous Race Level multiplier prose with an explicit Fair/Tight/Thrilling mapping.
+- Marked all Volkare scores as standalone scenario scoring, with no campaign modifier applied.
+- Made Return Blitz's inheritance explicit while preserving its four-Round loss trigger and inherited Epic score formula.
+- Kept Quest's +5-per-city bonus separate from Return's +20 city bonus and explicitly marked city conquest as not being Quest's objective.
+- Expanded `research/sources/volkare-solo-engine.md` and added regression assertions for source pages, scoring, multipliers, end conditions, Blitz inheritance and campaign separation.
+- No Volkare engine or scoring-calculator behaviour was changed.
+
+### Authority note
+
+The official Lost Legion rulebook is primary. The optional Adjusting Volkare's Level rule on printed p.12 changes difficulty and is not a campaign scoring rule. Campaign star thresholds and carry-over rules from other campaign systems remain separate and are not applied to these standalone scenarios. Community Q&A remains secondary and was not needed for these findings.
+
+### Validation
+
+Pending for v0.5.220.
