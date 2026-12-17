@@ -1946,6 +1946,7 @@ The existing Shades records cover these general-rule topics. Lost Legion records
 - Source notes now show printed page provenance and explicitly state that the community Compendium is unofficial, secondary and does not cover Apocalypse Dragon.
 - Added expandable-record cross-links using existing related-rule IDs; no duplicate rule content was created.
 - Corrected the Rules filter so integrated Ultimate Edition core rules remain visible when a player selects an expansion on its own, including Apocalypse Dragon. This restores the intended inherited-core behaviour already asserted by the repository tests.
+- Corrected two stale test expectations for Apocalypse Dragon solo source pages after checking the supplied rulebook: Against the Horsemen uses printed pp.28–30; Against the Dragon's shared and solo procedures span pp.31–37.
 - Added regression assertions for the new catalogue links, related-rule integrity, solo-only PvP exclusion and the principal Shades source sections.
 
 ### Documentation and validation boundary
