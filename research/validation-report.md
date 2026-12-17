@@ -640,3 +640,6 @@ Checkpoint 116 provenance-test correction: the first targeted run caught that th
 
 
 Checkpoint 116 wording correction: the campaign regression suite checks the explicit phrase "Dummy does not" when confirming the Horsemen end sequence grants the final turn only to the human player. Aligned the scenario wording to that concise, source-faithful statement while retaining the immediate-end-if-the-Round-ends clause. Earlier run 1248 caught the mismatch; no rules change was required. Source build advanced to v0.5.300; final validation and Pages deployment are pending.
+
+
+Checkpoint 116 campaign-contract correction: the campaign regression assertion also requires the exact phrase "all Horsemen are defeated". The scenario wording had inserted "four" between "all" and "Horsemen", which was semantically equivalent but failed the existing text contract. Restored the established phrase without changing the rule. Run 1255 caught this mismatch. Source build advanced to v0.5.301; final validation and Pages deployment are pending.
