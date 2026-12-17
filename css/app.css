@@ -584,3 +584,11 @@ summary,
 .dummy-colour-count strong{margin-left:auto;font-variant-numeric:tabular-nums}
 .dummy-colour-dot{width:11px;height:11px;border:1px solid #30271e;border-radius:50%}
 .dummy-colour-dot.dummy-colour-red{background:#a94f45}.dummy-colour-dot.dummy-colour-green{background:#56815c}.dummy-colour-dot.dummy-colour-blue{background:#54849a}.dummy-colour-dot.dummy-colour-white{background:#fff;border-color:#9b8a70}
+
+
+/* Side-by-side Fame reward actions · v0.5.247 */
+.fame-reward-actions{display:grid;grid-template-columns:1fr;gap:7px;margin-top:12px}
+.fame-reward-actions.has-current{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fame-reward-actions .level-reward-row{min-width:0;gap:6px;padding:8px;justify-content:center}
+.fame-reward-actions .level-reward-display{flex:0 0 auto}
+.fame-reward-actions .level-reward-label{font-size:12px;line-height:1.2}
