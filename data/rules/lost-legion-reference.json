@@ -289,14 +289,16 @@
     },
     {
       "id": "cooperative-skills",
-      "title": "Cooperative Skills in Solo Play",
+      "title": "Cooperative Skills",
       "category": "expansion_rules",
-      "summary": "Lost Legion Cooperative Skills replace competitive interactive Skills in cooperative and solo games. In solo play, the Skill's secondary effect is available to the same player on their next turn only.",
+      "summary": "Cooperative Skills replace competitive interactive Skills in cooperative and solo games. The owner initiates the Skill and receives its primary benefit; in cooperative games another player may use the secondary effect, while in solo play the owner may use it on their next turn only.",
       "procedure": [
-        "For cooperative or solo play, replace the competitive interactive Skill with the matching Cooperative Skill where available.",
-        "The player who owns the Skill initiates its use and applies its primary benefit on their own turn.",
-        "In solo play, the same player may use the secondary effect during their next turn, and only during that next turn.",
-        "If the secondary effect is not used by the end of that next turn, or the Skill is played during the player's final turn of the Round, the secondary effect is lost."
+        "Cooperative Skills replace competitive interactive Skills in cooperative and solo games; both types are interactive Skills.",
+        "The Skill owner initiates it and applies its primary benefit on their own turn.",
+        "In cooperative games, one other player (not the owner) may use its secondary effect. Some secondary effects trigger automatically; others are voluntary.",
+        "If the secondary effect is not used before the Skill owner's next turn or before the end of the Round, it is lost.",
+        "In solo play, the same player may use the secondary effect on their next turn only. If played on the player's final turn of a Round, the secondary effect is lost.",
+        "The rulebook allows retaining all 11 Skills and replacing an inappropriate interactive Skill when drawn; alternatively remove it during setup and replace it."
       ],
       "keywords": [
         "Cooperative Skill",
@@ -304,7 +306,14 @@
         "solo",
         "secondary effect",
         "next turn",
-        "Round"
+        "Round",
+        "cooperative game",
+        "competitive Skill",
+        "interactive Skill",
+        "owner",
+        "other player",
+        "trigger",
+        "expiry"
       ],
       "source_id": "lost_legion_rulebook_2013",
       "printed_pages": [
@@ -774,6 +783,48 @@
       "related_rule_ids": [
         "combat",
         "volkare"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "out-of-turn-effects-and-combat-attendance",
+      "title": "Out-of-Turn Effects and Combat Attendance",
+      "category": "cooperative_play",
+      "summary": "Defines when players may support other turns, what full or partial attendance permits during combat outside their turn, and the limits on actions, movement and mana.",
+      "procedure": [
+        "Effects usable in turns of other players may be played between any two of your turns, including before your first turn after Tactic selection.",
+        "They may be played independently or in reaction to another player's action, but not in the middle of an effect evaluation.",
+        "Do not use them during End of Turn, before Tactic selection is finished, or after your last turn of the Round. Outside your own turn, you cannot take other actions or turn crystals into mana.",
+        "In defence or cooperative defence, attending fully is optional. In cooperative assault, full attendance is mandatory.",
+        "Full attendance requires a face-up Round Order token and at least one non-Wound card in hand. It permits situation-valid Skills, one Source die, special/healing effects after combat and a complete End of Turn step.",
+        "Without full attendance, players may still play cards and activate Units for effects valid in the situation, and turn crystals into mana.",
+        "Even when attending fully, players may not move, reveal a map tile or take an action except movement/actions dictated by the situation."
+      ],
+      "keywords": [
+        "out of turn",
+        "combat attendance",
+        "cooperative assault",
+        "cooperative defense",
+        "Round Order",
+        "Source die",
+        "End of Turn",
+        "mana"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        9
+      ],
+      "applies_to": [
+        "cooperative",
+        "competitive"
+      ],
+      "exceptions": [
+        "Scenario-specific instructions determine which players are involved in an out-of-turn combat."
+      ],
+      "related_rule_ids": [
+        "cooperative-skills",
+        "combat-versus-volkare"
       ],
       "status": "official_rule",
       "version": "1.0.0"
