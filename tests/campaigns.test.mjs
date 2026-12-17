@@ -36,3 +36,8 @@ for(const campaign of data.campaigns){
 console.log("Campaign graph and scenario-reference tests passed.");
 
 assert(data.rules.higher_level_procedure.some(step=>step.includes("Advanced Actions in the Units offer")&&step.includes("Do not return Advanced Actions that other players did not choose")),"Campaign carry-over must include the full Advanced Action replenishment pool and preserve unchosen cards");
+
+const apocalypseSolo = JSON.parse(await readFile(new URL("../data/scenarios/apocalypse-dragon-solo.json",import.meta.url),"utf8"));
+const againstApocalypse = apocalypseSolo.scenarios.find(s=>s.id==="against_the_apocalypse_solo");
+assert(againstApocalypse.end_condition.includes("at least 2 Destroyed Site tokens")&&againstApocalypse.end_condition.includes("one floor each of the Ziggurat and Pyramid"),"Against the Apocalypse solo must end only after both inventory and site-conquest conditions are met");
+assert(againstApocalypse.end_condition.includes("human player then has one last turn"),"Against the Apocalypse solo must grant the human player one final turn after triggering the end");
