@@ -774,3 +774,87 @@ body{
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{scroll-behavior:auto!important;transition:none!important}
 }
+
+
+/* Field Guide expansion treatments · v0.5.265
+   Visual-only styling: preserve existing scenario and rules controls. */
+:root{
+  --exp-core:#b96a2c;
+  --exp-tezla:#347f9d;
+  --exp-legion:#b65c79;
+  --exp-krang:#56834b;
+  --exp-apocalypse:#79518e;
+}
+#scenario{
+  border-color:#8e6a3d;
+  background:linear-gradient(115deg,#f1dfc0 0%,#e8d2ad 52%,#f3e6ce 100%);
+  transition:background .18s ease,border-color .18s ease,box-shadow .18s ease;
+}
+#scenario option{background:#ead9b9;color:#30271e}
+#scenario:has(option[value="first_reconnaissance_solo"]:checked),
+#scenario:has(option[value="solo_conquest"]:checked){
+  border-color:#8c4c1f;
+  background:linear-gradient(115deg,#e7a45e 0%,#f1c58c 48%,#d88a43 100%);
+  box-shadow:inset 4px 0 #9c4f1d,0 1px 3px rgba(74,42,18,.14);
+}
+#scenario:has(option[value="life_and_death_solo"]:checked),
+#scenario:has(option[value="realm_of_the_dead_solo"]:checked),
+#scenario:has(option[value="hidden_valley_solo"]:checked),
+#scenario:has(option[value="lost_relic_solo"]:checked){
+  border-color:#245e77;
+  background:linear-gradient(115deg,#8fc1ce 0%,#c1dce0 50%,#6ea8ba 100%);
+  box-shadow:inset 4px 0 #245e77,0 1px 3px rgba(25,64,78,.14);
+}
+#scenario:has(option[value="volkares_return_epic"]:checked),
+#scenario:has(option[value="volkares_return_blitz"]:checked),
+#scenario:has(option[value="volkares_quest"]:checked){
+  border-color:#874052;
+  background:linear-gradient(115deg,#d58a9b 0%,#edc0c8 50%,#c66f86 100%);
+  box-shadow:inset 4px 0 #874052,0 1px 3px rgba(82,35,48,.14);
+}
+#scenario:has(option[value^="for_the_council"]:checked),
+#scenario:has(option[value^="against_the_"]:checked),
+#scenario:has(option[value^="apocalypse_is_here"]:checked),
+#scenario:has(option[value^="fractured_lands"]:checked),
+#scenario:has(option[value^="solo_conquest_challenge"]:checked),
+#scenario:has(option[value="solo_blitz"]:checked){
+  border-color:#57386c;
+  background:linear-gradient(115deg,#b89bc9 0%,#ded0e7 50%,#9a78b2 100%);
+  box-shadow:inset 4px 0 #57386c,0 1px 3px rgba(55,34,69,.14);
+}
+
+/* Expansion filters become illuminated parchment labels, retaining native checkboxes. */
+.rule-game-option{
+  border-color:#bba783;
+  background:linear-gradient(145deg,#f7efdf,#e9dbc0);
+  transition:filter .15s ease,box-shadow .15s ease;
+}
+.rule-game-option:has(input:checked){box-shadow:inset 0 0 0 1px currentColor,0 1px 3px rgba(54,39,22,.12)}
+.rule-game-base{background:linear-gradient(135deg,#d98a43,#b96a2c);border-color:#95501f;color:#24170f}
+.rule-game-lost-legion{background:linear-gradient(135deg,#d58a9b,#b65c79);border-color:#874052;color:#2e151d}
+.rule-game-krang{background:linear-gradient(135deg,#8eae72,#56834b);border-color:#3c6235;color:#172414}
+.rule-game-shades{background:linear-gradient(135deg,#79b2c2,#347f9d);border-color:#245e77;color:#102832}
+.rule-game-apocalypse{background:linear-gradient(135deg,#aa8bc0,#79518e);border-color:#57386c;color:#21172a}
+.rule-game-option input{accent-color:currentColor}
+.rule-game-option span{line-height:1.25}
+
+/* Rule entries inherit a soft expansion wash from their existing provenance badge. */
+.rule-entry:has(.rule-source-base){border-left:3px solid #b96a2c}
+.rule-entry:has(.rule-source-base)>summary{background:linear-gradient(100deg,rgba(185,106,44,.13),rgba(255,250,239,.56) 48%)}
+.rule-entry:has(.rule-source-lost-legion){border-left:3px solid #b65c79}
+.rule-entry:has(.rule-source-lost-legion)>summary{background:linear-gradient(100deg,rgba(182,92,121,.15),rgba(255,250,239,.56) 48%)}
+.rule-entry:has(.rule-source-shades){border-left:3px solid #347f9d}
+.rule-entry:has(.rule-source-shades)>summary{background:linear-gradient(100deg,rgba(52,127,157,.15),rgba(255,250,239,.56) 48%)}
+.rule-entry:has(.rule-source-apocalypse){border-left:3px solid #79518e}
+.rule-entry:has(.rule-source-apocalypse)>summary{background:linear-gradient(100deg,rgba(121,81,142,.15),rgba(255,250,239,.56) 48%)}
+.rule-entry:has(.rule-source-base)[open]>summary{background:linear-gradient(100deg,rgba(185,106,44,.19),#efe4d0 70%)}
+.rule-entry:has(.rule-source-lost-legion)[open]>summary{background:linear-gradient(100deg,rgba(182,92,121,.2),#efe4d0 70%)}
+.rule-entry:has(.rule-source-shades)[open]>summary{background:linear-gradient(100deg,rgba(52,127,157,.2),#efe4d0 70%)}
+.rule-entry:has(.rule-source-apocalypse)[open]>summary{background:linear-gradient(100deg,rgba(121,81,142,.2),#efe4d0 70%)}
+
+/* Richer expansion identity on source labels; retain the printed source name. */
+.rule-source-base{--source-border:#95501f;background:linear-gradient(135deg,#d98a43,#b96a2c);color:#24170f}
+.rule-source-lost-legion{--source-border:#874052;background:linear-gradient(135deg,#d58a9b,#b65c79);color:#2e151d}
+.rule-source-shades{--source-border:#245e77;background:linear-gradient(135deg,#79b2c2,#347f9d);color:#102832}
+.rule-source-apocalypse{--source-border:#57386c;background:linear-gradient(135deg,#aa8bc0,#79518e);color:#21172a}
+@media(prefers-reduced-motion:reduce){#scenario,.rule-game-option{transition:none}}
