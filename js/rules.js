@@ -25,6 +25,11 @@ export function campaignDataToRuleRecord(topic,campaignData){
     const level=choice.starting_level||choice.level?`; starting level ${choice.starting_level||choice.level}`:"";
     const bands=choice.score_bands?`; solo score bands ${choice.score_bands.map(([min,max,stars])=>`${min??"below"}–${max??"above"}: ${stars} star${stars===1?"":"s"}`).join("; ")}`:"";
     procedure.push(`Choice ${choice.id}: ${scenarioName}${expansion}${level}${bands}.`);
+    for(const option of choice.scenario_options||[]){
+     procedure.push(`Scenario option: ${option.scenario||option.scenario_id}${option.expansion?` [${option.expansion}]`:""}${option.rounds?`; round limit ${option.rounds}`:""}.`);
+     if(option.scenario_id)procedure.push(`Scenario link: ${option.scenario_id}.`);
+     if(option.score_bands)procedure.push(`Solo score bands: ${option.score_bands.map(([min,max,stars])=>`${min??"below"}–${max??"above"}: ${stars} star${stars===1?"":"s"}`).join("; ")}.`);
+    }
     if(choice.scenario_id)procedure.push(`Scenario link: ${choice.scenario_id}.`);
     if(choice.variants?.length)procedure.push(`Variant: ${choice.variants.join(", ")}.`);
     if(choice.faction_tokens)procedure.push(`Faction token allowance: up to ${choice.faction_tokens.max} ${choice.faction_tokens.faction} token(s).`);
