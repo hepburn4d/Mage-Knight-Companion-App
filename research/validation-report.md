@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.221
+**Application version:** v0.5.222
 
 ## Automated validation
 
@@ -76,3 +76,8 @@ Checkpoint 84 audits Volkare's Return — Epic, Return — Blitz and Volkare's Q
 ## Latest source audit update (v0.5.221)
 
 Checkpoint 85 adds official Lost Legion solo variant references for Control Over the Offers (Solo) and Adjusting Volkare's Level, explicitly marked optional. Volkare scenario data now distinguishes Return's Frenzy deck-exhaustion rule (inherited by Blitz) from Quest's no-source-specified exhaustion fallback and sufficient-deck expectation. Regression tests passed in GitHub Actions run 911 on commit `241f30c61d7fa2f511a603d175767796bd37218b`. The final validation report update is being committed; the Pages deployment workflow is pending.
+
+
+## Latest source audit update (v0.5.222)
+
+Checkpoint 86 records official Lost Legion Volkare setup: shared 16 Basic Actions + four interactive Spells + scenario/Race Level Wound cards; exact deck sizes; marked Unit-offer slot counts/types and refill behaviour; mid-Round Unit exclusions; and the Return-versus-Quest Wound-card distinction. Return's grey enemy token is conditional on a Unit actually being removed; Quest never adds one. Regression tests cover all three scenarios. Validation and Pages deployment are pending.
