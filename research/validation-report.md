@@ -1,16 +1,16 @@
 # Repository Validation Report
 
-**Updated:** 2026-12-16  
+**Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.148
+**Application version:** v0.5.212
 
 ## Automated validation
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-The latest verified GitHub Actions run before the v0.5.143 applicability correction is **run 49913304656 (run number 574)**. No workflow run is currently reported for the v0.5.143, v0.5.144, v0.5.145 or v0.5.146 commits. It completed successfully. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+The latest verified repository-data validation before this v0.5.212 increment is **run 50045688836 (run number 858)** on commit `e9a48a8f9b5df3031adfc38816b616debd2fbfd0`. It completed successfully, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, solo end-game scoring, session persistence/recovery and structured data validation. The v0.5.212 Walls and Maze/Labyrinth applicability assertions are new and remain pending a workflow run on the new commit. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
 
-A separate Vercel commit status reports **deployment rate limited — retry in 24 hours**. This is not a failed rules/data validation result. It means no successful deployment is verified for the latest commit. GitHub Pages/live-site behaviour has not been manually checked.
+The GitHub Pages build-and-deployment workflow completed successfully for v0.5.211 (run 50045691585, run number 1168, commit `9be437f17df210490a95006dbf0fd93caa9b351f`). This verifies the Pages workflow, not a manual browser or device test. Deployment of v0.5.212 remains pending.
 
 ## Structured data baseline
 
@@ -44,7 +44,7 @@ The Proxy Player guide presents the official objective categories and action-spe
 
 ## Deployment and device testing
 
-The latest commit has no verified successful deployment: the Vercel status is rate-limited. No manual browser, iOS/Android, offline or GitHub Pages test has been performed in this audit pass. A successful GitHub Actions validation does not prove deployment or device behaviour.
+The v0.5.211 GitHub Pages workflow completed successfully. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages build does not prove real-device behaviour.
 
 ## Next audit priorities
 
@@ -56,6 +56,6 @@ The latest commit has no verified successful deployment: the Vercel status is ra
 6. Perform guided table tests of Standard Dummy, Volkare, Proxy Player and campaign flows, then verify deployment and real-device behaviour.
 
 
-## Latest source audit update (v0.5.148)
+## Latest source audit update (v0.5.212)
 
-The Ultimate Edition Movement section (printed p.7) has received a line-by-line comparison with the supplied official September 2018 rulebook. The structured Movement entry now explicitly covers tile-deck exhaustion and fallback placement, tile-back adjacency rules, monastery and City reveal effects, direct movement and safe spaces, movement through player-occupied spaces, and the relevant Forced Withdrawal boundary. See section 34 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). This content update has not yet been validated by a new automated workflow run or live gameplay test.
+The Lost Legion map-feature audit (printed pp.4–5) clarified that rampaging enemies never assault a Hero across a wall and marked Maze/Labyrinth Greatest Adventurer scoring as non-solo title scoring. The searchable Walls record and regression checks were updated. See section 77 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Validation and deployment for v0.5.212 are pending.
