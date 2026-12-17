@@ -18,6 +18,7 @@ assert.deepEqual(resolved.blitz_rules, blitz.blitz_rules, "Blitz-only rules must
 assert.deepEqual(resolved.phases, epic.phases, "Epic phases must be inherited");
 assert.deepEqual(resolved.turn_algorithm, epic.turn_algorithm, "Epic turn algorithm must be inherited");
 assert.deepEqual(resolved.end_conditions, epic.end_conditions, "Epic end conditions must be inherited");
+assert.deepEqual(resolved.end_condition_overrides, blitz.end_condition_overrides, "Blitz-specific Round 4 loss must be displayed separately from inherited Epic conditions");
 assert.deepEqual(resolved.scoring, epic.scoring, "Epic scoring must be inherited");
 assert.equal("inherits" in resolved, false, "Resolved record must not retain inheritance metadata");
 assert.equal("inherits" in blitz, true, "Source record must not be mutated");
