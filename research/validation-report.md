@@ -109,3 +109,10 @@ Official Lost Legion printed pp.14–19 reviewed. Added Return Epic city-defense
 ## Checkpoint 91 — Lost Legion optional variants
 
 Official Lost Legion printed pp.11–12 audited. Added structured references and regression tests for Volkare's Camp in Place of a City, More Players, and competitive Slowing Down the Leader variants. Community Q&A used only for camp token reveal, occupancy and extra component clarifications. Validation passed in GitHub Actions run 958 on commit `33910a1fc9a77843acdb0c62ae33b3d49a058b52`. JavaScript syntax, Dummy Player, Volkare transitions and city outcomes, scenario-guide inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence and structured game data all passed.
+
+
+## Checkpoint 92 — Ghostly Attacks competitive variant and scenario-selector assessment
+
+Official Lost Legion printed pp.12–13 audited. Ghostly Attacks structured data now captures the Level Up Check (safe comparison and all three attack thresholds), first-level-up immunity, second/third level-up examples, token reveal and replenishment timing, attack timing before the next Round Order turn, Volkare-equivalent attendance constraints, the three permitted combat phases, enemy disappearance and no-reward outcome. The source's “Etc.” is retained as an explicit boundary rather than extrapolated. Community Q&A was searched; no dedicated Ghostly Attacks clarification was located, so none was used.
+
+Volkare's Camp in Place of a City needs contextual guidance, not a new scenario. Proposed future UX: show a compact optional-variant note in compatible base-scenario selector details, linking to the rule reference and warning that the variant is only for scenarios without Volkare and with an unconquered enemy city. No UX change made. Site Description cards remain closed and verified.
