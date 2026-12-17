@@ -1439,7 +1439,15 @@
         "Assassination",
         "Brutal",
         "forced withdrawal"
-      ]
+      ],
+      "category": "combat",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6,
+        7,
+        8
+      ],
+      "record_file": "data/rules/lost-legion-reference.json"
     }
   ]
 }
