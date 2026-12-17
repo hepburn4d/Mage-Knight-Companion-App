@@ -8,9 +8,9 @@
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
-The latest verified repository-data validation before this v0.5.212 increment is **run 50045688836 (run number 858)** on commit `e9a48a8f9b5df3031adfc38816b616debd2fbfd0`. It completed successfully, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, solo end-game scoring, session persistence/recovery and structured data validation. The v0.5.212 Walls and Maze/Labyrinth applicability assertions are new and remain pending a workflow run on the new commit. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
+Version v0.5.212 passed repository-data validation in **run 50046778016 (run number 862)** on commit `dc6b80e6d9a02ffdf817d39c37d5949a38f2bc89`. All workflow steps completed successfully, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, solo end-game scoring, session persistence/recovery and structured data validation. The new Walls and Maze/Labyrinth applicability assertions passed. All listed jobs and steps completed, including JavaScript syntax, opponent transitions, scenario inheritance, campaign scoring, session persistence/recovery and structured data validation. The campaign test suite now additionally checks campaign section/transition integrity, reachability, official scenario references and score-band continuity.
 
-The GitHub Pages build-and-deployment workflow completed successfully for v0.5.211 (run 50045691585, run number 1168, commit `9be437f17df210490a95006dbf0fd93caa9b351f`). This verifies the Pages workflow, not a manual browser or device test. Deployment of v0.5.212 remains pending.
+The GitHub Pages build-and-deployment workflow completed successfully for v0.5.212 in **run 50046776701 (run number 1176)** on commit `dc6b80e6d9a02ffdf817d39c37d5949a38f2bc89`. This verifies the Pages deployment workflow, not a manual browser or device test.
 
 ## Structured data baseline
 
@@ -44,7 +44,7 @@ The Proxy Player guide presents the official objective categories and action-spe
 
 ## Deployment and device testing
 
-The v0.5.211 GitHub Pages workflow completed successfully. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages build does not prove real-device behaviour.
+The v0.5.212 GitHub Pages deployment workflow completed successfully. No manual browser, iOS/Android, offline or table-side gameplay test has been performed in this audit pass. A successful Pages deployment does not prove real-device behaviour.
 
 ## Next audit priorities
 
@@ -58,4 +58,4 @@ The v0.5.211 GitHub Pages workflow completed successfully. No manual browser, iO
 
 ## Latest source audit update (v0.5.212)
 
-The Lost Legion map-feature audit (printed pp.4–5) clarified that rampaging enemies never assault a Hero across a wall and marked Maze/Labyrinth Greatest Adventurer scoring as non-solo title scoring. The searchable Walls record and regression checks were updated. See section 77 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Validation and deployment for v0.5.212 are pending.
+The Lost Legion map-feature audit (printed pp.4–5) clarified that rampaging enemies never assault a Hero across a wall and marked Maze/Labyrinth Greatest Adventurer scoring as non-solo title scoring. The searchable Walls record and regression checks were updated. See section 77 of the [rules coverage audit](rules-coverage-audit-ultimate-edition.md). Automated validation (run 862) and GitHub Pages deployment (run 1176) both completed successfully. Manual browser, mobile-device and table-side gameplay checks remain outstanding.
