@@ -90,6 +90,13 @@ assert(setupRule.procedure.some((step)=>step.includes("one Advanced Action card 
 assert(roundSequenceRule.procedure.some((step)=>step.includes("lower position in the Round Order column chooses first")), "Tactic selection ties must use the lower Round Order position");
 assert(!roundSequenceRule.procedure.some((step)=>step.includes("Round Order token is currently higher")), "Tactic selection ties must not award priority to the higher Round Order position");
 
+const playerTurnRule=records.find((record)=>record.id==="player-turn");
+assert(playerTurnRule.procedure.some((step)=>step.includes("reaction to another player announcing an effect")), "Player Turn must describe reactive off-turn effects");
+assert(playerTurnRule.procedure.some((step)=>step.includes("before Tactic selection is complete")), "Player Turn must restrict off-turn effects before Tactic selection completes");
+assert(playerTurnRule.procedure.some((step)=>step.includes("cannot announce End of Round on this missed turn")), "A face-down Round Order token must prevent announcing End of Round");
+assert(playerTurnRule.procedure.some((step)=>step.includes("cannot claim the benefit of the space")), "Forfeiting a turn must not grant the occupied space benefit");
+assert(playerTurnRule.procedure.some((step)=>step.includes("at most one voluntary Action")), "Player Turn must distinguish mandatory and voluntary single-action limits");
+
 const movementRule=records.find((record)=>record.id==="movement");
 assert(movementRule.procedure.some((step)=>step.includes("Countryside tile removed from the game during setup")),"Movement must describe tile-deck exhaustion fallback");
 assert(movementRule.procedure.some((step)=>step.includes("add it to the Unit offer")),"Movement must describe the monastery reveal offer");
