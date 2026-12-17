@@ -1788,3 +1788,24 @@ body{
   background-size:100% 160%;
   background-position:center;
 }
+
+
+/* Fame controls fill the available width with equal-height minus, value and plus tiles · v0.5.334 */
+.fame-card .fame-control{
+  width:100%;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  justify-content:stretch;
+  align-items:stretch;
+  gap:10px;
+}
+.fame-card .fame-control .fame-step,
+.fame-card .fame-control .search-field{
+  width:100%;
+  height:clamp(88px,12vw,144px);
+  min-height:clamp(88px,12vw,144px);
+  box-sizing:border-box;
+}
+.fame-card .fame-control .search-field{
+  margin:0;
+  padding:0 8px;
+}
