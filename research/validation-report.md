@@ -70,4 +70,4 @@ Checkpoint 83 checks all Apocalypse Dragon solo scenario end conditions and scor
 
 ## Latest source audit update (v0.5.220)
 
-Checkpoint 84 audits Volkare's Return — Epic, Return — Blitz and Volkare's Quest against the official Lost Legion rulebook. Structured data now records distinct scenario end/victory conditions, explicit Race Level multipliers, the separate city scoring rules, Blitz's four-Round inheritance and standalone scoring scope. Regression tests added; validation and Pages deployment are pending.
+Checkpoint 84 audits Volkare's Return — Epic, Return — Blitz and Volkare's Quest against the official Lost Legion rulebook. Structured data now records distinct scenario end/victory conditions, explicit Race Level multipliers, the separate city scoring rules, Blitz's four-Round inheritance and standalone scoring scope. Validation run 904 passed; final HEAD validation run 905 and Pages deployment run 1250 are pending.
