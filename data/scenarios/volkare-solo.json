@@ -429,10 +429,24 @@
           15
         ],
         "dimensions": [
-          "end_conditions",
+          "round_limit",
+          "map_and_tile_setup",
+          "combat_and_race_difficulty",
+          "deck_construction",
+          "unit_offer_marking",
+          "wound_resolution",
+          "shared_solo_procedure",
+          "volkare_turn_algorithm",
+          "attacked_player",
+          "combat_outcomes",
+          "portal_and_movement",
+          "round_end",
+          "end_condition",
+          "final_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       },
       "scoring_scope": "standalone_scenario",
       "campaign_modifiers": {
@@ -582,10 +596,25 @@
           16
         ],
         "dimensions": [
-          "end_conditions",
+          "round_limit",
+          "map_and_tile_setup",
+          "blitz_overrides",
+          "combat_and_race_difficulty",
+          "inherited_deck_construction",
+          "inherited_unit_offer_marking",
+          "inherited_wound_resolution",
+          "shared_solo_procedure",
+          "inherited_volkare_turn_algorithm",
+          "inherited_attacked_player",
+          "inherited_combat_outcomes",
+          "inherited_portal_and_movement",
+          "round_end",
+          "blitz_end_condition_override",
+          "final_turn_timing",
           "victory_condition",
-          "scoring"
-        ]
+          "inherited_scoring"
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       },
       "scoring_scope": "standalone_scenario_inherits_epic_scoring",
       "campaign_modifiers": {
@@ -817,10 +846,24 @@
           19
         ],
         "dimensions": [
-          "end_conditions",
+          "round_limit",
+          "map_and_tile_setup",
+          "combat_and_race_difficulty",
+          "deck_construction",
+          "unit_offer_marking",
+          "quest_wound_resolution",
+          "shared_solo_procedure",
+          "volkare_turn_algorithm",
+          "portal_closure_and_movement",
+          "round_end",
+          "attacked_player",
+          "combat_outcomes",
+          "end_condition",
+          "final_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       },
       "scoring_scope": "standalone_scenario",
       "campaign_modifiers": {
