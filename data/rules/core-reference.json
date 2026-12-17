@@ -220,13 +220,21 @@
         "Players start with no Units. Recruited Units stay in the player's Unit area; they never enter the player's hand, Deed deck or discard pile.",
         "Assign one Command token to each Unit. A Command token above a Unit means it is Ready; a token on the Unit means it is Spent; a Wound card across the Unit means it is Wounded. You cannot have more Units in your Unit area than Command tokens.",
         "Newly recruited Units are always Ready and not Wounded. If you want to recruit a Unit while all your Command tokens are occupied, disband one of your Units; remove the disbanded Unit from the game. The new Unit is Ready and not Wounded regardless of the disbanded Unit's state.",
+        "Each Command token represents one Unit slot. Level advancement that awards a Command token increases the Command limit; it does not itself recruit a Unit.",
+        "A Unit's Ready/Spent state and Wounded/unwounded state are independent. A Wounded Unit cannot be activated or assigned damage, but retains whether it is Ready or Spent; when the Round refreshes Units, a Wounded Unit becomes Ready but remains Wounded.",
+        "Activating a Unit spends it for the remainder of the Round unless an effect explicitly Readies it. A Unit may not be activated again during the same combat merely because an effect Readies it.",
+        "Units may be used immediately after recruitment. During an Interaction, multiple Units may be recruited in sequence, and a newly recruited Unit may be activated immediately to generate further Influence or Healing, where its abilities permit.",
+        "Purchased Units are gained immediately during the Interaction. Units received as combat rewards are normally collected during the End-of-Turn sequence and may be delayed until after a Level Up that grants a new Command token; purchased Units cannot be delayed this way.",
+        "Banner Artifacts are gained during the End-of-Turn sequence, so a Banner gained that turn cannot be assigned to a Unit until a later turn. A Banner already in hand may be assigned to a Unit at any time during your turn.",
         "A Ready, unwounded Unit may be activated for one of the abilities shown on its card. To activate it, move its Command token onto the Unit; it is now Spent until the end of the Round.",
         "Pay the corresponding colour of mana before choosing an ability that has a mana symbol in front of it. You may combine the Unit's effect with effects from other Deed cards, Skills and Units.",
         "Whenever an effect allows you to Ready a Unit, move its Command token above that Unit.",
         "An effect can alter a Unit ability only if that Unit already has the ability being modified.",
         "A Banner Artifact may be assigned to a Unit at any time during your turn by tucking it partially under the Unit card. While attached, the Unit benefits from the Banner's basic effect; the Banner's strong effect is inaccessible while attached.",
         "If the Unit with a Banner is destroyed or disbanded, or another Banner is assigned to that same Unit, the attached Banner goes to your discard pile.",
-        "At the end of the Round, choose whether to keep each attached Banner with its Unit or shuffle it back into your Deed deck. Units are automatically Readied at the end of each Round."
+        "At the end of the Round, choose whether to keep each attached Banner with its Unit or shuffle it back into your Deed deck. Units are automatically Readied at the end of each Round.",
+        "At the start of each new Round, Units are Readied and attached Banner cards are resolved according to each Banner's text; the general Banner rule lets the player keep each attached Banner with its Unit or shuffle it back into the Deed deck.",
+        "Some Unit abilities have phase-related icons. The Walkthrough describes these as showing when an ability may be used; the Compendium records disagreement over whether the icons are binding timing restrictions. Treat this as an explicitly unresolved interpretation rather than settled printed-rule text."
       ],
       "keywords": [
         "Unit",
@@ -261,7 +269,14 @@
         "A newly recruited Unit is Ready and not Wounded even if the Unit it replaces was Spent or Wounded.",
         "An effect can modify only an ability the Unit actually has.",
         "A Banner attached to a Unit provides its basic effect only; its strong effect cannot be used while attached.",
-        "Banner assignment and Round-end keep-or-return choices are separate from gaining the Artifact: consult End of Turn rules for when gained Artifacts enter the player's possession."
+        "Banner assignment and Round-end keep-or-return choices are separate from gaining the Artifact: consult End of Turn rules for when gained Artifacts enter the player's possession.",
+        "Compendium clarification (p.70, Silver Units S9): readiness and Wounded state are independent; assigning damage does not itself spend a Unit. A Unit can be wounded and ready, wounded and spent, unwounded and ready, or unwounded and spent. A Unit can be assigned damage only once per turn, even if no Wound is placed.",
+        "Compendium clarification (p.70, Silver Units S10): a Unit Readied by an effect may be activated again, subject to the effect's wording and the normal combat timing restriction; the Compendium example permits two activations outside combat.",
+        "Compendium clarification (p.70, Silver Units S4): voluntary disbanding is normally allowed only while recruiting a new Unit and only when no Command token is free; Magic Familiars have a specific exception.",
+        "Compendium clarification (p.70, Silver Units O8): the timing significance of Unit ability icons is disputed. The Walkthrough says they show when abilities can be used, while the Compendium presents competing interpretations. Do not silently convert either view into definitive core-rule text.",
+        "Compendium clarification (p.83, Artifact Cards S1–S2): attached Banners provide their basic effect; their strong throw-away effect must be played from hand. Banner reuse follows the individual Banner's wording, not a universal once-per-Round rule.",
+        "Lost Legion modification (p.5): Banner of Command may replace a Command token to support one additional Unit. If the Unit loses that Banner or the Banner is reclaimed at Round end, that Unit is removed from the game; it cannot be retained by assigning a normal Command token. This is a specific expansion exception, not the general Banner rule.",
+        "Lost Legion modification (p.5): Thugs and Heroes have special Reputation-based recruitment modifiers and cannot both be recruited in the same Interaction; these restrictions apply only when recruited through Interaction, not when gained by other effects. Delphana Masters have their own recruitment restrictions."
       ],
       "related_rule_ids": [
         "fame-level-progression",
@@ -272,7 +287,12 @@
         "deed-cards"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "lost_legion_rulebook_2013",
+        "community_qa_2026_12_09"
+      ]
     },
     {
       "id": "using-skills",
