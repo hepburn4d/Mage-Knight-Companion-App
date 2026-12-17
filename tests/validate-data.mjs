@@ -272,6 +272,10 @@ const shadesRules = data["data/rules/shades-reference.json"].records.find((recor
 const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
 const multipleAttacksRule = shadesRules.procedure.find((step) => step.startsWith("Multiple Attacks:"));
 assert(multipleAttacksRule.includes("each attack separately") && multipleAttacksRule.includes("cannot be grouped") && multipleAttacksRule.includes("stop all its attacks") && multipleAttacksRule.includes("only one attack") && multipleAttacksRule.includes("all its attacks are blocked"), "Multiple Attacks must preserve separate attack handling and block conditions");
+const unfortifiedRule = shadesRules.procedure.find((step) => step.startsWith("Unfortified:"));
+assert(unfortifiedRule.includes("ignore all site fortifications"), "Unfortified must ignore all site fortifications");
+const arcaneImmunityRule = shadesRules.procedure.find((step) => step.startsWith("Arcane Immunity:"));
+assert(arcaneImmunityRule.includes("non-Attack and non-Block effects") && arcaneImmunityRule.includes("regardless of their source") && arcaneImmunityRule.includes("Attacks and Blocks of any element work normally") && arcaneImmunityRule.includes("only the Attack or Block part applies") && arcaneImmunityRule.includes("not its attacks") && arcaneImmunityRule.includes("affect an enemy attack may still be used"), "Arcane Immunity must preserve its effect exclusions, mixed-effect handling and distinction between enemy and attack protection");
 const cumbersomeRule = shadesRules.procedure.find((step) => step.startsWith("Cumbersome:"));
 assert(cumbersomeRule.includes("spend Move points") && cumbersomeRule.includes("reduces one attack") && cumbersomeRule.includes("Assign Damage phase") && cumbersomeRule.includes("reduced to 0") && cumbersomeRule.includes("successfully blocked"), "Cumbersome must preserve Move-point reduction, timing and zero-attack blocking");
 const elusiveRule = shadesRules.procedure.find((step) => step.startsWith("Elusive:"));
