@@ -122,10 +122,18 @@
           24
         ],
         "dimensions": [
+          "round_limit",
+          "map_and_tile_setup",
+          "city_level_and_conquest_setup",
+          "dummy_player_and_card_skill_setup",
+          "blitz_starting_modifiers",
+          "tactic_procedure",
           "scenario_end",
+          "last_turn_timing",
           "victory_condition",
           "scoring"
-        ]
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
@@ -166,10 +174,19 @@
           25
         ],
         "dimensions": [
-          "scenario_end",
-          "victory_condition",
-          "scoring"
-        ]
+          "round_limit",
+          "map_and_tile_setup",
+          "friendly_city_and_shields",
+          "countryside_stack_preparation",
+          "dummy_player_and_card_skill_setup",
+          "quest_rules",
+          "tactic_procedure",
+          "first_day_tactic_removal",
+          "scenario_end_timing",
+          "reputation_victory_condition",
+          "quest_scoring"
+        ],
+        "audit_depth": "full_targeted_audit_complete"
       }
     },
     {
