@@ -498,3 +498,30 @@ The dedicated base-game solo scenario audit has now covered both Ultimate Editio
 - Physical Site Description card inventory: closed and untouched.
 
 Source build advanced from v0.5.270 to **v0.5.271**. Automated validation and GitHub Pages deployment are pending verification.
+
+
+## Checkpoint 109 — Shades of Tezla dedicated solo scenario audit
+
+Completed full targeted audits of all four dedicated Shades of Tezla solo scenarios against the supplied official expansion rulebook: Life and Death (pp.6–7), The Realm of the Dead (pp.9–10), The Hidden Valley (pp.10–11), and The Lost Relic (pp.12–13).
+
+The audit covered map and tile setup, faction leader levels, standard Dummy Player and friendly-city shields, competitive Spell and interactive Skill handling, Tactic selection/removal, faction enemy placement, scenario-specific procedures, starting modifiers, objective and final-turn timing, victory and scoring. The Lost Relic's required Starting at a Higher Level procedure was also checked against pp.12–14.
+
+- Confirmed the shared solo procedure: remove competitive Spells 17–20; use cooperative interactive Skills if Lost Legion is owned or remove interactive Skills as instructed; human selects Tactic first, Dummy takes a random remaining Tactic; remove both used Tactics at each Day/Night end; human only takes the final turn after the objective.
+- Confirmed Life and Death's north/south faction treatment, city placement restrictions, Hidden Valley/Necropolis leader placement, Glade/Graveyard liberation and rewards, and +1 Reputation reward.
+- Confirmed Realm of the Dead's Pursuit marking, Graveyard enemy sequence and ordered rewards, one-mana sealing action, one-player-per-Graveyard restriction, starting Fame/Reputation and additional Source die/Unit.
+- Confirmed Hidden Valley's Ambush exception for setup enemies, triple exploration Move cost and modifier order, Influence-as-Move permission, tile placement after defeating rampaging Elementalists, and special White City keep defence.
+- Confirmed Lost Relic's two-Round limited map, level-3/9-Fame start, higher-level setup procedure, Fame-per-tile and ruined-city bonus, destroyed-city/relic rules, Core Draconum replacement, extra Source die/Unit and city-recruitable Elite Unit removal.
+- All four scenario records now identify full targeted audit coverage; the Realm of the Dead Graveyard placement wording was clarified.
+- Added regression assertions for all four audit records, shared solo procedures, scenario-specific setup, modifiers, objectives, scoring and Lost Relic preparation.
+
+No new gameplay automation or UI was introduced. Scenario procedures remain player-administered reference data.
+
+### Updated audit progress register
+
+- Map Icons catalogue: 16/16 first-pass targeted checks complete.
+- Dedicated official solo scenarios: **17/17** catalogued scenarios have now received targeted source work, including the four Shades of Tezla scenarios. End-to-end sign-off across all 17 remains outstanding.
+- Integrated Ultimate Edition core rules: 18/18 first-pass topic depth checks complete.
+- Expansion rulebooks: the dedicated Shades of Tezla solo scenario pass is complete; a broader systematic audit of all Shades of Tezla expansion rules remains outstanding. Lost Legion and Apocalypse Dragon retain substantial targeted coverage.
+- Physical Site Description card inventory: closed and untouched.
+
+Source build advanced from v0.5.271 to **v0.5.272**. Validation and GitHub Pages deployment are pending verification.
