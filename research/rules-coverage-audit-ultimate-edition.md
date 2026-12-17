@@ -1226,3 +1226,16 @@ After the cooperative Dragon assertion was aligned in v0.5.173, the next structu
 ### Outcome and limits
 
 This is another test wording alignment, not a rules change. The card-specific effects of the 24 Faction tokens remain outside the available source evidence; this repair concerns only the general token-pile lifecycle on p.6. Validation of v0.5.174 is pending.
+
+
+## 57. Faction-token per-turn limit validation alignment — v0.5.175
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.6.
+
+### Validation repair
+
+The v0.5.174 workflow passed JavaScript syntax and all six domain/session test groups, then advanced through the preceding structured-data checks before failing on the Faction-token same-name restriction. The test expected “same name per turn”; the source-derived procedure says “Do not use more than one token with the same name in a turn.” Updated the assertion to match the existing rule text. No game-rule data was changed.
+
+### Outcome and limits
+
+This is a test wording correction only. The rule remains a maximum of one token of a given name in a turn, subject to the token's own text specifying an exception. Card-specific effects remain unaudited until the actual reference cards are available. Validation of v0.5.175 is pending.
