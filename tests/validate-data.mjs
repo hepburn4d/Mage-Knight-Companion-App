@@ -676,7 +676,7 @@ assert(returnEpic90.scenario_overrides.phases.third.includes("Resolve each Spell
 assert(returnBlitz90.rounds===4);
 assert(returnBlitz90.scenario_overrides.overrides.time_limit.includes("four Rounds"));
 assert(returnBlitz90.scenario_overrides.overrides.inherited_city_defense.includes("Epic"));
-assert(returnBlitz90.end_conditions.some(x=>x.condition.includes("Round 4")));
+assert(returnBlitz90.end_condition_overrides.some(x=>x.condition.includes("Round 4")));
 assert(quest90.scenario_overrides.cooperative_assault.eligibility.includes("at the moment of assault"));
 assert(quest90.scenario_overrides.cooperative_assault.consequence.includes("never moves or slows"));
 assert(quest90.scenario_overrides.portal.closure.includes("distance 3"));
