@@ -472,3 +472,40 @@ assert(apocalypseById.fractured_lands_solo.victory_condition.includes("No separa
 assert.equal(apocalypseById.solo_conquest_challenge.scoring.inherits,"base_game_solo_conquest");
 assert(apocalypseById.solo_conquest_challenge.end_condition.includes("when both cities are conquered"),"Solo Conquest Challenge must inherit the base Solo Conquest end trigger");
 assert(!apocalypseById.solo_conquest_challenge.end_condition.includes("end of the second day"),"Solo Conquest Challenge must not inherit Fractured Lands' fixed end");
+
+
+const volkareSolo=data["data/scenarios/volkare-solo.json"];
+const volkareById=Object.fromEntries(volkareSolo.scenarios.map((scenario)=>[scenario.id,scenario]));
+const volkarePages={volkares_return_epic:[14,15],volkares_return_blitz:[16],volkares_quest:[17,18,19]};
+for(const [id,pages] of Object.entries(volkarePages)){
+  const scenario=volkareById[id];
+  assert(scenario,`Missing Volkare solo scenario: ${id}`);
+  assert.equal(scenario.audit?.status,"verified_against_official_source",`${id} must be audited against the official rulebook`);
+  assert.equal(scenario.audit?.authority,"official");
+  assert.equal(scenario.audit?.source_id,"lost_legion_rulebook_2013");
+  assert.deepEqual(scenario.audit?.printed_pages,pages,`${id} must cite the printed Lost Legion pages`);
+  for(const dimension of ["end_conditions","victory_condition","scoring"]){assert(scenario.audit.dimensions.includes(dimension),`${id} audit must cover ${dimension}`);}
+  assert(scenario.end_conditions?.length>=2,`${id} must retain its scenario end outcomes`);
+  assert(scenario.victory_condition,`${id} must state the victory test`);
+  assert.equal(scenario.scoring_scope,"standalone_scenario"===scenario.scoring_scope?"standalone_scenario":scenario.scoring_scope,`${id} scoring scope must be explicit`);
+  assert.equal(scenario.campaign_modifiers?.applied,false,`${id} must not silently apply campaign scoring`);
+  assert.deepEqual(scenario.scoring.race_multiplier_by_level,{Fair:1,Tight:1.5,Thrilling:2},`${id} must map the Race Level multiplier`);
+}
+assert.equal(volkareById.volkares_return_epic.scoring.city_conquered,20,"Return scores 20 for conquering its city");
+assert.equal(volkareById.volkares_return_epic.scoring.volkare_defeated_bonus_by_combat_level.Daring,30);
+assert.equal(volkareById.volkares_return_epic.scoring.volkare_defeated_bonus_by_combat_level.Heroic,40);
+assert.equal(volkareById.volkares_return_epic.scoring.volkare_defeated_bonus_by_combat_level.Legendary,50);
+assert.equal(volkareById.volkares_return_epic.scoring.remaining_volkare_deck_card_bonus,2);
+assert(volkareById.volkares_return_epic.scoring.volkare_defeat_bonus_formula.includes("Race Level multiplier"));
+assert.equal(volkareById.volkares_return_epic.end_conditions.find(x=>x.condition.includes("Round 6"))?.result,"defeat");
+assert.equal(volkareById.volkares_return_blitz.rounds,4);
+assert.equal(volkareById.volkares_return_blitz.scoring_inherits_from,"volkares_return_epic");
+assert.equal(volkareById.volkares_return_blitz.end_conditions.find(x=>x.condition.includes("Round 4"))?.result,"defeat");
+assert(!volkareById.volkares_return_blitz.end_conditions.some(x=>x.condition.includes("Round 6")),"Return Blitz must inherit Epic end conditions with its four-Round limit");
+assert.equal(volkareById.volkares_quest.scoring.conquered_city_bonus,5,"Quest scores five points per conquered city");
+assert.equal(volkareById.volkares_quest.scoring.city_conquest_is_objective,false,"Quest city conquest is not its objective");
+assert(volkareById.volkares_quest.end_conditions.some(x=>x.condition.includes("portal")&&x.result==="defeat"));
+assert(volkareById.volkares_quest.end_conditions.some(x=>x.condition.includes("army destroyed")&&x.result==="victory"));
+assert(volkareById.volkares_quest.victory_condition.includes("before he enters the portal"));
+assert(volkareById.volkares_quest.scoring.volkare_defeat_bonus_formula.includes("2 × cards remaining"));
+assert(volkareSolo.common.shared_solo_setup.deck_exhaustion.includes("scenario-specific"),"Volkare deck exhaustion must remain scenario-specific");
