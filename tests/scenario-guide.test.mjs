@@ -308,7 +308,7 @@ assert(againstDragon.special_rules.some((rule) => rule.includes("current Round n
 assert(againstDragon.special_rules.some((rule) => rule.includes("Magical Glade") && rule.includes("matching basic colour")));
 assert(againstDragon.special_rules.some((rule) => rule.includes("Cities cannot be destroyed")));
 assert(againstDragon.special_rules.some((rule) => rule.includes("attacked in its lair for the first time")));
-assert(againstDragon.end_condition.includes("human player has one last turn") && againstDragon.end_condition.includes("Dummy Player does not"));
+assert(againstDragon.end_condition.includes("human player has one last turn") && againstDragon.end_condition.includes("Dummy does not"));
 assert.equal(againstDragon.victory_condition, "Defeat the Apocalypse Dragon.");
 assert.equal(againstDragon.scoring.per_horseman_defeated, 3);
 assert.equal(againstDragon.scoring.per_head_defeated_except_control, 5);
