@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.217
+**Application version:** v0.5.218
 
 ## Automated validation
 
@@ -29,7 +29,7 @@ These figures describe repository structure and test coverage, not exhaustive tr
 
 ## Audit qualifications and unresolved source gaps
 
-- The 14 official Site Description cards have not been supplied as a complete readable set. The supplied `City_Reference_Cards.pdf` is a one-page composite of the four city garrison tables. Those tables have now been visually compared with the four City entries in `js/reference-cards.js` and match at levels 1–11. This does not verify full City card text or the Site Description card set; site-by-site rules therefore cannot yet be declared fully verified.
+- **Site Description card inventory: closed.** The project owner physically checked the complete Site Description card set and confirmed that all card data matches the application's Reference > Map Icons section. Do not request further scans or transcription. The accuracy of individual site rules remains subject to the separate official-rulebook audit.
 - Fame thresholds for levels 1–10 are transcribed values pending confirmation against the physical board. The app requires the player to confirm level manually.
 - Reputation L/H positions remain a visual transcription pending physical-component confirmation.
 - Volkare Race Level score multiplier mapping remains unresolved where the source does not explicitly map labels to multipliers.
@@ -50,7 +50,7 @@ The v0.5.215 repository-data validation passed in **run 50047875176 (run number 
 
 ## Next audit priorities
 
-1. Obtain and verify the complete 14 Site Description cards.
+1. Continue the official-rulebook accuracy audit of Reference > Map Icons; the physical Site Description card inventory itself is complete and verified.
 2. Finish line-by-line checks of all 17 official solo scenario records against their cited primary-source pages.
 3. Finish the remaining depth checks in the integrated Ultimate Edition Rulebook and expansion rulebooks.
 4. Confirm Fame and Reputation component transcriptions.
