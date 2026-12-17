@@ -286,3 +286,51 @@ These are ordinary standalone Lost Legion scenario scores. The campaign star thr
 - Added structured scenario-specific exhaustion rules for Return Epic, inherited by Blitz, and Quest's distinct no-fallback source statement.
 - Added regression assertions for optional status, exact timing/limits, printed page references and the absence of an invented Quest Frenzy.
 - These are reference/data updates only. No offer-refresh automation, difficulty-adjustment workflow or Volkare engine behaviour was changed.
+
+
+## 10. Shared Volkare deck and Unit-offer setup — checkpoint 86
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, Volkare's Return — Epic printed pp.14–15, Volkare's Return — Blitz printed p.16 (inherits Epic rules except listed differences), and Volkare's Quest printed pp.18–19. Community Q&A was not used to establish these rules.
+
+### Shared Volkare deck construction
+
+For each of the three solo scenarios, construct Volkare's deck from:
+- 16 Basic Action cards belonging to a Hero not in play.
+- The four interactive Spells removed from the Spell deck.
+- The number of Wound cards specified by the scenario's Race Level table.
+
+Shuffle thoroughly so Wounds and Spells do not group together. The deck is not reshuffled when exhausted. Exact solo Wound counts:
+
+| Scenario | Fair | Tight | Thrilling |
+|---|---:|---:|---:|
+| Return — Epic | 18 | 15 | 12 |
+| Return — Blitz | 16 | 13 | 10 |
+| Quest | 20 | 16 | 12 |
+
+The resulting total deck sizes (16 + 4 + Wounds) are Epic 38/35/32, Blitz 36/33/30 and Quest 40/36/32 respectively.
+
+### Marked Unit-offer slots
+
+- Return — Epic and Blitz use **indecisive** Unit slots; Quest uses **fearful** slots. The Race Level determines how many: Fair 1, Tight 2, Thrilling 3 in solo play.
+- Mark the first N slots in the Unit offer with crystals of different basic colours. The actual colours chosen do not matter.
+- At the start of each Round, the first Units dealt fill the marked slots; later dealt Units fill unmarked slots.
+- Units added during a Round (including Bond of Loyalty or White City interaction additions) are not put into marked slots and receive no colour assignment.
+- When Volkare removes a Unit, the marked slot remains empty until the next Round's Unit offer is dealt.
+- Volkare's Camp is not a Core tile for Unit dealing; Elite Units do not enter the offer until another Core tile has been revealed.
+
+### Wound-card resolution: Return versus Quest
+
+**Shared trigger:** A Wound card makes Volkare make camp and his army rest. Roll his mana die. If its colour matches a marked slot that currently contains a Unit, remove that Unit from the game until the next Round. If there is no matching marked slot or the matching slot is empty, no Unit is removed.
+
+**Return — Epic and Blitz:** Whenever a Unit is actually removed this way, add one grey enemy token to Volkare's army, regardless of which Unit was removed. No grey token is added if no Unit was removed. Blitz inherits Epic's procedure.
+
+**Quest:** Remove the matching Unit if present, but do not add an enemy token to Volkare's army. Quest uses fearful rather than indecisive slots.
+
+### Regression and implementation boundary
+
+- Added a common deck-construction definition and marked-slot rules to the shared Volkare setup.
+- Added scenario-level deck compositions and exact total card counts for all three solo scenarios and all Race Levels.
+- Added explicit marked-slot types, counts, refill behaviour and mid-Round exclusion.
+- Corrected Return's Wound summary so the grey enemy token is added only when a Unit is actually removed; Quest remains no-token.
+- Added official-source audit metadata and regression assertions for deck counts, marked slots, conditional Wound effects and Blitz inheritance.
+- Reference/data and tests only; no Volkare turn engine behaviour changed.
