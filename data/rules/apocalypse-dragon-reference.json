@@ -715,7 +715,8 @@
         "Coral: when the garrison is revealed, place a Coral Shield token on the defender with the lowest Fame. It gets +3 Armor and its attacks get +3 Attack.",
         "If there is a tie for highest, second-highest or lowest Fame defender, the player who revealed the garrison chooses which tied defender receives the bonus.",
         "If there are not enough Mage Knight Hero cards for each city, reshuffle the Hero cards and use the same Mage Knight for more than one city.",
-        "If all Heroes are already in use because the game is a four-player cooperative game and no other expansions are owned, use the Dummy Player as the ruler of each city."
+        "If all Heroes are already in use because the game is a four-player cooperative game and no other expansions are owned, use the Dummy Player as the ruler of each city.",
+        "If the defender bearing Wolfhawk's Shield token is defeated, at the end of combat move that Shield token to the remaining highest-Fame defender, if any."
       ],
       "keywords": [
         "Mage Knight in a City",
@@ -750,6 +751,57 @@
         "apocalypse-dragon-heads"
       ],
       "status": "official_variant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "apocalypse-dragon-quest-card-faq",
+      "title": "Apocalypse Dragon FAQ: Individual Quest Cards",
+      "category": "official_faq",
+      "summary": "The official FAQ clarifies how specific Quest cards interact with Magic Familiars, Knock Out, multiple enemies, destroyed monasteries and Volkare.",
+      "procedure": [
+        "Quest card 5, Prove Yourself: You may not recruit Magic Familiars through this Quest. Continue revealing cards from the Regular Units deck until a different Level II Unit is revealed to place underneath the Quest card.",
+        "Quest card 5, Prove Yourself: You may complete steps 2 and 3 in the same turn if you are fighting multiple enemies and at least one of them is worth 4 or more Fame.",
+        "Quest card 7, Random Objects: The FAQ's example diagram identifies the spaces in a straight line associated with the 7.X Quest marker. Consult the printed FAQ diagram for the exact spatial example; this text record does not reproduce its illustration.",
+        "Quest card 10, Free Wine: The Wound added to your hand in step 1a does not count towards Knock Out.",
+        "Quest card 12, A Very Personal Quest: You may not recruit Magic Familiars through this Quest.",
+        "Quest card 13, The Burned Monastery: A Monastery with a Destroyed Site token on it may be restored through this Quest.",
+        "Quest card 15, Under Siege: The player may still be attacked by Volkare; the mob lets him through, hoping he will do their job for them."
+      ],
+      "keywords": [
+        "Quest card 5",
+        "Prove Yourself",
+        "Quest card 7",
+        "Random Objects",
+        "Quest card 10",
+        "Free Wine",
+        "Quest card 12",
+        "A Very Personal Quest",
+        "Quest card 13",
+        "Burned Monastery",
+        "Quest card 15",
+        "Under Siege",
+        "Magic Familiar",
+        "Knock Out",
+        "Volkare"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        47
+      ],
+      "applies_to": [
+        "apocalypse_dragon",
+        "lost_legion",
+        "krang"
+      ],
+      "exceptions": [
+        "These are card-specific official FAQ clarifications, not replacements for the full Quest card text.",
+        "The Quest card 7 clarification is diagram-dependent; use the printed FAQ illustration for its exact spatial example."
+      ],
+      "related_rule_ids": [
+        "quest-rules",
+        "destroyed-sites"
+      ],
+      "status": "official_faq",
       "version": "1.0.0"
     }
   ],
