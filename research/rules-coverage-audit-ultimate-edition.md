@@ -1553,3 +1553,18 @@ Added this explicit lookup instruction and a regression assertion. No attack val
 ### Validation
 
 The v0.5.192 workflow lookup returned no associated run. Validation of v0.5.193 is pending.
+
+
+## 76. Shades of Tezla Pursuit variant starting-tile exception — v0.5.196
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.3, Variant Rules. Reopened the exact supplied PDF and checked the Pursuit Variant paragraph.
+
+### Finding and correction
+
+The v0.5.191 Pursuit variant summary omitted an explicit exception that was present in the source. The official instruction is that all rampaging enemies gain Pursuit **except those on the starting tiles**, and Pursuit is with regard to the player who revealed the map tile. Corrected the structured rule text to preserve both the starting-tile exclusion and the pursued-player condition.
+
+Strengthened the regression assertion so it now independently requires the starting-tile exception phrase as well as the player-who-revealed-the-tile condition. The Ambush variant already contained its corresponding starting-tile exclusion and was left unchanged. This is a source-fidelity correction to the optional variant only; default Pursuit rules are unchanged.
+
+### Validation
+
+Validation of v0.5.196 is pending. The latest v0.5.193 audit entry recorded no associated workflow run; the repository's currently published source checkpoint was v0.5.195 when this increment began.
