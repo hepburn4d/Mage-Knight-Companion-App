@@ -80,4 +80,7 @@ Checkpoint 85 adds official Lost Legion solo variant references for Control Over
 
 ## Latest source audit update (v0.5.222)
 
-Checkpoint 86 records official Lost Legion Volkare setup: shared 16 Basic Actions + four interactive Spells + scenario/Race Level Wound cards; exact deck sizes; marked Unit-offer slot counts/types and refill behaviour; mid-Round Unit exclusions; and the Return-versus-Quest Wound-card distinction. Return's grey enemy token is conditional on a Unit actually being removed; Quest never adds one. Regression tests cover all three scenarios. Validation and Pages deployment are pending.
+Checkpoint 86 records official Lost Legion Volkare setup: shared 16 Basic Actions + four interactive Spells + scenario/Race Level Wound cards; exact deck sizes; marked Unit-offer slot counts/types and refill behaviour; mid-Round Unit exclusions; and the Return-versus-Quest Wound-card distinction. Return's grey enemy token is conditional on a Unit actually being removed; Quest never adds one. Regression tests cover all three scenarios. Validation passed in GitHub Actions run 917 on commit `2744b76cc56b4c83e446b8949968a960064cedae`. The final validation-report commit and its Pages deployment are pending.
+
+
+Checkpoint 86 validation: [run 917](https://github.com/hepburn4d/Mage-Knight-Companion-App/actions/runs/50054433554) completed successfully. All syntax, opponent, scenario inheritance, campaign, scoring, session persistence and structured-data checks passed. The run includes the corrected Return Blitz-specific Wound-card counts.
