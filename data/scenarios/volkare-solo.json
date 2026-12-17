@@ -149,6 +149,71 @@
         ]
       },
       "source_note": "The four combat phases follow normal enemy combat. Cooperative assaults/defenses have additional rules on printed pp.7–8 and are not collapsed into the solo procedure."
+    },
+    "cooperative_combat": {
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        7,
+        8
+      ],
+      "cooperative_assault": {
+        "agreement": "All participating players must agree to the assault and proposed enemy distribution. Every participant must be adjacent to Volkare's space. All players except the active player forfeit their next turn.",
+        "distribution": {
+          "groups": {
+            "elite": [
+              "white",
+              "red"
+            ],
+            "common": [
+              "gray",
+              "green"
+            ]
+          },
+          "method": "Count elite and common troops separately. Agree how many elite and common enemies each participant faces, then shuffle each group separately and deal randomly. Players choose totals in each class, not exact colours. Distribute all troops.",
+          "fortification": "A player attacking across a wall faces fortified troops; if Volkare is at a fortified space, all participants face fortified troops. Effects that ignore site fortifications, and effects affecting all enemies, apply only to that player's own portion.",
+          "rampaging": "Each player fights rampaging enemies provoked by their movement. If two players would provoke the same monster, the player earlier in Round Order fights it."
+        },
+        "sequence": "Resolve each participant's portion as a separate fight, independently, starting with the active player and continuing in Round Order. Each player must first move to Volkare's space; no other movement is allowed.",
+        "shared_attack": "After distribution and before the first participant begins, roll Volkare's attack die once. All participants face the same type of Volkare attack.",
+        "early_finish": "If a participant eliminates their entire assigned portion during Ranged and Siege Attack, their part ends immediately and they do not face Volkare's attack, even if other participants have not defeated their portions.",
+        "outcome": {
+          "failure": "If any participant fails to eliminate all enemies assigned to them, Volkare is not defeated and all participants return to their original spaces.",
+          "success": "If every participant eliminates their assigned portion, Volkare is collectively defeated. Remove his figure; the player who initiated the cooperative assault moves into his space and the other participants return to their original positions.",
+          "scenario": "In either outcome, consult the scenario for what happens next."
+        },
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          7,
+          8
+        ]
+      },
+      "cooperative_defense": {
+        "setting": "In some cooperative scenarios Volkare attacks players at spaces such as cities or a portal, where multiple figures may coexist and player-versus-player combat is not allowed.",
+        "agreement": "Defending players must agree how to distribute the enemies; otherwise cooperative defense fails and the scenario determines the consequence.",
+        "exception_group": "If a separate group or lone player volunteers to face Volkare independently, choose the group containing the player who plays soonest after Volkare.",
+        "distribution": "Use the cooperative-assault distribution method: split elite (white/red) and common (gray/green) troops, agree how many of each class each participant faces, then shuffle each class and deal randomly. A player assigned no enemies does not participate.",
+        "attention": "As in normal defence, each player may take their full turn in advance, flipping their Round Order token. If the token is already face down, or the player has no non-Wound cards in hand, they cannot choose to attend fully.",
+        "sequence": "Resolve combat as in cooperative assault, except participants do not move and fortifications play no role for either side.",
+        "shared_attack": "Participants use the single Volkare attack roll made for the cooperative combat; separate portions are resolved against that common attack type.",
+        "outcome": "Consult the scenario for what happens if the players defeat Volkare (all participants eliminate their assigned portions) or fail.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          7,
+          8
+        ]
+      },
+      "simultaneous_planning": {
+        "timing": "After enemy distribution, roll Volkare's attack die. All players reveal their assigned enemy tokens and plan their portions simultaneously.",
+        "source_dice": "Players may agree who uses which Source die. Earlier players may use Source-manipulating effects to help later players, but dice are not returned until the end of the turn.",
+        "reverting": "Normal reverting rules apply. Players may plan the entire combat in advance except for random effects and revealing new information; actions before such an event become fixed.",
+        "summoning": "Summoned enemies appear at the start of the Block phase. If a player wants to shoot summoned enemies, they must state exactly how before the summoned enemy is revealed.",
+        "presentation": "When the first player in Round Order finishes planning, they announce it and demonstrate combat phase by phase, attack by attack (or enemy by enemy in Block and Assign Damage). Other players should watch for overlooked abilities, including Volkare's attack.",
+        "order": "Do not describe a player's combat until all players earlier in Round Order have finished their combat. If Summoning enemies are not to be shot, players may describe only movement and Ranged/Siege, reveal the summoned enemies, then return to planning with the earlier phase fixed.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          8
+        ]
+      }
     }
   },
   "scenarios": [
