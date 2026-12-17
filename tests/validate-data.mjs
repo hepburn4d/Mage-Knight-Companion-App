@@ -104,7 +104,7 @@ assert(movementRule.procedure.some((step)=>step.includes("safe space")),"Movemen
 assert(movementRule.procedure.some((step)=>step.includes("another player's figure")),"Movement must describe movement through player-occupied spaces");
 
 const woundsRule=records.find((record)=>record.id==="wounds-healing");
-assert(woundsRule.procedure.some((step)=>step.includes("Wounds from your hand only")), "Healing must target Hero Wounds in hand only");
+assert(woundsRule.procedure.some((step)=>step.includes("Healing does not remove Wounds from your discard pile")), "Healing must target Hero Wounds in hand only");
 assert(woundsRule.procedure.some((step)=>step.includes("normally removes only one Wound")), "Healing effects must default to one Unit Wound");
 assert(woundsRule.procedure.some((step)=>step.includes("A Magical Glade is not a Healing effect")), "Magical Glade removal must remain distinct from Healing");
 const knockoutRule=records.find((record)=>record.id==="combat");
