@@ -52,10 +52,10 @@
         "Vampiric: increase the enemy's Armor by 1 for the rest of the combat for each Unit its attacks wound and each Wound its attacks add to a player's hand.",
         "Ambush: an enemy may be provoked from up to two spaces away when the Hero moves directly from one space within two spaces of that enemy to another space within two spaces of it. The destination must be adjacent to the enemy, or a revealed space must lie between the enemy and Hero; that revealed space cannot contain mountains or lakes. When using Lost Legion, the route from the enemy to the Hero (up to two spaces) cannot cross a wall. Rampaging Ambush enemies can still only be challenged from an adjacent space.",
         "Movement that does not provoke rampaging enemies also prevents Ambush.",
-        "Pursuit: mark the pursuing enemy with the pursued Hero's Shield. Whenever that Hero ends movement, move the enemy one space into the closest revealed space to that Hero that contains neither another player's Hero nor a fortified site. 'Closest' means the fewest revealed spaces between the enemy and the Hero. Pursuers may move onto mountains and lakes; the pursued Hero chooses between equally close spaces. If the enemy's current space is at least as close to the Hero as any space it could move into, it stays put.",
-        "If a pursuing enemy is already adjacent and can attack when it would move, it stays and attacks instead. It may join an assault on a fortified site like a provoked rampaging enemy. Multiple pursuing tokens that can attack join together.",
-        "A Hero can only be legally attacked while in a space that is not a fortified location they are not assaulting and not a location where interaction is possible. Burned monasteries and Magical Glades are allowed.",
-        "An undefeated pursuing token remains in place but is flipped; the next time it would move or attack, flip it back instead. Pursuit then continues on later turns."
+        "Pursuit: mark the pursuing enemy with the pursued Hero's Shield; the scenario determines which Hero is pursued. Whenever that Hero ends their movement for the turn, move each pursuing enemy one space into the closest revealed space to that Hero that contains neither another player's Hero nor a fortified site. 'Closest' means the fewest revealed spaces between the enemy and the Hero. Pursuers may move onto mountains and lakes. If two or more spaces are equally close, the pursued Hero chooses. If the enemy's current space is at least as close to the Hero as any space it could move into, it does not move.",
+        "If a pursuing enemy was already adjacent to the Hero before it would move, and can attack that Hero this turn, it does not move; the Hero fights it as their action, as with a provoked rampaging enemy. If the Hero is assaulting a fortified site, the pursuing enemy joins that fight. Multiple pursuing enemies that can attack join together.",
+        "A pursuing enemy can legally attack only if the Hero is not in a fortified location they are not assaulting and not in a location where interaction is possible. Burned monasteries and Magical Glades are allowed.",
+        "If a pursuing enemy is not defeated, leave it in its space and flip it. The next time it would move or attack, flip it back instead; pursuit continues on the Hero's following turns."
       ],
       "keywords": [
         "Defend",
@@ -86,7 +86,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "shades-faction-tokens",
