@@ -1200,3 +1200,16 @@ The v0.5.171 workflow confirmed that JavaScript syntax and all domain tests pass
 The Apocalypse Dragon rulebook p.6 confirms there are 24 Faction tokens, 12 from each faction, and two reference cards describing their effects. It explains that the effects are described on those cards, but the rulebook text does not transcribe the 24 individual token effects. The supplied repository tree contains no corresponding Faction-token reference-card transcription or card-face assets. The uploaded rulebook and FAQ therefore support the general token lifecycle and the FAQ's inhabited-site/player clarifications, but do not support a reliable card-by-card effects catalogue.
 
 No individual token effects have been invented or inferred. The card-level audit remains open until the two reference cards (or clear front/back images of all 24 tokens) are available. The next appropriate source targets remain the Faction-token cards, City cards, and site-description cards; the latter card faces also require direct evidence before their individual effects are transcribed.
+
+
+## 55. Apocalypse Dragon cooperative-combat validation alignment — v0.5.173
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.10–11.
+
+### Validation repair
+
+The v0.5.172 GitHub Actions run passed JavaScript syntax checks and all six domain/session test groups, then failed structured-data validation at the cooperative Dragon assertion. The test expected the phrase “Control head is not distributed”, while the official-rule summary expresses the same constraint as “never distribute the Control head”. The procedure also explicitly states that the Control head attacks every participating Hero. Updated the regression assertion to match the actual structured wording; no rule content or gameplay behaviour was changed.
+
+### Outcome and limits
+
+This is a test-to-source wording alignment only. Cooperative Dragon rules remain sourced to printed pp.10–11, and the existing procedure continues to preserve participant agreement, turn forfeiture, adjacency, independent Round Order combats, the Control head's effect on all participants, and delayed head-marker movement. Validation of v0.5.173 is pending.
