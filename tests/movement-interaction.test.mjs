@@ -62,7 +62,7 @@ assert.match(interact, /newly recruited Unit may be used immediately/);
 assert.match(interact, /unspent Influence disappears/);
 assert.doesNotMatch(interact, /alternate between generating Influence and spending it/);
 assert.match(interactExceptions, /Reputation modifier is fixed immediately/);
-assert.match(interactExceptions, /applies only once per turn/);
+assert.match(interactExceptions, /apply only once per turn/i);
 assert.match(interactExceptions, /monastery Advanced Action.*Unit offer/);
 
 console.log("Ultimate Edition Movement and Interacting with Locals depth assertions passed.");
