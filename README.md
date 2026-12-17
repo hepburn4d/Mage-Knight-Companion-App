@@ -6,8 +6,8 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.343 · Render solo scenario data in Rules Reference
-**Current stage:** Core solo flows and reference implementation; Rules Reference completion pass continuing; solo scenario entries now render their structured source data  
+**Version:** v0.5.344 · Reorder Tokens reference cards
+**Current stage:** Core solo flows and reference implementation; Rules Reference completion pass continuing; solo scenario entries render their structured source data; four site tiles now follow Draconum in Tokens  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
 The source register, official scenario data, campaign model and proposed architecture are established. The production app now includes searchable rules, local solo sessions, a guided Standard Dummy Player, scenario guides and campaign-linked Apocalypse Dragon play and guided Volkare turns, Return city-battle outcomes and a 
