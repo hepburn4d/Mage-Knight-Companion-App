@@ -284,3 +284,41 @@ for (const section of ["Scenario length", "Setup", "Special rules", "End conditi
   assert(againstHorsemenSections.includes(section), `Against the Horsemen guide must show ${section}`);
 }
 assert.deepEqual(scenarioGuideSourcePages(againstHorsemen), [28, 29, 30]);
+
+// Apocalypse Dragon: Against the Dragon solo source-to-data-to-guide audit (printed pp. 31–37).
+const againstDragon = apocalypse.scenarios.find((scenario) => scenario.id === "against_the_dragon_solo");
+assert.equal(againstDragon.audit.audit_depth, "full_targeted_audit_complete");
+assert.deepEqual(againstDragon.audit.printed_pages, [31, 32, 33, 34, 35, 36, 37]);
+assert.equal(againstDragon.rounds, 4);
+assert.equal(againstDragon.setup.map_shape, "wedge");
+assert.equal(againstDragon.setup.countryside_tiles, 5);
+assert.equal(againstDragon.setup.core_city_tiles, 1);
+assert.equal(againstDragon.setup.core_non_city_tiles, 2);
+assert.equal(againstDragon.setup.required_core_non_city_tile, "*3*");
+assert.equal(againstDragon.setup.horsemen_count, 4);
+assert.equal(againstDragon.setup.horseman_level_each, 4);
+assert.equal(againstDragon.setup.dragon_head_level_each, 5);
+assert(againstDragon.setup.city.includes("human and Dummy each place one Shield"));
+assert(againstDragon.setup.cards_and_skills.includes("four competitive Spells"));
+assert(againstDragon.special_rules.some((rule) => rule.includes("first turn") && rule.includes("third turn") && rule.includes("fifth")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("furthest from the portal") && rule.includes("closest to a lair space")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("no Destroyed Site tokens remain")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("off-map") && rule.includes("destroy a site instead")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("current Round number") && rule.includes("except Control")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("Magical Glade") && rule.includes("matching basic colour")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("Cities are never destroyed")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("attacked in its lair for the first time")));
+assert(againstDragon.end_condition.includes("human player has one last turn") && againstDragon.end_condition.includes("Dummy Player does not"));
+assert.equal(againstDragon.victory_condition, "Defeat the Apocalypse Dragon.");
+assert.equal(againstDragon.scoring.per_horseman_defeated, 3);
+assert.equal(againstDragon.scoring.per_head_defeated_except_control, 5);
+assert.equal(againstDragon.scoring.all_heads_defeated_bonus, 15);
+assert.equal(againstDragon.scoring.per_round_finished_early, 30);
+assert.equal(againstDragon.scoring.dummy_unflipped_cards, 1);
+assert.equal(againstDragon.scoring.last_round_end_not_announced, 5);
+const againstDragonSections = guideSectionsFor("against_the_dragon_solo", apocalypse).map(([name]) => name);
+for (const section of ["Scenario length", "Setup", "Special rules", "End conditions", "Victory condition", "Scoring"]) {
+  assert(againstDragonSections.includes(section), `Against the Dragon guide must show ${section}`);
+}
+assert.deepEqual(scenarioGuideSourcePages(againstDragon), [31, 32, 33, 34, 35, 36, 37]);
+
