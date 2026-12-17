@@ -1592,6 +1592,87 @@
       "record_ids": [
         "slowing-down-the-leader-competitive"
       ]
+    },
+    {
+      "id": "end-of-round",
+      "title": "End of the Round",
+      "category": "round_flow",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4,
+        5,
+        6
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ],
+      "keywords": [
+        "End of Round",
+        "final turn",
+        "Round limit",
+        "Day/Night",
+        "Wounds",
+        "Tactics"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "end-of-round"
+      ]
+    },
+    {
+      "id": "final-scoring",
+      "title": "Standard Achievement Scoring",
+      "category": "scoring",
+      "source_id": "ultimate_edition_walkthrough_2018",
+      "printed_pages": [
+        19
+      ],
+      "supporting_source_ids": [
+        "community_qa_2026_12_09"
+      ],
+      "keywords": [
+        "Final Scoring",
+        "Achievements",
+        "Greatest Knowledge",
+        "Greatest Leader",
+        "Greatest Adventurer",
+        "Greatest Loot",
+        "Greatest Conqueror",
+        "Greatest Beating"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "final-scoring"
+      ]
+    },
+    {
+      "id": "scenario-scoring",
+      "title": "Scenario-Specific Final Scoring",
+      "category": "scoring",
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
+      ],
+      "keywords": [
+        "Full Conquest",
+        "Solo Conquest",
+        "Full Cooperation",
+        "Blitz Conquest",
+        "Blitz Cooperation",
+        "Dummy Player",
+        "City bonus",
+        "Round limit"
+      ],
+      "record_file": "data/rules/core-reference.json",
+      "record_ids": [
+        "scenario-scoring"
+      ]
     }
   ]
 }
