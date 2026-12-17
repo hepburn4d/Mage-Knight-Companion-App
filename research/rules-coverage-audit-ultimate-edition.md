@@ -1568,3 +1568,31 @@ Strengthened the regression assertion so it now independently requires the start
 ### Validation
 
 Validation of v0.5.196 is pending. The latest v0.5.193 audit entry recorded no associated workflow run; the repository's currently published source checkpoint was v0.5.195 when this increment began.
+
+
+## 77. Lost Legion map features and site-reference cross-check — v0.5.212
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion Rulebook*, printed pp.4–5. The official rulebook's map-feature text and reproduced Refugee Camp / Deep Mines / Maze-Labyrinth descriptions were checked against the structured expansion rules and the app's Reference Cards.
+
+### Finding and correction
+
+The structured **Walls** record described movement that does not provoke rampaging enemies across a wall, but did not preserve the rulebook's explicit statement that rampaging enemies never assault a Hero across a wall. The app's Walls Reference Card already contained this rule in parentheses. Added the explicit sentence to the searchable Walls rule record and a regression assertion so the Rules and Reference views remain consistent.
+
+The **Maze/Labyrinth** record included the printed 2 Fame contribution toward Greatest Adventurer. That is a title-scoring rule, not a solo reward. Clarified the record that this scoring note applies to non-solo title scoring; solo scenarios do not award titles.
+
+### Cross-checks completed
+
+- **Walls:** normal movement across a wall costs 1 additional Move point, unaffected by terrain discounts; direct movement effects and Space Bending ignore the cost; walls affect fortification; rampaging enemies cannot assault across walls; Volkare ignores map features.
+- **Maze and Labyrinth:** one ready, unwounded Unit at most may accompany the Hero; other Units cannot be used during the action; the Hero pays a separate 2, 4 or 6 Move cost (unused Movement-phase points cannot be carried over); the Maze uses a tan enemy and the Labyrinth a red Draconum; the token is discarded whether defeated or not; rewards depend on Move paid; each path can be conquered only once. The app's individual Reference Cards retain the distinct Maze and Labyrinth reward details, including the Labyrinth's additional Advanced Action.
+- **Deep Mines:** the player chooses from the crystal colours depicted on the specific mine; the official sequence requires this choice before combat rewards and Level Up.
+- **Refugee Camp:** normal interaction and Reputation rules apply; village-recruitable Units cost normally, Units requiring a keep, mage tower or monastery cost 1 more, and city-only Units cost 3 more; choose the cheapest applicable option when a Unit has multiple site symbols.
+
+No further discrepancy was found in these four map-feature procedures during this increment.
+
+### Source limitation retained
+
+The one-page MK_individual_reference.pdf is a consolidated player aid, not a complete set of official Site Description cards. The supplied City_Reference_Cards.pdf contains the four City garrison tables, not the 14 official Site Description cards. These aids remain useful discovery/cross-check material, but they do not close the primary-source gap for the complete site-card audit. The Lost Legion rulebook confirms three expansion Site Description cards (Monster Den/Spawning Grounds, Keep/Mage Tower, Ruins/City); their general map-feature rules were checked here, but the complete base-game card set is still not available as a verified readable source.
+
+### Validation
+
+Added regression assertions for the Walls rule, consistency with the Walls Reference Card, and solo applicability of Maze/Labyrinth title scoring. Automated validation for v0.5.212 is pending.
