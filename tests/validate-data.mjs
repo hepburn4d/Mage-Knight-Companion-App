@@ -605,29 +605,3 @@ const volkareCombat87Rule=lostLegionRules.find(record=>record.id==="combat-versu
 assert(volkareCombat87Rule,"Missing searchable Combat Versus Volkare rule");
 assert.deepEqual(volkareCombat87Rule.printed_pages,[6,7,8]);
 assert(lostLegionCatalog.some(rule=>rule.id==="combat-versus-volkare"&&rule.record_ids.includes("combat-versus-volkare")),"Combat Versus Volkare must be indexed");
-
-
-// Checkpoint 87 — General Volkare combat, immunity and attack situations.
-const volkareCombat87=volkareSolo.common.combat;
-assert.deepEqual(volkareCombat87.printed_pages,[7,8]);
-assert.equal(volkareCombat87.target,"Volkare's troops; Volkare himself cannot be targeted by player attacks.");
-assert.equal(volkareCombat87.phases.length,5,"Combat overview must include attack roll plus the four combat phases");
-assert(volkareCombat87.phases.find(x=>x.name==="Block").rule.includes("each attack separately"),"Block troop and Volkare attacks separately");
-assert(volkareCombat87.phases.find(x=>x.name==="Assign Damage").rule.includes("cannot be assigned to Units"),"Assassination prevents assigning Volkare's attack damage to Units");
-assert.equal(volkareCombat87.volkare_attack.brutal,true);
-assert.equal(volkareCombat87.volkare_attack.assassination,true);
-assert(volkareCombat87.arcane_immunity.immune_to.includes("prevent him from attacking"),"Arcane Immunity protects Volkare from disabling effects");
-assert(volkareCombat87.troop_fortification.includes("not fortified by default"));
-assert(volkareCombat87.assaulting_volkare.rampaging_enemies.includes("join the battle"));
-assert(volkareCombat87.assaulting_volkare.not_defeated.includes("returns to the space attacked from for free"));
-assert(volkareCombat87.assaulting_volkare.defeated.includes("move the assaulting figure into his space"));
-assert(volkareCombat87.volkare_attacks_hero.terrain.includes("regardless of terrain"));
-assert(volkareCombat87.volkare_attacks_hero.rampaging_enemies.includes("never provokes"));
-assert(volkareCombat87.volkare_attacks_hero.fortification.includes("Ignore site fortifications and walls"));
-assert(volkareCombat87.volkare_attacks_hero.attention.includes("skip their next turn"));
-assert(volkareCombat87.volkare_attacks_hero.attention.includes("cannot use their normal mana die"));
-assert(volkareCombat87.volkare_attacks_hero.flipped_token.includes("cannot choose"));
-const volkareCombat87Rule=lostLegionRules.find(record=>record.id==="combat-versus-volkare");
-assert(volkareCombat87Rule,"Missing searchable Combat Versus Volkare rule");
-assert.deepEqual(volkareCombat87Rule.printed_pages,[6,7,8]);
-assert(lostLegionCatalog.some(rule=>rule.id==="combat-versus-volkare"&&rule.record_ids.includes("combat-versus-volkare")),"Combat Versus Volkare must be indexed");
