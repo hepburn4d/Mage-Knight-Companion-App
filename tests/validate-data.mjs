@@ -435,3 +435,40 @@ assert.equal(shadesById.hidden_valley_solo.scoring.high_priestess_defeated,20);
 assert.equal(shadesById.lost_relic_solo.scoring.per_relic_piece_found,5);
 assert.equal(shadesById.lost_relic_solo.scoring.all_relic_pieces_bonus,10);
 assert(shadesById.lost_relic_solo.end_condition.includes("If Round ends during this last-turn sequence, game ends immediately"),"Lost Relic must preserve the immediate end if the Round ends during its last turn");
+
+
+const apocalypseSolo=data["data/scenarios/apocalypse-dragon-solo.json"];
+const apocalypseById=Object.fromEntries(apocalypseSolo.scenarios.map((scenario)=>[scenario.id,scenario]));
+const apocalypsePages={solo_blitz:[24],for_the_council_solo:[25],against_the_apocalypse_solo:[28],against_the_horsemen_solo:[28,30,31],against_the_dragon_solo:[31,32,34],apocalypse_is_here_solo:[34,38],fractured_lands_solo:[40,41],solo_conquest_challenge:[41,42]};
+for(const [id,pages] of Object.entries(apocalypsePages)){
+  const scenario=apocalypseById[id];
+  assert(scenario,`Missing Apocalypse Dragon solo scenario: ${id}`);
+  assert.equal(scenario.audit?.status,"verified_against_official_source",`${id} audit must be marked official-source verified`);
+  assert.equal(scenario.audit?.authority,"official",`${id} audit must retain official authority`);
+  assert.equal(scenario.audit?.source_id,"apocalypse_dragon_rulebook_2026");
+  assert.deepEqual(scenario.audit?.printed_pages,pages,`${id} audit must cite its printed pages`);
+  for(const dimension of ["scenario_end","victory_condition","scoring"]){assert(scenario.audit.dimensions.includes(dimension),`${id} audit must cover ${dimension}`);}
+  assert(scenario.end_condition,`${id} must define its scenario end`);
+  assert(scenario.scoring,`${id} must define scoring`);
+}
+const firstRecon=apocalypseSolo.source_overrides.find((scenario)=>scenario.scenario_id==="first_reconnaissance_solo");
+assert.equal(firstRecon.audit?.status,"verified_against_official_source");
+assert.deepEqual(firstRecon.audit?.printed_pages,[23]);
+assert.equal(firstRecon.scoring.reveal_city,10);
+assert.equal(firstRecon.scoring.per_round_finished_early,30);
+assert.equal(apocalypseById.solo_blitz.scoring.per_city_conquered,10);
+assert.equal(apocalypseById.solo_blitz.scoring.all_cities_conquered_bonus,15);
+assert.equal(apocalypseById.for_the_council_solo.end_condition,"At the end of the second Day.");
+assert.equal(apocalypseById.for_the_council_solo.victory_condition,"Have Reputation +2 or higher at the end of the second Day.");
+assert.equal(apocalypseById.for_the_council_solo.scoring.reputation_x_space_penalty,-10);
+assert.equal(apocalypseById.against_the_apocalypse_solo.end_conditions.length,2,"Against the Apocalypse requires both objective conditions");
+assert.equal(apocalypseById.against_the_apocalypse_solo.scoring.victory_bonus,15);
+assert.equal(apocalypseById.against_the_horsemen_solo.scoring.per_horseman_defeated,4);
+assert.equal(apocalypseById.against_the_horsemen_solo.scoring.all_four_defeated_bonus,15);
+assert.equal(apocalypseById.against_the_dragon_solo.scoring.per_head_defeated_except_control,5);
+assert.equal(apocalypseById.apocalypse_is_here_solo.scoring.per_horseman_defeated,3);
+assert.equal(apocalypseById.apocalypse_is_here_solo.scoring.per_head_defeated_except_control,5);
+assert(apocalypseById.fractured_lands_solo.victory_condition.includes("No separate victory condition"),"Fractured Lands must remain explicitly open-ended");
+assert.equal(apocalypseById.solo_conquest_challenge.scoring.inherits,"base_game_solo_conquest");
+assert(apocalypseById.solo_conquest_challenge.end_condition.includes("when both cities are conquered"),"Solo Conquest Challenge must inherit the base Solo Conquest end trigger");
+assert(!apocalypseById.solo_conquest_challenge.end_condition.includes("end of the second day"),"Solo Conquest Challenge must not inherit Fractured Lands' fixed end");
