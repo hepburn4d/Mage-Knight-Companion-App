@@ -705,7 +705,7 @@ assert(campVariant91.procedure.some(x=>x.includes("Volkare never moves")));
 assert(campVariant91.procedure.some(x=>x.includes("no Reputation")));
 assert(campVariant91.procedure.some(x=>x.includes("round down")));
 assert(campVariant91.procedure.some(x=>x.includes("camp leader counts as a city leader")));
-assert(campVariant91.procedure.some(x=>x.includes("Regular (silver) Unit to the offer")));
+assert(campVariant91.procedure.some(x=>x.includes("one per Influence")));
 assert(campVariant91.community_qa_clarifications.some(x=>x.topic==="Occupancy"));
 assert(campVariant91.community_qa_clarifications.some(x=>x.topic==="Additional Source dice and Units"));
 assert.equal(campVariant91.supporting_source_ids[0],"community_qa_2026_12_09");
