@@ -96,7 +96,7 @@ await readFile(new URL("../assets/icons/reference/psychic-attack-type.svg",impor
 
 const wallsRule = records.find((record) => record.id === "walls");
 assert(wallsRule.procedure.some((step) => step.includes("Rampaging enemies never assault a Hero across a wall")), "Walls must state that rampaging enemies cannot assault across a wall");
-const wallsReferenceLine = referenceCardsSource.split("\\n").find((line) => line.startsWith('["Walls"'));
+const wallsReferenceLine = referenceCardsSource.split("\n").find((line) => line.startsWith('["Walls"'));
 assert(wallsReferenceLine?.includes("rampaging enemies never attack you across a wall"), "Walls quick reference must preserve the no-assault-across-walls rule");
 const mazeLabyrinthRule = data["data/rules/lost-legion-reference.json"].records.find((record) => record.id === "maze-labyrinth");
 assert(mazeLabyrinthRule.exceptions.some((note) => note.includes("solo scenarios do not award titles")), "Maze/Labyrinth Greatest Adventurer scoring must be identified as non-solo title scoring");
