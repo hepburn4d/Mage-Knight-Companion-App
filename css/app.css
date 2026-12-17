@@ -1875,5 +1875,7 @@ body{
 /* Crop approximately 10px from the top of the footer leather artwork · v0.5.337 */
 .bottom-nav{
   background-size:100% 240% !important;
-  background-position:center calc(50% - 10px) !important;
+  background-position:center calc(50% - 2px) !important;
 }
+
+/* Footer texture top crop refined to 2px · v0.5.338 */
