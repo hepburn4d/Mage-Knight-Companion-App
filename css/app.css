@@ -605,3 +605,8 @@ summary,
 /* Stack the early-exit action beneath Final score · v0.5.249 */
 .dashboard-end-actions{display:flex;flex-direction:column;gap:8px}
 .dashboard-end-actions>*{width:100%;flex:0 0 auto}
+
+
+/* Allow the draw-pile backdrop itself to dismiss the preview · v0.5.250 */
+.dummy-draw-pile-overlay{cursor:pointer}
+.dummy-draw-pile-dialog{cursor:default}
