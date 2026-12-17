@@ -1870,3 +1870,10 @@ body{
 .crystal-row .crystal-chip.crystal-white strong{
   text-shadow:0 1px 1px rgba(255,255,255,.75);
 }
+
+
+/* Crop approximately 10px from the top of the footer leather artwork · v0.5.337 */
+.bottom-nav{
+  background-size:100% 240% !important;
+  background-position:center calc(50% - 10px) !important;
+}
