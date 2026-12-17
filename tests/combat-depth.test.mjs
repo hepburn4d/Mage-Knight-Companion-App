@@ -46,7 +46,7 @@ assert.match(player, /Partially Attends.*cannot use a Source die/s);
 assert.match(player, /Ranged and Siege Attacks phase, players take turns.*starting with the defender/);
 assert.match(player, /only Siege Attacks/);
 assert.match(player, /Sideways cards cannot contribute/);
-assert.match(player, /partial blocking is allowed/);
+assert.match(player, /partial blocking is allowed/i);
 assert.match(player, /1 for every 2 points of total Block/);
 assert.match(player, /attacker assigns Player versus Player damage/);
 assert.match(player, /Armor is doubled for this assignment/);
