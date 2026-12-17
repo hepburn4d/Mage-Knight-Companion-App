@@ -608,3 +608,14 @@ Checkpoint 114 audit-schema correction: the structured-data validator also requi
 
 
 Checkpoint 114 final schema-alignment correction: the repository validator requires the established `scoring` dimension as well as `scenario_end` and `victory_condition`. Added the stable scoring label to both audited Apocalypse Dragon records alongside their detailed audit dimensions. Validation run 1218 caught the remaining missing label. Source build advanced to v0.5.292; final validation and Pages deployment are pending.
+
+
+## Checkpoint 115 — Against the Apocalypse solo (v0.5.295)
+
+Completed a targeted source-to-data-to-guide audit of **Against the Apocalypse — Solo** against the official Apocalypse Dragon rulebook (printed pages 26 and 28). The scenario record was already populated; this checkpoint strengthens its audit record rather than changing the transcribed rules. The review covers the three-round Wedge setup, required Ziggurat and Pyramid tiles, friendly-city Shields, Standard Dummy and card/Skill preparation, scenario-card Shield initialization, tile-reveal destruction/possession procedure, repeated Shield-row checks, the exhausted-tile-deck exception, site restoration and Mage Tower exception, possessed-enemy token rewards, Tactic procedure, both end objectives, last-turn timing, victory and all scoring components.
+
+Added a full targeted-audit dimension register and regression coverage for the source-backed setup, special-rule exceptions, end objectives, victory, scoring and guide section/page provenance. The official source text confirms the scenario ends only when both the Destroyed Site token and conquered-floor objectives are satisfied; the human player then receives one last turn and the Dummy does not. The scenario's scoring base is Fame, with standard Achievements except no titles, plus the scenario-specific token, floor, victory and early-round points and the Dummy/end-announcement adjustments.
+
+Site Description cards remain untouched. Broader Apocalypse Dragon solo scenarios remain to be audited to the same depth; this checkpoint does not constitute physical playtesting or a complete expansion-wide sign-off.
+
+Source build advanced to v0.5.295. Validation and GitHub Pages deployment are pending verification.
