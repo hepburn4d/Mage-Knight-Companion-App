@@ -1394,3 +1394,22 @@ These are publisher FAQ clarifications, not generalisations to unrelated cards o
 ### Validation
 
 v0.5.183 passed the full repository validation workflow. Validation of v0.5.184 is pending.
+
+## 67. Shades of Tezla Forked Lightning PvP example fidelity — v0.5.185
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.15, FAQ. Reopened the exact page text and checked the worked example.
+
+### Finding and correction
+
+The v0.5.184 addition captured the general Forked Lightning PvP ruling, but summarized rather than preserving the FAQ's worked example. Expanded the rule text to retain the printed example's concrete values:
+
+- The Hero has 4 Armor; the two Units have 3 and 5 Armor.
+- After blocking, 5 Damage remains.
+- The 3-Armor Unit is wounded.
+- One otherwise ineffective damage is assigned to the Hero and one to the 5-Armor Unit.
+
+Strengthened the regression assertion to protect these example values and the minimum distribution rule. No new interpretation or gameplay behaviour was introduced.
+
+### Validation
+
+v0.5.184 passed the full repository validation workflow. Validation of v0.5.185 is pending.
