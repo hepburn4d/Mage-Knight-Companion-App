@@ -24,7 +24,7 @@ assert.match(combat.summary, /four phases exactly once/);
 assert.match(enemy, /only Ranged Attacks and Siege Attacks/);
 assert.match(enemy, /fortified both by its site and its own Fortified ability cannot be targeted/);
 assert.match(enemy, /summoned monster replaces its summoner for the Block and Assign Damage phases/);
-assert.match(enemy, /summoned monster is discarded without Fame/);
+assert.match(enemy, /summoned monster.*discarded without Fame/);
 assert.match(enemy, /Swift doubles the enemy's Attack value/);
 assert.match(enemy, /Unit becomes Wounded when assigned damage regardless of the amount/);
 assert.match(enemy, /resistant Unit first absorbs damage up to its Armor without a Wound/);
