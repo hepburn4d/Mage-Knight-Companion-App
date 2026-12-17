@@ -1522,6 +1522,72 @@
       "record_ids": [
         "volkare-quest-special-rules"
       ]
+    },
+    {
+      "id": "volkare-camp-in-place-of-city",
+      "title": "Volkare's Camp in Place of a City",
+      "category": "scenario_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        11
+      ],
+      "keywords": [
+        "Volkare's Camp in Place of a City",
+        "competitive Volkare",
+        "city replacement",
+        "stationary Volkare",
+        "camp assault",
+        "camp leader",
+        "pursuing"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "volkare-camp-in-place-of-city"
+      ]
+    },
+    {
+      "id": "more-players-lost-legion",
+      "title": "More Players: Five-Player Competitive and Four-Player Cooperative",
+      "category": "scenario_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "keywords": [
+        "five players",
+        "four-player cooperative",
+        "additional Source die",
+        "Unit offer",
+        "map tiles",
+        "Tactics"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "more-players-lost-legion"
+      ]
+    },
+    {
+      "id": "slowing-down-the-leader-competitive",
+      "title": "Slowing Down the Leader (Competitive Variants)",
+      "category": "competitive_variants",
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "keywords": [
+        "Magic Seals",
+        "Mild Seals",
+        "Heavy Seals",
+        "Envy and Pity",
+        "Ghostly Attacks",
+        "Fame leader",
+        "competitive balancing"
+      ],
+      "record_file": "data/rules/lost-legion-reference.json",
+      "record_ids": [
+        "slowing-down-the-leader-competitive"
+      ]
     }
   ]
 }
