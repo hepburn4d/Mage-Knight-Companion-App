@@ -527,3 +527,7 @@ summary,
 .fame-control .fame-step{
   cursor:pointer;
 }
+
+
+/* Keep the third-card marker fully inside the clipped draw-history viewport · v0.5.238 */
+.dummy-card-trigger:after{top:-2px}
