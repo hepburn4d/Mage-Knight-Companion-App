@@ -1271,3 +1271,23 @@ Expanded the existing Pursuit procedure to preserve the full printed sequence an
 ### Validation and scope
 
 Added regression assertions for end-of-movement timing, destination restrictions, mountain/lake movement, tie choice, adjacent engagement, legal attack locations and the flip-back sequence. Optional Ambush/Pursuit variants remain variants, not default rules. No new scenario behaviour was inferred. Validation of v0.5.177 is pending.
+
+## 60. Shades of Tezla location-tile rules verification — v0.5.178
+
+**Primary source:** *Mage Knight: Shades of Tezla Expansion Rulebook*, printed p.4; scenario-specific liberation conditions cross-checked against the Life and Death overview on p.6.
+
+### Coverage verification
+
+Reviewed the existing Hidden Valley, Graveyard and Necropolis record against the printed rules. The rule data already captured the key distinctions correctly, so no gameplay text change was needed:
+
+- Hidden Valley acts like a Magical Glade and costs 2 Move to enter.
+- Graveyard and Necropolis spaces use Night rules during the day; at night, a Hero who starts their turn there gains a black mana token.
+- Graveyard movement cost follows the underlying terrain, like a Ruins tile; the Night-rule overlay does not alter that cost.
+- Necropolis has a fixed 2 Move entry cost.
+- In scenarios requiring liberation, other location effects are unavailable until liberation; afterward the location acts normally.
+
+Added regression assertions for all five points to prevent future simplification or conflation of the Graveyard and Necropolis movement rules.
+
+### Scope and validation
+
+This is a source-verification and test-coverage increment, not a rules change. Placement, faction-leader setup, enemy guards and liberation rewards remain scenario-specific and are not generalised from this page. Validation of v0.5.178 is pending.
