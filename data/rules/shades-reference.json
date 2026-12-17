@@ -46,10 +46,11 @@
       "id": "shades-enemy-token-abilities",
       "title": "New Enemy Token Abilities",
       "category": "expansion_rules",
-      "summary": "Shades of Tezla introduces Defend, Vampiric, Ambush and Pursuit enemy abilities. These modify combat or allow enemies to engage and follow Heroes under defined movement conditions.",
+      "summary": "Shades of Tezla includes Defend, Vampiric, Elusive, Assassination, Ambush and Pursuit enemy abilities. These modify combat or allow enemies to engage and follow Heroes under defined movement conditions.",
       "procedure": [
         "Defend: the first enemy attacked in combat, in either the Ranged or normal Attack phase, gains Armor equal to the Defend value until combat ends. If several enemies have Defend, each ability must be assigned to a different enemy; the fighting player chooses the order. If the source enemy is defeated before its ability is applied, ignore that ability.",
         "Vampiric: increase the enemy's Armor by 1 for the rest of the combat for each Unit its attacks wound and each Wound its attacks add to a player's hand.",
+        "Elusive: an Elusive enemy has two Armor values. Use the higher value in the Ranged and Siege Attack phases. In the Attack phase, use the lower value only if all of that enemy's attacks were successfully blocked. If any attack is not blocked, or the enemy is prevented from attacking, use the higher value for the rest of combat. An attack reduced to 0 during the Block phase counts as successfully blocked. Any effects that increase or decrease the enemy's Armor apply to both values simultaneously.",
         "Assassination: enemies with this ability go directly after the Hero. If the attack is not blocked, all damage must be assigned to the Hero and cannot be assigned to a Unit. This includes any additional effects of the damage. The attack may still be blocked with help from Units.",
         "Ambush: an enemy may be provoked from up to two spaces away when the Hero moves directly from one space within two spaces of that enemy to another space within two spaces of it. The destination must be adjacent to the enemy, or a revealed space must lie between the enemy and Hero; that revealed space cannot contain mountains or lakes. When using Lost Legion, the route from the enemy to the Hero (up to two spaces) cannot cross a wall. Rampaging Ambush enemies can still only be challenged from an adjacent space.",
         "Movement that does not provoke rampaging enemies also prevents Ambush.",
@@ -68,7 +69,11 @@
         "movement",
         "wall",
         "Assassination",
-        "damage assignment"
+        "damage assignment",
+        "Elusive",
+        "Armor values",
+        "Ranged Attack",
+        "Siege Attack"
       ],
       "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
@@ -90,7 +95,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.4"
+      "version": "1.0.5"
     },
     {
       "id": "shades-faction-tokens",
