@@ -245,3 +245,44 @@ These are ordinary standalone Lost Legion scenario scores. The campaign star thr
 - Quest retains its separate +5-per-conquered-city score and an explicit `city_conquest_is_objective: false` marker.
 - Tests assert all page references, victory/defeat triggers, scoring values, multiplier mappings, Blitz inheritance and separation from campaign modifiers.
 - No Volkare engine or scoring-calculator behaviour was changed in this audit increment.
+
+## 9. Remaining Lost Legion solo rules — checkpoint 85
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed p.12 (Adjusting Volkare's Level; Control Over the Offers (Solo)), p.15 (Volkare's Return — Epic Frenzy / out of Cards), and p.19 (Volkare's Quest deck handling). Community Q&A was not used to establish these rules.
+
+### Control Over the Offers (Solo) — optional recommended variant
+
+- The rulebook recommends this variant for any Solo scenario, whether against a Dummy Player or Volkare. It is not the default solo offer-refresh procedure.
+- At the end of each Round, always remove the bottom-most card from both the Spell offer and Advanced Action offer, as in the base game (and process the Dummy Player as required).
+- Optionally, also remove the middle card from one or both offers. With the two mandatory bottom-card removals, this means two to four cards are replaced in total.
+- Decide before revealing new cards for the offers. If the additional removal is forgotten, remove only the bottom-most cards; do not remove middle cards after replacement cards have been revealed.
+- The structured rule reference marks this as optional_variant, preserving normal offer refresh as the default.
+
+### Adjusting Volkare's Level — optional variant
+
+- This is an optional variant for cooperative and solo games against Volkare. The scenario-selected level remains the default when it is not used.
+- At the end of each Round, players may increase or decrease Volkare's level by up to the number of real players in the game.
+- All players must agree. If they do not, his level stays unchanged.
+- If his level changes, adjust the size of his army accordingly.
+- This is permitted only before the first real fight, defined by the first reveal of Volkare's troops. After that fight begins, his level must remain unchanged.
+- In solo play there is one real player, so the maximum adjustment at a Round end is one level up or down.
+- The rule is not a campaign modifier and does not silently alter the chosen scenario difficulty.
+
+### Scenario-specific Volkare deck exhaustion
+
+**Volkare's Return — Epic (printed p.15; also applies to Blitz by inheritance):**
+- Do not shuffle Volkare's discards back into his deck.
+- Once the deck is empty, each subsequent Volkare turn behaves as if a Spell had been revealed: he moves/attacks twice, uses blue for direction selection, and rerolls no die.
+- Return — Blitz inherits the Epic scenario rules, so it inherits this Frenzy rule.
+
+**Volkare's Quest (printed p.19):**
+- Do not reshuffle the deck; continue revealing one card on each Volkare turn across Rounds.
+- Unlike Return, the Quest section does not define a Frenzy/Spell substitute for an empty deck.
+- The rulebook's accompanying note says Volkare should always have enough cards in his deck to reach the portal and perform his final move. The reference therefore records no invented fallback: an early empty deck indicates a setup or play error to investigate, not permission to apply Return's Frenzy rule.
+
+### Regression and implementation boundary
+
+- Added searchable Lost Legion reference records and catalogue entries for both optional solo variants.
+- Added structured scenario-specific exhaustion rules for Return Epic, inherited by Blitz, and Quest's distinct no-fallback source statement.
+- Added regression assertions for optional status, exact timing/limits, printed page references and the absence of an invented Quest Frenzy.
+- These are reference/data updates only. No offer-refresh automation, difficulty-adjustment workflow or Volkare engine behaviour was changed.
