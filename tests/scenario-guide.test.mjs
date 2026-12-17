@@ -106,7 +106,6 @@ assert.equal(lostRelic.scoring.all_relic_pieces_bonus, 10);
 assert(lostRelic.higher_level_setup_summary.length >= 8, "Lost Relic must retain the official higher-level character preparation procedure");
 
 
-const shades = JSON.parse(await readFile(new URL("../data/scenarios/shades-of-tezla-solo.json", import.meta.url), "utf8"));
 const apocalypse = JSON.parse(await readFile(new URL("../data/scenarios/apocalypse-dragon-solo.json", import.meta.url), "utf8"));
 const catalog = JSON.parse(await readFile(new URL("../data/scenarios/official-solo-catalog.json", import.meta.url), "utf8"));
 const baseShared = baseSolo.shared;
