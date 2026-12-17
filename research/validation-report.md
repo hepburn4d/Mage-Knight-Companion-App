@@ -432,3 +432,42 @@ GitHub Pages workflow **run 1577** (`50080816535`) checked out the same commit; 
 ### Subsequent source build alignment
 
 After the Skills audit, the repository advanced to **v0.5.265** with the expansion-colour identity update. The app shell and README already reflected that build; application and reference module cache markers were aligned to v0.5.265 in commits `239d4ee65f8999e6fd69c8606909017d793594be` and `2c23abd6c055f1cb53bec9def638932bb2dbb1c4`. Validation run 1131/1132 and Pages runs 1579/1580 were triggered by these source changes and were pending at the time of this note. The earlier v0.5.264 Pages build completed successfully, but its deploy job was still queued; neither build is described as published until a deploy job succeeds.
+## Checkpoint 107 — Using Mana
+
+Audited Using Mana against the supplied September 2018 Ultimate Edition Rulebook (printed pp.3 and 5), the official Ultimate Edition Walkthrough (Mana section, printed p.5), and the Compendium of Q&A (9 December 2026; printed pp.5–6).
+
+### Source distinctions
+
+- **Printed Ultimate Edition rulebook (pp.3, 5):** establishes the Source setup (actual player count plus two dice; at least half basic colours), the four basic colours, pure mana versus crystals, the three-crystal-per-basic-colour limit, conversion of crystals during the owner's turn, gold/black special-colour rules, the one free Source die each turn, immediate use of a taken die, reroll/return at End of Turn, and Day/Night depletion.
+- **Official Walkthrough (Mana section, p.5):** clarifies the physical representation and handling of mana tokens versus crystals, the Source as a shared pool, setup rerolls to maintain at least half basic-colour dice, and that Source dice taken due to an effect are additional to the one free die each turn.
+- **Compendium (pp.5–6, Mana Q1–Q10 and S3–S14):** clarifies additional Source dice, depleted dice, Dungeon/Tomb and Mana Pull exceptions, immediate colour choice and spending of daytime gold Source dice, off-turn mana tokens, surplus crystal timing, the distinction between mana tokens and crystals, red/blue-powered Attack and Block not automatically becoming Fire/Ice, and Source reroll/setup timing. These are retained as Compendium clarifications, not presented as printed core rulebook text.
+
+### Specific rule distinctions preserved
+
+- General effects that grant a crystal convert to a mana token when the player is already at three of that colour. Crystal Mine and combat-reward rules are explicit exceptions: an over-cap reward gives nothing. The Compendium further clarifies the post-step-3a timing case.
+- The once-per-turn free Source die is separate from Source dice granted by card effects. A Source die must be taken when ready to use it and the mana spent immediately; any dice taken and used are rerolled at End of Turn.
+- Depleted Source dice may still be taken, but that does not make their mana usable. Dungeon/Tomb is always Night for mana purposes; Mana Pull is a named card exception, not a general permission to treat black as wild.
+- Gold can substitute for a basic colour only. A daytime gold Source die must be assigned and spent immediately; an immediate Crystallize conversion into a basic-colour crystal is the stated way to preserve a basic-colour resource for later.
+- Mana tokens in the Play area and crystals in Inventory use the same physical tokens but have different rules. Off-turn tokens have a Compendium-defined expiry; crystals cannot be converted outside their owner's turn.
+
+### Expansion cross-check
+
+The supplied Lost Legion, Shades of Tezla and Apocalypse Dragon materials were checked for general changes to the mana system. They add card-, site-, scenario- and opponent-specific mana uses (including Volkare/Proxy Player procedures and special Dungeon/Tomb or card effects), but do not replace the four-basic/two-special-colour player framework. Those local instructions remain specific exceptions rather than being generalized to all mana use.
+
+### Existing implementation cross-check
+
+The searchable Using Mana record existed before this checkpoint. It already captured the basic colours, crystals, Source and Day/Night depletion, but needed explicit separation of free versus effect-granted Source dice, depleted-die access, gold die immediate-spend timing, Dungeon/Tomb and Mana Pull exceptions, off-turn mana tokens, and the distinct over-cap handling of general crystal effects versus Mine/combat rewards. No mana inventory tracker or automated Source-die interface was introduced.
+
+### Regression coverage
+
+Extended tests/core-rules.test.mjs to assert printed source/pages, basic and special colours, pure mana versus crystals, cap and conversion, Source setup and half-basic condition, free versus effect-granted dice, immediate use and reroll, depletion, Dungeon/Tomb and Mana Pull exceptions, gold-die handling, off-turn token expiry, over-cap Mine/combat rewards, and Compendium Attack/Block colour clarification.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: **18/18** solo-relevant topic areas have now received targeted depth checks: Game Setup, Deed Cards, Units, Skills, Mana, Fame and Level Advancement, Reputation and Influence, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring. This completes the planned first-pass core-topic audit; scenario-specific and expansion-wide sign-off remains separate.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
+
+Source build advanced from v0.5.265 to **v0.5.266** for the checkpoint 107 audit. Validation and Pages deployment pending verification.
