@@ -1156,7 +1156,7 @@ body::before{
   padding:14px 28px;
   border:0;
   border-radius:10px;
-  background-color:#211b17;
+  background-color:transparent;
   background-image:url("../assets/button_transparent.png");
   background-repeat:no-repeat;
   background-position:center;
