@@ -1649,4 +1649,4 @@ The Q&A compendium remains registered as a community reference, secondary only. 
 
 ### Validation
 
-Automated validation for v0.5.215 is pending.
+Automated validation passed in GitHub Actions run 877 on commit `d5707830c0264cd5ffa64e99eeee7eb5a7405ddf`. The latest v0.5.215 GitHub Pages deployment workflow (run 1200) is still in progress.
