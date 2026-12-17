@@ -490,6 +490,37 @@
           "unit_offer_marking",
           "wound_resolution"
         ]
+      },
+      "scenario_overrides": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          14,
+          15
+        ],
+        "cooperative_city_defense": {
+          "trigger": "After players conquer the city, when Volkare reaches it and moves, any willing player(s) may defend; cooperative defense may be agreed.",
+          "no_defenders_first_attack": "Volkare destroys the city walls and plunders its vicinity instead of moving; flip City card face down, prohibit all interaction there, and remove the hand-limit increase for players who participated in conquering it.",
+          "no_defenders_second_attack": "Volkare takes over the city and wins.",
+          "defended_city_outcome": "If Volkare loses fewer tokens than the number of real players, he takes over the city and wins. If he loses at least one token per real player, he is repelled and moves one space away from the city to distance 2.",
+          "repeated_attack": "After repelling Volkare, he continues the same approach; it takes two Action-card moves or one Spell to attack the city again.",
+          "spell_steps": "Resolve each movement step separately; a Spell can cause a plunder and then a second attack, or a repelled attack followed by another move.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            15
+          ]
+        },
+        "phases": {
+          "first": "Until city revealed: explore for the city. Green/blue/white Action moves one space in the scenario-card direction and reveals a tile first if unexplored. Corresponding Spell performs two moves; only one Source die is rerolled. Red Action attacks adjacent Hero with highest Fame (Round Order breaks ties); red Spell looks two spaces away if no adjacent Hero, then returns to original space.",
+          "second": "After city revealed: move by shortest path toward city, measuring distance directly through unrevealed tiles; do not reveal new tiles. Tie direction uses card colour. Red cards move like blue cards and reroll a red die. Wounds still cause rest/recruit.",
+          "third": "When adjacent to city and a non-Wound card would move Volkare, resolve city attack rather than ordinary movement. Resolve each Spell movement step separately.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            15
+          ]
+        },
+        "wound_override": "On a Wound, remove a Unit from an occupied marked indecisive slot matching Volkare's mana-die colour, if any; add one grey enemy token only if a Unit was removed.",
+        "end_override": "Victory requires destroying all Volkare troops. Defeat if Volkare enters the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends first.",
+        "source_note": "These city-phase and city-defense consequences override the generic cooperative-combat outcome; the scenario determines the result after cooperative combat."
       }
     },
     {
@@ -630,6 +661,26 @@
         "shuffle": "Shuffle well so Wounds and Spells do not group together.",
         "inherits_shared_composition": "volkares_return_epic",
         "scenario_specific_wound_count": true
+      },
+      "scenario_overrides": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          16
+        ],
+        "inherited_rules": "All Volkare's Return — Epic rules apply except the Blitz-specific changes below.",
+        "overrides": {
+          "time_limit": "Two days and two nights (four Rounds).",
+          "map": "Same shape as Epic, with 5/6/8/10 countryside tiles by player count and 1/1/2/3 Core non-city tiles; one Core City tile remains at bottom.",
+          "difficulty": "Use Blitz-specific Combat Level, City Level, Volkare Level, Wound and indecisive-slot tables.",
+          "blitz_conquest": "Apply Blitz Conquest rules: one additional Source die, one additional Unit in offer, start with 2 Reputation and 1 Fame, and gain 1 Fame per level-up.",
+          "inherited_city_defense": "Epic's three-phase movement, city plunder, cooperative city defense, city outcome thresholds and Frenzy rules remain in force, with the shorter time limit and Blitz values.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            16
+          ]
+        },
+        "end_override": "Defeat if the fourth Round ends before the entire Volkare army is destroyed; all other Epic end conditions and scoring inherit.",
+        "source_note": "Blitz does not create a different cooperative combat procedure; it inherits Epic and the Blitz Conquest rules, subject to its shorter clock and scenario-specific tables."
       }
     },
     {
@@ -824,6 +875,69 @@
           "unit_offer_marking",
           "wound_resolution"
         ]
+      },
+      "scenario_overrides": {
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          17,
+          18,
+          19
+        ],
+        "cooperative_assault": {
+          "eligibility": "Only players adjacent to Volkare's figure at the moment of assault may participate.",
+          "consequence": "After an assault, participants return to the place(s) from which they attacked; the assault itself never moves or slows Volkare.",
+          "recommendation": "Cooperative assault is recommended, but requires close player synchronization.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            19
+          ]
+        },
+        "portal": {
+          "closure": "When Volkare reaches distance 3 from the portal, the Council of the Void closes it. Any player on the portal space at that moment is out of the game.",
+          "after_closure": "The portal space becomes an ordinary space: only one player may occupy it and Volkare may be attacked there.",
+          "victory": "If Volkare is already on the portal, a subsequent green, blue or white movement card makes him win; a Spell may move him onto the portal and then cause the winning second move.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            18,
+            19
+          ]
+        },
+        "movement": {
+          "unexplored_tiles": "Volkare walks over unexplored tiles without revealing them.",
+          "off_map": "If a move would leave the map, move him one space closer to the portal instead.",
+          "spell": "Green, blue or white Spell is two consecutive moves of that colour; only one Source die is rerolled. The moves may take different directions and can cause two combats.",
+          "red_spell": "If no adjacent Hero is available, look two spaces away; after attacking at that distance, Volkare returns to his original space.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            18,
+            19
+          ]
+        },
+        "wound_override": "On a Wound, remove a Unit from an occupied marked fearful slot matching Volkare's mana-die colour, if any. Unlike Return, do not add any enemy token.",
+        "combat_outcome": {
+          "victory": "If all Volkare troops are eliminated, players win regardless of who initiated combat.",
+          "slow_down": "If Volkare loses at least twice as many army tokens as there are players, flip his Round Order token face down; on his next turn flip it face up and skip that turn.",
+          "partial_kills": "Sub-threshold kills may be set aside and combined with another player's attack only if that attack occurs before Volkare's next turn. Discard them when his turn arrives. Surplus kills do not carry into later slow-down attempts; meet the threshold again.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            19
+          ]
+        },
+        "attacked_player": {
+          "retreat_wounds": [
+            2,
+            3,
+            4
+          ],
+          "fight": "Fight the entire army and Volkare using the standard rules, including choice of full attendance.",
+          "withdrawal": "If Volkare ends his turn on the attacked player's space, withdraw to any safe adjacent space except the one Volkare came from. If he ends elsewhere, no withdrawal.",
+          "source_id": "lost_legion_rulebook_2013",
+          "printed_pages": [
+            19
+          ]
+        },
+        "end_override": "Defeat if Volkare enters the portal and then performs another move; victory if all Volkare troops are eliminated. The scenario also has the three-day/six-Round limit.",
+        "source_note": "Quest's assault and wound rules differ from Return; do not apply Return's grey-token addition, city-defense outcomes, or Frenzy fallback. Quest does not specify a deck-exhaustion substitute."
       }
     }
   ],
