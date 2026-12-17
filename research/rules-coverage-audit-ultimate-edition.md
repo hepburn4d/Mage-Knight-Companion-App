@@ -1841,3 +1841,6 @@ This checkpoint corrected the previous Return summary, which could be read as ad
 - No opponent-engine behaviour changed.
 
 Community Q&A remains secondary; no community clarification was required for this checkpoint.
+
+
+**Audit refinement:** Return — Blitz inherits Epic's deck component types and common Unit-offer/Wound procedure, but its Wound-card quantity is scenario-specific. The p.16 Blitz table gives 16 / 13 / 10 Wounds (Fair / Tight / Thrilling), yielding 36 / 33 / 30 total cards. The Blitz data now explicitly overrides Epic's Wound counts rather than inheriting the Epic deck size.
