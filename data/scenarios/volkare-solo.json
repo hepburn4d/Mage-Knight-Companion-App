@@ -214,6 +214,71 @@
           8
         ]
       }
+    },
+    "cooperative_play": {
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        6,
+        9
+      ],
+      "skills": {
+        "replacement": "Cooperative Skills replace competitive interactive Skills in cooperative and solo games; both are interactive Skills.",
+        "initiation": "The player who owns the Skill initiates it and receives its primary benefit on their own turn.",
+        "secondary": "In cooperative games, one other player (not the Skill owner) may use the secondary effect. Some are automatic triggers and some voluntary.",
+        "expiry": "If the secondary effect is not used before the Skill owner's next turn or before the end of the Round, it is lost.",
+        "solo": "In solo play, the same player may use the secondary effect on their next turn only; if the Skill is played on the final turn of a Round, the secondary effect is lost.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          6
+        ]
+      },
+      "out_of_turn_coordination": {
+        "before_turn_effects": "Effects usable in turns of other players may be played between any two of your turns, including before your first turn after Tactic selection. They may be used independently or in reaction to another player's action, but not in the middle of resolving an effect.",
+        "prohibited_windows": [
+          "During End of Turn sequence",
+          "Before Tactic selection is finished",
+          "After your last turn of the Round"
+        ],
+        "no_other_actions": "Outside your own turn, you cannot take other actions or turn crystals into mana.",
+        "combat_attention": "In defence or cooperative defence, attending fully is optional. In cooperative assault, attending fully is mandatory.",
+        "full_attendance_requirements": [
+          "Round Order token must be face up",
+          "At least one non-Wound card must be in hand"
+        ],
+        "full_attendance_permitted": [
+          "Play cards and activate Units for effects valid in the situation",
+          "Use Skills valid in the situation",
+          "Use one mana die from the Source",
+          "Play special and healing effects after combat",
+          "Perform complete End of Turn step"
+        ],
+        "partial_attendance": [
+          "Play cards and activate Units for effects valid in the situation",
+          "Turn crystals into mana"
+        ],
+        "never_permitted": [
+          "Move, reveal a new map tile, or perform an action except movement/actions dictated by the situation"
+        ],
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          9
+        ]
+      },
+      "competitive_boundaries": {
+        "skill_replacement": "Cooperative scenarios use Cooperative Skills instead of competitive interactive Skills.",
+        "last_turn": "During End of Round/Game state, competitive and cooperative Skills do not transfer between turns.",
+        "prohibited": [
+          "Player-versus-player combat is not allowed during End of Round/Game state; forced withdrawal applies instead.",
+          "Cooperative assaults on cities or Volkare cannot be initiated during End of Round/Game state.",
+          "Competitive Skills and interactive Spells cannot affect other players during End of Round/Game state; only the part benefiting the owner applies. Mind Read cannot steal a card then."
+        ],
+        "scenario_scope": "Outside these specific timing restrictions, apply the relevant scenario's cooperative or competitive setup and rules. Do not infer that every cooperative restriction applies to competitive scenarios.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          6,
+          9
+        ]
+      }
     }
   },
   "scenarios": [
