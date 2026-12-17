@@ -105,4 +105,33 @@ export const referenceCardGroups=[
 ["Final site (tower-shaped icon)","Pay 2 Block and 2 Influence. Add an Advanced Action to the Unit offer, then gain an Advanced Action from the Unit offer."]
 ]]
 }
+,{title:"Apocalypse Dragon · Sites",items:[
+["Volkare’s Camp","When revealed: Put Volkare’s figure on the camp space, Volkare’s token next to the map, and the corresponding enemy tokens face down next to that token. They are revealed when a player is adjacent to the camp.",null,[
+["While Unconquered","The camp can be assaulted by one or more players (no Reputation loss). Volkare joins the battle. Each player puts a Shield token on Volkare’s token for each white or red enemy, and for each two gray or green enemies, they defeat. If all enemies are defeated, the player who initiated the assault moves into the camp space. The player with the most Shield tokens (the one who placed first in case of a tie) becomes the camp leader."],
+["Recruiting","Units with the keep and village symbols can be recruited in the camp and adjacent spaces. Regular Units may be added to the offer for 1 Influence each. Each player gets an Influence bonus equal to the number of their Shield tokens on Volkare’s token."],
+["Pursuit","On the camp or an adjacent space, you may invoke combat with a random green or red enemy, or both. If you defeat at least one, mark the space with a Shield token; another pursuit cannot be invoked here."],
+["Bonus","If you have at least one Shield on Volkare’s token and end your turn on or adjacent to the conquered camp, your Hand limit is higher by the number of Keeps you have on the map. For the camp leader, the camp also counts as a Keep."]
+]],
+["Pyramid","Adventure site. Entering: You may enter a pyramid as your action. Units cannot be used. Start on Floor 1 and continue until you leave.",null,[
+["Floor 1","Roll 3 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 2, or fight an Apocalypse-possessed Gray enemy and leave."],
+["Floor 2","Roll 2 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 3, or fight an Apocalypse-possessed White enemy and leave."],
+["Floor 3","Roll 1 mana die. Encounter the corresponding trap. Fight an Apocalypse-possessed Red enemy and leave."],
+["Traps","Block the attack or assign the damage, as if in combat. The trap effects are represented by the symbols on the physical card."],
+["Reward","If you defeated the enemy, claim that floor’s reward: two crystals of your choice, a Spell and two crystals of your choice, or an Artifact and two crystals of your choice. Put your Shield token on the corresponding spot on the map to mark that floor as conquered."],
+["Partially Conquered","The printed card says: “A player with a shield on a ziggurat may not enter that ziggurat again.” You may not leave on a conquered floor."]
+]],
+["Ziggurat","Adventure site. Entering: You may enter a ziggurat as your action. Units cannot be used. Start on Floor 1 and continue until you leave.",null,[
+["Floor 1","Roll 3 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 2, or fight an Apocalypse-possessed Green enemy and leave."],
+["Floor 2","Roll 2 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 3, or fight an Apocalypse-possessed Purple enemy and leave."],
+["Floor 3","Roll 1 mana die. Encounter the corresponding trap. Fight an Apocalypse-possessed Brown enemy and leave."],
+["Traps","Block the attack or assign the damage, as if in combat. The trap effects are represented by the symbols on the physical card."],
+["Reward","If you defeated the enemy, claim that floor’s reward: two random crystals, a Spell, or an Artifact. Put your Shield token on the corresponding spot on the map to mark that floor as conquered."],
+["Partially Conquered","A player with a Shield on a ziggurat may not enter that ziggurat again. You may not leave on a conquered floor."]
+]],
+["Oasis","Recruiting: Units with the village icon may be recruited here.",null,[
+["Healing","You may buy 1 point of Healing for 3 Influence."],
+["Crystal Trading","You may sell mana crystals to get 2 Influence for each. You may buy mana crystals for 4 Influence each."],
+["Revitalized","If you start your turn on an oasis, gain Move 2."]
+]]
+]}
 ];
