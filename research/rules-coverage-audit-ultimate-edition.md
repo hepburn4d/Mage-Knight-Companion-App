@@ -817,3 +817,47 @@ Verified the existing End of Turn wording against the supplied Q&A compendium's 
 Added regression assertions for Healing-from-hand scope, one-Wound-per-Unit-Healing effects, Magical Glade separation, Poison's non-counting discard damage and the once-per-turn Knockout limit. The Q&A is recorded as a supporting secondary source; the official Ultimate Edition rulebook remains the primary authority. The Q&A document itself notes that it does not cover Apocalypse Dragon, so none of its clarifications are applied to Apocalypse Dragon-specific rules without a separate check.
 
 This completes a focused cross-source audit of Wounds, Healing and Knockout interactions, not a complete enemy-ability audit. Individual enemy text and expansion-specific damage effects still require separate verification.
+
+
+## 39. Enemy token ability audit — core and expansion cross-check (v0.5.157)
+
+**Primary sources:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed pp.8–10 and 24; *The Lost Legion* rulebook, printed pp.6 and 20; *Shades of Tezla* rulebook, printed pp.2–4. The supplied expansion rulebooks are treated as authoritative for their respective additions.
+
+### Ultimate Edition core abilities — printed pp.8–10 and 24
+
+Added a dedicated searchable **Enemy Token Abilities** record and catalogue topic. The record captures the operational rules for:
+
+- **Brutal:** an unblocked attack deals twice its Attack value as damage.
+- **Swift:** doubles the Block requirement only; it does not double damage if the Block fails.
+- **Summon:** the summoned enemy replaces its summoner during Block and Assign Damage, then the summoner returns for the final Attack phase. Damage is assigned using the summoned enemy's own abilities; a successfully blocked summoned enemy is discarded without Fame.
+- **Poison:** a Unit that would be Wounded receives two Wounds. For each Wound a Hero takes into their hand from the Poisonous attack, the Hero also puts one Wound into their discard pile.
+- **Paralyze:** a Unit that would be Wounded is immediately destroyed. If a Paralyzing attack puts Wounds into the Hero's hand, the Hero immediately discards all non-Wound cards from hand.
+- **Resistance, Fortified and elemental Block efficiency**, with the separate enemy/Unit resistance procedures and Cold Fire's dual-resistance condition preserved.
+- **Assassination** and **Multiple Attacks**, with their detailed expansion text cross-referenced rather than folded into generic damage.
+
+The new record also preserves the short Defend and Vampiric reminders shown on the Ultimate Edition Rulebook's summary page. The detailed Defend/Vampiric procedure remains in the Shades of Tezla source record, where the complete wording is provided.
+
+### Lost Legion abilities — printed pp.6 and 20
+
+The supplied Lost Legion rulebook describes **Unfortified** and **Arcane Immunity** on printed p.6 and includes an enemy-ability summary on p.20. Its summary lists Elusive, Assassination and Cumbersome. The audit checked the detailed operational wording in the supplied Shades of Tezla rulebook, which reprints the Lost Legion enemy rules on printed p.4.
+
+Added a dedicated **Elusive Enemies** record. It now makes explicit that:
+- The higher Armor value applies in the Ranged and Siege Attack phase.
+- The lower Armor value applies in the final Attack phase only if every attack from the enemy was successfully blocked.
+- If an attack was not blocked, or the enemy was prevented from attacking, the higher Armor value remains in use.
+- Multiple attacks must all be blocked; reducing an attack to zero with Cumbersome counts as a successful Block.
+- Armor modifications apply to both Armor values.
+
+The Assassination record now explicitly includes additional effects as well as damage assignment: an unblocked Assassination attack's damage and additional effects are assigned to the Hero, while Units may still help block it. The existing Cumbersome record was checked against the source: each Move point reduces one attack by one for both Block and Assign Damage; an attack reduced to zero counts as successfully blocked. No change was required to its procedure.
+
+### Shades of Tezla abilities — printed pp.2–4
+
+The supplied Shades rulebook gives the detailed rules for **Defend**, **Vampiric**, **Ambush** and **Pursuit** on pp.2–3, and **Multiple Attacks**, **Elusive**, **Assassination**, **Cumbersome**, **Unfortified** and **Arcane Immunity** on p.4. The existing Shades ability record already captured the four new abilities and the movement restrictions for Ambush/Pursuit. This pass checked those records against the printed text.
+
+The detailed Multiple Attacks record was re-attributed to the supplied Shades of Tezla rulebook, printed p.4, with the Lost Legion summary retained as supporting provenance. This is a source-attribution correction, not a change to the rule itself.
+
+### Validation and boundaries
+
+Added regression checks for Poison's extra Hero discard Wounds, Paralyze destroying a Wounded Unit, Swift's Block-only doubling, Summon timing, Assassination's Unit-Block allowance, Elusive Armor timing and the Multiple Attacks source attribution. Added the core Enemy Token Abilities topic to the searchable rule catalogue.
+
+The Ultimate Edition's p.24 summary is a quick reference, not a complete substitute for the individual token text or expansion rules. Defend/Vampiric, faction-specific enemy behaviour and scenario-specific enemy placement still need to be followed from their owning source records. This pass does not audit every individual enemy token's printed stats or all Apocalypse Dragon possessed-enemy interactions.
