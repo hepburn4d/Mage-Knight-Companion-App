@@ -200,7 +200,8 @@
         "applied": false,
         "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
       },
-      "final_turn_after_victory": "Each player may take one more turn to count score; optional."
+      "final_turn_after_victory": "Each player may take one more turn to count score; optional.",
+      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the sixth Round ends."
     },
     {
       "id": "volkares_return_blitz",
@@ -291,7 +292,8 @@
           "result": "victory"
         }
       ],
-      "final_turn_after_victory": "Inherits Epic: optional one final turn per player for scoring."
+      "final_turn_after_victory": "Inherits Epic: optional one final turn per player for scoring.",
+      "victory_condition": "Destroy Volkare's entire army before he enters the unconquered city, takes the conquered city after two undefended attacks, or the fourth Round ends."
     },
     {
       "id": "volkares_quest",
@@ -423,7 +425,8 @@
         "applied": false,
         "note": "Ordinary standalone Lost Legion scoring; do not apply campaign star thresholds or carry-over adjustments from other campaign systems."
       },
-      "final_turn_after_victory": "Each player may take one more turn to count score; optional."
+      "final_turn_after_victory": "Each player may take one more turn to count score; optional.",
+      "victory_condition": "Destroy Volkare's entire army before he enters the portal and performs another move."
     }
   ],
   "source_id": "lost_legion_rulebook_2013"
