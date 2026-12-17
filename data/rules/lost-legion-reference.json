@@ -900,6 +900,105 @@
       ],
       "status": "official_rule",
       "version": "1.0.0"
+    },
+    {
+      "id": "volkare-camp-in-place-of-city",
+      "title": "Volkare's Camp in Place of a City",
+      "category": "scenario_variant",
+      "summary": "Optional any-format variant replacing one unconquered enemy city with a stationary Volkare camp; the camp follows city-like occupation and scoring but has its own combat, recruitment, pursuit and reward rules.",
+      "procedure": [
+        "Use only in a scenario that does not already include Volkare and has unconquered enemy cities. Replace one city with Volkare's Camp; choose one of the three official Core-tile setup methods: shuffle camp among all Core tiles after dealing one fewer city (recommended first games); place camp at bottom of Core tiles after dealing one fewer city (recommended high-level cooperative/solo trial); or shuffle camp among city tiles and randomly choose the required number of cities (standard repeat-game method).",
+        "When camp tile is revealed, place Volkare's Camp card beside the map, set Volkare's level to the scenario city level or chosen difficulty, draw the matching army and place Volkare on the camp. Volkare never moves. Army tokens remain face down until a player becomes adjacent, regardless of Day or Night.",
+        "Camp space costs 2 Move points. Walls protect it from some directions: an assault from those directions costs one additional Move point and the enemies (or the attacker's assigned portion) are fortified.",
+        "Assault as a city, alone or cooperatively, but pay no Reputation. Use standard combat with Volkare, including his attack. For each red or white army token defeated, place one shield on Volkare's token; for every two gray or green tokens defeated, place one shield (round down). If any of Volkare's troops remain, the attacker returns to the original space and the remaining army can be attacked later. If all are defeated, Volkare is captured, camp is conquered and the assaulting player (or cooperative initiator) moves into the camp.",
+        "Camp leader is determined by shields on Volkare's token using city-leader rules; it need not be the player who moved into the camp. For scoring, camp leader counts as a city leader and a shield on Volkare's token counts as a shield on a City card.",
+        "Once conquered, camp benefits apply at the camp and all adjacent spaces. A player with at least one shield on camp gets hand limit increased by the number of keeps they own anywhere; for camp leader, camp also counts as a keep, giving +1 plus their other keeps when close to camp or any of their keeps.",
+        "Units recruitable at a keep or village can be recruited at camp. On camp or adjacent spaces, Units recruitable at keep/village can also be recruited. Influence may add Regular (silver) Units to the offer at one per Influence. Interactions at camp or adjacent spaces receive additional Influence equal to the player's own shields on Volkare's token.",
+        "At camp or an adjacent space, a player may pursue a green enemy, red enemy, or both (player chooses), drawing and fighting the selected tokens. Defeating them gives Fame only. If at least one drawn token is defeated, mark that space with the player's shield; no further pursuit can occur there. Each shield on camp or adjacent spaces adds 1 Fame to Greatest Conqueror.",
+        "Volkare's Camp cannot be part of a Megapolis unless players create house rules. With Random Cities, camp can be treated as an ordinary city, but without all city walls it is easier to defeat and some cities may become double-fortified. Set Volkare to a very high level when using high-level cities."
+      ],
+      "keywords": [
+        "Volkare's Camp in Place of a City",
+        "competitive Volkare",
+        "any format",
+        "city replacement",
+        "stationary Volkare",
+        "camp assault",
+        "camp leader",
+        "pursuing",
+        "recruiting",
+        "shield tokens",
+        "city walls"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        11
+      ],
+      "supporting_source_ids": [
+        "lost_legion_qa_compendium_2026"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "more-players-lost-legion",
+      "title": "More Players: Five-Player Competitive and Four-Player Cooperative",
+      "category": "scenario_variant",
+      "summary": "Optional expansion variant adds one player to most base-game scenarios, with extra setup components and tile adjustments; the game becomes slower and longer.",
+      "procedure": [
+        "Add one player to most base-game scenarios: five-player competitive or four-player cooperative. Expect a slower, longer game.",
+        "Add one Source die and one Unit card to the Unit offer for the additional player.",
+        "If map tile counts depend on player count, use the previous highest player-count setup and add two countryside tiles, one non-city Core tile and one city tile, unless city count is independent of player count.",
+        "If five city tiles are needed, use Volkare's Camp in Place of a City instead.",
+        "In four-player cooperative scenarios, do not remove Tactics during the game even if the scenario says to do so."
+      ],
+      "keywords": [
+        "five players",
+        "four-player cooperative",
+        "More Players",
+        "additional Source die",
+        "Unit offer",
+        "map tiles",
+        "Tactics"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
+    },
+    {
+      "id": "slowing-down-the-leader-competitive",
+      "title": "Slowing Down the Leader (Competitive Variants)",
+      "category": "scenario_variant",
+      "summary": "Optional competitive catch-up variants penalize the Fame leader or help the least-famous player; agree the variant before Hero selection.",
+      "procedure": [
+        "These are optional competitive balancing variants, not default rules. Agree before players select Heroes because Heroes differ in their ability to cope with the disadvantages.",
+        "Magic Seals — Mild: randomly place one mana token of each basic colour on the first space of Fame rows 3, 5, 7 and 9. No player may enter a blocked row while its seal remains; they stop on the previous row. Any player may remove the lowest blocking seal at any time by paying one mana of its colour.",
+        "Magic Seals — Heavy: use two tokens of each basic colour on the first spaces of Fame rows 3 through 10, plus one gold mana token on the first space of row 2. The gold seal can be removed by paying mana of any colour. The rulebook notes this works well with Hero auctioning.",
+        "Envy and Pity — Mild: at the end of each Day Round, the player with most Fame adds one Wound to their deck (none on a tie); at the end of each Night Round, the player(s) with least Fame may remove one Wound (all tied for least).",
+        "Envy and Pity — Intense: at the end of each Round, the player with most Fame adds one Wound (none on a tie), and the player(s) with least Fame may remove one Wound (all tied for least).",
+        "Ghostly Attacks: a conditional variant whose detailed Level Up Check and combat procedure continues onto printed p.13; do not reduce it to a simple end-of-round penalty."
+      ],
+      "keywords": [
+        "Slowing Down the Leader",
+        "competitive balancing",
+        "Magic Seals",
+        "Mild Seals",
+        "Heavy Seals",
+        "Envy and Pity",
+        "Ghostly Attacks",
+        "Fame leader",
+        "catch-up variant"
+      ],
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        12,
+        13
+      ],
+      "status": "official_rule",
+      "version": "1.0.0"
     }
   ]
 }
