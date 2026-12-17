@@ -26,7 +26,36 @@ function cardsView(root){
   
   <div id="card-groups"></div>
  </section>`;
- const draw=()=>{const q=searchTerm.trim().toLowerCase();root.querySelector("#card-groups").innerHTML=referenceCardGroups.map(g=>{const items=g.items.filter(([t,b,iconPath,children,extra])=>!q||t.toLowerCase().includes(q)||(b||"").toLowerCase().includes(q)||(children||[]).some(([name,description])=>name.toLowerCase().includes(q)||description.toLowerCase().includes(q))||(extra&&Object.values(extra).some(value=>String(value).toLowerCase().includes(q))));return items.length?`<section class="reference-group${g.title?"":" reference-group-contiguous"}">${g.title?`<h2>${esc(g.title)}</h2>`:""}${items.map(([t,b,iconPath,children,extra])=>`<details class="reference-card"><summary>${g.title==="Cities"&&iconPath?`<img class="reference-card-icon" src="${esc(iconPath)}" alt="${esc(t)} icon" loading="lazy" decoding="async" width="96" height="96">`:children?"":t==="Combat with enemies"?"":iconPath?`<img class="reference-card-icon" src="${esc(iconPath)}" alt="${esc(t)} icon" loading="lazy" decoding="async" width="96" height="96">`:`<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>`}<span>${esc(t)}</span></summary><div class="reference-card-body">${g.title==="Cities"&&extra?renderCityReference(extra,b):g.title==="Cities"?renderCityLevels(b):children?children.filter(([name,description])=>!q||t.toLowerCase().includes(q)||name.toLowerCase().includes(q)||description.toLowerCase().includes(q)).map(([name,description,childIconPath])=>`<details class="reference-card ability-card"><summary>${childIconPath?`<img class="reference-card-icon" src="${esc(childIconPath)}" alt="${esc(name)} icon" loading="lazy" decoding="async" width="96" height="96">`:`<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>`}<span>${esc(name)}</span></summary><div class="reference-card-body"><p>${renderDescription(description)}</p></div></details>`).join(""):`<p>${renderDescription(b)}</p>`}</div></details>`).join("")}</section>`:""}).join("")||'<div class="empty-state">No matching entries.</div>';};
+
+ const draw=()=>{
+  const q=searchTerm.trim().toLowerCase();
+  root.querySelector("#card-groups").innerHTML=referenceCardGroups.map(g=>{
+   const groupMatches=!!q&&String(g.title||"").toLowerCase().includes(q);
+   const items=g.items.map(([t,b,iconPath,children,extra])=>{
+    const titleMatches=t.toLowerCase().includes(q);
+    const bodyMatches=(b||"").toLowerCase().includes(q);
+    const childMatches=(children||[]).some(([name,description])=>name.toLowerCase().includes(q)||description.toLowerCase().includes(q));
+    const extraMatches=!!(extra&&Object.values(extra).some(value=>String(value).toLowerCase().includes(q)));
+    if(q&&!groupMatches&&!titleMatches&&!bodyMatches&&!childMatches&&!extraMatches)return "";
+    const visibleChildren=(children||[]).filter(([name,description])=>!q||groupMatches||titleMatches||name.toLowerCase().includes(q)||description.toLowerCase().includes(q));
+    const itemOpen=!!q&&!groupMatches&&(titleMatches||bodyMatches||childMatches||extraMatches);
+    const icon=g.title==="Cities"&&iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':children?"":t==="Combat with enemies"?"":iconPath?'<img class="reference-card-icon" src="'+esc(iconPath)+'" alt="'+esc(t)+' icon" loading="lazy" decoding="async" width="96" height="96">':'<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>';
+    let body="";
+    if(g.title==="Cities"&&extra)body=renderCityReference(extra,b);
+    else if(g.title==="Cities")body=renderCityLevels(b);
+    else if(children)body=visibleChildren.map(([name,description,childIconPath])=>{
+     const childOpen=!!q&&(titleMatches||groupMatches||name.toLowerCase().includes(q)||description.toLowerCase().includes(q));
+     const childIcon=childIconPath?'<img class="reference-card-icon" src="'+esc(childIconPath)+'" alt="'+esc(name)+' icon" loading="lazy" decoding="async" width="96" height="96">':'<span class="reference-icon-placeholder" aria-label="Icon artwork placeholder">ICON</span>';
+     return '<details class="reference-card ability-card" '+(childOpen?'open':'')+'><summary>'+childIcon+'<span>'+esc(name)+'</span><span class="reference-expand-icon" aria-hidden="true"></span></summary><div class="reference-card-body"><p>'+renderDescription(description)+'</p></div></details>';
+    }).join("");
+    else body='<p>'+renderDescription(b)+'</p>';
+    return '<details class="reference-card" '+(itemOpen?'open':'')+'><summary>'+icon+'<span>'+esc(t)+'</span><span class="reference-expand-icon" aria-hidden="true"></span></summary><div class="reference-card-body">'+body+'</div></details>';
+   }).filter(Boolean).join("");
+   if(!items)return "";
+   return g.title?'<details class="reference-category" '+(q?'open':'')+'><summary class="reference-category-heading"><span>'+esc(g.title)+'</span><span class="reference-category-icon" aria-hidden="true"></span></summary><div class="reference-category-content">'+items+'</div></details>':'<section class="reference-group reference-group-contiguous">'+items+'</section>';
+  }).join("")||'<div class="empty-state">No matching entries.</div>';
+ };
+ root.querySelector("#card-search").addEventListener("input",event=>{searchTerm=event.target.value;draw();const input=root.querySelector("#card-search");input.focus();input.setSelectionRange(searchTerm.length,searchTerm.length);});
  draw();
 }
 export async function renderReference(root){
