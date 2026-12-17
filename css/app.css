@@ -1688,10 +1688,10 @@ body{
 }
 
 
-/* Mobile footer artwork: retain the full-height frame while trimming 10px
-   from the upper edge. The artwork is intentionally scaled to 240% so its
-   decorative frame fills the fixed-height navigation bar. · v0.5.316 */
+/* Restore the footer artwork's original alignment with the live tabs.
+   Keep the established 240% artwork scale and centre positioning; the
+   attempted top crop shifted the frame away from its button layout. · v0.5.317 */
 .bottom-nav{
-  background-size:100% calc(240% + 10px) !important;
-  background-position:center bottom !important;
+  background-size:100% 240% !important;
+  background-position:center center !important;
 }
