@@ -555,6 +555,147 @@
       ],
       "status": "official_faq",
       "version": "1.0.1"
+    },
+    {
+      "id": "greatest-quester",
+      "title": "Greatest Quester Variant",
+      "category": "official_variant",
+      "summary": "The Greatest Quester variant adds Quest-point scoring to end-game Fame and awards a bonus to the player with the most Quest points.",
+      "procedure": [
+        "At the end of the game, each player scores 1 Fame for each Quest point they have scored.",
+        "The player with the most Quest points scores 3 extra Fame for being the Greatest Quester.",
+        "If players tie for the most Quest points, each tied player scores 1 extra Fame."
+      ],
+      "keywords": [
+        "Greatest Quester",
+        "Quest points",
+        "Achievement scoring",
+        "Fame"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The rulebook describes this as a variant; apply it only when selected by the scenario or players."
+      ],
+      "related_rule_ids": [
+        "quest-rules"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "apocalypse-dragon-in-place-of-city",
+      "title": "The Apocalypse Dragon in Place of a City",
+      "category": "official_variant",
+      "summary": "This variant allows the Apocalypse Dragon to replace an unconquered city when a City tile is revealed.",
+      "procedure": [
+        "To guarantee the Dragon appears, when the final City tile is revealed, place the Apocalypse Dragon on the Map tile instead of the city.",
+        "To make the Dragon a possibility, each time a City tile is revealed, roll a mana die. On black, place the Apocalypse Dragon instead of the city. Once the Dragon is placed, do not roll for later City tiles.",
+        "Place the Dragon figure covering the City space and the two spaces above it. Ignore any sites on those three spaces. Treat the City space as a Plains space; the terrain of the other two covered spaces is unchanged.",
+        "Set each Dragon head to the level the city would have had.",
+        "If a player moves into the City space to attack the Dragon, it is fortified during that combat. It is not fortified for other players moving into a different space during a cooperative attack."
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "city",
+        "City tile",
+        "fortified",
+        "variant"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The variant replaces an unconquered city; it does not describe replacing a conquered city.",
+        "Only the City space is treated as Plains; the terrain of the other two covered spaces remains unchanged."
+      ],
+      "related_rule_ids": [
+        "apocalypse-dragon-heads"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "randomized-apocalypse-dragon-head-levels",
+      "title": "Apocalypse Dragon: Randomized Levels of Heads",
+      "category": "official_variant",
+      "summary": "This variant randomizes the starting levels of the Apocalypse Dragon's heads, particularly for scenarios with fixed head levels.",
+      "procedure": [
+        "Instead of using the head levels given by the scenario, reduce the level of each head by 1.",
+        "Roll four mana dice. Reroll each die showing black or gold until it shows a basic mana colour.",
+        "Increase the level of one head by 1 for each die showing its indicated colour: Blue increases Death, White increases Famine, Green increases Pestilence, and Red increases War.",
+        "The Control head's level is always equal to the highest level of the other heads.",
+        "The dice may be rolled at the start of the scenario, when the Dragon is first revealed, or when the Dragon is first attacked."
+      ],
+      "keywords": [
+        "Apocalypse Dragon",
+        "randomized levels",
+        "Death",
+        "Famine",
+        "Pestilence",
+        "War",
+        "Control"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        43
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The rulebook notes this variant will likely make the game slightly more difficult.",
+        "The variant changes the four non-Control head levels; the Control head continues to follow the highest of those levels."
+      ],
+      "related_rule_ids": [
+        "apocalypse-dragon-heads"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
+    },
+    {
+      "id": "alternative-random-mana-crystal-rewards",
+      "title": "Alternatives When Gaining a Random Mana Crystal",
+      "category": "official_variant",
+      "summary": "This variant allows players to replace selected random mana crystal outcomes with alternative rewards.",
+      "procedure": [
+        "Choose before the game which situations use an alternative: rolling a basic colour when you already have three crystals of that colour; rolling gold when you already have three crystals of each basic colour; and/or rolling black, which normally grants +1 Fame.",
+        "Choose one or more permitted alternatives for the selected situations: reroll until an allowed colour is rolled; gain a random Faction token, with the eligible faction or factions decided before the game; or, if playing with Quests, reveal a Quest card and place it in your player area.",
+        "A Quest gained this way may be progressed by its holder. The holder may announce that other players may perform steps on it, but cannot reverse that decision. Keep the Quest card until it is completed."
+      ],
+      "keywords": [
+        "random mana crystal",
+        "mana die",
+        "Faction token",
+        "Quest card",
+        "alternative reward"
+      ],
+      "source_id": "apocalypse_dragon_rulebook_2026",
+      "printed_pages": [
+        45
+      ],
+      "applies_to": [
+        "apocalypse_dragon"
+      ],
+      "exceptions": [
+        "The situations and alternatives are optional; decide which to use before the game.",
+        "The Quest-sharing decision cannot be reversed after it is announced."
+      ],
+      "related_rule_ids": [
+        "faction-tokens",
+        "quest-rules"
+      ],
+      "status": "official_variant",
+      "version": "1.0.0"
     }
   ],
   "version": "1.0.1"
