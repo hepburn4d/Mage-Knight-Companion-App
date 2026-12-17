@@ -254,3 +254,25 @@ Added regression tests for source provenance, printed-page mapping, the complete
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.238. Validation run 1044 (workflow run ID 50070230145) passed, including the new End of Turn/Forced Withdrawal/Wounds and Healing test and all existing repository checks. GitHub Pages deployment run 1452 (workflow run ID 50069982310) completed successfully: build, deploy and status-report jobs all passed for the v0.5.238 application/rules commit. A later test-only assertion wording commit does not alter the deployed application or rule data.
+
+
+## Checkpoint 101 — End of Round and Final Scoring
+
+Audited the End of Round procedure and final scoring against the supplied Ultimate Edition materials.
+
+- End of Round: official Ultimate Edition Rulebook printed pages 4–6; checked the empty-Deed-deck announcement, optional versus mandatory declaration, the announcing player's forfeited turn, other players' final turns, scenario-end timing, and Round preparation. The supplied Ultimate Edition Walkthrough printed page 18 provides the player-facing summary of the same flow.
+- Standard Achievement scoring: supplied Ultimate Edition Walkthrough printed page 19; documented Greatest Knowledge, Greatest Leader, Greatest Adventurer, Greatest Loot, Greatest Conqueror and Greatest Beating, including title/tie bonuses.
+- Scenario-specific scoring: official Ultimate Edition Rulebook printed pages 19–20; separated Full/Blitz Conquest scoring from Solo Conquest and Full/Blitz Cooperation. Added the Solo no-titles treatment, Dummy Player and early-finish bonuses, and cooperative lowest-Fame/team-category scoring.
+- Compendium clarifications are explicitly labelled: wounded Unit level is halved and rounded down per Unit; unconquered City Shields do not score; solo/cooperative all-Cities bonuses count only intended in-play Cities; 'award no titles' removes title bonuses but not category points; thrown-away cards are excluded.
+
+Added regression coverage for the announcement timing, mandatory/optional conditions, no End-of-Turn cleanup after declaration, final-turn sequencing, Round reset, all Achievement categories, and the distinct Conquest/Solo/Cooperation scoring models. Wired the new test into CI.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 12/18 solo-relevant topic areas have now received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring); 6 remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.240. Automated validation and GitHub Pages deployment pending verification.
