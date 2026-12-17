@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: 22
       - name: Check application JavaScript syntax
-        run: node --check js/app.js && node --check js/reference.js && node --check js/reference-cards.js && node --check tests/map-icons.test.mjs && node --check tests/core-rules.test.mjs && node --check tests/movement-interaction.test.mjs && node --check tests/combat-depth.test.mjs && node --check tests/turn-end-depth.test.mjs && node --check js/play.js && node --check js/domain/scoring.js && node --check js/scenario-guide.js && node --check js/campaigns.js && node --check js/domain/dummy-player.js && node --check js/domain/volkare.js && node --check js/domain/proxy-player.js && node --check js/domain/session-store.js && node --check tests/validate-data.mjs
+        run: node --check js/app.js && node --check js/reference.js && node --check js/reference-cards.js && node --check tests/map-icons.test.mjs && node --check tests/core-rules.test.mjs && node --check tests/movement-interaction.test.mjs && node --check tests/combat-depth.test.mjs && node --check tests/turn-end-depth.test.mjs && node --check tests/end-round-scoring-depth.test.mjs && node --check js/play.js && node --check js/domain/scoring.js && node --check js/scenario-guide.js && node --check js/campaigns.js && node --check js/domain/dummy-player.js && node --check js/domain/volkare.js && node --check js/domain/proxy-player.js && node --check js/domain/session-store.js && node --check tests/validate-data.mjs
       - name: Test Map Icons rules accuracy
         run: node --experimental-default-type=module tests/map-icons.test.mjs
       - name: Test Ultimate Edition core rules depth
@@ -42,6 +42,8 @@ jobs:
         run: node --experimental-default-type=module tests/combat-depth.test.mjs
       - name: Test Ultimate Edition End of Turn, Forced Withdrawal and Wounds/Healing depth
         run: node --experimental-default-type=module tests/turn-end-depth.test.mjs
+      - name: Test Ultimate Edition End of Round and Final Scoring depth
+        run: node --experimental-default-type=module tests/end-round-scoring-depth.test.mjs
       - name: Test Dummy Player transitions
         run: node --experimental-default-type=module tests/dummy-player.test.mjs
       - name: Test Volkare transitions
