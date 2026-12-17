@@ -1250,3 +1250,13 @@ body::before{
   #app .home-brand img{max-height:48px}
   #app .home-brand-title{font-size:clamp(17px,4.8vw,22px)}
 }
+
+
+/* Final sizing override for transparent action plaques · v0.5.287 */
+#app button.primary[data-action="start"],
+#app button[data-action="final-scoring"],
+#app button[data-action="end-session"]{
+  min-height:64px;
+  background-size:100% 180%;
+  background-position:center center;
+}
