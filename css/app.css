@@ -473,3 +473,19 @@
 .optional-variant-guidance[open]>summary::after{content:"−"}
 .optional-variant-guidance p{margin:0 0 10px;font-size:13px;line-height:1.5}
 .optional-variant-guidance p:last-child{padding-top:4px;border-top:1px solid rgba(141,116,77,.25)}
+
+
+/* Reference category headers and plus-to-X controls · v0.5.235 */
+.reference-category-heading{background:rgba(221,201,164,.62);border-bottom:1px solid rgba(141,116,77,.24);transition:background-color .2s ease}
+.reference-category[open]>.reference-category-heading{background:rgba(213,190,148,.72)}
+.reference-category-icon,.reference-expand-icon{transition:transform .2s ease,color .2s ease}
+.reference-category-icon::before,.reference-category-icon::after,.reference-expand-icon::before,.reference-expand-icon::after{transform-origin:center;transition:transform .2s ease,opacity .2s ease}
+.reference-category-icon::after,.reference-expand-icon::after{transform:rotate(90deg)}
+.reference-category[open]>.reference-category-heading .reference-category-icon,
+.reference-card[open]>summary>.reference-expand-icon{transform:rotate(45deg);color:#382d21}
+.reference-category[open]>.reference-category-heading .reference-category-icon::before,
+.reference-category[open]>.reference-category-heading .reference-category-icon::after,
+.reference-card[open]>summary>.reference-expand-icon::before,
+.reference-card[open]>summary>.reference-expand-icon::after{transform:none}
+.reference-card[open]>summary>.reference-expand-icon::after{transform:rotate(90deg);opacity:1}
+@media(prefers-reduced-motion:reduce){.reference-category-heading,.reference-category-icon,.reference-expand-icon,.reference-category-icon::before,.reference-category-icon::after,.reference-expand-icon::before,.reference-expand-icon::after{transition:none}}
