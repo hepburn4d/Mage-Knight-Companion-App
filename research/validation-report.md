@@ -2,9 +2,11 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.215
+**Application version:** v0.5.216
 
 ## Automated validation
+
+Version v0.5.216 is a documentation/source-status correction only; no application logic or structured gameplay data changed in this increment.
 
 The dependency-free Node.js validation script is `tests/validate-data.mjs`. GitHub Actions also checks JavaScript syntax and runs domain tests for the Standard Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, session persistence and structured data.
 
