@@ -217,4 +217,4 @@ assert.equal(councilSolo.scoring.add_reputation_modifier, true);
 assert.equal(councilSolo.scoring.reputation_x_space_penalty, -10);
 const councilSections = guideSectionsFor("for_the_council_solo", apocalypse).map(([name]) => name);
 for (const section of ["Scenario length", "Setup", "Special rules", "End conditions", "Victory condition", "Scoring"]) assert(councilSections.includes(section), `For the Council guide must show ${section}`);
-assert.deepEqual(scenarioGuideSourcePages(councilSolo), [25]);
+assert.deepEqual(scenarioGuideSourcePages(councilSolo), [24, 25]);
