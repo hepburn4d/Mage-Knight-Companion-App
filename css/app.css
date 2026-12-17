@@ -612,5 +612,5 @@ summary,
 .dummy-draw-pile-dialog{cursor:default}
 
 
-/* Centre a more compact Next unlock preview and remove the third-card outline · v0.5.251 */
-.fame-reward-actions .level-reward-next{width:calc(100% - 50px);margin-inline:auto}
+/* Narrow and centre Next unlock only when it appears without Unlock reward · v0.5.254 */
+.fame-reward-actions:not(.has-current) .level-reward-next{width:50%;margin-inline:auto}
