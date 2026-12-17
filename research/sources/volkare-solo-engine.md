@@ -339,3 +339,53 @@ The resulting total deck sizes (16 + 4 + Wounds) are Epic 38/35/32, Blitz 36/33/
 ### Blitz deck-count distinction confirmed
 
 Return — Blitz inherits the composition of 16 Basic Actions and four interactive Spells from Epic, but it does **not** inherit Epic's Wound count. Its own printed p.16 Race Level table specifies 16 / 13 / 10 Wounds for Fair / Tight / Thrilling. Its total deck sizes are therefore 36 / 33 / 30. The structured Blitz record now stores these scenario-specific counts explicitly while retaining inheritance for the common marked-slot and Wound-resolution procedure.
+
+
+## 11. General Volkare combat and attack rules — checkpoint 87
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.6–8. These rules describe general Volkare combat; scenario cards still determine when combat happens and what the scenario outcome means. Community Q&A was not used to establish these findings.
+
+### What is fought, and what can be targeted
+
+- Volkare's troops protect him. Players do not target Volkare himself with Ranged, Siege or Attack effects; those attacks target one or more troop tokens.
+- To defeat Volkare, all of his troops must be eliminated.
+- If all troops are eliminated during the Ranged and Siege Attack phase, Volkare is defeated immediately and combat ends.
+- Volkare's troops are not fortified by default. They are fortified if Volkare is at a fortified site or the assaulting player attacks across a wall. Apply the normal restrictions to Ranged and Siege attacks.
+
+### Four combat phases and Volkare's personal attack
+
+Before combat, roll Volkare's mana die and place it beside the corresponding symbol on his token. This determines his personal attack for that combat.
+
+1. **Ranged and Siege Attack:** Player attacks target Volkare's troops, never Volkare.
+2. **Block:** Remaining troops and Volkare attack. Block each attack separately, in any order.
+3. **Assign Damage:** Assign damage from unblocked troop attacks and Volkare's attack separately, in any order.
+4. **Attack:** Player attacks of any types target Volkare's troops, never Volkare.
+
+Volkare's personal attack is always **Brutal** and has **Assassination**. Damage from it cannot be assigned to Units. Its element, strength and other abilities depend on the mana-die result. Arcane Immunity protects Volkare from special effects that would destroy him, prevent him from attacking or otherwise affect him.
+
+### When a player assaults Volkare
+
+- A player may use an action to attack Volkare by moving to his space as for an attack on another player. The Underground Attack Spell can also be used.
+- This is an assault (including for Heroes Unit effects), but it does not cost Reputation.
+- Rampaging enemies provoked by the player's movement join the battle. Keep them separate; any that survive do not affect whether Volkare is defeated.
+- If Volkare is at a fortified space, or the player attacks across a wall, Volkare's troops are fortified.
+- If Volkare is not defeated, the attacker returns to the space they attacked from for free. If it is unsafe, resolve forced withdrawal.
+- If Volkare is defeated, remove his figure and move the assaulting figure into his space.
+- Consult the scenario for what happens next.
+
+### When Volkare attacks a Hero
+
+- Volkare may attack regardless of terrain or other map features. His attack never provokes rampaging enemies.
+- He ignores site fortifications and walls; a fortified site or wall does not protect the Hero.
+- Scenarios usually offer a choice to flee or face Volkare; the scenario text defines the consequences of fleeing.
+- A Hero may choose to take their full turn in advance to attend the combat: flip the Round Order token face down, use everything as if it were their turn, resolve End of Turn, then skip their next turn.
+- If the Hero declines to take their turn, they cannot use their normal mana die or skills usable once per turn, and they do not perform End of Turn.
+- Volkare may attack a Hero whose Round Order token is already face down (for example, after cooperative assault or another player's attack). That Hero cannot choose to take their full turn in advance.
+
+### Scope and implementation boundary
+
+- Structured the general rules separately for assaulting Volkare and defending against Volkare's attack.
+- Added a searchable official Lost Legion reference record with printed pages 6–8.
+- Added regression assertions for target restrictions, phases, Brutal/Assassination, Arcane Immunity, fortification, rampaging enemies, retreat and advance-turn choices.
+- These are reference and test updates only; no combat engine or damage-resolution behaviour changed.
+- Cooperative assault and cooperative defense have additional multi-player distribution procedures on printed pages 7–8; those are identified as related rules rather than folded into the solo procedure.
