@@ -59,6 +59,19 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          23
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     }
   ],
@@ -100,6 +113,19 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          24
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -131,6 +157,19 @@
         "base": "Quest points",
         "add_reputation_modifier": true,
         "reputation_x_space_penalty": -10
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          25
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -179,7 +218,20 @@
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
       },
-      "end_condition": "When both conditions are met: at least 2 Destroyed Site tokens in the player's Inventory, and at least one floor each of the Ziggurat and Pyramid conquered. The human player then has one last turn; the Dummy does not."
+      "end_condition": "When both conditions are met: at least 2 Destroyed Site tokens in the player's Inventory, and at least one floor each of the Ziggurat and Pyramid conquered. The human player then has one last turn; the Dummy does not.",
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          28
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
+      }
     },
     {
       "id": "against_the_horsemen_solo",
@@ -223,7 +275,22 @@
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
       },
-      "campaign_variant_reference": "The Horsemen's Horses is required in the Apocalypse Dragon Campaign Book paths that specify it."
+      "campaign_variant_reference": "The Horsemen's Horses is required in the Apocalypse Dragon Campaign Book paths that specify it.",
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          28,
+          30,
+          31
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
+      }
     },
     {
       "id": "against_the_dragon_solo",
@@ -265,6 +332,21 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          31,
+          32,
+          34
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -303,6 +385,20 @@
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
         "last_round_end_not_announced": 5
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          34,
+          38
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     },
     {
@@ -336,7 +432,22 @@
         "achievements": "standard plus Greatest Quester",
         "titles": false,
         "city_scoring": false
-      }
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          40,
+          41
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
+      },
+      "victory_condition": "No separate victory condition; this is an open-ended adventure scored at the end of the second Day."
     },
     {
       "id": "solo_conquest_challenge",
@@ -367,7 +478,7 @@
         "At subsequent even-numbered Level Ups (levels 4, 6, 8 and 10), choose one of the two Skills flipped; you cannot take a Skill from the Common Skills.",
         "Human player chooses Tactic first; Dummy chooses a random remaining Tactic; remove both used Tactics at end of each Day or Night."
       ],
-      "end_condition": "Uses Solo Conquest end condition: conquer both cities; human player gets one last turn, Dummy does not.",
+      "end_condition": "Inherits Solo Conquest: when both cities are conquered, the human player has one last turn; the Dummy Player does not.",
       "victory_condition": "Conquer both cities and complete the additional objective for the chosen Hero.",
       "hero_objectives": {
         "Arythea": "At least 10 Wound cards total in deck and on Units.",
@@ -384,7 +495,9 @@
         "achievements": "standard",
         "titles": false,
         "hero_specific_achievement_modifiers": true,
-        "hero_specific_scoring": true
+        "hero_specific_scoring": true,
+        "inherits": "base_game_solo_conquest",
+        "inherited_source_id": "ultimate_edition_rulebook_2018"
       },
       "hero_scoring_modifiers": {
         "Arythea": {
@@ -414,6 +527,20 @@
         "Coral": {
           "greatest_loot": "Score 4 Fame per Artifact instead of 2, and 1 Fame per crystal instead of 1 Fame per pair."
         }
+      },
+      "audit": {
+        "status": "verified_against_official_source",
+        "authority": "official",
+        "source_id": "apocalypse_dragon_rulebook_2026",
+        "printed_pages": [
+          41,
+          42
+        ],
+        "dimensions": [
+          "scenario_end",
+          "victory_condition",
+          "scoring"
+        ]
       }
     }
   ]
