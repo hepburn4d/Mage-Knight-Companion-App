@@ -757,3 +757,30 @@ The review found a material tie-break error in the structured Tactic selection s
 Added validation assertions for the monastery Advanced Action in the initial Unit offer and the lower-position Tactic tie-break, including a check that the incorrect higher-position wording does not return. The changes are source-grounded paraphrases; no multiplayer-only setup procedure was added to the solo companion.
 
 This increment audits the setup and round-sequence records at page level. It does not complete the remaining Rulebook depth checks, the 14 Site Description cards, City card interaction text, or the separate expansion audits.
+
+
+## 37. Ultimate Edition Player Turn deep audit (v0.5.155)
+
+**Source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed p.6.
+
+The Player Turn record was compared with the full numbered procedure on printed page 6, not just the turn summary. The existing record covered the broad Regular turn/Rest structure, mandatory combat, movement/action boundary, card-play minimum, Standard Rest and Slow Recovery. The deeper comparison found several timing and forfeiture details that were not sufficiently explicit.
+
+Added the following source-grounded rules:
+- “Before your turn” and “on another player's turn” are equivalent timing labels for this purpose. They can be used before a player's first turn and between consecutive turns.
+- Such effects may be played in reaction to another player announcing an effect, but only before that effect begins evaluation; they cannot interrupt an effect mid-resolution.
+- The off-turn window is closed during End of Turn, before Tactic selection is complete, and after the player's last turn of the Round. Other effects cannot be played outside the player's own turn unless their text grants that timing.
+- When a face-down Round Order token is turned face up and the player misses their turn, cooperative/interactive Skills still in effect expire, and the player cannot announce End of Round on that missed turn.
+- If End of Round was already announced and a player has neither cards in hand nor cards in their Deed deck, they must forfeit the turn.
+- A forfeited turn ends immediately and does not grant the occupied space's benefit, including a Mine or Magical Glade.
+- The full list of voluntary Actions is now explicit: Interaction at inhabited sites, exploring eligible adventure sites, challenging adjacent rampaging enemies, burning a monastery, or doing nothing where appropriate.
+- The mandatory-action cases, one-Action maximum, Move/Influence timing and loss of unspent points, and distinction between Standard Rest and Slow Recovery are stated more precisely.
+
+The expanded record deliberately keeps the multiplayer causes of a face-down Round Order token as context rather than presenting PvP/cooperative procedures as solo gameplay. The missed-turn consequence remains relevant to the shared rule system and to future compatibility.
+
+### Validation and remaining limits
+
+Added regression assertions for reactive off-turn effects, the Tactic-selection timing boundary, the face-down-token End of Round restriction, forfeited space benefits and the one-Action limit. The data and test source were checked after commit; the automated workflow still needs to run before validation can be called passed.
+
+The supplied Ultimate Edition Rulebook has a separate End of Turn section on printed p.11, but does not contain a standalone “Wounds and Healing” section. Wound handling is distributed across combat, Rest, End of Turn, and individual enemy abilities. The existing Wounds and Healing record therefore needs a cross-source audit against the enemy ability summary and the official FAQ/errata, rather than being treated as a single-page Rulebook section. That is the next core rules task.
+
+This audit remains incomplete for the 14 Site Description cards, full City cards, remaining general-rule depth checks, and the separate Lost Legion, Shades of Tezla and Apocalypse Dragon audits.
