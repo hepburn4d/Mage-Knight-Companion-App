@@ -173,3 +173,17 @@ The rulebook gives a Level 3 example: 18 Influence; draw 5 Advanced Actions, 4 U
 - The Lost Relic has a different starting-level procedure, 9 Fame, extra Fame for map reveals and a two-round limit; do not substitute the generic Blitz start.
 - Each scenario shares the Dummy Player and solo Tactic pattern, but the scenario-specific setup, map rules, objectives and scoring must remain separate.
 - Keep campaign star thresholds in the Campaign Book data, not in the scenario's ordinary score formula.
+
+
+## Official end-condition and scoring verification — checkpoint 82
+
+The four solo scenario end conditions and score schedules below have been checked directly against the official *Shades of Tezla* rulebook. Printed pages are retained on each structured scenario record.
+
+| Solo scenario | End / victory condition | Scenario-specific scoring verified |
+|---|---|---|
+| Life and Death (pp.6–7) | Both faction leaders defeated; the Hero gets one last turn and the Dummy does not. Victory requires defeating both avatars. | +10 per avatar; +15 for both; +30 per Round finished before the limit; +1 per unflipped Dummy Deed card; +5 if End of Round was not announced in the final Round. |
+| The Realm of the Dead (pp.9–10) | Both Graveyards sealed and the Necromancer defeated; the Hero gets one last turn and the Dummy does not. | +5 per Graveyard sealed; +10 for the Necromancer; +10 additional for completing both objectives; standard early-Round, Dummy-deck and unannounced-End-of-Round bonuses. |
+| The Hidden Valley (pp.10–11) | High priestess defeated; the Hero gets one last turn and the Dummy does not. | +20 for defeating the high priestess; standard early-Round, Dummy-deck and unannounced-End-of-Round bonuses. |
+| The Lost Relic (pp.12–13) | All relic pieces collected; the Hero gets one last turn and the Dummy does not. If the Round ends during that sequence, the game ends immediately. | +5 per relic piece; +10 for all pieces; +1 per unflipped Dummy Deed card; +5 if End of Round was not announced in the final Round. |
+
+The common scoring base for these four solo scenarios is Fame plus standard Achievements, with no titles. The official rulebook remains the sole authority for this verification; no community Q&A interpretation was needed to establish these values. This checkpoint verifies the end/scoring dimensions only, not every setup or site procedure.
