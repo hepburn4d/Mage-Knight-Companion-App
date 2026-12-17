@@ -64,5 +64,13 @@ assert.match(pvpExceptions, /Fully Attending consumes the defender's next turn/)
 assert.match(pvpExceptions, /Partially Attending leaves the defender vulnerable/);
 assert.match(pvpExceptions, /Ranged and Siege Attack Blocks reduce the attack by 1 per 2 Block/);
 assert.match(pvpExceptions, /Each Artifact stolen during Melee Attacks costs 5 damage/);
+assert.match(player, /red card or red-mana Unit effect has no effect against a Unit with Fire Resistance/);
+assert.match(player, /blue card or blue-mana Unit effect has no effect against a Unit with Ice Resistance/);
+assert.match(player, /if it triggers only on a successful Block, it works only when the blocker reduces the attack to zero/);
+assert.match(player, /count the opponent\x27s Ready Unwounded Units, Units contributing to the current attack or Block, and the enemy Hero/);
+assert.match(player, /deduct its contribution; that Unit remains Spent/);
+assert.match(player, /skips the Blocking and Damage-dealing phases can cancel one Ranged, Siege or Melee attack/);
+assert.match(pvpExceptions, /does not cancel enemy special effects or Blocks/);
+assert.match(pvpExceptions, /does not undo played cards or Spent Units/);
 
 console.log("Ultimate Edition enemy combat and Player versus Player combat depth assertions passed.");
