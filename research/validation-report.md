@@ -680,3 +680,11 @@ Source build advanced to v0.5.309. Validation and Pages deployment require CI co
 - Reused the established expansion palette; Apocalypse Dragon and Quest reference categories are unchanged.
 - Updated reference module cache versions and the visible build version.
 - Validation note: validation run 1291 failed at the core-rule inheritance assertion in tests/validate-data.mjs:205; all preceding checks, including Dummy and Proxy Player tests, passed. The Pages workflow for v0.5.309 completed successfully.
+
+
+## Checkpoint 120 — Lost Legion reference colour correction (v0.5.311)
+
+- Changed the Enemy movement category surface and heading from purple to a warm pink treatment, as requested, while retaining its existing position after Cities.
+- Kept the Lost Legion-specific category class and left the Rules content and other expansion palettes unchanged.
+- Updated application, stylesheet and reference cache versions and build documentation.
+- Validation note: repository validation run 1296 for v0.5.310 failed at the existing core-rule inheritance assertion in tests/validate-data.mjs:205. The v0.5.310 Pages deployment completed successfully.
