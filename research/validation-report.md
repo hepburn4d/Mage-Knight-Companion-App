@@ -637,3 +637,6 @@ Source build advanced to v0.5.298. Validation and GitHub Pages deployment are pe
 
 
 Checkpoint 116 provenance-test correction: the first targeted run caught that the scenario's top-level printed-page list had been corrected but its nested audit provenance still retained the old [28,30,31] list. Corrected the nested audit to [28,29,30], matching the official Horsemen solo section (overview/setup p.28, special rules p.29, solo end/scoring p.30). The regression assertion remains strict and checks the guide's resolved source pages. Source build advanced to v0.5.299; final validation and Pages deployment are pending.
+
+
+Checkpoint 116 wording correction: the campaign regression suite checks the explicit phrase "Dummy does not" when confirming the Horsemen end sequence grants the final turn only to the human player. Aligned the scenario wording to that concise, source-faithful statement while retaining the immediate-end-if-the-Round-ends clause. Earlier run 1248 caught the mismatch; no rules change was required. Source build advanced to v0.5.300; final validation and Pages deployment are pending.
