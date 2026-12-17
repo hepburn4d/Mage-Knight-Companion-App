@@ -11,10 +11,8 @@ on:
       - 'css/**'
       - '.github/workflows/validate-data.yml'
   pull_request:
-    paths:
-      - 'data/**/*.json'
-      - 'tests/**'
-      - '.github/workflows/validate-data.yml'
+    # Validate every pull request: application, styling, shell and asset changes
+    # can affect runtime behaviour even when structured data is untouched.
   workflow_dispatch:
 
 permissions:

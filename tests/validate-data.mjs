@@ -5,7 +5,7 @@
  */
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { isRuleApplicable } from "../js/rule-applicability.mjs";
+import { effectiveGameIds, isRuleApplicable } from "../js/rule-applicability.mjs";
 import { opponentDataToRuleRecord, campaignDataToRuleRecord } from "../js/rules.js";
 
 const jsonFiles = [
@@ -214,6 +214,11 @@ assert(!isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to
 assert(isRuleApplicable({source_id:"apocalypse_dragon_rulebook_2026",applies_to:["cooperative","solo"]},["apocalypse_dragon"]),"Rules explicitly marked for both cooperative and solo play must remain visible in solo");
 assert(!isRuleApplicable(coralRule,["base_game"]),"Coral-specific rule must not appear in Base Game only");
 assert(isRuleApplicable({source_id:"ultimate_edition_rulebook_2018"},["apocalypse_dragon"]),"Core rules must remain inherited when an expansion is selected");
+for (const expansion of ["lost_legion","krang","shades_of_tezla","apocalypse_dragon"]) {
+  assert(effectiveGameIds([expansion]).has("base_game"), `Selecting ${expansion} must include the core game`);
+  assert(isRuleApplicable({source_id:"ultimate_edition_rulebook_2018"},[expansion]), `Core rules must remain available with ${expansion}`);
+}
+assert(!effectiveGameIds(["base_game"]).has("apocalypse_dragon"),"Selecting the core game alone must not imply an expansion");
 for (const record of records) {
   assert(sourceIds.has(record.source_id), `Unregistered source for rule record: ${record.id}`);
   for (const relatedId of record.related_rule_ids ?? []) {
