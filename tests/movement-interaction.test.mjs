@@ -27,7 +27,7 @@ assert.match(move, /spend 2 Move points and take the top tile/i);
 assert.match(move, /fixed corner symbols and map shape/);
 assert.match(move, /Countryside tiles must be placed adjacent to at least two/);
 assert.match(move, /Core tiles must be adjacent to at least two/);
-assert.match(move, /tiles are in the fixed direction matching the starting tile/);
+assert.match(move, /Orient each tile in the fixed direction matching the starting tile/);
 assert.match(move, /removed Countryside tile.*removed non-City Core tiles/s);
 assert.match(move, /monastery.*Advanced Action card.*Unit offer/);
 assert.match(move, /city.*City card.*garrison enemies/s);
