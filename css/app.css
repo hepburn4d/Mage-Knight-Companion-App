@@ -997,7 +997,7 @@ body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
   padding:7px 8px max(7px,env(safe-area-inset-bottom));
   border:0;
   background-color:#211b17;
-  background-image:url("../assets/mage-knight-footer-panel.png");
+  background-image:url("../assets/Ornate%20Dark%20Leather%20Tab%20Bar.png");
   background-position:center;
   background-repeat:no-repeat;
   background-size:100% 100%;
@@ -1122,7 +1122,7 @@ body::before{
   outline:0 !important;
   box-shadow:none !important;
   background-color:#211b17;
-  background-image:url("../assets/mage-knight-footer-panel.png");
+  background-image:url("../assets/Ornate%20Dark%20Leather%20Tab%20Bar.png");
   background-repeat:no-repeat;
   background-size:100% calc(100% + 2.2px);
   background-position:center bottom;
