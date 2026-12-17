@@ -18,26 +18,27 @@ export const referenceCardGroups=[
 ["Pursuit","On the camp or an adjacent space, you may invoke combat with a random green or red enemy, or both. If you defeat at least one, mark the space with a Shield token; another pursuit cannot be invoked here."],
 ["Bonus","If you have at least one Shield on Volkare’s token and end your turn on or adjacent to the conquered camp, your Hand limit is higher by the number of Keeps you have on the map. For the camp leader, the camp also counts as a Keep."]
 ]],
-["Pyramid","Adventure site. Entering: You may enter a pyramid as your action. Units cannot be used. Start on Floor 1 and continue until you leave.",null,[
-["Floor 1","Roll 3 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 2, or fight an Apocalypse-possessed Gray enemy and leave."],
-["Floor 2","Roll 2 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 3, or fight an Apocalypse-possessed White enemy and leave."],
-["Floor 3","Roll 1 mana die. Encounter the corresponding trap. Fight an Apocalypse-possessed Red enemy and leave."],
-["Traps","Block the attack or assign the damage, as if in combat. The trap effects are represented by the symbols on the physical card."],
-["Reward","If you defeated the enemy, claim that floor’s reward: two crystals of your choice, a Spell and two crystals of your choice, or an Artifact and two crystals of your choice. Put your Shield token on the corresponding spot on the map to mark that floor as conquered."],
-["Partially Conquered","The printed card says: “A player with a shield on a ziggurat may not enter that ziggurat again.” You may not leave on a conquered floor."]
+["Pyramid","Adventure site. You may ignore a pyramid even if you are on its space. Enter as your action. During the entire Action part of your turn, you cannot use any Units, either to activate their abilities or to assign damage to them. Healing may be used before combat starts; only Wounds added to your hand during combat count towards Knock Out.",null,[
+["Floor 1","Roll 3 mana dice and choose one color rolled for the trap. After resolving it, either fight an Apocalypse-possessed Gray enemy and leave, or ascend to Floor 2."],
+["Floor 2","Roll 2 mana dice and choose one color rolled for the trap. After resolving it, either fight an Apocalypse-possessed White enemy and leave, or ascend to Floor 3."],
+["Floor 3","Roll 1 mana die. There is no choice of color for the trap. After resolving it, fight an Apocalypse-possessed Red enemy and leave."],
+["Traps","Resolve the trap shown on the Site Description card. Block its attack or assign its damage as if in combat. Traps cannot be prevented from attacking, but effects that reduce an attack's value do work."],
+["Apocalypse-Possessed Enemy","When you choose to fight, reveal a random possessed enemy token and a random enemy token of the floor's color to create the Apocalypse-possessed enemy. If you do not defeat it, discard both tokens and end the action without a reward. If you defeat it, take the floor reward shown on the Site Description card and gain an Apocalypse Faction token."],
+["Marking and Access","After winning, mark the site with a Shield token on the number for that floor. You may not enter the same site again during the game. Other players may enter, but may not leave on a marked floor, and may not ascend to a floor if that floor and every floor above it are already marked. If all three floors are marked, no one may enter."],
+["Final Scoring","Each pyramid provides 2 Fame towards the Greatest Adventurer title for anyone with a Shield token on it."]
 ]],
-["Ziggurat","Adventure site. Entering: You may enter a ziggurat as your action. Units cannot be used. Start on Floor 1 and continue until you leave.",null,[
-["Floor 1","Roll 3 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 2, or fight an Apocalypse-possessed Green enemy and leave."],
-["Floor 2","Roll 2 mana dice and choose one color rolled. Block or assign damage from the corresponding trap. Ascend to Floor 3, or fight an Apocalypse-possessed Purple enemy and leave."],
-["Floor 3","Roll 1 mana die. Encounter the corresponding trap. Fight an Apocalypse-possessed Brown enemy and leave."],
-["Traps","Block the attack or assign the damage, as if in combat. The trap effects are represented by the symbols on the physical card."],
-["Reward","If you defeated the enemy, claim that floor’s reward: two random crystals, a Spell, or an Artifact. Put your Shield token on the corresponding spot on the map to mark that floor as conquered."],
-["Partially Conquered","A player with a Shield on a ziggurat may not enter that ziggurat again. You may not leave on a conquered floor."]
+["Ziggurat","Adventure site. You may ignore a ziggurat even if you are on its space. Enter as your action. During the entire Action part of your turn, you cannot use any Units, either to activate their abilities or to assign damage to them. Healing may be used before combat starts; only Wounds added to your hand during combat count towards Knock Out.",null,[
+["Floor 1","Roll 3 mana dice and choose one color rolled for the trap. After resolving it, either fight an Apocalypse-possessed Green enemy and leave, or ascend to Floor 2."],
+["Floor 2","Roll 2 mana dice and choose one color rolled for the trap. After resolving it, either fight an Apocalypse-possessed Purple enemy and leave, or ascend to Floor 3."],
+["Floor 3","Roll 1 mana die. There is no choice of color for the trap. After resolving it, fight an Apocalypse-possessed Brown enemy and leave."],
+["Traps","Resolve the trap shown on the Site Description card. Block its attack or assign its damage as if in combat. Traps cannot be prevented from attacking, but effects that reduce an attack's value do work."],
+["Apocalypse-Possessed Enemy","When you choose to fight, reveal a random possessed enemy token and a random enemy token of the floor's color to create the Apocalypse-possessed enemy. If you do not defeat it, discard both tokens and end the action without a reward. If you defeat it, take the floor reward shown on the Site Description card and gain an Apocalypse Faction token."],
+["Marking and Access","After winning, mark the site with a Shield token on the number for that floor. You may not enter the same site again during the game. Other players may enter, but may not leave on a marked floor, and may not ascend to a floor if that floor and every floor above it are already marked. If all three floors are marked, no one may enter."],
+["Final Scoring","Each ziggurat provides 2 Fame towards the Greatest Adventurer title for anyone with a Shield token on it."]
 ]],
-["Oasis","Recruiting: Units with the village icon may be recruited here.",null,[
+["Oasis","During interaction at an oasis, you may recruit Units that can be recruited at villages, buy Healing, and buy and sell mana crystals. If you start your turn on an oasis, gain Move 2.",null,[
 ["Healing","You may buy 1 point of Healing for 3 Influence."],
-["Crystal Trading","You may sell mana crystals to get 2 Influence for each. You may buy mana crystals for 4 Influence each."],
-["Revitalized","If you start your turn on an oasis, gain Move 2."]
+["Crystal Trading","You may sell mana crystals to get 2 Influence for each. You may buy mana crystals for 4 Influence each."]
 ]]
 
 ]},
