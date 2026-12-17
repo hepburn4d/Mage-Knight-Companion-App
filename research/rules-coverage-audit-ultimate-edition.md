@@ -958,3 +958,26 @@ The supplied rulebook explicitly directs players to the two Faction token refere
 ### Regression protection
 
 Added assertions for Knocked Out use, the Just Fame variant, same-name-per-turn restriction and faction-specific discard-pile recycling. This is a general token-system audit, not a verification of each individual token ability.
+
+
+## 44. Apocalypse Dragon map-site and trap procedure audit (v0.5.162)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.8, with the worked example on printed p.9.
+
+### Ziggurats and Pyramids
+
+Cross-checked the existing Oases, Ziggurats and Pyramids record against the printed procedure. The record already covered ignoring the site, announcing entry as the turn's action, floor progression, the decreasing number of mana dice, trap colour selection, possessed-enemy colour by site/floor, rewards, Faction token gain, Shield-token marking, the one-entry restriction and partial-claim restrictions for other players.
+
+Two operational details are now explicit:
+- No Unit may be used for any purpose during the entire action part of the turn, including activating Unit abilities or assigning damage to Units.
+- A trap cannot be prevented from attacking, but effects that reduce the value of an attack still function.
+
+The wording for trap resolution now explicitly says the attack is blocked or assigned as damage as if in combat. The supplied example on p.9 was checked for the claimed-floor restriction and the choice between fighting the floor's possessed enemy or ascending through further floors.
+
+### Source gap: Site Description card faces
+
+The rulebook directs players to the Site Description cards for the specific trap attacks and floor rewards. Those individual card faces are not transcribed in the repository, and the supplied Apocalypse Dragon rulebook pages give the procedure and enemy-colour mapping rather than the complete card-face values. No trap values or floor rewards have been invented. A card-by-card audit remains outstanding until readable images or a transcription of the Ziggurat and Pyramid Site Description cards are available.
+
+### Regression protection
+
+Added assertions for the no-Unit-use rule, trap attack prevention/reduction distinction and floor-based mana-dice count. Oasis interaction and starting-turn Move 2 were checked against the same printed page and required no change.
