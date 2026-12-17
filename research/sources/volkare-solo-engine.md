@@ -562,3 +562,18 @@ These are optional competitive balancing variants, not default rules. Agree befo
 ### Coverage boundary and implementation
 
 The existing Adjusting Volkare's Level and Control Over the Offers variants were audited in earlier checkpoints and remain unchanged. Added structured searchable records for the camp replacement, More Players and Slowing Down the Leader variants; catalogue entries and regression tests added. No game engine behaviour changed. The Site Description card verification remains closed.
+
+
+### Ghostly Attacks competitive variant (printed pp.12–13)
+
+The p.12 introduction establishes this as an optional competitive catch-up variant, activated only when a player gets too far ahead in Fame/power or another player falls too far behind. The complete Level Up Check and combat procedure continues on printed p.13.
+
+Preparation: place a tan monster and a red Draconum token face down on the Fame track. They can sit on the first Fame row no player has reached yet as a reminder to check level-ups.
+
+At each level-up, a player is safe only when no more than one level above any other player and no more than two levels above the last player. Otherwise use the highest applicable threshold: tan monster at two levels above any other or three above the last; red Draconum at three above any other or four above the last; both at four or more above any other or five or more above the last. The first level-up is always safe, including when Fame is negative. The rulebook adds ordinal examples for the second and third level-ups, then says “Etc.”; the general comparison table remains the governing procedure rather than extending those examples by assumption. In two-player games the first comparison is sufficient; with more players only a player too far ahead of all others is attacked, although a very low player can cause multiple leaders to meet the last-player comparison.
+
+Check when the player is about to gain a level. After their End of Turn sequence including level-up, reveal the attacking token(s) and immediately replenish the Fame-track tokens face down. Resolve the attack before their next turn in Round Order. The attacked player may attend fully or not under the same conditions, limitations and benefits as a Volkare attack; a face-down Round Order token prevents full attendance.
+
+Resolve only Ranged and Siege Attack, Block, and Assign Damage. Enemies killed in Ranged/Siege disappear; enemies successfully blocked disappear; all others deal damage including special abilities and then disappear. There is no Attack phase and no Fame or other reward, even if an enemy is defeated or destroyed by an effect. The rulebook's intent is to force the leading player to spend resources or risk Wounds without gaining a reward.
+
+The 9 December 2026 Compendium was searched for a Ghostly Attacks clarification; no dedicated Ghostly Attacks entry was located. Accordingly, this record is grounded in the official Lost Legion rulebook, not community interpretation. Community Q&A remains secondary and is not used to fill the rulebook's “Etc.” progression gap.
