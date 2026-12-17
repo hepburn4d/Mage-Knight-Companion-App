@@ -272,6 +272,13 @@ const shadesRules = data["data/rules/shades-reference.json"].records.find((recor
 const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
 assert(ambushRule.includes("cannot contain mountains or lakes") && ambushRule.includes("cannot cross a wall") && ambushRule.includes("adjacent space"), "Ambush must preserve the terrain, wall and rampaging-enemy route restrictions");
 
+const shadesAbilityRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
+const pursuitRule = shadesAbilityRules.procedure.filter((step) => step.startsWith("Pursuit:") || step.startsWith("If a pursuing enemy") || step.startsWith("A pursuing enemy") || step.startsWith("If a pursuing"));
+assert(pursuitRule.some((step) => step.includes("ends their movement for the turn") && step.includes("fortified site")), "Pursuit movement must occur at the end of the pursued Hero movement and avoid fortified sites");
+assert(pursuitRule.some((step) => step.includes("mountains and lakes") && step.includes("pursued Hero chooses")), "Pursuit movement must allow mountains and lakes and let the pursued Hero choose equally close spaces");
+assert(pursuitRule.some((step) => step.includes("already adjacent") && step.includes("fights it as their action")), "An adjacent pursuing enemy that can attack must trigger combat rather than move");
+assert(pursuitRule.some((step) => step.includes("Burned monasteries and Magical Glades are allowed")), "Pursuit must preserve legal attack location exceptions");
+assert(pursuitRule.some((step) => step.includes("flip it") && step.includes("pursuit continues")), "Undefeated Pursuit tokens must flip before resuming pursuit");
 const dragonRules = data["data/rules/apocalypse-dragon-reference.json"].records;
 const dragonHeads = dragonRules.find((record) => record.id === "apocalypse-dragon-heads");
 const horsemen = dragonRules.find((record) => record.id === "four-horsemen");
