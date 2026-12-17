@@ -108,6 +108,10 @@
         "Resolve the heads' attacks using the normal Block and Assign Damage phases. The attacks used are those shown at the level indicated by each head's level marker.",
         "At Control levels 4, 8 and 12, the Control head does not make its own attack; instead, add its indicated bonus Attack value to each attack made by the other heads. At Control levels 3, 7 and 11, it uses its Summon attack to summon one or more Apocalypse possessed enemies. At other levels, resolve the Control head's attack as shown on its token.",
         "Summoned enemies from the Control head are discarded after they have been blocked or have assigned their damage. They award no Fame or Faction tokens.",
+        "Cooperative attacks follow the cooperative city-attack procedure: all participating players must agree to the attack and the proposed random distribution of undefeated heads and any other enemies, and all players except the active player forfeit their next turn. Every participant must be adjacent to one of the Dragon's spaces.",
+        "Only undefeated heads are distributed; never distribute the Control head. The Control head attacks every participating Hero, or at levels 4, 8 and 12 contributes its bonus to each other head's attack.",
+        "Resolve each participant's combat independently in Round Order, beginning with the active player. Each player first moves into one of the Dragon's spaces (no other movement is allowed), then fights their allocation. A player may choose whether to attack their allocated head or heads, but suffers their attacks and the Control head's attack in the normal way.",
+        "Do not move any head level markers until every participant has finished their combat. If the Dragon is defeated, remove its figure and move the initiating player into the Dragon space they attacked from; other participants remain on their adjacent spaces.",
         "After all combat is over, move each non-Control head's level marker down to the next level not marked with a player's Shield token. If level 1 was marked, that head is defeated and its level marker is removed. Adjust the Control head's level to the highest remaining level among the other heads.",
         "Gain the Fame shown on the Dragon token for each level you reduced. No Fame is gained for reducing the Control head."
       ],
@@ -137,14 +141,15 @@
         "At Control levels 4, 8 and 12 it grants its indicated bonus Attack value to each of the other heads' attacks instead of attacking. At levels 3, 7 and 11 it summons Apocalypse possessed enemies as its attack.",
         "If level 1 on a head is marked with a player's Shield token, that head does not attack. If level 1 on each of the other four heads is marked, the Control head does not attack.",
         "The Dragon is defeated when all four non-Control heads have been reduced below level 1; the Control head is then defeated automatically.",
-        "Head level markers move only after all combat is over."
+        "Head level markers move only after all combat is over.",
+        "In a cooperative attack, the Control head is not distributed and affects all participating Heroes; head markers are not advanced until every participant has completed combat."
       ],
       "related_rule_ids": [
         "combat",
         "apocalypse-possessed-enemies"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "id": "four-horsemen",
@@ -156,6 +161,7 @@
         "A Hero in the same space may choose to fight the Horseman as their action.",
         "If the space contains an unconquered fortified site, assault it as usual; the Horseman is not fortified.",
         "If entering the space provoked rampaging enemies, fight those enemies as usual and optionally include the Horseman in the same combat.",
+        "A player may also choose to challenge one or more adjacent rampaging enemies and fight them in the same combat as the Horseman.",
         "If the Horseman is defeated, gain Fame equal to its level and an Apocalypse Faction token, remove its enemy token from the map, and replace the neutral level marker with the defeating player's Shield token."
       ],
       "keywords": [
@@ -176,14 +182,15 @@
       ],
       "exceptions": [
         "Horseman Attack, Armor and Fame values are read from its matching Horseman card at the selected level.",
-        "A Horseman is not fortified even when located on a fortified site."
+        "A Horseman is not fortified even when located on a fortified site.",
+        "Adjacent rampaging enemies may be challenged and fought in the same combat as the Horseman."
       ],
       "related_rule_ids": [
         "combat",
         "apocalypse-possessed-enemies"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "quest-rules",
