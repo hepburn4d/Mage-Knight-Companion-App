@@ -1621,3 +1621,32 @@ The Q&A compendium is registered as a community reference (authority: community_
 ### Validation
 
 Automated validation for v0.5.214 is pending.
+
+
+## 79. Solo scenario map setup and tile-selection clarifications — v0.5.215
+
+**Primary source:** Mage Knight Ultimate Edition Rulebook, printed p.19 (Solo Conquest); Mage Knight: The Apocalypse Dragon Rulebook, printed p.23 (First Reconnaissance Solo). **Secondary cross-check:** Mage Knight Compendium of Q&A — 9 December 2026, Setup S1–S5, printed p.3.
+
+### Findings
+
+The source comparison exposed a documentation gap in the solo scenario data: it listed scenario Countryside tile totals but did not state how initial revealed map tiles count toward those totals, nor did it preserve the general tile-pool and ordering clarifications.
+
+For Solo Conquest, the Q&A explains that the Wedge layout begins with the Portal and two already-revealed Countryside tiles. Those two tiles count toward the scenario's seven Countryside tiles, leaving five to explore. It also clarifies that a scenario's stated Countryside count is a random draw from the full eligible tile pool, not a range of tile numbers.
+
+The Q&A identifies First Reconnaissance as the sole exception to the normal shuffled Countryside stack: its tiles are arranged in ascending number order. The Apocalypse Dragon solo summary on p.23 explicitly confirms this for First Reconnaissance Solo. Initial revealed tile positions are chosen before revealing the tiles.
+
+### Changes made
+
+- Added shared, source-labelled map setup clarifications to the official solo scenario catalogue.
+- Added the First Reconnaissance ascending tile-order instruction to the structured solo scenario.
+- Added Solo Conquest's initial two revealed Countryside tiles and five remaining Countryside tiles to explore.
+- Added regression assertions for tile-count interpretation, tile-pool selection, the First Reconnaissance exception and the Solo Conquest initial layout.
+- Expanded the base-game solo research note with the Q&A cross-check.
+
+### Authority note
+
+The Q&A compendium remains registered as a community reference, secondary only. It clarifies setup interpretation but does not supersede the official scenario setup. The First Reconnaissance ordering is independently stated in the official Apocalypse Dragon rulebook.
+
+### Validation
+
+Automated validation for v0.5.215 is pending.
