@@ -85,6 +85,7 @@ function cardsView(root){
   const category=event.target;
   if(!(category instanceof HTMLDetailsElement)||!category.matches(".reference-category")||!category.open)return;
   requestAnimationFrame(()=>{
+   root.querySelectorAll(".reference-category-nav button").forEach(item=>item.classList.toggle("active",item.dataset.categoryTarget===category.id.replace("reference-","")));
    const top=category.getBoundingClientRect().top+window.scrollY-8;
    window.scrollTo({top:Math.max(0,top),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
   });
