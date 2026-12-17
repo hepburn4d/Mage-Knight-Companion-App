@@ -63,7 +63,7 @@
         "A pursuing enemy can legally attack only if the Hero is not in a fortified location they are not assaulting and not in a location where interaction is possible. Burned monasteries and Magical Glades are allowed.",
         "If a pursuing enemy is not defeated, leave it in its space and flip it. The next time it would move or attack, flip it back instead; pursuit continues on the Hero's following turns.",
         "Optional Ambush variant: in scenarios using this variant, all rampaging enemies gain Ambush except enemies on the starting tiles.",
-        "Optional Pursuit variant: in scenarios using this variant, all rampaging enemies gain Pursuit with regard to the player who revealed the map tile."
+        "Optional Pursuit variant: in scenarios using this variant, all rampaging enemies, except for those on the starting tiles, gain Pursuit with regard to the player who revealed the map tile."
       ],
       "keywords": [
         "Defend",
@@ -117,7 +117,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.8"
+      "version": "1.0.9"
     },
     {
       "id": "shades-faction-tokens",
