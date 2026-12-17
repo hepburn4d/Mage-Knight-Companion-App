@@ -471,3 +471,8 @@ Extended tests/core-rules.test.mjs to assert printed source/pages, basic and spe
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
 Source build advanced from v0.5.265 to **v0.5.266** for the checkpoint 107 audit. Validation and Pages deployment pending verification.
+### Checkpoint 107 validation and deployment
+
+GitHub Actions validation **run 1138** (`50081683096`) passed on commit `33992fb0b6f064d88d6d247e0e68b2ab1f6eb1a2`. All workflow steps succeeded, including JavaScript syntax, Map Icons, the complete Ultimate Edition core-rules depth suite, Movement/Interaction, combat, End of Turn/Wounds, End of Round/scoring, Fame/Level/achievement, Reputation/Influence, Dummy Player, Volkare, scenario inheritance, Proxy Player, campaign scoring, solo end-game scoring, session persistence/recovery and structured-data validation. The Mana-specific regression assertions passed as part of the core-rules depth step.
+
+GitHub Pages deployment **run 1589** (`50081681081`) completed successfully on the same commit. Its Jekyll build, artifact upload and Deploy to GitHub Pages job all succeeded. This verifies publication of source build **v0.5.266**.
