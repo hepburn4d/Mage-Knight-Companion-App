@@ -95,7 +95,14 @@
         "all_cities_conquered_bonus": 15,
         "per_round_finished_early": 30,
         "dummy_unflipped_cards": 1,
-        "last_round_end_not_announced": 5
+        "last_round_end_not_announced": 5,
+        "city_leader_points": {
+          "status": "unresolved_open_question",
+          "source_id": "community_qa_2026_12_09",
+          "source_entry": "O31",
+          "source_printed_page": 40,
+          "note": "The official Solo Conquest scoring list on Ultimate Edition p.19 does not explicitly include City Leader victory points, while the scoring card groups those points under Conquest Scenarios. Community interpretations differ; do not hard-code either choice."
+        }
       },
       "official_conversion_permission": "The rulebook says any other mission may be played solo using similar setup modifications and special rules as this mission. This is a general conversion permission, not a dedicated solo scenario write-up."
     }
