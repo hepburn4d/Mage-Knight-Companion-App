@@ -158,3 +158,8 @@ The interaction model is sufficiently specified for a clickable prototype, but n
 - complete AA contrast checks for actual text/status combinations.
 
 The first prototype should be narrow: navigation, scenario setup, active Play prompt, Dummy turn confirmation and campaign checkpoint—not the full application.
+
+
+## Optional scenario variant discovery
+
+The Solo Conquest selector includes a collapsed optional-variant note for **Volkare's Camp in Place of a City**. It states the official compatibility boundary (a scenario without Volkare and with an unconquered enemy city), distinguishes stationary camp rules from Return/Quest, and points to Lost Legion printed p.11. The note is data-driven from the official solo catalogue and does not create a new scenario or alter setup defaults. Other scenario selectors remain unchanged unless a variant is explicitly registered as compatible.
