@@ -784,3 +784,36 @@ Added regression assertions for reactive off-turn effects, the Tactic-selection 
 The supplied Ultimate Edition Rulebook has a separate End of Turn section on printed p.11, but does not contain a standalone “Wounds and Healing” section. Wound handling is distributed across combat, Rest, End of Turn, and individual enemy abilities. The existing Wounds and Healing record therefore needs a cross-source audit against the enemy ability summary and the official FAQ/errata, rather than being treated as a single-page Rulebook section. That is the next core rules task.
 
 This audit remains incomplete for the 14 Site Description cards, full City cards, remaining general-rule depth checks, and the separate Lost Legion, Shades of Tezla and Apocalypse Dragon audits.
+
+
+## 38. Ultimate Edition Wounds, Healing and Knockout cross-source audit (v0.5.156)
+
+**Primary source:** *Mage Knight Board Game: Ultimate Edition Rulebook*, printed pp.8–11 (combat and Wounds/Healing), with the End of Turn and Rest procedures cross-referenced.  
+**Secondary cross-check:** *Mage Knight Compendium of Q&A*, 9 December 2026, sections Combat, Healing, Resting/Minimum Turn and End of Turn. This is a community reference, not an official publisher rulebook; it is used to clarify edge cases and corroborate, not override, the Ultimate Edition rulebook.
+
+### Wounds and Healing
+
+The existing record covered Hero Wounds entering the hand, Unit Wounds, Rest discards, Round-end reshuffling, Healing-point costs and the Magical Glade distinction. The cross-source review made several boundaries more explicit:
+
+- Healing removes Hero Wounds from the hand only. It does not heal Wounds in the discard pile, Deed deck or cards currently in the Play area.
+- A Healing effect applied to a Unit normally removes one Wound, even if that Unit has two. Only an effect explicitly saying the Unit is fully healed removes all Wounds.
+- Healing points spent on a Unit cost the Unit's level for each Wound removed.
+- Rest and effects that discard Hero Wounds put them in the discard pile; they are not Healing and the Wounds may be drawn again.
+- A Magical Glade is not Healing. Its End of Turn effect may throw away one Wound from the Hero's hand or discard pile, cannot heal a Unit and cannot be combined with Healing effects.
+- Healing is permitted while Resting but not during combat. Healing points left unused disappear when combat begins; combat damage can be healed later in the same turn after combat ends.
+
+### Knockout and Poison
+
+The Combat record already stated the Knockout threshold in terms of Wound cards taken into the Hero's hand during a single combat, compared with the unmodified Hand limit. The Q&A cross-check adds two important edge-case clarifications: Poison damage that directs extra Wounds to the discard pile does not count toward the Knockout threshold, and a Hero can be Knocked Out only once per turn. These details are now explicit in the Combat exceptions.
+
+The review also reconfirmed the distinction between Hero and Unit damage: a Wounded Unit cannot be assigned damage again during that combat, even if its resistance/Armor would otherwise prevent a further Wound; resistance and Armor are applied in the documented sequence. The existing Combat entry already captures the once-per-combat assignment limit and the two-stage Armor treatment for resistant Units.
+
+### End of Turn mana erratum check
+
+Verified the existing End of Turn wording against the supplied Q&A compendium's explicit Ultimate Edition erratum: step 3a should return all **mana tokens** to the bank, not mana crystals. The current structured record already reflects the corrected wording and distinguishes temporary mana tokens from persistent inventory crystals. No data change was needed for this point.
+
+### Validation and authority boundary
+
+Added regression assertions for Healing-from-hand scope, one-Wound-per-Unit-Healing effects, Magical Glade separation, Poison's non-counting discard damage and the once-per-turn Knockout limit. The Q&A is recorded as a supporting secondary source; the official Ultimate Edition rulebook remains the primary authority. The Q&A document itself notes that it does not cover Apocalypse Dragon, so none of its clarifications are applied to Apocalypse Dragon-specific rules without a separate check.
+
+This completes a focused cross-source audit of Wounds, Healing and Knockout interactions, not a complete enemy-ability audit. Individual enemy text and expansion-specific damage effects still require separate verification.
