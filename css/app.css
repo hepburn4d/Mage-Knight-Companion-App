@@ -1801,8 +1801,8 @@ body{
 .fame-card .fame-control .fame-step,
 .fame-card .fame-control .search-field{
   width:100%;
-  height:clamp(88px,12vw,144px);
-  min-height:clamp(88px,12vw,144px);
+  height:clamp(44px,6vw,72px);
+  min-height:clamp(44px,6vw,72px);
   box-sizing:border-box;
 }
 .fame-card .fame-control .search-field{
