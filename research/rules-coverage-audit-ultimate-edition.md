@@ -87,3 +87,29 @@ The rulebook explicitly says attack-type changes do not remove the city's attack
 ### Outcome and limits
 
 Added one `official_variant` record with page provenance, all eight Hero-specific effects, tie handling, Hero-card reuse/fallback and attack-type clarifications. This is an optional variant, not a default city rule. The audit transcribes the rulebook's named effects; it does not claim to reproduce every Hero card's artwork or other card text beyond the variant instructions.
+
+
+## 51. Apocalypse Dragon FAQ and Mage Knight in a City correction — printed pp.44, 47
+
+**Build:** v0.5.169  
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed pp.44 and 47.  
+**Scope:** Card-specific Quest FAQ clarifications and a completeness check of the previously transcribed Mage Knight in a City variant.
+
+### Quest-card FAQ record added
+
+Added `apocalypse-dragon-quest-card-faq` with the printed FAQ clarifications:
+
+- **Quest 5 — Prove Yourself:** Magic Familiars cannot be recruited through the Quest; continue revealing from the Regular Units deck until a different Level II Unit is found. Steps 2 and 3 may be completed in one turn when fighting multiple enemies and at least one is worth 4 or more Fame.
+- **Quest 7 — Random Objects:** the FAQ provides a diagram for the straight-line spatial example. The record deliberately points users to the printed diagram rather than pretending a text summary fully captures it.
+- **Quest 10 — Free Wine:** the Wound added to the hand in step 1a does not count towards Knock Out.
+- **Quest 12 — A Very Personal Quest:** Magic Familiars cannot be recruited through the Quest.
+- **Quest 13 — The Burned Monastery:** a Monastery bearing a Destroyed Site token may be restored through the Quest.
+- **Quest 15 — Under Siege:** Volkare may still attack the player; the mob lets him through.
+
+### Mage Knight in a City correction
+
+The page 44 continuation includes a Wolfhawk-specific token transfer omitted from the first transcription. When the defender bearing Wolfhawk's Shield token is defeated, move that token to the remaining highest-Fame defender at the end of combat, if any. Added this as an explicit procedure step to the existing variant record.
+
+### Outcome and limits
+
+Added a separate official FAQ record for individual Quest clarifications and a regression check for each named Quest. Corrected the Wolfhawk city-variant omission. The Quest 7 spatial example remains intentionally diagram-referenced because its exact geometry is communicated visually on p.47.
