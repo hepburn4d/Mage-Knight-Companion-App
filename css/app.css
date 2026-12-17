@@ -1721,3 +1721,10 @@ body{
 .dummy-round-panel .hero-tile-name{
   color:inherit;
 }
+
+
+/* End-of-round colour selectors share one row at half width · v0.5.321 */
+.dummy-round-end-colours{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end;margin:8px 0 14px}
+.dummy-round-end-colour{min-width:0}
+.dummy-round-end-colour .field-label{margin:0 0 6px;font-size:10px;line-height:1.25}
+.dummy-round-end-colour .search-field{width:100%;min-width:0;margin:0;padding-inline:9px}
