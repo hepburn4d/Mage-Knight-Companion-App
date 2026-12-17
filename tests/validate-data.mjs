@@ -270,6 +270,8 @@ console.log([
 
 const shadesRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
 const ambushRule = shadesRules.procedure.find((step) => step.startsWith("Ambush:"));
+const assassinationRule = shadesRules.procedure.find((step) => step.startsWith("Assassination:"));
+assert(assassinationRule.includes("cannot be assigned to a Unit") && assassinationRule.includes("all resulting damage") && assassinationRule.includes("additional effects") && assassinationRule.includes("blocked with help from Units"), "Assassination must direct unblocked damage and its additional effects to the Hero while retaining Unit-assisted blocking");
 assert(ambushRule.includes("cannot contain mountains or lakes") && ambushRule.includes("cannot cross a wall") && ambushRule.includes("adjacent space"), "Ambush must preserve the terrain, wall and rampaging-enemy route restrictions");
 
 const shadesAbilityRules = data["data/rules/shades-reference.json"].records.find((record) => record.id === "shades-enemy-token-abilities");
