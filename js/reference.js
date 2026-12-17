@@ -52,11 +52,20 @@ function cardsView(root){
     return '<details class="reference-card" '+(itemOpen?'open':'')+'><summary>'+icon+'<span>'+esc(t)+'</span><span class="reference-expand-icon" aria-hidden="true"></span></summary><div class="reference-card-body">'+body+'</div></details>';
    }).filter(Boolean).join("");
    if(!items)return "";
-   return g.title?'<details class="reference-category" '+(q?'open':'')+'><summary class="reference-category-heading"><span>'+esc(g.title)+'</span><span class="reference-category-icon" aria-hidden="true"></span></summary><div class="reference-category-content">'+items+'</div></details>':'<section class="reference-group reference-group-contiguous">'+items+'</section>';
+   const expansionClass=/apocalypse dragon/i.test(g.title)?" reference-category-apocalypse":/quest reference/i.test(g.title)?" reference-category-quest":"";return g.title?'<details class="reference-category'+expansionClass+'" '+(q?'open':'')+'><summary class="reference-category-heading"><span>'+esc(g.title)+'</span><span class="reference-category-icon" aria-hidden="true"></span></summary><div class="reference-category-content">'+items+'</div></details>':'<section class="reference-group reference-group-contiguous">'+items+'</section>';
   }).join("")||'<div class="empty-state">No matching entries.</div>';
  };
  root.querySelector("#card-search").addEventListener("input",event=>{searchTerm=event.target.value;draw();const input=root.querySelector("#card-search");input.focus();input.setSelectionRange(searchTerm.length,searchTerm.length);});
  draw();
+ // When a category opens, bring its heading to the top of the viewport.
+ root.addEventListener("toggle",event=>{
+  const category=event.target;
+  if(!(category instanceof HTMLDetailsElement)||!category.matches(".reference-category")||!category.open)return;
+  requestAnimationFrame(()=>{
+   const top=category.getBoundingClientRect().top+window.scrollY-8;
+   window.scrollTo({top:Math.max(0,top),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  });
+ },true);
 }
 export async function renderReference(root){
  searchTerm="";
