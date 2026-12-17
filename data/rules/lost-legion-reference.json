@@ -738,7 +738,12 @@
         "When a player assaults Volkare, rampaging enemies provoked by that player's movement join the battle and are tracked separately. If Volkare survives, the player returns to the space attacked from for free, then resolves forced withdrawal if unsafe. If Volkare is defeated, remove his figure and move the assaulting figure to his space.",
         "When Volkare attacks a Hero, he ignores terrain, map features, walls and site fortifications, and does not provoke rampaging enemies.",
         "A Hero attacked by Volkare may take their full turn in advance, flip their Round Order token, resolve End of Turn and skip their next turn. If they decline, they cannot use their normal mana die or once-per-turn skills and do not resolve End of Turn.",
-        "Volkare may attack a Hero whose Round Order token is already face down; that Hero cannot choose to take a full turn in advance."
+        "Volkare may attack a Hero whose Round Order token is already face down; that Hero cannot choose to take a full turn in advance.",
+        "Cooperative assault: participants agree to the assault and enemy distribution, stand adjacent, split elite (white/red) and common (gray/green) troops by agreed totals, then randomly deal each class. Each participant fights a separate portion in Round Order after moving to Volkare's space; one shared Volkare attack roll is used. A player clearing their entire portion in Ranged and Siege does not face Volkare's attack.",
+        "Cooperative assault outcome: if any participant fails to clear their assigned portion, Volkare survives and all return to original spaces. If all clear their portions, Volkare is collectively defeated; the initiator occupies his space and other participants return to their original positions.",
+        "Cooperative defense: defenders must agree on distribution or defense fails. Use the same separate elite/common distribution; unassigned players do not participate. Players may take a full turn in advance unless their Round Order token is already face down or they have no non-Wound cards. Resolve like cooperative assault but with no movement and no fortification effects.",
+        "Simultaneous planning: after distribution, roll Volkare's attack die, reveal assigned tokens and plan simultaneously. Players may coordinate Source dice, which are not returned until end of turn. Normal reverting applies except random effects and new information; summoned enemies appear at start of Block, and any intended Ranged/Siege attacks against them must be declared before reveal.",
+        "Demonstrate combat in Round Order, phase by phase and attack by attack. Do not describe a player's combat until all earlier players in Round Order have finished."
       ],
       "keywords": [
         "Volkare",
@@ -763,7 +768,8 @@
       ],
       "exceptions": [
         "Scenario text determines when combat occurs and the consequences of fleeing or surviving combat.",
-        "Cooperative assault and cooperative defense have additional procedures on printed pages 7–8."
+        "Cooperative assault and cooperative defense have additional procedures on printed pages 7–8.",
+        "Cooperative procedures on printed pp.7–8 determine distribution, shared attack, individual early completion and collective defeat."
       ],
       "related_rule_ids": [
         "combat",
