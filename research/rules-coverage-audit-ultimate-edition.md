@@ -1895,3 +1895,10 @@ Structured scenario overrides, searchable references, catalogue entries and regr
 Official Lost Legion printed pp.11–12 audited. Added the optional any-format stationary Volkare's Camp in Place of a City variant, its setup alternatives, city-like assault/recruitment/pursuit/scoring benefits, and distinction from Return/Quest. Added secondary Compendium clarifications for token reveal, single occupancy and no variant-granted extra Source die/Unit. Also indexed More Players and competitive Slowing Down the Leader (Magic Seals, Envy and Pity, Ghostly Attacks). Earlier Adjusting Volkare's Level and Control Over the Offers audits remain in place.
 
 Structured records, catalogue entries, research notes and regression tests updated. No engine behaviour changed. Site Description cards remain closed and verified.
+
+
+## 92. Ghostly Attacks and competitive camp guidance assessment — v0.5.228
+
+Official Lost Legion printed pp.12–13 audited. Ghostly Attacks is now fully structured: preparation, safe level comparison, tan/Draconum/both thresholds, first-level-up protection, ordinal examples, reveal/replenishment timing, Round Order timing, Volkare-equivalent attendance limits, three combat phases, enemy disappearance and no-reward outcome. The rulebook's “Etc.” after the second/third level-up examples is preserved as an explicit source boundary; no further ordinal progression is invented. The Compendium was cross-checked and yielded no dedicated Ghostly Attacks clarification.
+
+Volkare's Camp in Place of a City is an optional variant for scenarios without Volkare and with an unconquered enemy city; it is not a standalone scenario and must not be applied to Return/Quest or other Volkare scenarios. Recommendation for a future UX iteration: add a compact “Optional variants” guidance row or expandable note to compatible base-scenario selector details, linking to the searchable rule reference and stating the compatibility restriction. Do not add a new scenario entry or alter the selector in this checkpoint; no UX change made.
