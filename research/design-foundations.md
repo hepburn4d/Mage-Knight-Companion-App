@@ -1,12 +1,15 @@
 # Design Foundations — Visual and Interaction System
 
-**Status:** Ember & Obsidian direction approved; prototype styling in review.
-**Approved direction:** Hybrid — dark framework/navigation, parchment content surfaces, modern functional controls.
-**Version:** v0.2.0 · Ember & Obsidian
+**Status:** Visual north star approved for prototype development; production rollout pending review.
+**Approved direction:** The Mage Knight Field Guide — charcoal-and-gold chapter framing, warm textured parchment, expansion-coloured illuminated panels, and modern functional controls.
+**Version:** v0.3.0 · The Mage Knight Field Guide
+**Canonical visual reference:** [Visual identity system](visual-identity-system.md) · [Component visual guide](component-visual-guide.md) · [Reference mockup notes](visual-north-star.md)
 
 ## 1. Design intent
 
-The interface should feel like a well-made Mage Knight field journal and campaign instrument, not a fantasy-themed website. Visual atmosphere belongs in the frame, materials, typography and restrained ornament. The gameplay controls must remain modern, obvious and fast.
+The interface should feel like opening an illustrated Mage Knight field guide: a dark, grain-textured cover and chapter frame, antique-gold rules, warm parchment pages, and coloured expansion markings. It should feel like a paper scroll of knowledge rather than a conventional web dashboard. Atmosphere belongs in the materials, typography and restrained ornament; gameplay controls remain modern, obvious, accessible and fast.
+
+The generated two-screen scenario/rules mockup is the canonical visual north star. It is a direction-setting reference, not a pixel-perfect template: preserve its material language and hierarchy while adapting layouts to the real app's content and mobile use. Do not casually replace this direction with generic flat cards, bright SaaS styling or unrelated visual themes.
 
 Priority order:
 1. At-a-glance clarity during a live game.
@@ -17,7 +20,7 @@ Priority order:
 
 ## 2. Colour tokens
 
-Initial palette values are design candidates, not yet locked implementation values.
+The core material palette below remains the foundation. Expansion identity colours are defined separately in the [visual identity system](visual-identity-system.md). Values are design tokens to validate in the prototype, not a claim that every colour/text pairing is already WCAG compliant.
 
 | Token | Value | Purpose |
 |---|---|---|
@@ -169,7 +172,9 @@ SVG is preferred for original interface icons. Use raster artwork for illustrati
 
 ## 11. Design review gate
 
-Before implementation, a mobile-first wireframe should demonstrate the Play hierarchy, four-destination navigation, setup flow, active session, rules lookup and campaign checkpoint. The prototype must be checked at narrow mobile widths, with text zoom and keyboard focus, and should validate the hierarchy rather than introduce new feature scope. All text/status token pairings must pass WCAG AA contrast checks before they are locked in CSS.
+The next design milestone is a working visual prototype of three representative production screens: Scenario Selection, Rules Reference and Active Solo Play. It must use the real app structure and representative content, but should not change game logic or introduce feature scope.
+
+Review the prototype against the canonical mockup and the [component visual guide](component-visual-guide.md). Check mobile-first layouts at 320, 390 and 430 CSS px, desktop reading width, text zoom, keyboard focus, reduced motion and screen-reader semantics. Validate every foreground/background pairing against WCAG AA; never rely on expansion colour alone to communicate provenance. Only after the prototype is reviewed should the visual system be rolled through the full app.
 
 ## 12. Deliberate exclusions
 
