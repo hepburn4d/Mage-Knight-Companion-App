@@ -1879,3 +1879,24 @@ body{
 }
 
 /* Footer texture top crop refined to 2px · v0.5.338 */
+
+
+/* Safari-safe repeating parchment canvas across the full document · v0.5.339
+   Use the root canvas for the repeating texture rather than a viewport-fixed
+   pseudo-element, which can leave plain-colour areas on mobile Safari. */
+html{
+  min-height:100%;
+  background-color:#e7d4b0;
+  background-image:url("../assets/paper-background.jpg");
+  background-repeat:repeat-y;
+  background-position:center top;
+  background-size:100% auto;
+  background-attachment:scroll;
+}
+body{
+  background:transparent !important;
+}
+body::before{
+  content:none !important;
+  display:none !important;
+}
