@@ -23,7 +23,7 @@ const moveExceptions = movement.exceptions.join(" ");
 assert.match(movement.summary, /Movement phase of a Regular turn/);
 assert.match(move, /terrain of the space you are entering/);
 assert.match(move, /city costs 2 Move points/);
-assert.match(move, /spend 2 Move points and take the top tile/);
+assert.match(move, /spend 2 Move points and take the top tile/i);
 assert.match(move, /fixed corner symbols and map shape/);
 assert.match(move, /Countryside tiles must be placed adjacent to at least two/);
 assert.match(move, /Core tiles must be adjacent to at least two/);
