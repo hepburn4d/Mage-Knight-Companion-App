@@ -711,8 +711,8 @@ assert(campVariant91.community_qa_clarifications.some(x=>x.topic==="Additional S
 assert.equal(campVariant91.supporting_source_ids[0],"community_qa_2026_12_09");
 assert(morePlayers91.procedure.some(x=>x.includes("two countryside tiles")));
 assert(morePlayers91.procedure.some(x=>x.includes("four-player cooperative")));
-assert(leaderVariants91.procedure.some(x=>x.includes("Mild Seals")));
-assert(leaderVariants91.procedure.some(x=>x.includes("Heavy Seals")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Magic Seals — Mild")));
+assert(leaderVariants91.procedure.some(x=>x.includes("Magic Seals — Heavy")));
 assert(leaderVariants91.procedure.some(x=>x.includes("Envy and Pity")));
 assert(leaderVariants91.procedure.some(x=>x.includes("Ghostly Attacks")));
 assert(lostLegionCatalog.some(rule=>rule.id==="volkare-camp-in-place-of-city"));
