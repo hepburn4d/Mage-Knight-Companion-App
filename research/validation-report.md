@@ -168,3 +168,24 @@ Added regression assertions for the eight audited entries. Application build/cac
 - Integrated Ultimate Edition core rules: 18 solo-relevant topic areas in the first-pass matrix; the five missing Basic Game Concepts topics have been added, but depth validation of complete sections remains open.
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+
+## Checkpoint 97 — Ultimate Edition core setup, round and turn depth audit
+
+Deployment verification first completed for checkpoint 96: GitHub Pages run 1384 (run ID 50064369886) finished successfully. Its build, deploy and report-build-status jobs all succeeded on commit `41710ad73feef051ca23d12ad0bb98b8a9ae4d51`. This confirms source build v0.5.232 is deployed through GitHub Pages.
+
+The next core-rule depth pass compared the current searchable records with the supplied official *Mage Knight Board Game: Ultimate Edition Rulebook*, September 2018, printed pages 3, 4 and 6. The three records checked were Game Setup for the Full Game (p.3), One Round of the Game (Day or Night) (p.4), and A Player’s Turn (p.6).
+
+The review confirmed the current records retain the official setup quantities and sequence, including the actual-player count for Source dice and initial Unit offer, the minimum basic-colour Source dice condition, Core/Countryside tile stack order, starting tile reveal/orientation, and player-area components. The Round sequence retains first-Round preparation skip, Source reset, Unit offer return/refill and Regular/Elite transition, unburned Monastery additions, offer refresh, Fame-ordered Tactic selection, Round Order, scenario-end checks and the restriction on effects after a player's last turn. The Player Turn record retains the off-turn timing windows and reaction timing, face-down Round Order turn skip, empty-deck End of Round rules, Regular turn/action limits, movement and influence timing, Rest/Slow Recovery distinction, Source return timing and prohibition on effects during End of Turn.
+
+No content correction was warranted in these three records during this pass. Added a dedicated regression test to pin the source provenance, printed pages, depth and key solo-relevant rules/exception boundaries. The test is wired into the repository validation workflow. This is a targeted depth check, not a complete certification of the whole printed sections or of expansion overrides.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16 of 16 top-level entries have received targeted official-source checks. First-pass audit complete; future expansion edge cases may still require follow-up.
+- Dedicated official solo scenarios: 17 catalogued. 11 have received targeted source work on setup/overrides/end conditions/scoring; 6 still need their first full targeted scenario audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 3 of 18 solo-relevant topic areas have now received this targeted depth pass (Game Setup, Round Sequence and Player Turn); 15 topic areas remain for depth checks. Existing first-pass records remain in place.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.233 for this audit/test increment. Automated validation and GitHub Pages deployment are pending verification.
