@@ -6,7 +6,6 @@ export const defaultApplicability={
   apocalypse_dragon_campaign_book:["apocalypse_dragon"]
 };
 const applicabilityAliases={
-  base_game:"apocalypse_dragon",
   apocalypse_dragon_campaigns:"apocalypse_dragon",
   coral:"apocalypse_dragon"
 };
