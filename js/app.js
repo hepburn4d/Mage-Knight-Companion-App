@@ -4,7 +4,7 @@ import {renderTurnSequences} from "./turn-sequences.js?v=0.5.117";
 import {renderCampaigns} from "./campaigns.js";
 const root=document.querySelector("#app"),nav=[...document.querySelectorAll(".bottom-nav [data-view]")];let view="play";
 function setView(next){view=next;nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));if(view==="play"){renderPlay(root);return;}if(view==="reference"){renderReference(root);return;}if(view==="flow"){renderTurnSequences(root);return;}if(view==="rules"){renderRules(root);return;}renderCampaigns();}
-async function renderRules(root){const {renderRulesReference}=await import("./rules.js?v=0.5.163");renderRulesReference(root);}
+async function renderRules(root){const {renderRulesReference}=await import("./rules.js?v=0.5.164");renderRulesReference(root);}
 nav.forEach(b=>b.addEventListener("click",()=>setView(b.dataset.view)));
 root.addEventListener("click",e=>{const t=e.target.closest("[data-view]");if(t)setView(t.dataset.view);});root.addEventListener("play-home",()=>setView("play"));
 root.addEventListener("campaign-launch",e=>{view="play";nav.forEach(b=>b.classList.toggle("active",b.dataset.view===view));renderPlay(root,e.detail);});
