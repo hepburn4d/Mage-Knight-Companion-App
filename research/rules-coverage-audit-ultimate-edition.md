@@ -1019,3 +1019,18 @@ The structured campaign data's higher-level setup list omitted the Advanced Acti
 ### Validation and scope
 
 Added a campaign test to ensure the structured carry-over instructions retain the exact Advanced Action replenishment pool and the exclusion of other players' unchosen cards. The campaign source transcription covers all eight supplied Campaign Book photographs; no additional campaign-page material is currently required for these general solo campaign rules. This does not certify every linked scenario's full rule text or every physical card effect; those remain part of the wider scenario/card audit.
+
+
+## 47. Apocalypse Dragon solo scenario end-trigger audit (v0.5.165)
+
+**Primary source:** *Mage Knight: The Apocalypse Dragon Rulebook*, printed p.28, “Against the Apocalypse, Solo”.
+
+### Against the Apocalypse — Solo
+
+The source defines a two-part end trigger: the player must have at least two Destroyed Site tokens in their Inventory, and must have conquered one floor of both the Ziggurat and the Pyramid. Only when both conditions are met does the scenario end; the human player receives one final turn and the Dummy Player does not. Victory is determined by whether both end conditions were met.
+
+The structured scenario record already contained both conditions in its end_conditions array and correctly described the scoring for Destroyed Site tokens and conquered Ziggurat/Pyramid floors, but it did not expose the end trigger as the scenario's primary end_condition or explicitly state the victory test. Added both fields so the scenario guide can present the trigger directly and consistently with other solo scenarios.
+
+### Regression protection and scope
+
+Added assertions that the end condition includes both the Inventory threshold and the two-site floor requirement, and that the final human turn is retained. The other reviewed Apocalypse Dragon solo scenarios were checked for their round limits, end triggers, and scoring fields; no additional edits were justified in this pass. This is a focused scenario-record audit, not a full re-audit of all inherited base-game Dummy Player and Solo Conquest procedures.
