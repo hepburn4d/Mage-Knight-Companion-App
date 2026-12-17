@@ -466,3 +466,44 @@ Volkare's personal attack is always **Brutal** and has **Assassination**. Damage
 ### Implementation
 
 Added structured cooperative-play rules, expanded the searchable Cooperative Skills record, introduced a searchable Out-of-Turn Effects and Combat Attendance topic, and added regression tests. No game engine behaviour changed.
+
+
+## 14. Lost Legion scenario-specific overrides — checkpoint 90
+
+**Primary source:** *Mage Knight: The Lost Legion Expansion*, printed pp.14–19. Scenario text is authoritative for the exceptions below; general Volkare and cooperative procedures apply only where not overridden. Community Q&A was not needed to settle these scenario rules.
+
+### Volkare's Return — Epic (printed pp.14–15)
+
+The scenario has three distinct movement phases: exploring for the city, racing toward the revealed city, and attacking the city. Once revealed, Volkare follows the shortest path measured directly through unrevealed areas and does not reveal further tiles. Once adjacent, a non-Wound movement card triggers the city attack procedure.
+
+The city defense outcome is a scenario override to the generic cooperative-combat outcome:
+- If the city is unconquered, Volkare enters and wins.
+- If players conquered it but nobody defends the first attack, Volkare plunders it. The City card is flipped face down, interaction is prohibited, and the hand-limit increase is lost for players who participated in conquering it.
+- If nobody defends the next attack, Volkare takes the city and wins.
+- If defended, Volkare wins if he loses fewer tokens than the number of real players. Losing at least one token per real player repels him; he moves one space away from the city to distance 2.
+- He then continues his approach. A Spell's two movement steps are resolved separately, so another city attack can occur during the same turn.
+
+On a Wound, an occupied marked indecisive Unit matching Volkare's mana-die colour is removed and one grey enemy is added. This is conditional on an actual Unit being removed.
+
+### Volkare's Return — Blitz (printed p.16)
+
+Blitz inherits Epic's movement phases, city defense and cooperative outcomes, Frenzy deck exhaustion and scoring. The scenario-specific changes are a four-Round clock (two days and two nights), fewer map tiles, different Combat/Race Level tables and the Blitz Conquest starting/progression rules: one additional Source die, one additional Unit in the offer, starting at 2 Reputation and 1 Fame, and 1 Fame per level-up. The fourth Round replaces Epic's sixth-Round defeat threshold.
+
+### Volkare's Quest (printed pp.17–19)
+
+Quest's objective and map are different: pursue Volkare and destroy his army before he reaches the portal and performs another move. The scenario-specific exceptions include:
+
+- Volkare walks over unexplored spaces without revealing tiles. If a move would leave the map, move him one space closer to the portal.
+- When Volkare reaches distance 3 from the portal, it closes. Any player on the portal space is out of the game. After closure, the space is ordinary, has single-player occupancy, and Volkare may be attacked there.
+- A green, blue or white Spell produces two consecutive moves; only one Source die is rerolled. The moves can cause separate combats. Red Spell may seek a Hero two spaces away if no Hero is adjacent, then Volkare returns to his original space.
+- On a Wound, remove a Unit from an occupied marked fearful slot matching the mana-die colour, if present. Unlike Return, do not add an enemy token.
+- Cooperative assault is recommended, but only players adjacent to Volkare at the moment of assault may join. After an assault, participants return to their original spaces; the assault itself never moves or slows Volkare.
+- If Volkare loses at least twice as many army tokens as there are players, flip his Round Order token face down; on his next turn flip it face up and skip that turn.
+- Partial kills may be combined with another player's attack only if that attack occurs before Volkare's next turn. They are discarded when his turn arrives; surplus kills do not carry forward to later slow-down attempts.
+- If all troops are eliminated, players win regardless of who initiated combat. If Volkare reaches the portal and performs another move, players lose.
+
+Quest does not specify the Return Frenzy fallback when its deck is exhausted. Its text instead says the deck should contain enough cards for Volkare to reach the portal and make his final move; no substitute behaviour has been invented.
+
+### Implementation and audit boundary
+
+Added scenario-level structured overrides, two searchable rule records, catalogue entries and regression tests. This checkpoint clarifies how each scenario modifies the shared procedures; it does not alter the combat engine. The earlier Site Description card verification remains closed.
