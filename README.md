@@ -6,7 +6,7 @@ The companion is designed to support the administrative side of solo play while 
 
 ## Project status
 
-**Version:** v0.5.349 · Core rule inheritance and pull request validation stabilisation
+**Version:** v0.5.350 · Application navigation extracted into a testable router
 **Current stage:** Core solo flows and reference implementation; Rules Reference completion pass continuing; solo scenario entries render their structured source data; four site tiles now follow Draconum in Tokens  
 **Application implementation:** Active — Reference, Play, Standard Dummy Player, scenario guides and campaign records
 
@@ -49,7 +49,7 @@ See [the source register](research/source-register.md) and [the structured sourc
 
 ## Repository structure
 
-- `research/` — source analysis, design foundations, visual identity and component guidance, architecture and domain specifications, including [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
+- `research/` — source analysis, design foundations, visual identity and component guidance, architecture and domain specifications, including the [current architecture map](research/current-architecture-map.md), [application state and rules resolution](research/application-state-and-rules-resolution.md), the [mobile wireframe](research/mobile-wireframe.md), the [interaction review](research/interaction-review.md) and the [prototype review](research/prototype-review.md).
 - `prototype/` — isolated clickable design exploration; not production application code.
 - `index.html`, `css/` and `js/` — production application shell, Reference, Play, scenario guides, campaign tracking and domain logic.
 - `research/sources/` — source-grounded rule and scenario transcriptions.
