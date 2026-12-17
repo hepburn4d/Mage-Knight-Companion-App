@@ -634,3 +634,6 @@ No new gameplay automation or UI was introduced. Site Description cards remain u
 Repository validation history note: the latest completed full validation before this checkpoint (run 1239) failed in the structured-data validator at the existing assertion that core rules remain inherited when an expansion is selected. Its scenario-guide, scoring, persistence and other preceding test steps passed. This is a separate repository issue and has not been weakened or bypassed here; the new targeted scenario-guide test and subsequent full validation remain to be confirmed.
 
 Source build advanced to v0.5.298. Validation and GitHub Pages deployment are pending verification.
+
+
+Checkpoint 116 provenance-test correction: the first targeted run caught that the scenario's top-level printed-page list had been corrected but its nested audit provenance still retained the old [28,30,31] list. Corrected the nested audit to [28,29,30], matching the official Horsemen solo section (overview/setup p.28, special rules p.29, solo end/scoring p.30). The regression assertion remains strict and checks the guide's resolved source pages. Source build advanced to v0.5.299; final validation and Pages deployment are pending.
