@@ -530,3 +530,12 @@ Source build advanced from v0.5.271 to **v0.5.272**. Validation and GitHub Pages
 ### Checkpoint 109 validation correction and build alignment
 
 The first validation attempt found a compatibility issue in the audit metadata label: an existing repository-wide assertion expects the established status value `verified_against_official_source`. The source audit itself was not disputed. The four records now preserve that stable status and carry the additional `audit_depth: full_targeted_audit_complete` field to express the expanded scope. Regression assertions were aligned with the established schema. Build advanced to **v0.5.273** after this correction; validation and Pages deployment are pending.
+
+
+## Checkpoint 110 — Solo scenario guide end-to-end sign-off (v0.5.274)
+
+Confirmed GitHub Pages deployment of v0.5.273 in run 1627 (run ID 50086871658); build, deploy and status-report jobs all succeeded. Reviewed the scenario guide renderer against the four scenario data groups and the 17-entry official solo catalogue.
+
+The review found that the guide omitted scenario Round limits, did not render shared solo procedures for the base-game, Shades of Tezla or Apocalypse Dragon data groups because their property names differ, and failed to display the singular printed-page field used by Solo Blitz. Updated the guide to expose the Round limit, normalize shared solo procedures across all four data groups (including Volkare's shared solo setup), and support singular printed-page provenance. Added regression coverage linking all 17 catalogue entries to scenario data and checking the rendered section model for all scenarios.
+
+README version metadata corrected from v0.5.272 to v0.5.274. Source build bumped to v0.5.274. Automated validation and GitHub Pages deployment for this checkpoint are pending at report creation. This is a guide/data-structure sign-off, not a physical 17-scenario table playthrough or a claim that every scenario has completed line-by-line end-to-end gameplay testing.
