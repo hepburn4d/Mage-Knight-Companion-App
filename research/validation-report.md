@@ -332,4 +332,4 @@ Added a dedicated regression suite for source coverage, X-space restriction, fix
 - Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and was not accessed.
 
-Source build advanced to v0.5.259. Validation run 1104 (workflow run ID 50077141486) passed every repository check, including the Reputation and Influence depth suite. GitHub Pages run 1535 (workflow run ID 50077139032) completed successfully for commit 6f4067c23e23233d90dcf2bb215b352727e37f0c; Jekyll build, artifact upload, Deploy to GitHub Pages and status reporting all passed.
+Source build v0.5.260. Validation run 1106 passed every repository check, including the Reputation and Influence depth suite. The final GitHub Pages run 1539 completed successfully for commit 32a70dcb7a9a9925adfd7468c3afb3f0cb6d7297; Jekyll build, artifact upload, Deploy to GitHub Pages and status reporting all passed. The application and reference cache markers are aligned to v0.5.260.
