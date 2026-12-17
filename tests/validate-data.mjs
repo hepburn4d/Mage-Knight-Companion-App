@@ -94,6 +94,14 @@ const psychicAttackLine=referenceCardsSource.split("\n").find((line)=>line.start
 assert(psychicAttackLine?.includes("assets/icons/reference/psychic-attack-type.svg"),"Psychic Attack must reference its icon");
 await readFile(new URL("../assets/icons/reference/psychic-attack-type.svg",import.meta.url),"utf8");
 
+const wallsRule = records.find((record) => record.id === "walls");
+assert(wallsRule.procedure.some((step) => step.includes("Rampaging enemies never assault a Hero across a wall")), "Walls must state that rampaging enemies cannot assault across a wall");
+const wallsReferenceLine = referenceCardsSource.split("\\n").find((line) => line.startsWith('["Walls"'));
+assert(wallsReferenceLine?.includes("rampaging enemies never attack you across a wall"), "Walls quick reference must preserve the no-assault-across-walls rule");
+const mazeLabyrinthRule = data["data/rules/lost-legion-reference.json"].records.find((record) => record.id === "maze-labyrinth");
+assert(mazeLabyrinthRule.exceptions.some((note) => note.includes("solo scenarios do not award titles")), "Maze/Labyrinth Greatest Adventurer scoring must be identified as non-solo title scoring");
+
+
 const setupRule=records.find((record)=>record.id==="game-setup");
 const roundSequenceRule=records.find((record)=>record.id==="round-sequence");
 assert(setupRule.procedure.some((step)=>step.includes("one Advanced Action card to the Unit offer")), "Game setup must account for Advanced Actions supplied by monasteries already on the map");
