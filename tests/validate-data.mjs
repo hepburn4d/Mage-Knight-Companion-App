@@ -6,6 +6,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { isRuleApplicable } from "../js/rule-applicability.mjs";
+import { opponentDataToRuleRecord } from "../js/rules.js";
 
 const jsonFiles = [
   "data/references/sources.json",
@@ -32,6 +33,23 @@ const data = Object.fromEntries(await Promise.all(jsonFiles.map(async (path) => 
   const raw = await readFile(new URL(`../${path}`, import.meta.url), "utf8");
   return [path, JSON.parse(raw)];
 })));
+
+// Rules catalogue must render structured opponent data as searchable, non-empty rules.
+const rulesCatalog = data["data/rules/catalog.json"].rules;
+const dummyTopic = rulesCatalog.find(topic => topic.id === "dummy-player");
+const proxyTopic = rulesCatalog.find(topic => topic.id === "proxy-player");
+const dummyRule = opponentDataToRuleRecord(dummyTopic, data["data/opponents/standard-dummy.json"]);
+const proxyRule = opponentDataToRuleRecord(proxyTopic, data["data/opponents/proxy-player.json"]);
+assert(dummyRule.procedure.length > 0 && dummyRule.exceptions.length > 0, "Dummy Player Rules entry must render setup, turn and solo Skill detail");
+assert(dummyRule.procedure.some(step => step.includes("initial_flip_count: 3")), "Dummy Player Rules entry must expose its three-card turn algorithm");
+assert(dummyRule.procedure.some(step => step.includes("matching crystals")), "Dummy Player Rules entry must expose the crystal-triggered additional flips");
+assert.deepEqual(dummyRule.source_pages, [14, 15], "Dummy Player Rules entry must cite Ultimate Edition printed pages 14–15");
+assert(proxyRule.procedure.length > 0 && proxyRule.exceptions.length > 0, "Proxy Player Rules entry must render its active-opponent procedures and limits");
+assert(proxyRule.procedure.some(step => step.includes("closest unconquered adventure site")), "Proxy Player Rules entry must expose green objectives");
+assert(proxyRule.procedure.some(step => step.includes("rampaging enemy")), "Proxy Player Rules entry must expose movement interruption by rampaging enemies");
+assert(proxyRule.procedure.some(step => step.includes("lowest Influence cost")), "Proxy Player Rules entry must expose interaction priorities");
+assert.deepEqual(proxyRule.source_pages, [16, 17, 18, 19], "Proxy Player Rules entry must cite Apocalypse Dragon printed pages 16–19");
+
 
 const unique = (items, label) => {
   const ids = items.map((item) => item.id);
