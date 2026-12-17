@@ -33,7 +33,7 @@ assert.match(enemy, /Hero is Knocked Out and immediately discards all non-Wound 
 assert.match(enemy, /Poison gives a Unit two Wounds/);
 assert.match(enemy, /Paralyze destroys a Unit/);
 assert.match(enemyExceptions, /Knock Out check counts Wounds added to hand during this combat only/);
-assert.match(enemy, /fortification no longer restricts targets in this phase|Fortification no longer restricts targets/);
+assert.match(enemy, /Fortifications no longer restrict targets in this phase/);
 
 const player = pvp.procedure.join(" ");
 const pvpExceptions = pvp.exceptions.join(" ");
