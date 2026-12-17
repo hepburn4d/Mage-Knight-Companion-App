@@ -444,7 +444,8 @@
           "end_condition",
           "final_turn_timing",
           "victory_condition",
-          "scoring"
+          "scoring",
+          "end_conditions"
         ],
         "audit_depth": "full_targeted_audit_complete"
       },
@@ -612,7 +613,9 @@
           "blitz_end_condition_override",
           "final_turn_timing",
           "victory_condition",
-          "inherited_scoring"
+          "inherited_scoring",
+          "end_conditions",
+          "scoring"
         ],
         "audit_depth": "full_targeted_audit_complete"
       },
@@ -861,7 +864,8 @@
           "end_condition",
           "final_turn_timing",
           "victory_condition",
-          "scoring"
+          "scoring",
+          "end_conditions"
         ],
         "audit_depth": "full_targeted_audit_complete"
       },
