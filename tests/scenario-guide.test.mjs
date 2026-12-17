@@ -183,3 +183,38 @@ const lostRelicGuideRecord = { ...lostRelicRecord, shared_rules: shades.common_s
 const lostRelicGuideSections = scenarioGuideSections(lostRelicGuideRecord);
 assert(lostRelicGuideSections.some(([name]) => name === "Higher-level character preparation"));
 assert.deepEqual(scenarioGuideSourcePages(lostRelicGuideRecord), [12, 13, 14], "Lost Relic guide provenance must include scenario and higher-level setup pages");
+
+
+// Apocalypse Dragon opening solo scenarios: source-to-data-to-guide checks.
+const soloBlitz = apocalypse.scenarios.find((scenario) => scenario.id === "solo_blitz");
+assert.equal(soloBlitz.audit.audit_depth, "full_targeted_audit_complete");
+assert.deepEqual(soloBlitz.audit.printed_pages, [24]);
+assert.equal(soloBlitz.rounds, 4);
+assert.equal(soloBlitz.setup.city_levels[0], 6);
+assert.equal(soloBlitz.starting_modifiers.fame, 1);
+assert.equal(soloBlitz.starting_modifiers.reputation, 2);
+assert.equal(soloBlitz.starting_modifiers.extra_fame_each_level_up, 1);
+assert.equal(soloBlitz.starting_modifiers.source_dice, 1);
+assert.equal(soloBlitz.starting_modifiers.unit_offer, 1);
+assert(soloBlitz.special_rules.some((rule) => rule.includes("remove both used Tactics")));
+assert.equal(soloBlitz.scoring.per_city_conquered, 10);
+assert.equal(soloBlitz.scoring.all_cities_conquered_bonus, 15);
+const soloBlitzSections = guideSectionsFor("solo_blitz", apocalypse).map(([name]) => name);
+for (const section of ["Scenario length", "Setup", "Starting modifiers", "Special rules", "End conditions", "Victory condition", "Scoring"]) assert(soloBlitzSections.includes(section), `Solo Blitz guide must show ${section}`);
+assert.deepEqual(scenarioGuideSourcePages(soloBlitz), [24]);
+
+const councilSolo = apocalypse.scenarios.find((scenario) => scenario.id === "for_the_council_solo");
+assert.equal(councilSolo.audit.audit_depth, "full_targeted_audit_complete");
+assert.deepEqual(councilSolo.audit.printed_pages, [25]);
+assert.equal(councilSolo.rounds, 3);
+assert(councilSolo.setup.countryside_tile_stack.includes("randomly select"));
+assert(councilSolo.setup.city.includes("human and Dummy"));
+assert(councilSolo.special_rules.some((rule) => rule.includes("first Day")));
+assert.equal(councilSolo.end_condition, "At the end of the second Day.");
+assert.equal(councilSolo.victory_condition, "Have Reputation +2 or higher at the end of the second Day.");
+assert.equal(councilSolo.scoring.base, "Quest points");
+assert.equal(councilSolo.scoring.add_reputation_modifier, true);
+assert.equal(councilSolo.scoring.reputation_x_space_penalty, -10);
+const councilSections = guideSectionsFor("for_the_council_solo", apocalypse).map(([name]) => name);
+for (const section of ["Scenario length", "Setup", "Special rules", "End conditions", "Victory condition", "Scoring"]) assert(councilSections.includes(section), `For the Council guide must show ${section}`);
+assert.deepEqual(scenarioGuideSourcePages(councilSolo), [25]);
