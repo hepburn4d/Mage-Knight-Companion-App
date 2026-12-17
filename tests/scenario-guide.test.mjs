@@ -306,7 +306,7 @@ assert(againstDragon.special_rules.some((rule) => rule.includes("no Destroyed Si
 assert(againstDragon.special_rules.some((rule) => rule.includes("off-map") && rule.includes("destroy a site instead")));
 assert(againstDragon.special_rules.some((rule) => rule.includes("current Round number") && rule.includes("except Control")));
 assert(againstDragon.special_rules.some((rule) => rule.includes("Magical Glade") && rule.includes("matching basic colour")));
-assert(againstDragon.special_rules.some((rule) => rule.includes("Cities are never destroyed")));
+assert(againstDragon.special_rules.some((rule) => rule.includes("Cities cannot be destroyed")));
 assert(againstDragon.special_rules.some((rule) => rule.includes("attacked in its lair for the first time")));
 assert(againstDragon.end_condition.includes("human player has one last turn") && againstDragon.end_condition.includes("Dummy Player does not"));
 assert.equal(againstDragon.victory_condition, "Defeat the Apocalypse Dragon.");
