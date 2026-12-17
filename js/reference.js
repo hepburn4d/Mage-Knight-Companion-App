@@ -23,20 +23,11 @@ let searchTerm="";
 const categorySlug=title=>String(title||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const previewText=(value,limit=112)=>{const text=String(value||"").replace(/\s+/g," ").trim();return text.length>limit?text.slice(0,limit-1).trimEnd()+"…":text;};
 function cardsView(root){
- const categories=referenceCardGroups.filter(g=>g.title);
  root.innerHTML=`<section class="panel reference-panel">
-  <header class="page-head reference-page-head">
-   <span class="eyebrow">FIELD GUIDE</span>
-   <h1 class="page-title">Reference</h1>
-   <p>Quick access to locations, abilities, enemies and expansion details.</p>
-  </header>
   <label class="reference-search-wrap">
    <span class="reference-search-icon" aria-hidden="true">⌕</span>
    <input class="search-field" id="card-search" type="search" placeholder="Search reference cards…" autocomplete="off" aria-label="Search reference cards">
   </label>
-  <nav class="reference-category-nav" aria-label="Reference categories">
-   ${categories.map(g=>`<button type="button" data-category-target="${categorySlug(g.title)}">${esc(g.title)}</button>`).join("")}
-  </nav>
   <div id="card-groups"></div>
  </section>`;
 
@@ -68,17 +59,7 @@ function cardsView(root){
    const expansionClass=/apocalypse dragon/i.test(g.title)?" reference-category-apocalypse":/quest reference/i.test(g.title)?" reference-category-quest":"";return g.title?'<details class="reference-category'+expansionClass+'" id="reference-'+categorySlug(g.title)+'" '+(q?'open':'')+'><summary class="reference-category-heading"><span class="reference-category-title">'+esc(g.title)+'</span><span class="reference-category-count">'+g.items.length+' entries</span><span class="reference-category-icon" aria-hidden="true"></span></summary><div class="reference-category-content">'+items+'</div></details>':'<section class="reference-group reference-group-contiguous">'+items+'</section>';
   }).join("")||'<div class="empty-state">No matching entries.</div>';
  };
- root.querySelector("#card-search").addEventListener("input",event=>{searchTerm=event.target.value;draw();root.querySelector(".reference-category-nav").hidden=!!searchTerm.trim();const input=root.querySelector("#card-search");input.focus();input.setSelectionRange(searchTerm.length,searchTerm.length);});
- root.querySelector(".reference-category-nav").addEventListener("click",event=>{
-  const button=event.target.closest("[data-category-target]");
-  if(!button)return;
-  const category=root.querySelector("#reference-"+button.dataset.categoryTarget);
-  if(!category)return;
-  category.open=true;
-  const top=category.getBoundingClientRect().top+window.scrollY-8;
-  window.scrollTo({top:Math.max(0,top),behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
-  root.querySelectorAll(".reference-category-nav button").forEach(item=>item.classList.toggle("active",item===button));
- });
+ root.querySelector("#card-search").addEventListener("input",event=>{searchTerm=event.target.value;draw();const input=root.querySelector("#card-search");input.focus();input.setSelectionRange(searchTerm.length,searchTerm.length);});
  draw();
  // When a category opens, bring its heading to the top of the viewport.
  root.addEventListener("toggle",event=>{
