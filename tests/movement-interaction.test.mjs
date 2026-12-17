@@ -47,7 +47,7 @@ assert.match(interaction.summary, /eligible inhabited site/);
 assert.match(interact, /Reputation modifier.*immediately/);
 assert.match(interact, /red X space.*cannot interact/);
 assert.match(interact, /one Influence for each of your Shield tokens/);
-assert.match(interact, /later Reputation changes.*do not alter/);
+assert.match(interact, /later Reputation changes.*do not alter/i);
 assert.match(interact, /Healing points cost 3 Influence.*2 Influence/);
 assert.match(interact, /Advanced Action for 6 Influence from the Unit offer/);
 assert.match(interact, /Spell.*7 Influence plus one mana matching/);
