@@ -46,7 +46,7 @@ assert.match(turn.procedure.join(" "), /Movement, then a single Action/);
 assert.match(turn.procedure.join(" "), /Unspent Move and Influence points.*lost/);
 assert.match(turn.procedure.join(" "), /Standard Rest/);
 assert.match(turn.procedure.join(" "), /Slow Recovery/);
-assert.match(turn.procedure.join(" "), /reroll and return any Source dice/);
+assert.match(turn.procedure.join(" "), /Reroll and return any Source dice/);
 assert.match(turn.exceptions.join(" "), /Forfeiting the turn.*does not grant the occupied space's benefit/);
 
 console.log("Ultimate Edition core setup, round sequence and player-turn depth assertions passed.");
