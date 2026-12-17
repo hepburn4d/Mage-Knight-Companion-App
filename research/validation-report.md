@@ -671,3 +671,12 @@ Source cross-check: Standard Dummy Player, Ultimate Edition rulebook printed pag
 This is a presentation integration and targeted source cross-check, not a claim that every possible Proxy Player/map-state decision has been automated. The physical map remains authoritative; the app must not invent map distances or paths.
 
 Source build advanced to v0.5.309. Validation and Pages deployment require CI confirmation.
+
+
+## Checkpoint 119 — Reference section hierarchy and Lost Legion styling (v0.5.310)
+
+- Moved the Cities reference category ahead of Enemy movement, keeping category content and city data unchanged.
+- Applied the Lost Legion purple expansion treatment to the Enemy movement category heading and outer category surface.
+- Reused the established expansion palette; Apocalypse Dragon and Quest reference categories are unchanged.
+- Updated reference module cache versions and the visible build version.
+- Validation note: validation run 1291 failed at the core-rule inheritance assertion in tests/validate-data.mjs:205; all preceding checks, including Dummy and Proxy Player tests, passed. The Pages workflow for v0.5.309 completed successfully.
