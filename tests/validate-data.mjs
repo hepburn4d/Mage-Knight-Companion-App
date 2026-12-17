@@ -487,9 +487,9 @@ for(const [id,pages] of Object.entries(volkarePages)){
   for(const dimension of ["end_conditions","victory_condition","scoring"]){assert(scenario.audit.dimensions.includes(dimension),`${id} audit must cover ${dimension}`);}
   assert(scenario.end_conditions?.length>=2,`${id} must retain its scenario end outcomes`);
   assert(scenario.victory_condition,`${id} must state the victory test`);
-  assert.equal(scenario.scoring_scope,"standalone_scenario"===scenario.scoring_scope?"standalone_scenario":scenario.scoring_scope,`${id} scoring scope must be explicit`);
+  assert(["standalone_scenario","standalone_scenario_inherits_epic_scoring"].includes(scenario.scoring_scope),`${id} scoring scope must be explicit`);
   assert.equal(scenario.campaign_modifiers?.applied,false,`${id} must not silently apply campaign scoring`);
-  assert.deepEqual(scenario.scoring.race_multiplier_by_level,{Fair:1,Tight:1.5,Thrilling:2},`${id} must map the Race Level multiplier`);
+  if(id!=="volkares_return_blitz") assert.deepEqual(scenario.scoring.race_multiplier_by_level,{Fair:1,Tight:1.5,Thrilling:2},`${id} must map the Race Level multiplier`);
 }
 assert.equal(volkareById.volkares_return_epic.scoring.city_conquered,20,"Return scores 20 for conquering its city");
 assert.equal(volkareById.volkares_return_epic.scoring.volkare_defeated_bonus_by_combat_level.Daring,30);
@@ -500,6 +500,7 @@ assert(volkareById.volkares_return_epic.scoring.volkare_defeat_bonus_formula.inc
 assert.equal(volkareById.volkares_return_epic.end_conditions.find(x=>x.condition.includes("Round 6"))?.result,"defeat");
 assert.equal(volkareById.volkares_return_blitz.rounds,4);
 assert.equal(volkareById.volkares_return_blitz.scoring_inherits_from,"volkares_return_epic");
+assert.equal(volkareById.volkares_return_blitz.scoring_scope,"standalone_scenario_inherits_epic_scoring");
 assert.equal(volkareById.volkares_return_blitz.end_conditions.find(x=>x.condition.includes("Round 4"))?.result,"defeat");
 assert(!volkareById.volkares_return_blitz.end_conditions.some(x=>x.condition.includes("Round 6")),"Return Blitz must inherit Epic end conditions with its four-Round limit");
 assert.equal(volkareById.volkares_quest.scoring.conquered_city_bonus,5,"Quest scores five points per conquered city");
