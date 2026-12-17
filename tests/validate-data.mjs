@@ -42,7 +42,7 @@ const dummyRule = opponentDataToRuleRecord(dummyTopic, data["data/opponents/stan
 const proxyRule = opponentDataToRuleRecord(proxyTopic, data["data/opponents/proxy-player.json"]);
 assert(dummyRule.procedure.length > 0 && dummyRule.exceptions.length > 0, "Dummy Player Rules entry must render setup, turn and solo Skill detail");
 assert(dummyRule.procedure.some(step => step.includes("initial_flip_count: 3")), "Dummy Player Rules entry must expose its three-card turn algorithm");
-assert(dummyRule.procedure.some(step => step.includes("matching crystals")), "Dummy Player Rules entry must expose the crystal-triggered additional flips");
+assert(dummyRule.procedure.some(step => step.includes("crystals of that colour")), "Dummy Player Rules entry must expose the crystal-triggered additional flips");
 assert.deepEqual(dummyRule.source_pages, [14, 15], "Dummy Player Rules entry must cite Ultimate Edition printed pages 14–15");
 assert(proxyRule.procedure.length > 0 && proxyRule.exceptions.length > 0, "Proxy Player Rules entry must render its active-opponent procedures and limits");
 assert(proxyRule.procedure.some(step => step.includes("closest unconquered adventure site")), "Proxy Player Rules entry must expose green objectives");
