@@ -63,6 +63,6 @@ assert.match(pvpExceptions, /Portal and City spaces/);
 assert.match(pvpExceptions, /Fully Attending consumes the defender's next turn/);
 assert.match(pvpExceptions, /Partially Attending leaves the defender vulnerable/);
 assert.match(pvpExceptions, /Ranged and Siege Attack Blocks reduce the attack by 1 per 2 Block/);
-assert.match(pvpExceptions, /Five Melee damage can steal an eligible Artifact/);
+assert.match(pvpExceptions, /Each Artifact stolen during Melee Attacks costs 5 damage/);
 
 console.log("Ultimate Edition enemy combat and Player versus Player combat depth assertions passed.");
