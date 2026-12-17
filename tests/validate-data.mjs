@@ -636,3 +636,29 @@ const coopVolkareRule=lostLegionRules.find(record=>record.id==="combat-versus-vo
 assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative assault outcome")));
 assert(coopVolkareRule.procedure.some(x=>x.includes("Cooperative defense")));
 assert(coopVolkareRule.procedure.some(x=>x.includes("Simultaneous planning")));
+
+// Checkpoint 89 — cooperative skills and out-of-turn coordination.
+const coopPlay=volkareSolo.common.cooperative_play;
+assert.deepEqual(coopPlay.printed_pages,[6,9]);
+assert(coopPlay.skills.replacement.includes("replace competitive interactive Skills"));
+assert(coopPlay.skills.initiation.includes("own turn"));
+assert(coopPlay.skills.secondary.includes("one other player"));
+assert(coopPlay.skills.expiry.includes("end of the Round"));
+assert(coopPlay.skills.solo.includes("next turn only"));
+assert(coopPlay.out_of_turn_coordination.before_turn_effects.includes("between any two of your turns"));
+assert(coopPlay.out_of_turn_coordination.before_turn_effects.includes("not in the middle"));
+assert(coopPlay.out_of_turn_coordination.prohibited_windows.includes("After your last turn of the Round"));
+assert(coopPlay.out_of_turn_coordination.no_other_actions.includes("cannot take other actions"));
+assert.equal(coopPlay.out_of_turn_coordination.combat_attention.includes("mandatory"),true);
+assert(coopPlay.out_of_turn_coordination.full_attendance_requirements.includes("At least one non-Wound card must be in hand"));
+assert(coopPlay.out_of_turn_coordination.full_attendance_permitted.some(x=>x.includes("one mana die from the Source")));
+assert(coopPlay.out_of_turn_coordination.partial_attendance.some(x=>x.includes("Turn crystals into mana")));
+assert(coopPlay.out_of_turn_coordination.never_permitted.some(x=>x.includes("reveal a new map tile")));
+assert(coopPlay.competitive_boundaries.prohibited.some(x=>x.includes("Player-versus-player combat")));
+assert(coopPlay.competitive_boundaries.prohibited.some(x=>x.includes("Cooperative assaults")));
+assert(coopPlay.competitive_boundaries.prohibited.some(x=>x.includes("only the part benefiting the owner")));
+const coopSkillRecord=lostLegionRules.find(record=>record.id==="cooperative-skills");
+assert(coopSkillRecord.procedure.some(x=>x.includes("one other player")));
+const attendanceRecord=lostLegionRules.find(record=>record.id==="out-of-turn-effects-and-combat-attendance");
+assert(attendanceRecord,"Missing searchable out-of-turn combat attendance reference");
+assert(lostLegionCatalog.some(rule=>rule.id==="out-of-turn-effects-and-combat-attendance"&&rule.record_ids.includes("out-of-turn-effects-and-combat-attendance")));
