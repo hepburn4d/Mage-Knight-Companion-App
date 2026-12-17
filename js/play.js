@@ -47,9 +47,9 @@ root.innerHTML=`<section class="panel dashboard-panel">
 <div class="reputation-block"><div class="reputation-head"><label class="field-label">Reputation</label></div><div class="reputation-slider"><div class="reputation-track" style="--rep-index:${reputationIndex}">${reputation.map((r,i)=>`<button type="button" class="rep-space ${i===reputationIndex?"active":""} ${i===0?"rep-blocked":""}" data-rep-index="${i}" aria-label="Reputation ${r}, space ${i+1}" aria-pressed="${i===reputationIndex}">${r}</button>`).join("")}</div></div></div>
 </section>
 ${dummyPanel}
-<section class="dashboard-footer">${button("Final scoring","final-scoring","primary")}</section>
+<section class="dashboard-footer">${button("End the game / Calculate score","final-scoring","primary")}</section>
 ${!session.dummy&&session.opponent==="volkare"?`<div id="volkare-tracker"></div>`:""}
-<section class="dashboard-footer"><span class="muted">Session saved on this device</span>${button("End session","end-session")}</section>`;
+`;
 if(session.opponent==="volkare")renderVolkare(root,true);
  root.querySelectorAll("[data-action]").forEach(b=>b.onclick=()=>action(root,b.dataset.action));
 root.querySelectorAll(".dummy-colour-select").forEach(select=>{const syncColour=()=>{select.classList.remove("colour-red","colour-green","colour-blue","colour-white");select.classList.add(`colour-${select.value}`);};select.addEventListener("change",syncColour);syncColour();});
@@ -84,7 +84,7 @@ function renderFinalScoring(root){
  ${!questMode&&!unsupported?`<section class="panel scoring-section"><h2>Base score</h2><p class="muted">Fame currently recorded on your tracker.</p><strong class="scoring-base-value">${Number(session.fame)||0} Fame</strong></section>`:""}
  ${achievementFields}${scenarioSection}
  ${unsupported?scoreField("manualTotal","Final score from the rulebook",stored.manualTotal??session.fame):""}
- <section class="panel scoring-total"><h2>Calculated final score</h2><div id="final-score-breakdown" aria-live="polite"></div><div class="final-score-number"><span>Total</span><strong id="final-score-total">0</strong></div>${session.campaign?button("Continue to campaign result","campaign-complete","primary"):""}${button("End session","end-session","secondary")}</section>`;
+ <section class="panel scoring-total"><h2>Calculated final score</h2><div id="final-score-breakdown" aria-live="polite"></div><div class="final-score-number"><span>Total</span><strong id="final-score-total">0</strong></div>${session.campaign?button("Continue to campaign result","campaign-complete","primary"):""}</section>`;
  root.querySelector('[data-action="campaign-complete"]')?.addEventListener("click",()=>renderCampaignResult(root));
  root.querySelector('[data-action="end-session"]').onclick=()=>action(root,"end-session");
  const update=()=>{const current={};root.querySelectorAll("[data-score-input]").forEach(el=>{current[el.dataset.scoreInput]=el.type==="checkbox"?el.checked:el.value;});const calculated=unsupported?{total:Number(current.manualTotal)||0,achievements:[],bonuses:[]}:calculateScenarioScore({fame:session.fame,scoring,achievements:current,bonusInputs:current,reputationModifier:reputationModifiers[session.reputationIndex]??0,reputationOnX:session.reputationIndex===0,manualAdjustment:Number(current.manualAdjustment)||0});session.finalScoring={inputs:current,manualAdjustment:Number(current.manualAdjustment)||0,total:calculated.total,updatedAt:new Date().toISOString()};saveSession(session);const lines=[...(calculated.achievements||[]),...(calculated.bonuses||[])];root.querySelector("#final-score-breakdown").innerHTML=`<div class="score-breakdown-row"><span>${questMode?"Base quest points":"Base Fame"}</span><strong>${questMode?Number(current.questPoints)||0:Number(session.fame)||0}</strong></div>${lines.map(line=>`<div class="score-breakdown-row"><span>${esc(line.label)}</span><strong>${line.value>0?"+":""}${line.value}</strong></div>`).join("")}`;
