@@ -81,17 +81,74 @@
       }
     },
     "combat": {
-      "target": "Volkare's troops, not Volkare himself",
-      "defeat_condition": "Eliminate all of Volkare's troops.",
-      "phases": [
-        "Roll die for Volkare's attack",
-        "Ranged and Siege attacks target troops",
-        "Remaining troops and Volkare attack; block",
-        "Assign damage from unblocked attacks",
-        "Attack effects target troops"
+      "source_id": "lost_legion_rulebook_2013",
+      "printed_pages": [
+        7,
+        8
       ],
-      "arcane_immunity": true,
-      "terrain_and_fortification_ignored_when_volkare_attacks": true
+      "target": "Volkare's troops; Volkare himself cannot be targeted by player attacks.",
+      "defeat_condition": "All of Volkare's troops must be eliminated. If all are eliminated in the Ranged and Siege Attack phase, Volkare is defeated immediately and combat ends.",
+      "troop_fortification": "Volkare's troops are not fortified by default. They are fortified if Volkare is at a fortified site or if the assaulting player attacks across a wall. Apply the normal Fortified restrictions to Ranged/Siege attacks.",
+      "phases": [
+        {
+          "name": "Volkare attack roll",
+          "rule": "Before combat, roll Volkare's mana die and place it by the matching symbol on his token to determine his personal attack."
+        },
+        {
+          "name": "Ranged and Siege Attack",
+          "rule": "Player attacks target one or more of Volkare's troops, never Volkare. If all troops are eliminated in this phase, Volkare is defeated immediately."
+        },
+        {
+          "name": "Block",
+          "rule": "Remaining troops and Volkare each attack. Block each attack separately, in any order."
+        },
+        {
+          "name": "Assign Damage",
+          "rule": "Assign damage from each unblocked troop attack and Volkare's attack separately, in any order. Volkare's attack is Brutal and has Assassination: its damage cannot be assigned to Units."
+        },
+        {
+          "name": "Attack",
+          "rule": "Player attacks of any type target Volkare's troops, not Volkare. If all troops are eliminated, Volkare is defeated."
+        }
+      ],
+      "volkare_attack": {
+        "brutal": true,
+        "assassination": true,
+        "damage_assignment": "Damage from Volkare's personal attack cannot be assigned to Units.",
+        "variation": "Element, strength and other abilities depend on the mana-die result."
+      },
+      "arcane_immunity": {
+        "immune_to": "All special effects that would destroy Volkare, prevent him from attacking, or otherwise affect him.",
+        "does_not_make_targetable": false
+      },
+      "assaulting_volkare": {
+        "trigger": "A player uses an action to attack Volkare, moving to his space as for an attack on another player; Underground Attack may also be used.",
+        "counts_as": "An assault (including for Heroes Unit effects).",
+        "reputation_loss": false,
+        "rampaging_enemies": "Any rampaging enemies provoked by the assaulting player's movement join the battle and are tracked separately. Uneliminated rampaging enemies do not affect whether Volkare is defeated.",
+        "fortified": "If Volkare is at a fortified space, or the player attacks across a wall, Volkare's troops are fortified.",
+        "not_defeated": "The attacking player returns to the space attacked from for free; if it is unsafe, resolve forced withdrawal.",
+        "defeated": "Remove Volkare's figure from the map and move the assaulting figure into his space.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          7
+        ]
+      },
+      "volkare_attacks_hero": {
+        "terrain": "Volkare may attack regardless of terrain and other map features.",
+        "rampaging_enemies": "His attack never provokes rampaging enemies.",
+        "fortification": "Ignore site fortifications and walls; the Hero is not protected by either.",
+        "flee_or_fight": "The scenario determines the consequences of fleeing; choosing to face Volkare uses the standard Volkare combat.",
+        "attention": "The attacked player may take their full turn in advance, flip their Round Order token and perform their End of Turn sequence, then skip their next turn. If they decline, they cannot use their normal mana die or once-per-turn skills and do not perform End of Turn.",
+        "flipped_token": "Volkare may attack a player whose Round Order token is already face down. That player cannot choose to take a full turn in advance.",
+        "forced_withdrawal": "After combat, the player never withdraws merely because Volkare moved onto their space; forced withdrawal is a separate scenario/movement consequence.",
+        "source_id": "lost_legion_rulebook_2013",
+        "printed_pages": [
+          7,
+          8
+        ]
+      },
+      "source_note": "The four combat phases follow normal enemy combat. Cooperative assaults/defenses have additional rules on printed pp.7–8 and are not collapsed into the solo procedure."
     }
   },
   "scenarios": [
