@@ -600,3 +600,8 @@ summary,
 .dummy-draw-pile-dialog{width:min(340px,calc(100vw - 40px));max-height:min(70vh,520px);overflow-y:auto;padding:14px;border:1px solid #a89068;border-radius:7px;background:#f3ebd9;box-shadow:0 12px 36px #0006}
 .dummy-remaining-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
 .dummy-remaining-cards .dummy-card-pull{flex:0 0 30px;width:30px;height:42px;box-shadow:none}
+
+
+/* Stack the early-exit action beneath Final score · v0.5.249 */
+.dashboard-end-actions{display:flex;flex-direction:column;gap:8px}
+.dashboard-end-actions>*{width:100%;flex:0 0 auto}
