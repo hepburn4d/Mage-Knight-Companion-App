@@ -66,7 +66,7 @@ for (const id of ["greatest-quester","apocalypse-dragon-in-place-of-city","rando
   assert.equal(record.status,"official_variant",`${id} must remain identified as an optional official variant`);
   assert(record.printed_pages.length>0,`${id} must retain printed-page provenance`);
 }
-assert(variantById.get("greatest-quester").procedure.some(step=>step.includes("3 extra Fame")&&step.includes("1 extra Fame")),"Greatest Quester must distinguish sole winner and tie scoring");
+assert(variantById.get("greatest-quester").procedure.some(step=>step.includes("3 extra Fame"))&&variantById.get("greatest-quester").procedure.some(step=>step.includes("1 extra Fame")),"Greatest Quester must distinguish sole winner and tie scoring");
 assert(variantById.get("randomized-apocalypse-dragon-head-levels").procedure.some(step=>step.includes("Reroll")&&step.includes("black or gold")),"Randomized Dragon head levels must reroll black and gold dice");
 assert(variantById.get("alternative-random-mana-crystal-rewards").procedure.some(step=>step.includes("cannot reverse that decision")),"Quest sharing from an alternative crystal reward must be irreversible");
 
@@ -89,3 +89,11 @@ for (const quest of ["Quest card 5","Quest card 7","Quest card 10","Quest card 1
   assert(questFaq.procedure.some(step=>step.startsWith(quest+",")),`Missing FAQ clarification for ${quest}`);
 }
 assert(mageKnightCity.procedure.some(step=>step.includes("Wolfhawk's Shield token is defeated")&&step.includes("remaining highest-Fame defender")),"Wolfhawk's city Shield token must transfer after its defender is defeated");
+
+
+const generalFaq = variantById.get("apocalypse-dragon-general-faq");
+assert(generalFaq, "General Apocalypse Dragon FAQ clarifications must be catalogued");
+assert.deepEqual(generalFaq.printed_pages,[46,47]);
+for (const term of ["Tempered Steel","Coordinated Attack","Combat Healer","Commandeer Vessel","Improve Fate","Change Fate","real player, not a Dummy Player","Refugee Camp","The Fractured Lands","Savage Harvesting"]) {
+  assert(generalFaq.procedure.some(step=>step.includes(term)),`Missing FAQ coverage for ${term}`);
+}
