@@ -64,8 +64,8 @@
         "Choose Tactics in ascending Fame order, lowest Fame first. For a tie, the player whose Round Order token is in the lower position in the Round Order column chooses first. Follow any 'when you take this Tactic' instruction immediately.",
         "Rearrange Round Order tokens by Tactic number, lowest number first. Set aside any unclaimed Tactics.",
         "Players take turns in the new Round Order, from top to bottom, then repeat from the top.",
-        "If a player's Deed deck is empty at the start of their turn, they may announce End of Round instead of taking that turn. If they do, each other player takes one final turn and then the Round ends. The separate Player Turn rules determine when an empty deck makes the announcement mandatory.",
-        "At the end of each player's turn, check the scenario's end conditions. Some scenarios give all players one final turn after the condition is met; follow the scenario's exact timing.",
+        "If a player's Deed deck is empty at the start of their turn, they may announce End of Round instead of taking that turn. If they announce it, they do not take a turn and each other player takes one final turn before the Round ends. The separate Player Turn rules determine when announcing is mandatory.",
+        "At the end of each player's turn, check the scenario's end conditions. Some scenarios give all players one final turn after the condition is met; follow the exact scenario timing.",
         "If End of Round has been announced and a scenario end condition is also met, players take their final turns according to whichever event occurred first. No effects may be played after a player's last turn of the Round, including effects normally usable during another player's turn.",
         "On a player's last turn of a Round, any effect increasing their Hand limit the next time they draw cards carries over to the start of the next Round.",
         "After the Round ends, check the scenario's Round limit and outcome instructions. If the game is not over, prepare the next Round."
@@ -112,7 +112,12 @@
         "A player with an empty Deed deck and no cards in hand must announce End of Round if it has not already been announced; with cards remaining in hand, the player may announce or continue. See A Player's Turn.",
         "Scenario end conditions and final-turn instructions take precedence over the generic Round ending; if both Round end and scenario end occur, the earlier event determines the final-turn procedure.",
         "No effects may be played after a player's last turn of the Round, even effects normally usable during another player's turn.",
-        "For a Fame tie when choosing Tactics, the lower-positioned Round Order token chooses first; in the first Round this means the player who selected their Hero last."
+        "For a Fame tie when choosing Tactics, the lower-positioned Round Order token chooses first; in the first Round this means the player who selected their Hero last.",
+        "When a player announces End of Round, that player does not take a turn; every other player takes one final turn, then the Round ends.",
+        "The End of Round announcement is only available at the start of a turn when the Deed deck is empty. If the player's hand is also empty, the announcement is mandatory; otherwise it is optional.",
+        "A player who announces End of Round does not perform End of Turn cleanup or claim the occupied space's benefit. No further cards, Skills or Unit abilities may be used by that player.",
+        "The scenario's own end condition and timing govern the last-turn sequence. If End of Round and a scenario end condition both occur, follow whichever event occurred first.",
+        "No effects may be played after a player's final turn of the Round, even effects normally usable during another player's turn."
       ],
       "related_rule_ids": [
         "game-flow",
@@ -125,7 +130,7 @@
         "dummy-player"
       ],
       "status": "official_rule",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "id": "deed-cards",
@@ -1536,6 +1541,192 @@
       "status": "official_rule",
       "version": "1.0.0",
       "supporting_source_ids": [
+        "mage_knight_rules_faq_2026"
+      ]
+    },
+    {
+      "id": "end-of-round",
+      "title": "End of the Round",
+      "category": "round_flow",
+      "summary": "A player with an empty Deed deck may announce End of Round instead of taking their turn. They do not take a turn or complete End of Turn cleanup; every other player takes one final turn, then the Round ends. Scenario end conditions may alter the final-turn timing.",
+      "procedure": [
+        "At the start of your turn, check whether your Deed deck is empty. If it is not empty, you cannot announce End of Round.",
+        "If your Deed deck is empty but you have cards in your hand, you may either announce End of Round or take your turn.",
+        "If both your Deed deck and hand are empty, you must announce End of Round if it has not already been announced. If another player has already announced it, you must forfeit your turn.",
+        "When you announce End of Round, you do not take a turn. You cannot play cards, use Skills or Units, or complete the normal End of Turn sequence. In particular, you do not gain a Magical Glade benefit by ending the Round there.",
+        "After the announcement, each other player takes one final turn. When those turns are complete, the Round ends.",
+        "No effects may be played after a player's last turn of the Round, including effects normally usable during another player's turn.",
+        "At the end of the Round, all players' Deed cards are gathered for the next Round: cards in hand, discard pile and Deed deck are shuffled together, including Wounds and cards gained from Level Ups or combat rewards.",
+        "At the start of the next Round, flip the Day/Night board, reset the Source, refresh the Unit, Advanced Action and Spell offers, and display the appropriate Tactics.",
+        "Each player Readies all Units, including Wounded Units (this does not Heal them), flips face up their Skills and Banner Artifacts, and may return assigned Banner Artifacts to their Deed deck.",
+        "Players choose Tactics in ascending Fame order, lowest Fame first. For ties, the player whose Round Order token is lower in the order chooses first. Reorder Round Order tokens by Tactic number.",
+        "After Round preparation and Tactic selection, the next Round begins. If the scenario's Round limit has been reached or its end condition has been met, follow that scenario's outcome instructions instead."
+      ],
+      "keywords": [
+        "End of Round",
+        "empty Deed deck",
+        "final turn",
+        "Round limit",
+        "Day/Night",
+        "Ready Units",
+        "Wounds",
+        "Tactics",
+        "Round Order"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        4,
+        5,
+        6
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The first Round skips Round preparation because it was completed during setup.",
+        "A player with an empty Deed deck and cards in hand may choose to announce End of Round or continue; with no cards in hand, announcing is mandatory.",
+        "Announcing End of Round forfeits that player's turn and all End of Turn benefits and cleanup.",
+        "All players other than the announcing player receive one final turn. The scenario description may define a different end trigger or a final-turn procedure.",
+        "Wounds and cards gained during the Round are shuffled with the rest of the Deed cards for the next Round; they are not removed simply because the Round ended.",
+        "Wounded Units are Readied at the start of the next Round but remain Wounded.",
+        "Compendium clarification: all End-of-Round steps are mandatory. Once End of Round is announced, no further effects may be used; cooperative/competitive Skill tokens in the centre are returned to their owners as the stated exception.",
+        "Compendium clarification: competitive Skills and interactive Spells already in effect continue to apply, but after End of Round is announced they cannot newly affect other players.",
+        "Compendium clarification: if a player gains enough Fame during partially attended PvP combat to Level Up, then announces End of Round on their next turn, the Level Up is processed at the end of their first turn in the new Round."
+      ],
+      "related_rule_ids": [
+        "round-sequence",
+        "player-turn",
+        "end-of-turn",
+        "using-units",
+        "using-skills",
+        "game-flow"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
+        "mage_knight_rules_faq_2026"
+      ]
+    },
+    {
+      "id": "final-scoring",
+      "title": "Standard Achievement Scoring",
+      "category": "scoring",
+      "summary": "After the game ends, calculate the standard Achievement categories from the cards and tokens the player has retained. These are separate from each scenario's goal, victory conditions and additional scoring bonuses.",
+      "procedure": [
+        "Take the player's cards from their hand, discard pile and Deed deck and sort them by type before counting the Achievement categories. Cards thrown away during the game are out of the game and do not count.",
+        "Greatest Knowledge: score 2 Fame for each Spell and 1 Fame for each Advanced Action in the player's deck. The highest category score earns +3 Fame; tied players earn +1 Fame, except a tie between players who scored zero.",
+        "Greatest Leader: score Fame equal to the total level of all the player's Units. Each Wounded Unit contributes half its level, rounded down, before the values are summed. The highest category score earns +3 Fame; tied players earn +1 Fame.",
+        "Greatest Adventurer: score 2 Fame for each Shield token the player has on an adventure site. The highest category score earns +3 Fame; tied players earn +1 Fame.",
+        "Greatest Loot: score 2 Fame for each Artifact in the player's deck or assigned to their Units, plus 1 Fame for every two crystals in their Inventory. The highest category score earns +3 Fame; tied players earn +1 Fame.",
+        "Greatest Conqueror: score 2 Fame for each Shield token the player has on a Keep, Mage Tower or Monastery. The highest category score earns +3 Fame; tied players earn +1 Fame.",
+        "Greatest Beating: lose 2 Fame for each Wound card in the player's deck (not Wounds on Units). The player who loses the most Fame this way loses an additional 3 Fame; if tied, each loses 1 Fame, except when the tie is between players with no Wounds.",
+        "After adding the standard Achievement values and title bonuses, apply the scenario's own additional scoring rules and determine victory using that scenario's stated conditions."
+      ],
+      "keywords": [
+        "Final Scoring",
+        "Achievements",
+        "Greatest Knowledge",
+        "Greatest Leader",
+        "Greatest Adventurer",
+        "Greatest Loot",
+        "Greatest Conqueror",
+        "Greatest Beating",
+        "Fame",
+        "titles"
+      ],
+      "source_id": "ultimate_edition_walkthrough_2018",
+      "printed_pages": [
+        19
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "The standard Achievement categories are a common scoring layer; they do not replace scenario-specific goal points or victory conditions.",
+        "Wounded Units contribute half their Unit level, rounded down individually, to Greatest Leader. The Compendium records this as the official interpretation; halving the combined Unit total is described there only as a house rule.",
+        "Shield tokens on unconquered Cities do not count toward final scoring.",
+        "Cards thrown away during the game are out of the game and do not count toward final scoring.",
+        "A scenario that says 'award no titles' still uses the category scoring but omits the extra title bonus for winning each category.",
+        "In cooperative scenarios, the scenario may select the best category score among players rather than summing all players' category values; follow that scenario's instructions."
+      ],
+      "related_rule_ids": [
+        "scenario-scoring",
+        "round-sequence",
+        "wounds-healing",
+        "end-of-round",
+        "fame-level-progression"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "ultimate_edition_rulebook_2018",
+        "mage_knight_rules_faq_2026"
+      ]
+    },
+    {
+      "id": "scenario-scoring",
+      "title": "Scenario-Specific Final Scoring",
+      "category": "scoring",
+      "summary": "Scenario scoring is layered on top of, or modifies, standard Achievement scoring. Apply only the scoring rules for the scenario being played; solo, cooperative and competitive conquest scenarios do not share identical victory tests or bonuses.",
+      "procedure": [
+        "Full Conquest: apply standard Achievement scoring. In addition, score 7 Fame for each City where the player is the leader, and 4 Fame for each City where the player has at least one Shield but is not the leader. The player with the most Fame from these City points gains +5 Fame as Greatest City Conqueror (+2 if tied). The mission succeeds if all Cities are conquered; the player with the most Fame wins whether or not the mission succeeded.",
+        "Blitz Conquest uses the Full Conquest Achievement and conquered-City scoring framework, with the Blitz scenario's own setup and four-Round length.",
+        "Solo Conquest: take the Hero's Fame as the base, then apply standard Achievement scoring but award no titles. Add 10 points for each City conquered, +15 if all Cities are conquered, +30 for each Round finished before the Round limit, 1 point for each Dummy Player Deed card not yet flipped this Round, and +5 if End of Round was not announced in the last Round. Victory requires defeating all Cities; otherwise the mission is failed, though the score may still be counted.",
+        "Full Cooperation: take the lowest Fame among the players as the team's base score. Apply standard Achievements, but in each category count only the player with the highest category score (or the most negative score for Greatest Beating); award no titles. Add 10 points for each City conquered, +10 if every player is leader of at least one conquered City, +15 if all Cities are conquered, +30 for each Round finished before the Round limit, 1 point for each Dummy Player Deed card not yet flipped this Round, and +5 if End of Round was not announced in the last Round. The team succeeds only if all Cities are conquered.",
+        "Blitz Cooperation inherits the Full Cooperation scoring framework, subject to the Blitz Cooperation scenario's listed modifications.",
+        "For Solo and Cooperative scenarios, an 'all Cities conquered' bonus refers only to the Cities that were meant to be in play for that scenario.",
+        "After applying the scenario scoring, determine success or failure separately from the numerical score whenever the scenario defines a goal-based outcome."
+      ],
+      "keywords": [
+        "Full Conquest",
+        "Blitz Conquest",
+        "Solo Conquest",
+        "Full Cooperation",
+        "Blitz Cooperation",
+        "scenario scoring",
+        "City leader",
+        "Dummy Player",
+        "Round limit",
+        "all Cities conquered"
+      ],
+      "source_id": "ultimate_edition_rulebook_2018",
+      "printed_pages": [
+        19,
+        20
+      ],
+      "applies_to": [
+        "base_game",
+        "lost_legion",
+        "krang",
+        "shades_of_tezla"
+      ],
+      "exceptions": [
+        "Unconquered Cities do not award final City Shield points, even if Shield tokens were placed on their City cards.",
+        "In Solo Conquest, standard Achievement category points remain, but the title bonuses are omitted.",
+        "In Full Cooperation, the lowest player's Fame is the team's base; only the best category score is counted in each Achievement category, and no titles are awarded.",
+        "For Solo and Cooperative all-Cities bonuses, count only Cities that were intended to be in play for that scenario.",
+        "Compendium clarification: Greatest Leader counts each Wounded Unit at half its level rounded down before summing; the alternative of halving the total is only a suggested house rule.",
+        "Compendium clarification: Shield tokens on unconquered Cities do not count during final scoring.",
+        "Compendium clarification: 'award no titles' removes the extra category-winner title points, not the underlying Achievement category points.",
+        "Compendium clarification: thrown-away cards are out of the game and are excluded from final scoring."
+      ],
+      "related_rule_ids": [
+        "final-scoring",
+        "round-sequence",
+        "end-of-round",
+        "wounds-healing"
+      ],
+      "status": "official_rule",
+      "version": "1.0.0",
+      "supporting_source_ids": [
+        "ultimate_edition_walkthrough_2018",
         "mage_knight_rules_faq_2026"
       ]
     }
