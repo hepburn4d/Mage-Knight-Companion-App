@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-17  
 **Repository:** `hepburn4d/Mage-Knight-Companion-App`  
-**Application version:** v0.5.223
+**Application version:** v0.5.224
 
 ## Automated validation
 
@@ -89,3 +89,8 @@ Checkpoint 86 validation: [run 917](https://github.com/hepburn4d/Mage-Knight-Com
 ## Checkpoint 87 — General Volkare combat
 
 Official Lost Legion printed pp.6–8 audited. Added target restrictions, four combat phases, Brutal/Assassination, Arcane Immunity, fortification rules, separate player-assault and Volkare-attack procedures, advance-turn choice and forced-return handling. Searchable reference and regression tests added. No combat engine behaviour changed. Validation passed in GitHub Actions run 927 on commit `d4f82715bcc850b2a185a636b4bde23036c7a9b6`. All syntax, opponent transition, scenario inheritance, campaign, scoring, session persistence and structured-data checks passed.
+
+
+## Checkpoint 88 — Cooperative Volkare combat
+
+Official Lost Legion printed pp.7–8 audited. Structured cooperative assault, cooperative defence, class-based enemy distribution, Round Order, collective defeat, shared Volkare attack roll, simultaneous planning, Source dice, reverting and Summoning declaration procedures added with regression tests. Validation pending.
