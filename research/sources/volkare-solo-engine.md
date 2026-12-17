@@ -507,3 +507,58 @@ Quest does not specify the Return Frenzy fallback when its deck is exhausted. It
 ### Implementation and audit boundary
 
 Added scenario-level structured overrides, two searchable rule records, catalogue entries and regression tests. This checkpoint clarifies how each scenario modifies the shared procedures; it does not alter the combat engine. The earlier Site Description card verification remains closed.
+
+
+## 15. Lost Legion optional variants and competitive Volkare camp — checkpoint 91
+
+**Primary source:** *The Lost Legion Expansion Rulebook*, printed pp.11–12. Community Q&A Compendium (9 December 2026) used only as secondary clarification for the camp variant.
+
+### Volkare's Camp in Place of a City (printed p.11)
+
+This is an optional any-format variant for scenarios that do **not** already include Volkare and contain unconquered enemy cities. It replaces one city; it is not the same ruleset as Return or Quest, and it is not a roaming Volkare scenario. Volkare remains stationary in his camp until captured or the game ends.
+
+The rulebook offers three setup methods:
+1. Replace one city and shuffle all Core tiles (recommended first games, ensuring the camp appears).
+2. Replace one city and place the camp at the bottom of the Core stack (recommended for high-level cooperative/solo final-city challenges).
+3. Shuffle the camp among the city tiles and randomly select the required number of cities (recommended standard method for repeat games).
+
+When revealed, set Volkare to the city level specified by the scenario or chosen difficulty, draw the matching army, and place him on the camp. Army tokens are hidden until a player is adjacent, regardless of Day or Night. The camp never moves.
+
+The camp space costs 2 Move. Walls protect it from some directions; attacking across a wall costs one extra Move and fortifies the enemies (or the attacker's assigned portion). Assault is treated like a city assault except no Reputation is lost. Use standard Volkare combat, including his own attack.
+
+Camp conquest rewards and persistent city-like benefits:
+- Each red/white enemy defeated adds one shield to Volkare's token; each two gray/green defeated adds one shield, rounded down.
+- If any troops remain, the attacker returns to their original space and the remaining troops can be attacked later. If all are defeated, Volkare is captured and the camp is conquered; the solo attacker or cooperative assault initiator moves into the camp.
+- Camp leader is determined by shields on Volkare's token using city-leader rules and need not be the player who moved into the camp.
+- Camp leader counts as a city leader for scoring; a shield on Volkare's token counts as a shield on a City card.
+- At camp and adjacent spaces, players with a camp shield gain a hand-limit increase equal to their keeps; for the camp leader the camp also counts as a keep.
+- Keep/village-recruitable Units can be recruited at camp and adjacent spaces. Influence can add one Regular Unit per Influence to the offer. Interactions in the camp area gain Influence equal to the player's own shields on Volkare's token.
+- Players can pursue a green token, a red token, or both at camp/adjacent spaces. Defeated pursuers grant Fame only; defeating at least one marks that space with the player's shield and prevents further pursuit there. Each shield in the camp area adds one Fame to Greatest Conqueror.
+
+The variant notes that the camp cannot be part of a Megapolis without house rules. Random Cities may treat the camp as an ordinary city, but the lack of all city walls makes Volkare easier to defeat and may double-fortify other cities.
+
+**Important distinction from Return/Quest:** the variant's Volkare is stationary and city-like. Do not import the Return/Quest movement, portal, city-defense clock, marked Unit recruitment/Wound engine, or their scenario-specific end conditions into a base-game city-replacement game.
+
+### Community Q&A clarifications (secondary only)
+
+The 9 December 2026 Compendium adds useful operational clarifications:
+- Camp army tokens behave like city tokens for reveal purposes (Volkare section S8).
+- Multiple Mage Knights cannot occupy the camp simultaneously, unlike a normal city or portal (S3).
+- The camp-replacement variant itself does not add a Source die or Unit card; those additions come from specific scenario setup rules, not this variant (Q20). This is a Compendium interpretation referencing an official FAQ, not an explicit extra component instruction in the p.11 variant text.
+
+### More Players (printed p.12)
+
+Optional five-player competitive/four-player cooperative variant. It adds one player to most base-game scenarios, with a warning that play becomes slower and longer. Add one Source die and one Unit card to the Unit offer. If map setup scales by player count, use the previous highest player-count setup plus two countryside tiles, one non-city Core tile and one city tile (unless city count is player-independent). If five city tiles are required, use Camp in Place of a City. In four-player cooperative scenarios, do not remove Tactics during the game even if the scenario says to.
+
+### Slowing Down the Leader (Competitive; starts p.12)
+
+These are optional competitive balancing variants, not default rules. Agree before Hero selection:
+- **Magic Seals — Mild:** one mana token of each basic colour blocks Fame rows 3, 5, 7 and 9. Players stop at the previous row until the seal is removed by paying one mana of its colour.
+- **Magic Seals — Heavy:** two of each basic-colour seal block rows 3–10, plus a gold seal on row 2 removable with any-colour mana. The rulebook notes this works well with Hero auctioning.
+- **Envy and Pity — Mild:** at each Day Round end, the most-famous player takes a Wound (no penalty on a tie); at each Night Round end, the least-famous player(s) may remove a Wound.
+- **Envy and Pity — Intense:** apply both effects at every Round end.
+- **Ghostly Attacks:** a conditional catch-up variant whose Level Up Check and combat procedure continues onto printed p.13; it is not merely a recurring Wound penalty.
+
+### Coverage boundary and implementation
+
+The existing Adjusting Volkare's Level and Control Over the Offers variants were audited in earlier checkpoints and remain unchanged. Added structured searchable records for the camp replacement, More Players and Slowing Down the Leader variants; catalogue entries and regression tests added. No game engine behaviour changed. The Site Description card verification remains closed.
