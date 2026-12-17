@@ -934,16 +934,19 @@
       "id": "fame-level-progression",
       "title": "Fame and Level Up",
       "category": "progression",
-      "summary": "Fame advances the Hero along the Fame track and triggers Level Ups when the Shield token crosses a printed line. Level Ups are resolved at the end of the turn, after combat rewards and before drawing cards. Odd-numbered levels increase Command capacity and Hero statistics; even-numbered levels grant a Skill and an Advanced Action.",
+      "summary": "Fame is recorded immediately on the Fame track. Crossing a row boundary changes the Hero's Fame level, but the resulting Level Ups are resolved later in the End of Turn sequence, after combat rewards and before drawing cards. Level advancement stops at level 10 even though Fame can continue to increase.",
       "procedure": [
-        "Whenever you gain Fame, move your Shield token forward by that amount on the Fame track. The row containing the token indicates your current Fame level.",
-        "Crossing a printed line on the Fame track grants one Level Up. If multiple lines are crossed in a turn, resolve each Level Up in order during the End of Turn sequence, after combat rewards and before drawing new cards.",
+        "Whenever you gain Fame, immediately move your Shield token forward by that amount on the Fame track. The row containing the token indicates your current Fame level.",
+        "Crossing a printed line into a new row grants one Level Up. If multiple lines are crossed in a turn, resolve each Level Up in order during the End of Turn sequence, after combat rewards and before drawing new cards.",
+        "Level Ups are not resolved at the moment Fame is gained. If Fame is gained during combat, finish the combat and resolve its rewards first; then process the Level Ups as part of End of Turn.",
         "At a Level Up marked with the Command/Level token symbol (odd-numbered levels 3, 5, 7 and 9), remove the top octagonal Level token from your Level pile. This reveals the new Armor and Hand limit values for the next pair of Fame levels. Flip the removed token to its shield side and place it in your Unit area as a new Command token, increasing your Command limit by one.",
         "At a Level Up marked with the Skill symbol (even-numbered levels 2, 4, 6, 8 and 10), reveal the top two Skill tokens from your character's Skill pile.",
-        "You may take one of the two revealed Skills and place it face up in your gained Skills area; put the other revealed Skill in the Common Skills area. Then take any one Advanced Action from the Advanced Action offer.",
+        "You may take one of the two revealed Skills and place it face up in your gained Skills area; put the other Skill in the Common Skills area. Then take any one Advanced Action from the Advanced Action offer.",
         "Alternatively, you may take one available Skill from the Common Skills area. If you do, put both of your newly revealed Skills into the Common Skills area and take the Advanced Action card in the lowest position of the Advanced Action offer.",
         "Put the gained Advanced Action on top of your Deed deck and refresh the Advanced Action offer by shifting the remaining cards down and adding a new card to the top position.",
-        "Use the five Level tokens to determine Hero statistics: each token covers two Fame levels (1–2, 3–4, 5–6, 7–8 and 9–10). The visible token supplies the current Armor and Hand limit values."
+        "At the first Level Up in the first game, reveal three Advanced Action cards to form the offer. In subsequent games, the offer is revealed during setup.",
+        "Use the five Level tokens to determine Hero statistics: each token covers two Fame levels (1–2, 3–4, 5–6, 7–8 and 9–10). The visible token supplies the current Armor and Hand limit values.",
+        "Walkthrough guidance: a Hero cannot advance beyond level 10. If Fame continues beyond the end of the Fame track, continue tracking it by moving the Shield token back to the first space; no further Level Up bonuses are gained."
       ],
       "keywords": [
         "Fame",
@@ -967,7 +970,8 @@
         11
       ],
       "supporting_source_ids": [
-        "ultimate_edition_walkthrough_2018"
+        "ultimate_edition_walkthrough_2018",
+        "community_qa_2026_12_09"
       ],
       "applies_to": [
         "base_game",
@@ -982,7 +986,9 @@
         "At Command levels, the removed Level token becomes a Command token; this increases Command limit as well as revealing the next Armor and Hand limit values.",
         "The five Level tokens cover paired Fame levels, so a new token changes statistics at the next odd-numbered level and remains current for the following even-numbered level.",
         "The official rulebook's printed track and components define the exact Fame thresholds. The numeric thresholds in progression data are a visual transcription and remain flagged for physical-component confirmation; do not treat the walkthrough's example totals as a complete threshold table.",
-        "The supplied community Q&A gives a clarification on Fame beyond the printed track and the level cap; that secondary clarification is not being presented as a core rulebook procedure here."
+        "Walkthrough guidance (printed p.17): the Hero cannot Level Up beyond level 10; additional Fame can continue around the Fame track without granting further Level Up bonuses.",
+        "Compendium clarification (printed p.34, Miscellaneous S8): Mage Knights cannot exceed level 10, although Fame may continue beyond the end of the Fame track.",
+        "Compendium clarification (printed p.33, End of Round S5): Fame gained during partially attended PvP combat does not force an immediate Level Up. If the player announces End of Round on their next turn, the Level Up is deferred until the End of their first turn in the next Round."
       ],
       "related_rule_ids": [
         "game-setup",
@@ -992,7 +998,7 @@
         "round-sequence"
       ],
       "status": "official_rule",
-      "version": "1.0.0"
+      "version": "1.1.0"
     },
     {
       "id": "reputation-influence",
@@ -1624,7 +1630,8 @@
         "Greatest Loot: score 2 Fame for each Artifact in the player's deck or assigned to their Units, plus 1 Fame for every two crystals in their Inventory. The highest category score earns +3 Fame; tied players earn +1 Fame.",
         "Greatest Conqueror: score 2 Fame for each Shield token the player has on a Keep, Mage Tower or Monastery. The highest category score earns +3 Fame; tied players earn +1 Fame.",
         "Greatest Beating: lose 2 Fame for each Wound card in the player's deck (not Wounds on Units). The player who loses the most Fame this way loses an additional 3 Fame; if tied, each loses 1 Fame, except when the tie is between players with no Wounds.",
-        "After adding the standard Achievement values and title bonuses, apply the scenario's own additional scoring rules and determine victory using that scenario's stated conditions."
+        "After adding the standard Achievement values and title bonuses, apply the scenario's own additional scoring rules and determine victory using that scenario's stated conditions.",
+        "Walkthrough final-game timing: after the game has concluded and all final turns are complete, award the Achievement Fame and move each player's Shield token along the Fame track by the points gained. Ignore any Level Ups at this stage; Achievement Fame does not trigger new Command tokens, Skills, Advanced Actions or Hero-stat changes after the game."
       ],
       "keywords": [
         "Final Scoring",
@@ -1654,7 +1661,8 @@
         "Shield tokens on unconquered Cities do not count toward final scoring.",
         "Cards thrown away during the game are out of the game and do not count toward final scoring.",
         "A scenario that says 'award no titles' still uses the category scoring but omits the extra title bonus for winning each category.",
-        "In cooperative scenarios, the scenario may select the best category score among players rather than summing all players' category values; follow that scenario's instructions."
+        "In cooperative scenarios, the scenario may select the best category score among players rather than summing all players' category values; follow that scenario's instructions.",
+        "Walkthrough guidance (printed p.19): move Fame markers for final Achievement points, but ignore Level Ups once the game has concluded. This is final scoring, not another End of Turn sequence."
       ],
       "related_rule_ids": [
         "scenario-scoring",
@@ -1664,7 +1672,7 @@
         "fame-level-progression"
       ],
       "status": "official_rule",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "supporting_source_ids": [
         "ultimate_edition_rulebook_2018",
         "community_qa_2026_12_09"

@@ -1,6 +1,7 @@
 /**
  * Official Mage Knight solo end-game scoring.
- * Formulas: Ultimate Edition Rulebook p.15; solo title exclusion: Compendium of Q&A, Final Scoring S4 p.34.
+ * Achievement formulas: Ultimate Edition Walkthrough p.19; solo title exclusion: Compendium of Q&A, Final Scoring S4 p.34.
+ * This module scores solo Achievement points only; it does not award category titles or resolve Level Ups.
  */
 export const STANDARD_ACHIEVEMENTS = [
   {id:"knowledge",label:"Greatest Knowledge"},

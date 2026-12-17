@@ -276,3 +276,30 @@ Added regression coverage for the announcement timing, mandatory/optional condit
 - Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
 
 Source build advanced to v0.5.244. Validation run 1064 (workflow run ID 50071564881) passed all checks, including the new End of Round and Final Scoring depth suite. GitHub Pages deployment run 1484 (workflow run ID 50071697425) completed successfully for the v0.5.244 source. The Jekyll build, artifact upload, status report and Deploy to GitHub Pages steps all passed.
+
+
+## Checkpoint 102 — Fame, Level Advancement and Achievement timing
+
+Verified before work: source build v0.5.246, latest repository commit be248312a771c08e687588bb2695250b430d1a46, and GitHub Pages run 1490 succeeded for v0.5.245. The repository advanced to v0.5.246 during the audit; all build markers are now advanced and aligned to v0.5.247.
+
+### Source distinctions
+
+- Printed Ultimate Edition Rulebook: the End of Turn sequence on p.11 resolves Level Ups after combat rewards and before drawing new cards. The Fame/Skill/Level-token setup material is on pp.3 and 5.
+- Ultimate Edition Walkthrough: p.5 explains how the Fame marker and Fame levels relate to the track; p.17 explains Level Up timing, multiple Level Ups, odd/even rewards and the level-10 ceiling; p.19 explains final Achievement scoring and says to move Fame markers but ignore Level Ups after the game ends.
+- Compendium of Q&A: p.33 End of Round S5 clarifies a Level Up delayed by an End of Round announcement after partially attended PvP combat; p.34 Miscellaneous S8 corroborates the level-10 cap and Fame continuing beyond the track; p.34 Final Scoring S1–S5 supplies the separately labelled scoring clarifications.
+
+### Solo scoring implementation cross-check
+
+The existing `js/domain/scoring.js` implementation calculates the six category values, including individually rounded-down wounded Unit levels. It intentionally does not award category-title bonuses or the additional Greatest Beating title penalty, matching the solo "award no titles" interpretation. It adds Achievement category values to base Fame and does not attempt to process Level Ups during final scoring. The implementation is retained; its provenance comment is corrected to identify the Walkthrough p.19 for category formulas.
+
+Added a regression suite covering immediate Fame-marker movement, deferred End of Turn Level Ups, ordering after combat rewards, multiple thresholds, odd/even level rewards, level 10 and excess Fame, final-scoring timing, source distinctions, and solo scoring without titles or Level Up effects. Wired it into CI.
+
+### Updated audit progress register (work units, not a percentage)
+
+- Map Icons catalogue: 16/16 top-level entries have received targeted official-source checks. First-pass audit complete.
+- Dedicated official solo scenarios: 17 catalogued; 11 have received targeted source work, 6 still need their first full targeted audit (2 base-game and 4 Shades of Tezla). The 11 remain subject to end-to-end sign-off.
+- Integrated Ultimate Edition core rules: 12/18 solo-relevant topic areas have received targeted depth checks (Game Setup, Round Sequence, Player Turn, Movement, Interacting with Locals, Combat with Enemies, Player versus Player Combat, End of Turn, Forced Withdrawal, Wounds and Healing, End of Round, Final Scoring). Checkpoint 102 deepens the existing Fame/Level Advancement and Achievement timing references; it does not add a new topic to this count. Six areas remain.
+- Expansion rulebooks: Lost Legion and Apocalypse Dragon have substantial targeted coverage; Shades of Tezla still requires its dedicated systematic pass.
+- Physical Site Description card inventory: closed and verified by the project owner. It remains out of scope and will not be reopened.
+
+Source build advanced to v0.5.247. Automated validation and GitHub Pages deployment pending verification.

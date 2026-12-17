@@ -2,10 +2,9 @@
   "schema_version": "1.0.0",
   "source": {
     "primary": {
-      "id": "ultimate_edition_rulebook_2018",
-      "title": "Mage Knight Board Game: Ultimate Edition Rulebook",
+      "id": "ultimate_edition_walkthrough_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Walkthrough",
       "printed_pages": [
-        15,
         19
       ]
     },
@@ -16,6 +15,31 @@
         34
       ],
       "section": "Final Scoring S4"
+    },
+    "scenario_rules": {
+      "id": "ultimate_edition_rulebook_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Rulebook",
+      "printed_pages": [
+        15,
+        19,
+        20
+      ]
+    },
+    "final_scoring_timing": {
+      "id": "ultimate_edition_walkthrough_2018",
+      "title": "Mage Knight Board Game: Ultimate Edition Walkthrough",
+      "printed_pages": [
+        19
+      ],
+      "note": "Achievement Fame is added after the game; move Fame markers but ignore Level Ups."
+    },
+    "level_cap_clarification": {
+      "id": "community_qa_2026_12_09",
+      "title": "Mage Knight Compendium of Q&A — 9 December 2026",
+      "printed_pages": [
+        34
+      ],
+      "section": "Miscellaneous S8"
     }
   },
   "scope": "official_solo_scoring",
