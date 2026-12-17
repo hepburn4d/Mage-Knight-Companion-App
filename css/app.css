@@ -1697,7 +1697,7 @@ body{
 }
 
 
-/* Choose an Opponent: test the transparent leather-and-gold button texture · v0.5.318 */
+/* Choose an Opponent: preserve the transparent button texture proportions · v0.5.320 */
 .dummy-round-panel .hero-tile{
   border:0;
   border-radius:9px;
@@ -1705,7 +1705,7 @@ body{
   background-image:url("../assets/button_transparent.png");
   background-repeat:no-repeat;
   background-position:center;
-  background-size:100% 100%;
+  background-size:cover;
   color:#f3e6c8;
   text-shadow:0 1px 2px rgba(0,0,0,.9);
   box-shadow:none;
