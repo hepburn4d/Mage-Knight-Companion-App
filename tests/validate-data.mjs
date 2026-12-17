@@ -546,7 +546,7 @@ assert(questExhaustion.source_expectation.includes("always have enough cards"),"
 const sharedVolkareSetup=volkareSolo.common.shared_solo_setup;
 assert.deepEqual(sharedVolkareSetup.volkare_deck_definition.components,{basic_action_cards:16,interactive_spell_cards:4,wound_cards:"scenario_and_race_level_specific"},"Volkare deck must contain 16 Basic Actions, four interactive Spells and scenario/Race Level Wounds");
 assert.equal(sharedVolkareSetup.volkare_deck_definition.never_reshuffle,true);
-assert(sharedVolkareSetup.marked_unit_offer_slots.placement.includes("first Units dealt at the start of each Round"),"Marked slots are filled from the first Units dealt each Round");
+assert(sharedVolkareSetup.marked_unit_offer_slots.slot_assignment.includes("first Units dealt at the start of each Round"),"Marked slots are filled from the first Units dealt each Round");
 assert(sharedVolkareSetup.marked_unit_offer_slots.mid_round_units.includes("not placed in marked slots"),"Mid-Round Units must never receive a marked colour");
 assert(sharedVolkareSetup.marked_unit_offer_slots.camp_tile.includes("not a Core tile"),"Volkare's Camp must not trigger Elite Unit dealing");
 assert(sharedVolkareSetup.wound_resolution.common.includes("If the rolled colour matches a marked offer slot containing a Unit"),"Wound resolution must require a matching occupied slot");
