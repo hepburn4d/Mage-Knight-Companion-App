@@ -163,4 +163,20 @@ export const referenceCardGroups=[
 ["Level 5","Attack 8 (green droplet symbol); Armor 10; Fame 8+."],
 ["Level 6","Attack 9 (green droplet symbol); Armor 11; Fame 9+."]]]
 ]}
+,{title:"Quest reference",items:[
+["Quest types","Simple: No Shield token; only 1 step. Personal: Use one player’s Shield token to mark their progress. Independent: Use one or more players’ Shield tokens to mark their progress. Collective: Use one neutral Shield token to mark collective progress.",null,[
+["Simple quest","No Shield token is used. The quest has only one step."],
+["Personal quest","One player’s Shield token marks that player’s progress."],
+["Independent quest","One or more players’ Shield tokens mark their progress."],
+["Collective quest","One neutral Shield token marks the group’s collective progress."],
+["Achievement bonuses — The Greatest Quester","The overview card shows a checkmark worth +1 and a trophy bonus of +3, followed by +1 increments. The card does not explain the precise ranking/tie procedure."]
+]],
+["Quest rules","At the start of your turn, if the Quest offer contains fewer Quest cards than the number of actual players plus 2 (or 4 in a solo game), reveal a Quest card and place it face up in the leftmost space in the Quest offer.",null,[
+["Complete a step","Gain 1 checkmark. Place or move a Shield token on the Quest card. Move the Quest card to the leftmost space in the Quest offer."],
+["Complete a quest","Keep or discard the Quest card and any Quest markers."],
+["Abandon a personal quest","Lose 1 Reputation. Replace your Shield token with a neutral Shield token. Move the Quest card to the leftmost space in the Quest offer."],
+["Continue an abandoned personal quest","You may do this only if you have no personal quest. Replace the neutral Shield token with your Shield token."],
+["Fail a quest","Lose 1 Reputation. Keep or discard the Quest card and any Quest markers."]
+]]
+]}
 ];
