@@ -50,6 +50,7 @@
       "procedure": [
         "Defend: the first enemy attacked in combat, in either the Ranged or normal Attack phase, gains Armor equal to the Defend value until combat ends. If several enemies have Defend, each ability must be assigned to a different enemy; the fighting player chooses the order. If the source enemy is defeated before its ability is applied, ignore that ability.",
         "Vampiric: increase the enemy's Armor by 1 for the rest of the combat for each Unit its attacks wound and each Wound its attacks add to a player's hand.",
+        "Assassination: if an enemy's attack is not blocked, all resulting damage must be assigned to the Hero and cannot be assigned to a Unit. This includes any additional effects of the damage. The attack may still be blocked with help from Units.",
         "Ambush: an enemy may be provoked from up to two spaces away when the Hero moves directly from one space within two spaces of that enemy to another space within two spaces of it. The destination must be adjacent to the enemy, or a revealed space must lie between the enemy and Hero; that revealed space cannot contain mountains or lakes. When using Lost Legion, the route from the enemy to the Hero (up to two spaces) cannot cross a wall. Rampaging Ambush enemies can still only be challenged from an adjacent space.",
         "Movement that does not provoke rampaging enemies also prevents Ambush.",
         "Pursuit: mark the pursuing enemy with the pursued Hero's Shield; the scenario determines which Hero is pursued. Whenever that Hero ends their movement for the turn, move each pursuing enemy one space into the closest revealed space to that Hero that contains neither another player's Hero nor a fortified site. 'Closest' means the fewest revealed spaces between the enemy and the Hero. Pursuers may move onto mountains and lakes. If two or more spaces are equally close, the pursued Hero chooses. If the enemy's current space is at least as close to the Hero as any space it could move into, it does not move.",
@@ -65,7 +66,9 @@
         "Armor",
         "rampaging enemy",
         "movement",
-        "wall"
+        "wall",
+        "Assassination",
+        "damage assignment"
       ],
       "source_id": "shades_of_tezla_rulebook_2015",
       "printed_pages": [
@@ -86,7 +89,7 @@
         "combat"
       ],
       "status": "official_rule",
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     {
       "id": "shades-faction-tokens",
